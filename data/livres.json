@@ -148,7 +148,17 @@
 {"id": 147, "titre": "Hop dans le Wok, Tome 4 - Buffet froid, lunchs et salades asiatiques", "langue": "francais", "editeur": "Christina Potvin et Quy Tâm Vo", "nbRecettes": 66, "statut": "Complet", "couverture": "app-complete-3/IMG_8713.jpeg", "dossier": "147-hop-dans-le-wok-tome-4-buffet-froid-lunchs-et"},
 {"id": 148, "titre": "Le pain d'une vie!", "auteur": "Josée Fiset", "couverture": "app-complete-3/IMG_8954.jpeg", "nbRecettes": 108, "statut": "Complet", "dossier": "148-le-pain-d-une-vie"},
 {"id": 149, "titre": "La cuisine des Saisons de Clodine - Goûts d'ici, saveurs d'ailleurs", "langue": "français", "editeur": "TVA Publications", "nbRecettes": 52, "statut": "Complet", "couverture": "livres/149-la-cuisine-des-saisons-de-clodine-gouts-d-ici/images/Page-couverture.jpeg", "dossier": "149-la-cuisine-des-saisons-de-clodine-gouts-d-ici"},
-  {"id": 150, "titre": "Ricardo - Le temps de partager", "langue": "français", "editeur": "Ricardo Média", "nbRecettes": 47, "statut": "Complet", "couverture": "livres/150-ricardo-le-temps-de-partager/images/Page-couverture.jpeg", "dossier": "150-ricardo-le-temps-de-partager"}
+  {"id": 150, "titre": "Ricardo - Le temps de partager", "langue": "français", "editeur": "Ricardo Média", "nbRecettes": 47, "statut": "Complet", "couverture": "livres/150-ricardo-le-temps-de-partager/images/Page-couverture.jpeg", "dossier": "150-ricardo-le-temps-de-partager"},
+  {
+  "id": 151,
+  "titre": "La cuisine des Saisons de Clodine - Symphonie d'automne",
+  "langue": "fr",
+  "editeur": "TVA",
+  "nbRecettes": 0,
+  "statut": "en cours",
+  "couverture": "Page-couverture.jpeg",
+  "dossier": "151-la-cuisine-des-saisons-de-clodine-symphonie-d-automne"
+}
 
 
 ]
