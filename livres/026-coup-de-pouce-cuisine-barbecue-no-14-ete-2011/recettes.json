@@ -1,74 +1,2237 @@
 [
-{"id": 6396, "livreId": 26, "titre": "Bavette marinée à l'argentine, sauce chimichurri", "page": 16, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6397, "livreId": 26, "titre": "Bavette marinée aux épices, sauce crémeuse à l'avocat", "page": 12, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6398, "livreId": 26, "titre": "Bifteck de flanc mariné aux fines herbes", "page": 14, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6399, "livreId": 26, "titre": "Bifteck de surlonge aux poivrons grillés", "page": 10, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6400, "livreId": 26, "titre": "Bifteck mariné à l'ail et au chili", "page": 17, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6401, "livreId": 26, "titre": "Biftecks aux piments chipotle sur salade de tomates et d'avocats", "page": 6, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6402, "livreId": 26, "titre": "Biftecks de faux-filet, sauce aux pêches", "page": 11, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6403, "livreId": 26, "titre": "Biftecks épicés, beurre aux échalotes et au persil", "page": 8, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6404, "livreId": 26, "titre": "Tacos au bifteck grillé, guacamole et crème sure à la lime", "page": 89, "categorie": "Boeuf", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6405, "livreId": 26, "titre": "Sangria aux mûres", "page": 93, "categorie": "Boisson", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6406, "livreId": 26, "titre": "Crème sure à la lime", "page": 89, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6407, "livreId": 26, "titre": "Épices à bifteck maison", "page": 11, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6408, "livreId": 26, "titre": "Marinade à la japonaise", "page": 73, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6409, "livreId": 26, "titre": "Marinade à la thaïe", "page": 73, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6410, "livreId": 26, "titre": "Marinade au citron et aux fines herbes", "page": 73, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6411, "livreId": 26, "titre": "Marinade au vinaigre balsamique et au romarin", "page": 73, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6412, "livreId": 26, "titre": "Marinade des Caraïbes", "page": 73, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6413, "livreId": 26, "titre": "Mélange d'épices africain", "page": 75, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6414, "livreId": 26, "titre": "Mélange d'épices au gingembre et à l'orange", "page": 75, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6415, "livreId": 26, "titre": "Mélange d'épices cajun", "page": 75, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6416, "livreId": 26, "titre": "Mélange d'épices mexicain", "page": 75, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6417, "livreId": 26, "titre": "Salsa à la tomate verte et à l'avocat", "page": 79, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6418, "livreId": 26, "titre": "Salsa aux champignons rôtis", "page": 79, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6419, "livreId": 26, "titre": "Salsa aux tomates et au fenouil", "page": 79, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6420, "livreId": 26, "titre": "Salsa aux tomates fraîches et aux tomatillos", "page": 78, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6421, "livreId": 26, "titre": "Sauce à l'ananas à l'asiatique", "page": 77, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6422, "livreId": 26, "titre": "Sauce à l'érable et au bourbon", "page": 34, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6423, "livreId": 26, "titre": "Sauce à la mangue et aux poivrons", "page": 77, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6424, "livreId": 26, "titre": "Sauce barbecue aux tomates grillées", "page": 43, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6425, "livreId": 26, "titre": "Sauce barbecue classique", "page": 42, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6426, "livreId": 26, "titre": "Sauce barbecue piquante", "page": 77, "categorie": "Condiments, marinades et sauces", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6427, "livreId": 26, "titre": "Crème fouettée au citron", "page": 66, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6428, "livreId": 26, "titre": "Granité au café", "page": 68, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6429, "livreId": 26, "titre": "Granité au melon", "page": 69, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6430, "livreId": 26, "titre": "Granité aux agrumes", "page": 64, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6431, "livreId": 26, "titre": "Granité aux fraises", "page": 66, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6432, "livreId": 26, "titre": "Granité aux petits fruits et à la menthe", "page": 65, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6433, "livreId": 26, "titre": "Granité aux raisins", "page": 63, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6434, "livreId": 26, "titre": "Pêches au vin blanc et au basilic", "page": 97, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6435, "livreId": 26, "titre": "Tarte à la lime et à la tequila", "page": 91, "categorie": "Desserts", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6436, "livreId": 26, "titre": "Brochettes de pétoncles, salsa verde", "page": 87, "categorie": "Entrées et hors-d'oeuvre", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6437, "livreId": 26, "titre": "Crème de concombre à la menthe", "page": 93, "categorie": "Entrées et hors-d'oeuvre", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6438, "livreId": 26, "titre": "Guacamole classique", "page": 89, "categorie": "Entrées et hors-d'oeuvre", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6439, "livreId": 26, "titre": "Brochettes de crevettes et d'ananas sur riz à la coriandre", "page": 46, "categorie": "Poissons et fruits de mer", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6440, "livreId": 26, "titre": "Filets de saumon grillés, salsa à l'orange et à l'ananas", "page": 54, "categorie": "Poissons et fruits de mer", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6441, "livreId": 26, "titre": "Côtes levées à l'érable et au bourbon", "page": 34, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6442, "livreId": 26, "titre": "Côtes levées à la jamaïcaine, sauce à la mangue", "page": 40, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6443, "livreId": 26, "titre": "Côtes levées fumées aux épices", "page": 36, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6444, "livreId": 26, "titre": "Côtes levées fumées barbecue", "page": 42, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6445, "livreId": 26, "titre": "Côtes levées glacées au gingembre", "page": 38, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6446, "livreId": 26, "titre": "Filets de porc grillés au cinq-épices, salade de concombre et de mangue", "page": 52, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6447, "livreId": 26, "titre": "Tranches de filet de porc grillées au fromage bleu", "page": 95, "categorie": "Porc", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6448, "livreId": 26, "titre": "Pilons de poulet glacés au miel et à la sauce soja", "page": 30, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6449, "livreId": 26, "titre": "Poitrines de poulet farcies aux tomates séchées et à la mozzarella", "page": 26, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6450, "livreId": 26, "titre": "Poitrines de poulet grillées, concassé de tomates et de feta à la menthe", "page": 58, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6451, "livreId": 26, "titre": "Poulet épicé à la jamaïcaine", "page": 22, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6452, "livreId": 26, "titre": "Poulet grillé à la mexicaine", "page": 24, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6453, "livreId": 26, "titre": "Poulet grillé à la thaïe", "page": 21, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6454, "livreId": 26, "titre": "Poulet grillé, glace piquante au melon d'eau", "page": 28, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6455, "livreId": 26, "titre": "Poulets de Cornouailles grillés au citron et au poivre", "page": 27, "categorie": "Poulet", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6456, "livreId": 26, "titre": "Salade de chou crémeuse", "page": 36, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6457, "livreId": 26, "titre": "Salade de chou grillé", "page": 49, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6458, "livreId": 26, "titre": "Salade de concombre à la lime", "page": 12, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6459, "livreId": 26, "titre": "Salade de pâtes au poulet grillé et aux épinards", "page": 59, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6460, "livreId": 26, "titre": "Salade de riz aux agrumes", "page": 24, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6461, "livreId": 26, "titre": "Salade de riz tiède au tofu grillé", "page": 50, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6462, "livreId": 26, "titre": "Salade des Caraïbes à l'ananas grillé", "page": 40, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6463, "livreId": 26, "titre": "Salade-repas à l'orge et aux crevettes grillées", "page": 47, "categorie": "Salades", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6464, "livreId": 26, "titre": "Hamburgers au poulet, façon pizza", "page": 25, "categorie": "Sandwichs et hamburgers", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6465, "livreId": 26, "titre": "Pitas au porc grillé à l'orientale", "page": 53, "categorie": "Sandwichs et hamburgers", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6466, "livreId": 26, "titre": "Quesadillas au saumon grillé et aux poivrons", "page": 56, "categorie": "Sandwichs et hamburgers", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"},
-{"id": 6467, "livreId": 26, "titre": "Brochettes de tofu à la jamaïcaine", "page": 49, "categorie": "Tofu", "image": "IMG_1993.jpeg", "favori": false, "statut": "À indexer"}
+{
+  "id": 6396,
+  "livreId": 26,
+  "titre": "Biftecks aux piments chipotle sur salade de tomates et d'avocats",
+  "page": 6,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Bistecks6.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 à 2 c. à table (15 à 30 ml) de piments chipotle en sauce adobo, hachés",
+    "2 biftecks de haut de surlonge de 1 po (2,5 cm) d'épaisseur, le gras enlevé (environ 1 1/4 lb/625 g en tout)",
+    "1/4 t (60 ml) d'huile d'olive",
+    "1/4 t (60 ml) de vinaigre de cidre",
+    "3 tomates coupées en tranches épaisses (environ 1 lb/500 g en tout)",
+    "2 avocats pelés et coupés en tranches",
+    "1/2 oignon rouge coupé en tranches fines",
+    "Sel et poivre noir du moulin"
+  ],
+  "preparation": [
+    "Prélever 2 c. à thé (10 ml) de la sauce adobo des piments chipotle. Saler et poivrer les biftecks et les badigeonner de cette sauce. Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire de 10 à 12 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner les biftecks à la mi-cuisson).",
+    "Dans un petit pot muni d'un couvercle, mélanger les piments chipotle, l'huile et le vinaigre. Agiter vigoureusement jusqu'à ce que la vinaigrette soit homogène.",
+    "Au moment de servir, couper les biftecks en tranches, si désiré. Répartir les tomates et les avocats dans quatre assiettes. Garnir du bifteck et de l'oignon. Arroser de la vinaigrette."
+  ]
+},
+{
+  "id": 6397,
+  "livreId": 26,
+  "titre": "Biftecks épicés, beurre aux échalotes et au persil",
+  "page": 8,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Beurre-echalottes8.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) d'assaisonnement au chili",
+    "1/2 c. à table (7 ml) de paprika fumé",
+    "1/2 c. à table (7 ml) de poivre blanc",
+    "1 c. à thé (5 ml) de poivre noir du moulin",
+    "1 c. à table (15 ml) de cassonade",
+    "1 pincée de sel",
+    "4 biftecks de côte de 1 po (2,5 cm) d'épaisseur, le gras enlevé (environ 2 lb/1 kg en tout)",
+    "Huile végétale",
+    "Beurre aux échalotes et au persil (voir recette)"
+  ],
+  "preparation": [
+    "Dans un bol, mélanger l'assaisonnement au chili, le paprika, les poivres blanc et noir, la cassonade et le sel. Badigeonner les biftecks d'huile et les frotter de 1 c. à table (15 ml) du mélange d'épices.",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire de 10 à 12 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner les biftecks à la mi-cuisson).",
+    "Au moment de servir, garnir chaque bifteck d'une tranche de beurre aux échalotes et au persil."
+  ]
+},
+{
+  "id": 6398,
+  "livreId": 26,
+  "titre": "Beurre aux échalotes et au persil",
+  "page": 8,
+  "categorie": "Beurre, Barbecue",
+  "ingredientPrincipal": "Beurre",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) de beurre non salé ramolli",
+    "2 échalotes françaises hachées finement",
+    "3 c. à thé (15 ml) de persil frais, haché finement",
+    "1/2 c. à thé (2 ml) de moutarde de Dijon",
+    "1/2 c. à thé (2 ml) de sauce Worcestershire",
+    "3 c. à thé (15 ml) de whisky (de type Jack Daniel's) ou de brandy (facultatif)",
+    "1/2 c. à thé (2 ml) de sel de mer",
+    "Poivre blanc"
+  ],
+  "preparation": [
+    "Donne 1 t (250 ml). Dans un bol, à l'aide d'une fourchette, mélanger le beurre, les échalotes, le persil, la moutarde, la sauce Worcestershire, le whisky, si désiré, et le sel. Poivrer. Déposer le beurre aromatisé sur une pellicule de plastique et le rouler en un cylindre dans la pellicule de plastique (photo A). Bien refermer les deux bouts. Réfrigérer pendant au moins 3 heures ou jusqu'à ce que le beurre ait durci. (Vous pouvez préparer le beurre à l'avance. Il se conservera jusqu'à 1 semaine au réfrigérateur ou jusqu'à 3 mois au congélateur.) Au moment de servir, couper le beurre en tranches."
+  ]
+},
+{
+  "id": 6399,
+  "livreId": 26,
+  "titre": "Bifteck de surlonge aux poivrons grillés",
+  "page": 10,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Surlonge-poivrons10.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 poivrons verts coupés en deux",
+    "2 poivrons rouges coupés en deux",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "3 gousses d'ail hachées finement",
+    "1 oignon coupé en tranches fines",
+    "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+    "1/2 t (125 ml) de vin blanc sec",
+    "1 c. à table (15 ml) de pâte de tomates",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "1/4 t (60 ml) de coriandre fraîche, hachée",
+    "1 bifteck de surlonge de 2 po (5 cm) d'épaisseur, le gras enlevé (environ 2 lb/1 kg)"
+  ],
+  "preparation": [
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les poivrons sur la grille huilée du barbecue, fermer le couvercle et cuire de 15 à 20 minutes ou jusqu'à ce que la peau soit boursouflée et noircie (les retourner souvent en cours de cuisson). Mettre les poivrons dans un bol et couvrir hermétiquement d'une pellicule de plastique. Laisser refroidir de 10 à 15 minutes ou jusqu'à ce que les poivrons soient suffisamment froids pour être manipulés. Peler les poivrons et les couper en fines lanières (photo A). Réserver.",
+    "Dans un poêlon, chauffer 1 c. à table (15 ml) de l'huile à feu moyen-vif. Ajouter l'ail, l'oignon et le piment chili et cuire, en brassant, pendant 5 minutes ou jusqu'à ce que l'oignon ait ramolli et soit translucide. Ajouter les poivrons grillés réservés et cuire, en brassant, pendant 1 minute. Ajouter le vin blanc, la pâte de tomates et la moitié du sel et du poivre et poursuivre la cuisson, en brassant, pendant 5 minutes ou jusqu'à ce que le liquide se soit évaporé. Ajouter la coriandre et mélanger. Réserver au chaud. (Vous pouvez préparer la garniture aux poivrons à l'avance, la laisser refroidir et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+    "Parsemer chaque côté du bifteck du reste du sel et du poivre et le badigeonner du reste de l'huile. Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le bifteck sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant 25 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le bifteck à la mi-cuisson).",
+    "Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis le couper en tranches fines dans le sens contraire des fibres de la viande. Servir avec la garniture aux poivrons réservée."
+  ]
+},
+{
+  "id": 6400,
+  "livreId": 26,
+  "titre": "Biftecks de faux-filet, sauce aux pêches",
+  "page": 11,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Faux-filet-peches11.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 biftecks de faux-filet de 1 po (2,5 cm) d'épaisseur, le gras enlevé (environ 1 1/2 lb/750 g en tout)",
+    "1 c. à table (15 ml) d'huile d'olive",
+    "1 c. à table (15 ml) d'épices à bifteck maison (voir recette)",
+    "1/3 t (80 ml) de confiture de pêches",
+    "2 c. à table (30 ml) de raifort en crème",
+    "1 c. à table (15 ml) de vinaigre de cidre",
+    "Pêches grillées (facultatif) (voir Truc cuisine)"
+  ],
+  "preparation": [
+    "Badigeonner les biftecks de l'huile et les parsemer des épices à bifteck (au besoin, frotter les biftecks pour bien les imprégner des épices) (photo A). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire de 10 à 12 minutes pour une viande mi-saignante (retourner les biftecks à la mi-cuisson).",
+    "Entre-temps, dans un petit bol, mélanger la confiture de pêches, le raifort et le vinaigre. Au moment de servir, garnir chaque bifteck d'une cuillerée de la sauce aux pêches. Servir avec des pêches grillées, si désiré.",
+    "Truc cuisine : pour faire griller des pêches, les couper en deux et les dénoyauter. Régler le barbecue au gaz à puissance moyenne, mettre les pêches sur la grille huilée du barbecue et cuire (sans fermer le couvercle) de 8 à 10 minutes ou jusqu'à ce qu'elles soient tendres et légèrement dorées (les retourner à la mi-cuisson). Couper en quartiers, si désiré."
+  ]
+},
+{
+  "id": 6401,
+  "livreId": 26,
+  "titre": "Épices à bifteck maison",
+  "page": 11,
+  "categorie": "Épices, Barbecue",
+  "ingredientPrincipal": "Épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/4 t (60 ml) de mélange de 4 grains de poivre entier",
+    "1 c. à table (15 ml) de flocons de piment fort",
+    "1 c. à table (15 ml) de romarin séché",
+    "1 c. à table (15 ml) de graines de moutarde",
+    "1 c. à table (15 ml) de graines de cumin",
+    "2 c. à table (30 ml) de graines de coriandre",
+    "2 c. à table (30 ml) d'ail en flocons",
+    "2 c. à table (30 ml) de graines de fenouil",
+    "3 c. à table (45 ml) de gros sel de mer"
+  ],
+  "preparation": [
+    "Donne environ 1 t (250 ml). Dans un mortier, à l'aide d'un pilon, broyer grossièrement le poivre, les flocons de piment fort, le romarin et les graines de moutarde, de cumin et de coriandre. Dans un pot, mélanger la préparation d'épices broyées, les flocons d'ail, les graines de fenouil et le sel. Fermer hermétiquement. (Vous pouvez préparer les épices à l'avance. Elles se conserveront jusqu'à 6 mois dans un endroit frais et sec à l'abri de la lumière.)"
+  ]
+},
+{
+  "id": 6402,
+  "livreId": 26,
+  "titre": "Bavette marinée aux épices, sauce crémeuse à l'avocat",
+  "page": 12,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Bavette-avocat21.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "BAVETTE MARINÉE",
+    "1/4 t (60 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de jus de lime",
+    "1 c. à thé (5 ml) de sel de mer",
+    "1 c. à thé (5 ml) de moutarde en poudre",
+    "1 c. à thé (5 ml) de paprika fumé",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "1/2 c. à thé (2 ml) de coriandre moulue",
+    "1/2 c. à thé (2 ml) de cumin moulu",
+    "1 bifteck de bavette (environ 2 lb/1 kg)",
+    "SAUCE CRÉMEUSE À L'AVOCAT",
+    "1 concombre anglais",
+    "1 avocat pelé et coupé en morceaux",
+    "1/4 t (60 ml) de crème sure",
+    "1/4 t (60 ml) d'aneth frais, haché grossièrement",
+    "2 c. à table (30 ml) de jus de lime",
+    "2 c. à thé (10 ml) de piment chili frais (de type jalapeño), épépiné et haché finement",
+    "1 c. à thé (5 ml) d'ail haché finement",
+    "1/2 c. à thé (2 ml) de sel de mer"
+  ],
+  "preparation": [
+    "Préparation de la bavette : dans un plat en verre peu profond, mélanger l'huile, le jus de lime, le sel, la moutarde en poudre, le paprika, le poivre, la coriandre et le cumin. Ajouter le bifteck et le retourner pour bien l'enrober. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 4 heures (retourner le bifteck de temps à autre).",
+    "Préparation de la sauce : entre-temps, couper un morceau du concombre d'environ 3 po (8 cm) de longueur et le hacher grossièrement (réserver le reste du concombre pour préparer la salade, voir recette ci-dessous). Au robot culinaire ou au mélangeur, réduire en purée lisse le concombre haché avec l'avocat et le reste des ingrédients de la sauce. Verser la sauce dans un bol, couvrir d'une pellicule de plastique et réfrigérer jusqu'au moment de servir. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le bifteck sur la grille huilée du barbecue (jeter la marinade) et fermer le couvercle. Cuire de 11 à 14 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le bifteck à la mi-cuisson).",
+    "Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis le couper en tranches dans le sens contraire des fibres de la viande (photo A). Servir le bifteck avec la sauce à l'avocat."
+  ]
+},
+{
+  "id": 6403,
+  "livreId": 26,
+  "titre": "Salade de concombre à la lime",
+  "page": 12,
+  "categorie": "Salade",
+  "ingredientPrincipal": "Concombre",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "Le reste du concombre anglais (voir recette ci-dessus)",
+    "1 mini-poivron jaune coupé en tranches",
+    "1 échalote française coupée en tranches",
+    "1/4 t (60 ml) de poivron rouge haché",
+    "2 c. à table (30 ml) de jus de lime",
+    "1 c. à table (15 ml) d'huile d'olive",
+    "1 c. à table (15 ml) d'aneth frais, haché",
+    "Sel et poivre"
+  ],
+  "preparation": [
+    "6 portions. Couper le reste du concombre en tranches (voir recette ci-dessus). Dans un bol, mélanger le concombre avec le mini-poivron jaune, l'échalote française, le poivron rouge, le jus de lime, l'huile d'olive et l'aneth. Saler et poivrer."
+  ]
+},
+{
+  "id": 6404,
+  "livreId": 26,
+  "titre": "Bifteck de flanc mariné aux fines herbes",
+  "page": 14,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Flanc-marine14.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 bifteck de flanc (environ 2 à 2 1/2 lb/1 à 1,25 kg)",
+    "1/4 t (60 ml) de moutarde de Dijon",
+    "1/4 t (60 ml) de vin rouge",
+    "1 échalote française hachée finement",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de basilic frais, haché",
+    "1 c. à table (15 ml) d'origan frais, haché",
+    "1 c. à table (15 ml) de thym frais, haché",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "À l'aide d'un couteau bien aiguisé, faire des entailles peu profondes à 1 po (2,5 cm) d'intervalle sur chaque côté du bifteck de manière à former des losanges (photo A). Mettre le bifteck dans un plat en verre peu profond. Dans un petit bol, mélanger le reste des ingrédients. Verser la marinade sur le bifteck et le retourner pour bien l'enrober. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 4 heures. (Vous pouvez préparer le bifteck jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le bifteck sur la grille huilée du barbecue (réserver la marinade) et fermer le couvercle. Cuire de 11 à 14 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le bifteck et le badigeonner de la marinade réservée à la mi-cuisson; jeter le reste de la marinade).",
+    "Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis le couper en tranches dans le sens contraire des fibres de la viande."
+  ]
+},
+{
+  "id": 6405,
+  "livreId": 26,
+  "titre": "Bavette marinée à l'argentine, sauce chimichurri",
+  "page": 16,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Bavette-argentine16.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "BAVETTE MARINÉE",
+    "3 c. à table (45 ml) de tequila",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "1 c. à table (15 ml) de jus de citron",
+    "1 c. à table (15 ml) de jus de lime",
+    "1 c. à thé (5 ml) d'ail haché finement",
+    "1 c. à thé (5 ml) de coriandre fraîche, hachée",
+    "1/2 c. à thé (2 ml) de sel",
+    "1 c. à thé (5 ml) de poivre noir du moulin",
+    "1 bifteck de bavette (environ 1 1/2 lb/750 g)",
+    "SAUCE CHIMICHURRI",
+    "2 c. à table (30 ml) de vinaigre de vin rouge",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de coriandre fraîche, hachée",
+    "2 c. à table (30 ml) de persil frais, haché",
+    "2 c. à table (30 ml) d'oignon blanc haché finement",
+    "2 c. à table (30 ml) de poivron rouge haché finement",
+    "2 c. à table (30 ml) d'ail haché finement",
+    "1 c. à table (15 ml) de basilic frais, haché",
+    "1 c. à table (15 ml) d'origan frais, haché",
+    "1 c. à thé (5 ml) de flocons de piment fort",
+    "2 c. à thé (10 ml) de poivre noir du moulin",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de cumin moulu"
+  ],
+  "preparation": [
+    "Préparation de la bavette : dans un plat en verre peu profond, mélanger la tequila, l'huile, les jus de citron et de lime, l'ail, la coriandre, le sel et le poivre. Ajouter le bifteck et le retourner pour bien l'enrober. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 4 heures (retourner le bifteck de temps à autre).",
+    "Préparation de la sauce : entre-temps, au robot culinaire, mélanger tous les ingrédients de la sauce jusqu'à ce qu'ils soient hachés grossièrement. Laisser reposer à la température ambiante pendant 2 heures pour permettre aux saveurs de se développer.",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le bifteck sur la grille huilée du barbecue (jeter la marinade) et fermer le couvercle. Cuire de 11 à 14 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le bifteck à la mi-cuisson).",
+    "Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis le couper en tranches dans le sens contraire des fibres de la viande. Au moment de servir, garnir de la sauce chimichurri."
+  ]
+},
+{
+  "id": 6406,
+  "livreId": 26,
+  "titre": "Bifteck mariné à l'ail et au chili",
+  "page": 17,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bœuf",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Bavette-ail-chili17.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à thé (10 ml) de graines de carvi",
+    "2 c. à thé (10 ml) de graines de cumin",
+    "1/2 c. à thé (2 ml) de graines de coriandre",
+    "2 c. à table (30 ml) de sauce tomate",
+    "1 c. à table (15 ml) de pâte de piments",
+    "1 c. à table (15 ml) d'huile d'olive",
+    "3 gousses d'ail hachées finement",
+    "1 1/4 c. à thé (6 ml) d'assaisonnement au chili",
+    "1 bifteck de triangle de bas de surlonge (environ 2 lb/1 kg)",
+    "1/2 c. à thé (2 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Dans un grand poêlon, faire griller les graines de carvi, de cumin et de coriandre à feu moyen-vif de 2 à 3 minutes ou jusqu'à ce qu'elles soient dorées (secouer le poêlon sans arrêt). Laisser refroidir. Dans un mortier, à l'aide d'un pilon, broyer grossièrement les épices refroidies. Dans un bol, mélanger les épices broyées, la sauce tomate, la pâte de piments, l'huile, l'ail et l'assaisonnement au chili.",
+    "Mettre le bifteck dans un plat en verre peu profond et le parsemer du sel et du poivre. Étendre le mélange épicé sur le bifteck. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 2 heures.",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine p. 28) et le régler à puissance moyenne. Déposer le bifteck sur la grille huilée du barbecue, du côté éteint, et fermer le couvercle. Cuire de 35 à 40 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré.",
+    "Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 15 minutes, puis le couper en tranches dans le sens contraire des fibres de la viande."
+  ]
+},
+{
+  "id": 6407,
+  "livreId": 26,
+  "titre": "Poulet grillé à la thaïe",
+  "page": 21,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poulet-thai21.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2/3 t (160 ml) de basilic frais, haché",
+    "2/3 t (160 ml) de coriandre fraîche, hachée",
+    "2 c. à table (30 ml) de cassonade tassée",
+    "12 gousses d'ail hachées finement",
+    "2 c. à table (30 ml) de gingembre frais, râpé",
+    "2 c. à table (30 ml) de sauce soja",
+    "1 c. à table (15 ml) de sauce de poisson",
+    "1 c. à table (15 ml) d'huile de sésame grillé",
+    "2 c. à thé (10 ml) de pâte de cari rouge (de type Thai Kitchen)",
+    "12 hauts de cuisses de poulet avec l'os (environ 4 1/2 à 5 lb/2,25 à 2,5 kg en tout)",
+    "1/2 t (125 ml) d'arachides rôties au miel, hachées"
+  ],
+  "preparation": [
+    "Dans un petit bol, mélanger 1/3 t (80 ml) du basilic, 1/3 t (80 ml) de la coriandre, la cassonade, l'ail, le gingembre, la sauce soja, la sauce de poisson, l'huile de sésame et la pâte de cari. Mettre le poulet dans un sac refermable (de type Ziploc) et ajouter le mélange d'herbes. Fermer le sac hermétiquement et laisser mariner au réfrigérateur pendant 8 heures (retourner le sac de temps à autre). Retirer le poulet du sac en raclant l'excédent du mélange d'herbes (le jeter) (photo A).",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne. Mettre les hauts de cuisses de poulet, le côté chair dessous, sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire de 50 à 60 minutes ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur (les retourner à la mi-cuisson).",
+    "Entre-temps, dans un petit bol, mélanger le reste du basilic et de la coriandre et les arachides. Au moment de servir, parsemer le poulet de la garniture aux arachides."
+  ]
+},
+{
+  "id": 6408,
+  "livreId": 26,
+  "titre": "Poulet épicé à la jamaïcaine",
+  "page": 22,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poulet-jamaique22.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) d'oignons verts coupés en tranches fines",
+    "1/2 t (125 ml) de vinaigre de cidre",
+    "1/2 t (125 ml) de jus d'orange",
+    "1/4 t (60 ml) de sauce soja",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "1 c. à table (15 ml) de cassonade tassée",
+    "1 c. à table (15 ml) de piment de la Jamaïque moulu",
+    "1 c. à table (15 ml) de thym séché",
+    "1 petit piment chili frais (de type jalapeño), épépiné et haché finement",
+    "1/2 à 1 c. à thé (2 à 5 ml) de piment de Cayenne",
+    "1 c. à thé (5 ml) de zeste de lime râpé finement",
+    "2 gousses d'ail hachées finement",
+    "1/2 c. à thé (2 ml) de cannelle moulue",
+    "1/2 c. à thé (2 ml) de muscade moulue",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "3 à 3 1/2 lb (1,5 à 1,75 kg) de cuisses de poulet"
+  ],
+  "preparation": [
+    "Pour une saveur plus prononcée, laisser mariner le poulet jusqu'au lendemain. Dans un petit bol, mélanger tous les ingrédients, sauf le poulet. Mettre le poulet dans un grand sac refermable (de type Ziploc) et y verser la marinade. Fermer le sac hermétiquement et laisser mariner au réfrigérateur pendant 8 heures (retourner le sac de temps à autre). Égoutter le poulet (réserver la marinade).",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne. Mettre les cuisses de poulet sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire de 1 à 1 1/4 heure ou jusqu'à ce que le jus qui s'écoule des cuisses lorsqu'on les pique à la fourchette soit clair (les badigeonner de la marinade réservée à la mi-cuisson)."
+  ]
+},
+{
+  "id": 6409,
+  "livreId": 26,
+  "titre": "Poulet grillé à la mexicaine",
+  "page": 24,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poulet-mexicaine24.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) de jus d'orange",
+    "1/4 t (60 ml) de jus de lime",
+    "1/4 t (60 ml) de tequila",
+    "2 c. à table (30 ml) d'huile végétale",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "6 gros hauts de cuisses de poulet avec l'os, la peau enlevée (environ 4 lb/2 kg en tout)"
+  ],
+  "preparation": [
+    "Dans un petit bol, mélanger tous les ingrédients, sauf le poulet. Mettre le poulet dans un grand sac refermable (de type Ziploc) et y verser la marinade. Fermer le sac hermétiquement et laisser mariner au réfrigérateur pendant 4 heures (retourner le sac de temps à autre).",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne-élevée. Retirer le poulet de la marinade et le réserver. Verser la marinade dans une petite casserole. Porter à ébullition à feu vif sur la cuisinière et laisser bouillir pendant 3 minutes. Retirer du feu. Réserver 3 c. à table (45 ml) de la marinade pour la salade de riz. Réserver le reste de la marinade à part.",
+    "Mettre le poulet réservé sur la grille huilée du barbecue, du côté allumé, et cuire 5 minutes de chaque côté. Déposer le poulet sur le côté éteint et poursuivre la cuisson de 30 à 40 minutes ou jusqu'à ce qu'il ait perdu sa teinte rosée à l'intérieur (le badigeonner de la marinade réservée aux 10 minutes)."
+  ]
+},
+{
+  "id": 6410,
+  "livreId": 26,
+  "titre": "Salade de riz aux agrumes",
+  "page": 24,
+  "categorie": "Salade, Riz",
+  "ingredientPrincipal": "Riz",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3 c. à table (45 ml) d'huile d'olive",
+    "La marinade réservée (voir recette ci-dessus)",
+    "1/4 c. à thé (1 ml) de sel",
+    "3 t (750 ml) de riz cuit",
+    "1/2 poivron rouge coupé en dés",
+    "1/2 poivron jaune coupé en dés",
+    "2 oignons verts coupés en tranches fines",
+    "1 c. à table (15 ml) de coriandre fraîche, hachée"
+  ],
+  "preparation": [
+    "6 portions. Dans un grand bol, à l'aide d'un fouet, mélanger l'huile d'olive, la marinade réservée et le sel. Ajouter le riz cuit, les poivrons rouge et jaune, les oignons verts et la coriandre, et mélanger pour bien enrober les ingrédients. (Vous pouvez préparer la salade à l'avance. Elle se conservera jusqu'au lendemain au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6411,
+  "livreId": 26,
+  "titre": "Hamburgers au poulet, façon pizza",
+  "page": 25,
+  "categorie": "Poulet, Barbecue, Sandwich",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Burger-poulet25.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 1/2 lb (750 g) de poulet ou de dindon haché",
+    "3 c. à table + 1/3 t (125 ml) de sauce marinara du commerce",
+    "1 c. à thé (5 ml) de mélange de fines herbes séchées à l'italienne",
+    "1 gousse d'ail hachée finement",
+    "1/2 oignon haché finement",
+    "6 c. à table (90 ml) de fromage mozzarella réduit en gras, râpé",
+    "12 feuilles de basilic frais",
+    "6 pains à hamburger ou petits pains croûtés"
+  ],
+  "preparation": [
+    "Dans un grand bol, mélanger le poulet haché, 3 c. à table (45 ml) de la sauce marinara, le mélange de fines herbes séchées, l'ail et l'oignon. Avec les mains mouillées, façonner la préparation en six pâtés (photo A).",
+    "Régler le barbecue au gaz à intensité moyenne-élevée. Mettre les pâtés sur la grille huilée du barbecue et cuire 4 minutes de chaque côté ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur.",
+    "Éteindre le barbecue. Couvrir chaque pâté d'environ 1 c. à table (15 ml) du reste de la sauce marinara, de 1 c. à table (15 ml) du fromage et de 2 feuilles de basilic. Fermer le couvercle et laisser reposer pendant 5 minutes ou jusqu'à ce que le fromage soit fondu. Servir les pâtés dans les pains."
+  ]
+},
+{
+  "id": 6412,
+  "livreId": 26,
+  "titre": "Poitrines de poulet farcies aux tomates séchées et à la mozzarella",
+  "page": 26,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poulet-tomates-sechees26.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 poitrines de poulet avec l'os (1 1/2 à 2 lb/750 g à 1 kg en tout)",
+    "1/2 t (125 ml) de vinaigrette à l'italienne (voir recette)",
+    "4 tomates séchées conservées dans l'huile",
+    "4 oz (125 g) de fromage mozzarella frais, coupé en tranches",
+    "8 grandes feuilles de basilic frais",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/8 c. à thé (0,5 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Pratiquer une incision horizontale d'environ 2 po (5 cm) dans la partie la plus épaisse de chacune des poitrines de poulet, de façon à former une pochette (photo A). Mettre les poitrines de poulet dans un sac refermable (de type Ziploc) et y verser la vinaigrette. Fermer le sac hermétiquement et laisser mariner au réfrigérateur de 2 à 4 heures (retourner le sac de temps à autre). Égoutter le poulet (jeter la vinaigrette).",
+    "Égoutter les tomates séchées en réservant 1 c. à table (15 ml) de l'huile et les couper en lanières. Farcir les poitrines de poulet des tomates séchées, du fromage et du basilic. Fermer les pochettes à l'aide de cure-dents ou de petites brochettes de métal (photo B). Badigeonner les poitrines de poulet de l'huile des tomates séchées réservée et les parsemer du sel et du poivre.",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne. Mettre les poitrines de poulet, l'os dessous, sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire de 50 à 60 minutes ou jusqu'à ce qu'elles aient perdu leur teinte rosée à l'intérieur."
+  ]
+},
+{
+  "id": 6413,
+  "livreId": 26,
+  "titre": "Vinaigrette à l'italienne",
+  "page": 26,
+  "categorie": "Vinaigrette",
+  "ingredientPrincipal": "Vinaigre",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3 c. à table (45 ml) de vinaigre de vin rouge",
+    "1/3 t (80 ml) d'huile d'olive",
+    "1 gousse d'ail hachée finement",
+    "1/8 c. à thé (0,5 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Donne environ 1/2 t (125 ml). Dans un pot muni d'un couvercle hermétique, mettre le vinaigre de vin, l'huile, l'ail, le sel et le poivre. Fermer le pot et agiter vigoureusement jusqu'à ce que la vinaigrette soit homogène. (Vous pouvez préparer la vinaigrette à l'avance. Elle se conservera jusqu'à 1 semaine au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6414,
+  "livreId": 26,
+  "titre": "Poulets de Cornouailles grillés au citron et au poivre",
+  "page": 27,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet de Cornouailles",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cornouilles-citron27.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 poulets de Cornouailles (environ 3 lb/1,5 kg en tout)",
+    "1 1/2 c. à thé (7 ml) de zeste de citron râpé",
+    "1/4 t (60 ml) de jus de citron",
+    "3 gousses d'ail hachées finement",
+    "1 c. à table (15 ml) de poivre noir du moulin",
+    "2 c. à thé (10 ml) de cassonade tassée",
+    "2 c. à thé (10 ml) de gingembre frais, râpé",
+    "1 1/2 c. à thé (7 ml) d'origan séché",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de cumin moulu",
+    "1/4 c. à thé (1 ml) de clou de girofle moulu",
+    "Huile d'olive"
+  ],
+  "preparation": [
+    "À l'aide de ciseaux de cuisine ou de ciseaux à volaille, en partant du cou, couper les poulets d'un bout à l'autre de chaque côté de l'os du dos (photo A). Retirer l'os (le réserver pour un usage ultérieur). Retourner les poulets et couper l'os au centre de la poitrine de façon à obtenir des demi-poulets (photo B). Dans un petit bol, mélanger le zeste et le jus de citron, l'ail, le poivre, la cassonade, le gingembre, l'origan, le sel, le cumin et le clou de girofle. Mettre les demi-poulets dans un grand sac refermable (de type Ziploc) et y verser la marinade. Fermer le sac hermétiquement et laisser mariner au réfrigérateur pendant 2 heures (retourner le sac de temps à autre). Égoutter les demi-poulets (jeter la marinade).",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne. Badigeonner les demi-poulets d'un peu d'huile et les mettre, les os dessous, sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire de 50 à 60 minutes ou jusqu'à ce que le jus qui s'écoule des cuisses lorsqu'on les pique à la fourchette soit clair et que la peau soit croustillante (badigeonner les demi-poulets d'huile et les retourner de temps à autre)."
+  ]
+},
+{
+  "id": 6415,
+  "livreId": 26,
+  "titre": "Poulet grillé, glace piquante au melon d'eau",
+  "page": 28,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poulet-melon-deau28.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 poulet entier (environ 3 1/2 lb/1,75 kg)",
+    "Huile d'olive",
+    "1/2 c. à thé (2 ml) de sel de mer",
+    "Glace piquante au melon d'eau (voir recette)",
+    "Fines herbes fraîches, hachées (facultatif)",
+    "1/2 petit melon d'eau sans pépins, coupé en pointes (facultatif)",
+    "Poivre noir du moulin"
+  ],
+  "preparation": [
+    "Éponger le poulet avec des essuie-tout. À l'aide de ciseaux de cuisine ou de ciseaux à volaille, en partant du cou, couper le poulet d'un bout à l'autre de chaque côté de l'os du dos, à environ 1 1/2 po (4 cm) de l'os. Retirer l'os (le réserver pour un usage ultérieur). Retourner le poulet. Avec les mains, ouvrir le poulet et presser fermement pour l'aplatir (photo A). Fixer les ailes sur le dos à l'aide de petites brochettes de métal.",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, ci-contre) et le régler à intensité moyenne. Badigeonner le poulet d'huile et parsemer les deux côtés du sel. Poivrer. Mettre le poulet, la peau dessous, sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire pendant 25 minutes. Retourner le poulet. Réserver 1/3 t (80 ml) de la glace dans un petit bol. Badigeonner le poulet d'un peu du reste de la glace. Poursuivre la cuisson de 25 à 30 minutes ou jusqu'à ce que le jus qui s'écoule des cuisses lorsqu'on les pique à la fourchette soit clair (badigeonner le poulet du reste de la glace à la mi-cuisson).",
+    "Retirer le poulet du barbecue et le badigeonner de la glace réservée. Laisser reposer pendant 10 minutes. Couper en morceaux. Au moment de servir, parsemer chaque portion de fines herbes fraîches et accompagner de pointes de melon d'eau, si désiré."
+  ]
+},
+{
+  "id": 6416,
+  "livreId": 26,
+  "titre": "Glace piquante au melon d'eau",
+  "page": 28,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Melon d'eau",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 petit melon d'eau sans pépins",
+    "1 t (250 ml) de gelée de pommes",
+    "Zeste et jus de 1 lime",
+    "1 à 2 c. à thé (5 à 10 ml) de flocons de piment fort",
+    "1 trait de sauce Tabasco (facultatif)",
+    "1 pincée de sel"
+  ],
+  "preparation": [
+    "Donne environ 2 t (500 ml). Couper la chair du demi-melon en cubes (vous devriez en obtenir environ 4 t/1 L). Au mélangeur, réduire le melon en purée presque lisse. Dans une passoire fine placée sur un bol, filtrer la préparation. Réserver 1 t (250 ml) du jus (réserver le reste du jus au réfrigérateur pour un usage ultérieur).",
+    "Dans une petite casserole, faire fondre la gelée de pommes à feu doux, en brassant souvent. Ajouter le jus de melon réservé et le reste des ingrédients et mélanger. (Vous pouvez préparer la glace au melon d'eau à l'avance, la laisser refroidir et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 jours au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6417,
+  "livreId": 26,
+  "titre": "Pilons de poulet glacés au miel et à la sauce soja",
+  "page": 30,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Pilons-sauce-soya30.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/3 t (80 ml) d'huile végétale",
+    "3 c. à table (45 ml) de sauce soja",
+    "2 c. à table (30 ml) de miel liquide",
+    "2 c. à table (30 ml) de sauce chili",
+    "1 c. à table (15 ml) de vinaigre de riz",
+    "1 c. à table (15 ml) de gingembre frais, râpé",
+    "3 gousses d'ail hachées finement",
+    "1 c. à thé (5 ml) de flocons de piment fort",
+    "12 pilons de poulet (environ 3 lb/1,5 kg en tout)"
+  ],
+  "preparation": [
+    "Dans un petit bol, mélanger tous les ingrédients, sauf le poulet. Mettre les pilons de poulet dans un sac refermable (de type Ziploc) et y verser la marinade. Fermer le sac hermétiquement et laisser mariner au réfrigérateur pendant 4 heures (retourner le sac de temps à autre). Égoutter le poulet (réserver la marinade).",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à intensité moyenne. Mettre les pilons sur la grille huilée du barbecue, du côté éteint, fermer le couvercle et cuire de 50 à 60 minutes ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur (les badigeonner de temps à autre de la marinade réservée durant les 30 premières minutes de cuisson; jeter le reste de la marinade)."
+  ]
+},
+{
+  "id": 6418,
+  "livreId": 26,
+  "titre": "Brochettes de saucisses italiennes douces et poivrons grillés au romarin et balsamique",
+  "page": 31,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Saucisses",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "5 saucisses italiennes douces Olymel (450 g)",
+    "1/4 d'oignon rouge pelé en gros morceaux",
+    "3 poivrons de couleurs variées en gros dés",
+    "1 gousse d'ail hachée",
+    "100 ml de vinaigre balsamique",
+    "4 branches de romarin frais haché",
+    "Poivre du moulin au goût"
+  ],
+  "preparation": [
+    "Faire bouillir les saucisses 10 minutes, laisser refroidir, couper en rondelles de 2 cm et réserver.",
+    "Couper les poivrons et les oignons en quartiers de même grosseur que les rondelles de saucisses et monter les brochettes en alternant légumes et saucisses.",
+    "Griller les brochettes à feu moyen en badigeonnant du mélange de vinaigre, ail et romarin.",
+    "Accompagner de riz aux légumes, de risotto aux champignons ou de salade de pâtes au pesto."
+  ]
+},
+{
+  "id": 6419,
+  "livreId": 26,
+  "titre": "Côtes levées à l'érable et au bourbon",
+  "page": 34,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Côtes levées",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cotes-levees-erable34.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3 lb (1,5 kg) de côtes levées de flanc ou de dos, le gras enlevé",
+    "2 c. à table (30 ml) de cassonade tassée",
+    "1 c. à table (15 ml) de paprika",
+    "1/2 c. à thé (2 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "Sauce à l'érable et au bourbon (voir recette)"
+  ],
+  "preparation": [
+    "Dans une rôtissoire peu profonde, verser suffisamment d'eau pour couvrir le fond de 1/2 po (1 cm). Couper les côtes levées en portions de 2 ou 3 côtes et les mettre, le côté chair dessus, en une seule couche dans la rôtissoire. Couvrir et cuire au four préchauffé à 325 °F (160 °C) de 1 heure 15 minutes à 1 heure 30 minutes ou jusqu'à ce que la viande soit tendre. Mettre les côtes levées dans un grand plat en verre peu profond (jeter le liquide). Laisser refroidir pendant 30 minutes.",
+    "Dans un petit bol, mélanger la cassonade, le paprika, le sel et le poivre. Frotter les deux côtés des côtes levées de ce mélange. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer les côtes levées jusqu'à cette étape. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+    "Badigeonner les côtes levées de la moitié de la sauce à l'érable et au bourbon. Régler le barbecue au gaz à puissance moyenne. Mettre les côtes levées sur la grille huilée du barbecue, fermer le couvercle et cuire de 12 à 15 minutes ou jusqu'à ce qu'elles soient glacées et dorées (les retourner à la mi-cuisson et les badigeonner souvent du reste de la sauce)."
+  ]
+},
+{
+  "id": 6420,
+  "livreId": 26,
+  "titre": "Sauce à l'érable et au bourbon",
+  "page": 34,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Érable",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 c. à table (15 ml) d'huile végétale",
+    "1 petit oignon, haché",
+    "2 gousses d'ail hachées finement",
+    "1 c. à thé (5 ml) de moutarde en poudre",
+    "2 c. à thé (10 ml) de paprika",
+    "1/4 c. à thé (1 ml) de sel",
+    "3/4 t (180 ml) de sauce chili",
+    "1/2 t (125 ml) d'eau",
+    "1/3 t (80 ml) de bourbon (de type Jack Daniel's) ou de brandy",
+    "1/4 t (60 ml) de sirop d'érable",
+    "2 c. à table (30 ml) de vinaigre de cidre"
+  ],
+  "preparation": [
+    "Donne environ 1 t (250 ml). Dans une casserole, chauffer l'huile à feu moyen-doux. Ajouter l'oignon, l'ail, la moutarde en poudre, le paprika et le sel et cuire, en brassant de temps à autre, pendant environ 5 minutes ou jusqu'à ce que l'oignon ait ramolli. Ajouter la sauce chili, l'eau, le bourbon, le sirop d'érable et le vinaigre de cidre et porter à ébullition. Réduire le feu et laisser mijoter pendant 25 minutes ou jusqu'à ce que la préparation ait réduit à environ 1 t (250 ml). Au robot culinaire ou au mélangeur, réduire la préparation en purée lisse. (Vous pouvez préparer la sauce à l'avance, la laisser refroidir et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 semaines au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6421,
+  "livreId": 26,
+  "titre": "Côtes levées fumées aux épices",
+  "page": 36,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Côtes levées",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cotes-levees-epices36.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "5 lb (2,5 kg) de côtes levées de flanc ou de dos, le gras enlevé",
+    "1 c. à table (15 ml) de paprika fumé ou ordinaire",
+    "1 1/2 c. à thé (7 ml) de cassonade",
+    "1 c. à thé (5 ml) de flocons de piment fort",
+    "1/2 c. à thé (2 ml) de sel",
+    "1/2 c. à thé (2 ml) de coriandre moulue",
+    "1/2 c. à thé (2 ml) de moutarde en poudre",
+    "1/2 c. à thé (2 ml) de poudre d'ail",
+    "1/4 c. à thé (1 ml) de sel de céleri",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "1/8 c. à thé (0,5 ml) de piment de Cayenne",
+    "1/2 t (125 ml) de vinaigre de cidre",
+    "2 c. à table (30 ml) de moutarde ordinaire"
+  ],
+  "preparation": [
+    "Dans une rôtissoire peu profonde, verser suffisamment d'eau pour couvrir le fond de 1/2 po (1 cm). Couper les côtes levées en portions de 2 ou 3 côtes et les mettre, le côté chair dessus, en une seule couche dans la rôtissoire. Couvrir et cuire au four préchauffé à 325 °F (160 °C) de 1 heure 15 minutes à 1 heure 30 minutes ou jusqu'à ce que la viande soit tendre. Mettre les côtes levées dans un grand plat en verre peu profond (jeter le liquide). Laisser refroidir pendant 30 minutes.",
+    "Dans un petit bol, mélanger le paprika, la cassonade, les flocons de piment fort, le sel, la coriandre, la moutarde en poudre, la poudre d'ail, le sel de céleri, le poivre et le piment de Cayenne. Réserver 1 c. à thé (5 ml) du mélange d'épices. Frotter les deux côtés des côtes levées du reste de ce mélange. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer les côtes levées jusqu'à cette étape. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+    "Entre-temps, dans un bol, mélanger le vinaigre de cidre et la moutarde ordinaire. Incorporer le mélange d'épices réservé.",
+    "Au moins 1 heure avant la cuisson sur le gril, faire tremper dans l'eau 2 t (500 ml) de copeaux de hickory ou de chêne (photo A). Égoutter les copeaux et les mettre dans une boîte fumoir (plateau pour fumer). Placer la boîte sur les pierres de lave du barbecue au gaz et régler le barbecue à puissance moyenne. Mettre les côtes levées sur la grille huilée du barbecue, fermer le couvercle et cuire pendant 10 minutes ou jusqu'à ce qu'elles soient dorées (les retourner à la mi-cuisson et les badigeonner de temps à autre de la sauce à la moutarde)."
+  ]
+},
+{
+  "id": 6422,
+  "livreId": 26,
+  "titre": "Salade de chou crémeuse",
+  "page": 36,
+  "categorie": "Salade",
+  "ingredientPrincipal": "Chou",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) de mayonnaise",
+    "2 c. à table (30 ml) de jus de cornichons à l'aneth ou de cornichons sucrés",
+    "1 c. à thé (5 ml) de sucre",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "1/4 c. à thé (1 ml) de sel",
+    "4 à 5 t (1 à 1,25 L) de mélange pour salade de chou du commerce",
+    "1/2 t (125 ml) d'oignon rouge haché"
+  ],
+  "preparation": [
+    "4 à 6 portions. Dans un grand bol, mélanger la mayonnaise, le jus de cornichons, le sucre, le poivre et le sel. Ajouter le mélange pour salade de chou et l'oignon rouge et mélanger pour bien enrober les ingrédients. Couvrir et réfrigérer pendant 1 heure avant de servir."
+  ]
+},
+{
+  "id": 6423,
+  "livreId": 26,
+  "titre": "Côtes levées glacées au gingembre",
+  "page": 38,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Côtes levées",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cotes-levees-gingembre38.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "5 lb (2,5 kg) de côtes levées de flanc ou de dos, le gras enlevé",
+    "1 c. à table (15 ml) d'assaisonnement au chili",
+    "1 c. à table (15 ml) de paprika",
+    "1 c. à table (15 ml) de cassonade",
+    "1 c. à thé (5 ml) de gros sel de mer",
+    "2 c. à thé (10 ml) de cumin moulu",
+    "2 c. à thé (10 ml) d'ail en flocons ou 1 c. à thé (5 ml) de poudre d'ail",
+    "2 c. à thé (10 ml) de poivre noir du moulin",
+    "Glace au gingembre (voir recette)"
+  ],
+  "preparation": [
+    "Dans une rôtissoire peu profonde, verser suffisamment d'eau pour couvrir le fond de 1/2 po (1 cm). Couper les côtes levées en portions de 2 ou 3 côtes et les mettre, le côté chair dessus, en une seule couche dans la rôtissoire. Couvrir et cuire au four préchauffé à 325 °F (160 °C) de 1 heure 15 minutes à 1 heure 30 minutes ou jusqu'à ce que la viande soit tendre. Mettre les côtes levées dans un grand plat en verre peu profond (jeter le liquide). Laisser refroidir pendant 30 minutes.",
+    "Dans un petit bol, mélanger l'assaisonnement au chili, le paprika, la cassonade, le gros sel, le cumin, l'ail et le poivre. Frotter les deux côtés des côtes levées de ce mélange. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer les côtes levées jusqu'à cette étape. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+    "Badigeonner les côtes levées de la moitié de la glace au gingembre. Régler le barbecue au gaz à puissance moyenne. Mettre les côtes levées sur la grille huilée du barbecue, fermer le couvercle et cuire de 12 à 15 minutes ou jusqu'à ce qu'elles soient glacées et dorées (les retourner à la mi-cuisson et les badigeonner souvent du reste de la glace)."
+  ]
+},
+{
+  "id": 6424,
+  "livreId": 26,
+  "titre": "Glace au gingembre",
+  "page": 38,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Gingembre",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) de sauce soja réduite en sel",
+    "1/2 t (125 ml) de cassonade",
+    "1/4 t (60 ml) de ketchup",
+    "1/4 t (60 ml) de jus de citron",
+    "1 c. à thé (5 ml) de gingembre frais, râpé"
+  ],
+  "preparation": [
+    "Donne environ 1 1/2 t (375 ml). Dans une petite casserole, mélanger tous les ingrédients. Porter à ébullition, réduire à feu doux et laisser mijoter, en brassant de temps à autre, pendant 3 minutes."
+  ]
+},
+{
+  "id": 6425,
+  "livreId": 26,
+  "titre": "Côtes levées à la jamaïcaine, sauce à la mangue",
+  "page": 40,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Côtes levées",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cotes-levees-jamaicaine40.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 à 5 lb (2 à 2,5 kg) de côtes levées de dos, le gras enlevé",
+    "1 c. à table (15 ml) de piments de la Jamaïque entiers",
+    "1 c. à table (15 ml) de graines de cumin",
+    "2 c. à thé (10 ml) de graines de fenouil",
+    "1 c. à thé (5 ml) de graines de moutarde",
+    "1 c. à thé (5 ml) de sel",
+    "2 mangues pelées et hachées",
+    "2 c. à table (30 ml) de miel liquide",
+    "2 c. à table (30 ml) de gingembre frais, râpé",
+    "2 c. à table (30 ml) de jus de lime",
+    "2 c. à table (30 ml) de rhum brun (facultatif)",
+    "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+    "2 oignons verts hachés"
+  ],
+  "preparation": [
+    "Dans une rôtissoire peu profonde, verser suffisamment d'eau pour couvrir le fond de 1/2 po (1 cm). Couper les côtes levées en portions de 2 ou 3 côtes et les mettre, le côté chair dessus, en une seule couche dans la rôtissoire. Couvrir et cuire au four préchauffé à 325 °F (160 °C) de 1 heure 15 minutes à 1 heure 30 minutes ou jusqu'à ce que la viande soit tendre. Mettre les côtes levées dans un grand plat en verre peu profond (jeter le liquide). Laisser refroidir pendant 30 minutes.",
+    "Entre-temps, dans un poêlon, faire griller les piments de la Jamaïque et les graines de cumin, de fenouil et de moutarde à feu moyen-vif, en brassant de temps à autre, pendant environ 3 minutes ou jusqu'à ce que les épices dégagent leur arôme. Dans un mortier, à l'aide d'un pilon, broyer grossièrement les épices grillées. Ajouter le sel et mélanger.",
+    "Frotter les deux côtés des côtes levées du mélange d'épices. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer les côtes levées jusqu'à cette étape. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+    "Entre-temps, au robot culinaire ou au mélangeur, réduire en purée lisse les mangues, le miel, le gingembre, le jus de lime et le rhum, si désiré. Incorporer le piment chili et les oignons verts. (Vous pouvez préparer la sauce à l'avance et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+    "Badigeonner les côtes levées de la moitié de la sauce. Régler le barbecue au gaz à puissance moyenne. Mettre les côtes levées sur la grille huilée du barbecue, fermer le couvercle et cuire de 12 à 15 minutes ou jusqu'à ce qu'elles soient dorées (les retourner à la mi-cuisson et les badigeonner souvent du reste de la sauce)."
+  ]
+},
+{
+  "id": 6426,
+  "livreId": 26,
+  "titre": "Salade des Caraïbes à l'ananas grillé",
+  "page": 40,
+  "categorie": "Salade",
+  "ingredientPrincipal": "Ananas",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 tranches d'ananas frais",
+    "1 tomate italienne entière",
+    "2 tranches d'oignon doux (de type Vidalia) de 1/2 po (1 cm) d'épaisseur",
+    "1 piment chili frais (de type jalapeño), entier",
+    "1 boîte (19 oz/540 ml) de doliques à œil noir, égouttés et rincés",
+    "1/2 c. à thé (2 ml) de zeste de lime râpé finement",
+    "1 c. à table (15 ml) de jus de lime",
+    "1 c. à table (15 ml) de coriandre fraîche, hachée",
+    "1 c. à thé (5 ml) d'huile d'olive",
+    "1 gousse d'ail hachée finement",
+    "1/2 c. à thé (2 ml) de cumin moulu",
+    "1/4 c. à thé (1 ml) de sel"
+  ],
+  "preparation": [
+    "6 portions. Régler le barbecue au gaz à puissance moyenne. Mettre sur la grille huilée du barbecue l'ananas, la tomate, l'oignon et le piment chili. Cuire à découvert de 5 à 10 minutes ou jusqu'à ce que l'oignon soit tendre et que l'ananas soit légèrement grillé (retourner de temps à autre les tranches d'ananas et les légumes).",
+    "Hacher grossièrement l'ananas, la tomate et l'oignon et les mettre dans un bol.",
+    "Épépiner et hacher finement le piment chili, puis l'incorporer à la préparation à l'ananas.",
+    "Ajouter les doliques, le zeste de lime, le jus de lime, la coriandre, l'huile d'olive, l'ail, le cumin et le sel et mélanger pour bien enrober les ingrédients. (Vous pouvez préparer la salade à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6427,
+  "livreId": 26,
+  "titre": "Côtes levées fumées barbecue",
+  "page": 42,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Côtes levées",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Cotes-levees-bbq42.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/4 t (60 ml) de poivre noir du moulin",
+    "1/4 t (60 ml) de cassonade",
+    "2 c. à table (30 ml) de paprika",
+    "1 c. à table (15 ml) de sel",
+    "1/2 c. à table (7 ml) de poivre blanc",
+    "1/2 c. à table (7 ml) de poudre d'oignon",
+    "1 c. à thé (5 ml) d'assaisonnement au chili",
+    "1/2 c. à thé (2 ml) de cumin moulu",
+    "1/4 c. à thé (1 ml) de piment de Cayenne",
+    "8 lb (4 kg) de côtes levées de flanc ou de dos, le gras enlevé",
+    "Sauce barbecue classique ou sauce barbecue aux tomates grillées (voir recettes)"
+  ],
+  "preparation": [
+    "Dans un bol, mélanger le poivre noir, la cassonade, le paprika, le sel, le poivre blanc, la poudre d'oignon, l'assaisonnement au chili, le cumin et le piment de Cayenne. Réserver. (Vous pouvez préparer le mélange d'épices à l'avance et le mettre dans un contenant hermétique. Il se conservera jusqu'à 3 mois à la température ambiante.)",
+    "Au moins 1 heure avant la cuisson, faire tremper dans l'eau 3 t (750 ml) de copeaux de hickory ou de chêne. Entre-temps, frotter les deux côtés des côtes levées du mélange d'épices réservé, couvrir et laisser reposer pendant 15 minutes.",
+    "Égoutter les copeaux et les mettre dans une boîte fumoir (plateau pour fumer). Placer la boîte sur les pierres de lave du barbecue au gaz. Préparer le barbecue pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à puissance moyenne. Mettre les côtes levées, les os dessous, sur la grille huilée du barbecue, du côté éteint. Fermer le couvercle et cuire de 2 heures à 2 heures 30 minutes ou jusqu'à ce que la viande soit tendre et qu'elle se détache facilement des os.",
+    "Environ 10 minutes avant la fin de la cuisson, badigeonner les côtes levées d'un peu de la sauce de son choix. Accompagner du reste de la sauce."
+  ]
+},
+{
+  "id": 6428,
+  "livreId": 26,
+  "titre": "Sauce barbecue classique",
+  "page": 42,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Sauce chili",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) de sauce chili",
+    "1 t (250 ml) de gelée de raisins",
+    "2 c. à table (30 ml) de moutarde ordinaire",
+    "2 c. à table (30 ml) de sauce Worcestershire",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 à 1 c. à thé (2 à 5 ml) de poivre noir du moulin",
+    "1 pincée d'ail en flocons ou de poudre d'ail",
+    "1 c. à table (15 ml) de vinaigre de cidre"
+  ],
+  "preparation": [
+    "Donne environ 2 1/3 t (580 ml). Dans une casserole, mélanger la sauce chili et la gelée de raisins. Chauffer à feu moyen, en brassant de temps à autre, jusqu'à ce que la gelée ait fondu. Mélanger au fouet jusqu'à ce que la préparation soit homogène, puis poursuivre la cuisson jusqu'à ce que la préparation soit bouillonnante. Incorporer la moutarde, la sauce Worcestershire, le sel, le poivre, l'ail et le vinaigre de cidre et mélanger. (Vous pouvez préparer la sauce à l'avance, la laisser refroidir et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 1 semaine au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6429,
+  "livreId": 26,
+  "titre": "Sauce barbecue aux tomates grillées",
+  "page": 43,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Tomates",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "8 grosses tomates mûres mais fermes, le cœur enlevé",
+    "2 grosses échalotes françaises, coupées en deux",
+    "4 c. à table (60 ml) d'huile d'olive (environ)",
+    "1/2 t (125 ml) de cassonade tassée",
+    "2 c. à table (30 ml) de vinaigre de vin rouge",
+    "1 c. à table (15 ml) de paprika fumé",
+    "1/2 c. à thé (2 ml) de fleur de sel ou de sel de mer (environ)"
+  ],
+  "preparation": [
+    "Donne environ 5 t (1,25 L). Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine, p. 28) et le régler à puissance moyenne. Badigeonner les tomates et les échalotes de 1 c. à table (15 ml) de l'huile. Saler, si désiré. Mettre les légumes dans un plat en aluminium jetable et le déposer sur la grille du barbecue, du côté éteint. Fermer le couvercle et cuire pendant 30 minutes ou jusqu'à ce que la peau des tomates se détache et que les échalotes soient tendres. Retirer du barbecue.",
+    "Au robot culinaire ou au mélangeur, mélanger les tomates, les échalotes et le jus accumulé dans le plat en actionnant et en arrêtant successivement l'appareil jusqu'à ce que la préparation soit liquide. Ajouter la cassonade, le vinaigre de vin, le reste de l'huile, le paprika et la fleur de sel et mélanger jusqu'à ce que la sauce soit lisse. Dans une passoire fine placée sur un bol, filtrer la sauce.",
+    "Dans une grande casserole, porter la sauce à ébullition. Réduire le feu et laisser mijoter pendant environ 5 minutes. (Vous pouvez préparer la sauce à l'avance, la laisser refroidir et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 1 semaine au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6430,
+  "livreId": 26,
+  "titre": "Brochettes de crevettes et d'ananas sur riz à la coriandre",
+  "page": 46,
+  "categorie": "Poisson, Barbecue",
+  "ingredientPrincipal": "Crevettes",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Brochettes-crevettes46.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 lb (1 kg) de grosses crevettes, décortiquées et déveinées, avec la queue",
+    "1/2 ananas pelé",
+    "1/2 t + 2 c. à table (155 ml) de marmelade d'oranges",
+    "1 t (250 ml) d'eau",
+    "3 c. à table (45 ml) de sauce soja réduite en sel",
+    "4 t (1 L) de riz à grain long cuit, chaud",
+    "1/4 t (60 ml) de coriandre fraîche, hachée"
+  ],
+  "preparation": [
+    "Sur huit brochettes de métal ou de bois préalablement trempées dans l'eau, enfiler les crevettes. Couper l'ananas en quatre tranches. Retirer le cœur, si désiré, et couper chaque tranche en quatre de manière à obtenir 16 quartiers en tout. Sur quatre brochettes de métal ou de bois préalablement trempées dans l'eau, enfiler les quartiers d'ananas. Dans un petit bol, mélanger 1/2 t (125 ml) de la marmelade, l'eau et la sauce soja. Badigeonner les crevettes et l'ananas d'un peu du mélange de marmelade (réserver le reste du mélange).",
+    "Régler le barbecue au gaz à puissance moyenne. Mettre les brochettes de crevettes et d'ananas sur la grille huilée du barbecue. Sans fermer le couvercle du barbecue, cuire de 8 à 10 minutes ou jusqu'à ce que les crevettes soient rosées et que l'ananas soit chaud (retourner les brochettes à la mi-cuisson). Mettre la moitié des brochettes de crevettes avec les brochettes d'ananas dans une assiette et les couvrir de papier d'aluminium, sans serrer, pour les garder chaudes. Laisser refroidir le reste des brochettes de crevettes, les couvrir et les réserver au réfrigérateur pour la recette du lendemain.",
+    "Entre-temps, verser le mélange de marmelade réservé dans une petite casserole et porter à ébullition. Dans un bol, mélanger le riz cuit avec le reste de la marmelade et la coriandre. Servir les brochettes de crevettes et d'ananas chaudes sur la préparation de riz. Accompagner du mélange de marmelade chaud."
+  ]
+},
+{
+  "id": 6431,
+  "livreId": 26,
+  "titre": "Salade-repas à l'orge et aux crevettes grillées",
+  "page": 47,
+  "categorie": "Salade, Poisson",
+  "ingredientPrincipal": "Crevettes",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Salade-repas47.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 2/3 t (660 ml) d'eau",
+    "1 1/3 t (330 ml) d'orge perlé rincé",
+    "4 brochettes de crevettes grillées réservées",
+    "1 poivron rouge coupé en dés",
+    "2 carottes râpées",
+    "2 branches de céleri coupées en dés",
+    "2 oignons verts hachés",
+    "1/4 t (60 ml) de persil frais, haché",
+    "1/2 t (125 ml) de vinaigrette à la lime (voir recette)",
+    "Sel"
+  ],
+  "preparation": [
+    "Mettre l'eau et l'orge dans une casserole. Saler et porter à ébullition. Réduire le feu et cuire pendant environ 30 minutes ou jusqu'à ce que l'orge soit tendre. Laisser reposer à couvert pendant 5 minutes.",
+    "Défaire les brochettes de crevettes dans un grand bol et retirer la queue. Ajouter l'orge chaud, le poivron, les carottes, le céleri, les oignons verts et le persil. Ajouter la vinaigrette et mélanger délicatement pour bien enrober les ingrédients. Servir chaud ou à la température ambiante."
+  ]
+},
+{
+  "id": 6432,
+  "livreId": 26,
+  "titre": "Vinaigrette à la lime",
+  "page": 47,
+  "categorie": "Vinaigrette",
+  "ingredientPrincipal": "Lime",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 1/2 c. à table (37 ml) de jus de lime",
+    "1 c. à thé (5 ml) de gingembre frais, pelé et haché finement",
+    "1 gousse d'ail hachée finement",
+    "1/2 c. à thé (2 ml) de sucre",
+    "3 c. à table (45 ml) d'huile végétale",
+    "1 c. à table (15 ml) d'huile de sésame",
+    "Sel et poivre noir du moulin"
+  ],
+  "preparation": [
+    "Donne environ 1/2 t (125 ml). Dans un petit bol, à l'aide d'un fouet, mélanger le jus de lime, le gingembre, l'ail et le sucre. Ajouter petit à petit l'huile végétale et l'huile de sésame en fouettant. Saler et poivrer. (Vous pouvez préparer la vinaigrette à l'avance et la couvrir. Elle se conservera jusqu'à 2 heures à la température ambiante ou jusqu'à 2 jours au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6433,
+  "livreId": 26,
+  "titre": "Brochettes de tofu à la jamaïcaine",
+  "page": 49,
+  "categorie": "Végétarien, Barbecue",
+  "ingredientPrincipal": "Tofu",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Brochettes-tofu49.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) de coulis de tomates en bouteille (de type passata)",
+    "2 c. à table (30 ml) de mélasse",
+    "1 à 2 c. à table (15 à 30 ml) de sauce jerk ou 1 c. à thé (5 ml) d'épices à la jamaïcaine",
+    "2 c. à thé (10 ml) de vinaigre de cidre",
+    "1/4 c. à thé (1 ml) de thym séché",
+    "2 paquets de tofu ferme ou extra-ferme, coupé en 32 cubes (454 g chacun)",
+    "2 gousses d'ail hachées finement",
+    "2 c. à table (30 ml) de sauce soja réduite en sel",
+    "1 c. à table (15 ml) d'huile végétale",
+    "2 poivrons rouges coupés en morceaux de 1 1/4 po (3 cm)",
+    "2 poivrons jaunes coupés en morceaux de 1 1/4 po (3 cm)",
+    "2 poivrons orange coupés en morceaux de 1 1/4 po (3 cm)",
+    "12 oignons verts, la partie blanche seulement, coupés en morceaux de 1 1/4 po (3 cm)"
+  ],
+  "preparation": [
+    "Dans une casserole, mélanger le coulis de tomates, la mélasse, la sauce jerk, le vinaigre de cidre et le thym et porter à ébullition. Réduire le feu et laisser mijoter de 10 à 15 minutes ou jusqu'à ce que la sauce ait réduit environ de moitié. Réserver.",
+    "Dans un bol, mélanger les cubes de tofu, l'ail, la sauce soja et l'huile. Laisser mariner pendant 10 minutes. Sur 8 brochettes de métal ou 16 brochettes de bois préalablement trempées dans l'eau, enfiler les cubes de tofu (jeter la marinade) en alternant avec les morceaux de poivrons et d'oignons verts. Badigeonner les brochettes d'un peu de la sauce réservée.",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes sur la grille huilée du barbecue et fermer le couvercle. Cuire de 5 à 10 minutes ou jusqu'à ce que les légumes soient tendres et légèrement brunis (retourner et badigeonner souvent les brochettes du reste de la sauce réservée). Réserver la moitié des brochettes, les laisser refroidir, les couvrir et les réfrigérer pour la recette du lendemain."
+  ]
+},
+{
+  "id": 6434,
+  "livreId": 26,
+  "titre": "Salade de chou grillé",
+  "page": 49,
+  "categorie": "Salade",
+  "ingredientPrincipal": "Chou",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 chou vert coupé en six quartiers",
+    "1/2 oignon rouge coupé en trois quartiers",
+    "2 c. à table (30 ml) de mayonnaise",
+    "2 c. à table (30 ml) de vinaigre de cidre",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "1/4 c. à thé (1 ml) de graines de céleri",
+    "1 carotte râpée"
+  ],
+  "preparation": [
+    "4 portions. Régler le barbecue au gaz à puissance moyenne. Mettre le chou et l'oignon rouge sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce que les feuilles extérieures du chou commencent à ramollir. Couper le chou et l'oignon en tranches fines.",
+    "Dans un petit bol, mélanger la mayonnaise, le vinaigre de cidre, le sel, le poivre et les graines de céleri.",
+    "Dans un grand bol, mélanger les légumes grillés avec la carotte râpée et la sauce à la mayonnaise. Servir tiède."
+  ]
+},
+{
+  "id": 6435,
+  "livreId": 26,
+  "titre": "Salade de riz tiède au tofu grillé",
+  "page": 50,
+  "categorie": "Salade, Riz, Végétarien",
+  "ingredientPrincipal": "Tofu",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Salade-riz-tiede50.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 1/2 t (625 ml) d'eau",
+    "1/2 c. à thé (2 ml) de sel",
+    "1 t (250 ml) de mélange de riz à grain long et de riz sauvage",
+    "1/4 t (60 ml) de vinaigre de cidre",
+    "1 c. à table (15 ml) de moutarde de Dijon",
+    "1 c. à table (15 ml) de miel liquide",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "4 brochettes de tofu grillé réservées",
+    "1 petit brocoli défait en bouquets, blanchis",
+    "1/4 t (60 ml) de pacanes grillées, hachées"
+  ],
+  "preparation": [
+    "Dans une casserole, porter l'eau à ébullition avec la moitié du sel. Ajouter le riz, réduire à feu doux, couvrir et cuire pendant 25 minutes ou jusqu'à ce que l'eau soit absorbée. Réserver.",
+    "Dans un saladier, à l'aide d'un fouet, mélanger le vinaigre de cidre, la moutarde, le miel et le reste du sel. Ajouter petit à petit l'huile en fouettant jusqu'à ce que la vinaigrette soit homogène. Réserver 2 c. à table (30 ml) de la vinaigrette dans un bol.",
+    "Défaire les brochettes de tofu dans la vinaigrette réservée et mélanger pour bien enrober le tofu, les poivrons et les oignons verts. Dans le saladier, ajouter le mélange de riz, le brocoli, les pacanes et la préparation de tofu et mélanger pour bien enrober tous les ingrédients. Servir tiède."
+  ]
+},
+{
+  "id": 6436,
+  "livreId": 26,
+  "titre": "Filets de porc grillés au cinq-épices, salade de concombre et de mangue",
+  "page": 52,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Porc",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Filets-porcconcombre52.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) de cassonade",
+    "2 c. à thé (10 ml) de cinq-épices",
+    "1/2 c. à thé (2 ml) de sel",
+    "4 ou 5 filets de porc (3 lb/1,5 kg en tout)",
+    "4 oignons verts",
+    "1 mangue pelée, coupée en cubes",
+    "1 concombre anglais coupé en tranches",
+    "1 piment chili frais (de type jalapeño), épépiné et coupé en tranches (facultatif)"
+  ],
+  "preparation": [
+    "Dans un petit bol, mélanger la cassonade, le cinq-épices et le sel. Réserver 1 c. à thé (5 ml) du mélange de cinq-épices. Frotter le reste du mélange sur les filets de porc.",
+    "Régler le barbecue au gaz à puissance moyenne. Mettre les filets de porc sur la grille huilée du barbecue et fermer le couvercle. Cuire de 15 à 20 minutes ou jusqu'à ce qu'un thermomètre à viande indique 155 °F (68 °C) ou que le porc soit encore légèrement rosé à l'intérieur (retourner les filets à la mi-cuisson). Mettre la moitié des filets de porc sur une planche à découper, les couvrir de papier d'aluminium, sans serrer, pour les garder chauds et laisser reposer pendant 5 minutes. Laisser refroidir le reste des filets de porc, les couvrir et les réserver au réfrigérateur pour la recette du lendemain.",
+    "Entre-temps, couper la partie verte des oignons verts en fines lanières et hacher la partie blanche. Dans un bol, mélanger les parties verte et blanche des oignons verts, la mangue, le concombre, le piment chili, si désiré, et le mélange de cinq-épices réservé. Couper les filets de porc chauds en tranches sur le biais. Servir avec la salade de concombre et de mangue."
+  ]
+},
+{
+  "id": 6437,
+  "livreId": 26,
+  "titre": "Pitas au porc grillé à l'orientale",
+  "page": 53,
+  "categorie": "Porc, Sandwich",
+  "ingredientPrincipal": "Porc",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Pitas-porc53.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) de sauce hoisin",
+    "2 c. à table (30 ml) de vinaigre de riz",
+    "1 c. à table (15 ml) de sauce soja réduite en sel",
+    "1/8 c. à thé (0,5 ml) de flocons de piment fort",
+    "1 c. à thé (5 ml) de graines de sésame",
+    "2 filets de porc grillés réservés, coupés en tranches (environ 1 1/2 lb/750 g en tout)",
+    "1/4 de chou napa coupé en fines lanières",
+    "2 carottes râpées",
+    "4 à 6 pains pitas"
+  ],
+  "preparation": [
+    "Dans un petit bol, à l'aide d'un fouet, mélanger la sauce hoisin, le vinaigre de riz, la sauce soja, les flocons de piment fort et les graines de sésame.",
+    "Au moment de servir, répartir les tranches de porc, le chou et les carottes au centre des pains pitas. Arroser de la sauce. Replier les pitas sur la garniture."
+  ]
+},
+{
+  "id": 6438,
+  "livreId": 26,
+  "titre": "Filets de saumon grillés, salsa à l'orange et à l'ananas",
+  "page": 54,
+  "categorie": "Poisson, Barbecue",
+  "ingredientPrincipal": "Saumon",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Filets-saumon54.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) de sucre",
+    "1 1/2 c. à thé (7 ml) de zeste d'orange râpé finement",
+    "3/4 c. à thé (4 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "6 morceaux de filet de saumon avec la peau (environ 2 1/4 lb/1,125 kg en tout)",
+    "Salsa à l'orange et à l'ananas (voir recette)"
+  ],
+  "preparation": [
+    "Dans un petit bol, mélanger le sucre, le zeste d'orange, le sel et le poivre. Mettre les morceaux de saumon, la peau dessous, dans un plat en verre et frotter la chair avec le mélange de zeste d'orange. Couvrir le plat d'une pellicule de plastique et laisser reposer au réfrigérateur pendant au moins 8 heures pour permettre aux saveurs de s'imprégner. (Vous pouvez préparer le saumon jusqu'à cette étape. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Préparer le barbecue au gaz pour une cuisson indirecte (voir Truc cuisine p. 28) et le régler à puissance moyenne. Mettre les morceaux de saumon, la peau dessous, sur la grille huilée du barbecue, du côté éteint, et fermer le couvercle. Cuire de 14 à 18 minutes ou jusqu'à ce que la chair se défasse facilement à la fourchette. Glisser délicatement une spatule en métal entre la peau et la chair du saumon pour détacher chaque morceau (jeter la peau). Mettre 4 morceaux de saumon dans une grande assiette de service, les couvrir de papier d'aluminium, sans serrer, pour les garder chauds. Laisser refroidir le reste des morceaux de saumon, les couvrir et les réserver au réfrigérateur pour la recette du lendemain.",
+    "Au moment de servir, garnir les morceaux de saumon chauds de la salsa."
+  ]
+},
+{
+  "id": 6439,
+  "livreId": 26,
+  "titre": "Salsa à l'orange et à l'ananas",
+  "page": 54,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Orange",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 c. à thé (5 ml) de zeste d'orange râpé finement",
+    "2 oranges coupées en suprêmes, puis en dés",
+    "1 t (250 ml) d'ananas frais, coupé en dés",
+    "1/2 poivron rouge coupé en dés",
+    "2 c. à table (30 ml) de coriandre fraîche, hachée finement",
+    "1 oignon vert coupé en tranches fines",
+    "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+    "3 c. à table (45 ml) d'huile d'olive"
+  ],
+  "preparation": [
+    "Donne environ 2 t (500 ml). Dans un bol, mélanger tous les ingrédients. Couvrir et réfrigérer jusqu'au moment de servir. (Vous pouvez préparer la salsa à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)"
+  ]
+},
+{
+  "id": 6440,
+  "livreId": 26,
+  "titre": "Quesadillas au saumon grillé et aux poivrons",
+  "page": 56,
+  "categorie": "Poisson, Sandwich",
+  "ingredientPrincipal": "Saumon",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Quesadillas-saumon56.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 c. à table (15 ml) d'huile d'olive",
+    "1 gros poivron rouge, coupé en lanières",
+    "1 gros poivron jaune, coupé en lanières",
+    "1 gros oignon doux (de type Vidalia), coupé en tranches",
+    "1 pincée de sel",
+    "8 tortillas de 6 po (15 cm) de diamètre",
+    "1 1/4 t (310 ml) de fromage Monterey Jack ou cheddar râpé",
+    "2 morceaux de saumon grillés réservés, coupés en bouchées",
+    "Crème sure et quartiers de lime (facultatif)"
+  ],
+  "preparation": [
+    "Dans un grand poêlon, chauffer l'huile à feu moyen. Ajouter les poivrons, l'oignon et le sel et cuire, en brassant de temps à autre, pendant 5 minutes ou jusqu'à ce que les légumes aient ramolli. Réserver dans un bol.",
+    "Sur une surface de travail, étendre les tortillas. Sur la moitié de chaque tortilla, répartir uniformément la moitié du fromage, le saumon, le mélange de légumes réservé et le reste du fromage. Replier les tortillas sur la garniture et presser légèrement. Étendre les quesadillas sur une grande plaque de cuisson tapissée de papier-parchemin et cuire au four préchauffé à 425 °F (220 °C) de 10 à 15 minutes ou jusqu'à ce qu'elles soient dorées (les retourner à la mi-cuisson).",
+    "Au moment de servir, couper les quesadillas en pointes. Servir avec de la crème sure et des quartiers de lime, si désiré."
+  ]
+},
+{
+  "id": 6441,
+  "livreId": 26,
+  "titre": "Poitrines de poulet grillées, concassé de tomates et de feta à la menthe",
+  "page": 58,
+  "categorie": "Poulet, Barbecue",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Poitrines-poulet58.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 tomates coupées en dés",
+    "1/4 t (60 ml) de menthe fraîche, hachée",
+    "1/2 c. à table (7 ml) de thym frais, haché",
+    "1/2 c. à thé (2 ml) de sel de mer",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "4 oz (125 g) de fromage feta émietté grossièrement",
+    "1 c. à thé (5 ml) de zeste de citron râpé",
+    "1 oignon vert coupé en tranches fines",
+    "1/2 t (125 ml) d'olives noires (de type kalamata) dénoyautées, coupées en deux",
+    "8 oz (250 g) de yogourt nature",
+    "3 c. à table (45 ml) de vinaigre balsamique",
+    "8 poitrines de poulet désossées, la peau et le gras enlevés (environ 2 1/2 lb/1,25 kg en tout)",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de jus de citron (environ)"
+  ],
+  "preparation": [
+    "Dans un grand bol, mélanger les tomates, la moitié de la menthe et du thym, le sel et la moitié du poivre. Dans un autre bol, mélanger le fromage feta, le zeste de citron et le reste de la menthe, du thym et du poivre. Laisser reposer les deux préparations à la température ambiante pendant au moins 15 minutes ou jusqu'à 1 heure. Ajouter l'oignon vert, les olives et le mélange de fromage feta à la préparation de tomates et mélanger. Laisser reposer à la température ambiante pendant 1 heure pour permettre aux saveurs de se mélanger. Réserver.",
+    "Entre-temps, dans un petit bol, à l'aide d'un fouet, mélanger le yogourt et le vinaigre balsamique. Mettre les poitrines de poulet dans un sac de congélation (de type Ziploc), verser le mélange de yogourt et retourner le sac pour bien les enrober. Laisser mariner au réfrigérateur pendant 20 minutes.",
+    "Régler le barbecue au gaz à puissance moyenne. Retirer les poitrines de poulet de la marinade (jeter la marinade), les mettre sur la grille huilée du barbecue et fermer le couvercle. Cuire de 12 à 15 minutes ou jusqu'à ce que le poulet soit doré à l'extérieur et qu'il ait perdu sa teinte rosée à l'intérieur (retourner les poitrines de poulet à la mi-cuisson). Mettre la moitié des poitrines dans une grande assiette de service, les couvrir de papier d'aluminium, sans serrer, pour les garder chaudes. Laisser refroidir le reste des poitrines de poulet, les couvrir et les réserver au réfrigérateur pour la recette du lendemain.",
+    "Au moment de servir, ajouter l'huile et le jus de citron au concassé de tomates réservé. Garnir les poitrines de poulet chaudes du concassé de tomates."
+  ]
+},
+{
+  "id": 6442,
+  "livreId": 26,
+  "titre": "Salade de pâtes au poulet grillé et aux épinards",
+  "page": 59,
+  "categorie": "Salade, Pâtes",
+  "ingredientPrincipal": "Poulet",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Salade-pates59.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "8 oz (250 g) de rotini ou autres pâtes courtes",
+    "4 poitrines de poulet grillées réservées, coupées en tranches fines",
+    "1 oignon rouge coupé en deux, puis en tranches fines",
+    "2 t (500 ml) de tomates cerises coupées en deux",
+    "2 t (500 ml) de petites feuilles d'épinards, tassées",
+    "1/2 t (125 ml) de mayonnaise légère",
+    "1/4 t (60 ml) de vinaigre de vin rouge",
+    "1/4 t (60 ml) de miel liquide",
+    "1 c. à thé (5 ml) de moutarde de Dijon",
+    "1/4 t (60 ml) de basilic frais, haché",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "1/4 t (60 ml) d'huile d'olive"
+  ],
+  "preparation": [
+    "Dans une grande casserole d'eau bouillante salée, cuire les pâtes de 8 à 10 minutes ou jusqu'à ce qu'elles soient al dente. Égoutter les pâtes et les passer sous l'eau froide. Les égoutter de nouveau et les mettre dans un grand bol. Ajouter le poulet grillé, l'oignon, les tomates cerises et les épinards et mélanger.",
+    "Dans un bol, à l'aide d'un fouet, mélanger la mayonnaise, le vinaigre de vin, le miel, la moutarde, le basilic, le sel et le poivre. À l'aide d'un fouet, incorporer petit à petit l'huile. Verser la préparation de mayonnaise sur la salade de pâtes et mélanger pour bien enrober tous les ingrédients."
+  ]
+},
+{
+  "id": 6443,
+  "livreId": 26,
+  "titre": "Granité aux raisins",
+  "page": 63,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Raisins",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-raisins63.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) d'eau",
+    "1/2 t (125 ml) de sucre",
+    "3 t (750 ml) de raisins verts ou rouges sans pépins (environ)",
+    "1 1/2 t (375 ml) de jus de raisin blanc, froid",
+    "Brins de menthe fraîche (facultatif)"
+  ],
+  "preparation": [
+    "Dans une petite casserole, mélanger l'eau et le sucre. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes.",
+    "Au robot culinaire ou au mélangeur, réduire les raisins en purée lisse. Dans une passoire fine placée sur un grand bol, filtrer la purée de raisins en pressant la pulpe avec une spatule en caoutchouc pour en extraire le maximum de jus (jeter la pulpe) (photo A). Ajouter le sirop refroidi et le jus de raisin blanc et mélanger.",
+    "Verser la préparation aux raisins dans un plat de 13 po x 9 po (33 cm x 23 cm), couvrir et congeler de 1 1/2 à 2 heures ou jusqu'à ce qu'elle ait la texture d'une barbotine (slush) sur les côtés. À l'aide d'une cuillère en métal, brasser la préparation en raclant le fond et la paroi du plat pour la détacher (photo B). Congeler pendant environ 3 heures ou jusqu'à ce que toute la préparation ait la texture d'une barbotine (brasser toutes les 30 minutes). Couvrir et congeler, sans brasser, pendant 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface (photo C). Servir dans des bols à dessert froids. Garnir de raisins entiers et de brins de menthe, si désiré."
+  ]
+},
+{
+  "id": 6444,
+  "livreId": 26,
+  "titre": "Granité aux agrumes",
+  "page": 64,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Agrumes",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-agrumes64.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 1/2 t (375 ml) de jus d'orange",
+    "1/4 t (60 ml) de sucre",
+    "1/4 t (60 ml) de jus de citron ou de lime",
+    "1 orange coupée en suprêmes, la chair hachée finement",
+    "1 citron (ou lime) coupé en suprêmes, la chair hachée finement",
+    "Quartiers de citron, de lime ou d'orange (facultatif)",
+    "Brins de menthe fraîche (facultatif)"
+  ],
+  "preparation": [
+    "4 portions. Dans une petite casserole, mélanger le jus d'orange et le sucre. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Ajouter le jus de citron et mélanger. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes.",
+    "Ajouter la chair d'orange et de citron au sirop refroidi et mélanger. Verser la préparation dans un plat carré de 8 po (20 cm) de côté. Congeler, à découvert, pendant 2 heures en brassant la préparation toutes les 20 minutes (racler la paroi du plat pour détacher la préparation). Couvrir et congeler, sans brasser, pendant environ 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface. Servir dans des bols à dessert froids. Garnir de quartiers de citron et de brins de menthe, si désiré."
+  ]
+},
+{
+  "id": 6445,
+  "livreId": 26,
+  "titre": "Granité aux petits fruits et à la menthe",
+  "page": 65,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Petits fruits",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-petits-fruits65.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 citron brossé",
+    "1 1/2 t (375 ml) d'eau",
+    "3/4 t (180 ml) de sucre",
+    "3 brins de menthe fraîche",
+    "2 t (500 ml) de bleuets frais",
+    "2 t (500 ml) de framboises fraîches"
+  ],
+  "preparation": [
+    "8 portions. À l'aide d'un couteau-éplucheur, retirer le zeste du citron (sans la peau blanche) et le réserver. Presser le citron et réserver 2 c. à thé (10 ml) du jus. Dans une petite casserole, mélanger l'eau, le sucre, le zeste de citron réservé et la menthe. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes. Retirer le zeste de citron et les brins de menthe (les jeter).",
+    "Au robot culinaire ou au mélangeur, réduire les bleuets et les framboises en purée lisse. Dans une passoire fine placée sur le bol contenant le sirop refroidi, filtrer la purée de petits fruits (jeter les graines). Incorporer le jus de citron réservé.",
+    "Verser la préparation aux petits fruits dans un plat de 13 po x 9 po (33 cm x 23 cm), couvrir et congeler de 1 1/2 à 2 heures ou jusqu'à ce qu'elle ait la texture d'une barbotine (slush) sur les côtés. À l'aide d'une cuillère en métal, brasser la préparation toutes les 20 minutes (racler la paroi du plat pour détacher la préparation). Congeler pendant environ 3 heures ou jusqu'à ce que toute la préparation ait la texture d'une barbotine (brasser toutes les 30 minutes). Couvrir et congeler, sans brasser, pendant 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface. Servir dans des bols à dessert froids."
+  ]
+},
+{
+  "id": 6446,
+  "livreId": 26,
+  "titre": "Granité aux fraises",
+  "page": 66,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Fraises",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-fraises66.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 1/3 t (330 ml) d'eau",
+    "2/3 t (160 ml) de sucre",
+    "4 t (1 L) de fraises fraîches, équeutées",
+    "1 c. à table (15 ml) de jus de citron",
+    "Crème fouettée au citron (voir recette) (facultatif)"
+  ],
+  "preparation": [
+    "Dans une petite casserole, mélanger l'eau et le sucre. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes.",
+    "Au robot culinaire ou au mélangeur, réduire les fraises en purée lisse (au besoin, ajouter jusqu'à 1/3 t/80 ml du sirop refroidi pour réduire plus facilement les fraises en purée). Dans une passoire fine placée sur un bol, filtrer la purée de fraises (jeter les graines). Ajouter le sirop refroidi et le jus de citron et mélanger.",
+    "Verser la préparation aux fraises dans un plat de 13 po x 9 po (33 cm x 23 cm), couvrir et congeler de 1 1/2 à 2 heures ou jusqu'à ce qu'elle ait la texture d'une barbotine (slush) sur les côtés. À l'aide d'une cuillère en métal, brasser la préparation en raclant le fond et la paroi du plat pour la détacher. Congeler pendant environ 3 heures ou jusqu'à ce que toute la préparation ait la texture d'une barbotine (brasser toutes les 30 minutes). Couvrir et congeler, sans brasser, pendant 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface. Servir dans des bols à dessert froids. Garnir de crème fouettée au citron, si désiré."
+  ]
+},
+{
+  "id": 6447,
+  "livreId": 26,
+  "titre": "Crème fouettée au citron",
+  "page": 66,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Crème",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/3 t (80 ml) de crème à 35 %",
+    "2 c. à thé (10 ml) de sucre",
+    "1 c. à thé (5 ml) de zeste de citron râpé finement"
+  ],
+  "preparation": [
+    "Donne environ 2/3 t (160 ml). Dans un bol froid, mélanger tous les ingrédients. À l'aide d'un batteur électrique ou d'un fouet, battre le mélange jusqu'à ce qu'il forme des pics fermes."
+  ]
+},
+{
+  "id": 6448,
+  "livreId": 26,
+  "titre": "Granité au café",
+  "page": 68,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Café",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-cafe68.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) d'eau",
+    "1/2 t (125 ml) de sucre",
+    "3 t (750 ml) de café fort liquide (de type espresso), refroidi",
+    "1 c. à thé (5 ml) de liqueur à l'anis (de type Sambuca) ou de liqueur d'amande (de type Amaretto) ou 1/4 c. à thé (1 ml) d'essence d'amande (facultatif)"
+  ],
+  "preparation": [
+    "8 portions. Dans une petite casserole, mélanger l'eau et le sucre. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes.",
+    "Ajouter le café et la liqueur à l'anis, si désiré, au sirop refroidi et mélanger. Verser la préparation au café dans un plat de 13 po x 9 po (33 cm x 23 cm), couvrir et congeler de 1 1/2 à 2 heures ou jusqu'à ce qu'elle ait la texture d'une barbotine (slush) sur les côtés. À l'aide d'une cuillère en métal, brasser la préparation en raclant le fond et la paroi du plat pour la détacher. Congeler pendant environ 3 heures ou jusqu'à ce que toute la préparation ait la texture d'une barbotine (brasser toutes les 30 minutes). Couvrir et congeler, sans brasser, pendant 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface. Servir dans des tasses à espresso ou des bols à dessert froids."
+  ]
+},
+{
+  "id": 6449,
+  "livreId": 26,
+  "titre": "Granité au melon",
+  "page": 69,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Melon",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Granite-melon69.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) d'eau",
+    "1/3 t (80 ml) de sucre",
+    "1 melon miel pelé et épépiné, coupé en cubes",
+    "1/3 t (80 ml) de jus de lime",
+    "2 c. à thé (10 ml) de liqueur aux herbes (de type Galliano) ou de liqueur de melon (de type Midori)"
+  ],
+  "preparation": [
+    "6 portions. Dans une petite casserole, mélanger l'eau et le sucre. Cuire à feu moyen, en brassant, jusqu'à ce que le sucre soit dissous. Retirer la casserole du feu. Verser le sirop dans un bol, couvrir et réfrigérer pendant 30 minutes.",
+    "Au robot culinaire ou au mélangeur, réduire le melon en purée lisse, en plusieurs fois. Verser la purée de melon dans un bol. Ajouter le sirop refroidi, le jus de lime et la liqueur aux herbes et mélanger.",
+    "Verser la préparation au melon dans un plat de 13 po x 9 po (33 cm x 23 cm), couvrir et congeler de 1 1/2 à 2 heures ou jusqu'à ce qu'elle ait la texture d'une barbotine (slush) sur les côtés. À l'aide d'une cuillère en métal, brasser la préparation en raclant le fond et la paroi du plat pour la détacher. Congeler pendant environ 3 heures ou jusqu'à ce que toute la préparation ait la texture d'une barbotine (brasser toutes les 30 minutes). Couvrir et congeler, sans brasser, pendant 4 heures ou jusqu'à ce que la préparation soit ferme. (Vous pouvez préparer le granité jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au congélateur.)",
+    "Au moment de servir, laisser reposer le granité à la température ambiante de 5 à 10 minutes. À l'aide d'une fourchette, défaire le granité en cristaux en raclant la surface. Servir dans des verres ou des bols à dessert froids."
+  ]
+},
+{
+  "id": 6450,
+  "livreId": 26,
+  "titre": "Marinade à la japonaise",
+  "page": 73,
+  "categorie": "Marinade",
+  "ingredientPrincipal": "Miso",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/5-recettes-marinades73.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/3 t (80 ml) de miso",
+    "1/3 t (80 ml) de vin de riz (mirin)",
+    "3 c. à table (45 ml) de vinaigre de riz",
+    "3 c. à table (45 ml) d'oignons verts hachés finement",
+    "2 c. à table (30 ml) de gingembre frais, haché finement",
+    "1 c. à table (15 ml) d'huile de sésame grillé"
+  ],
+  "preparation": [
+    "Pour les biftecks, le poulet et le poisson. Donne environ 1 t (250 ml). Dans un petit bol, à l'aide d'un fouet, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6451,
+  "livreId": 26,
+  "titre": "Marinade au vinaigre balsamique et au romarin",
+  "page": 73,
+  "categorie": "Marinade",
+  "ingredientPrincipal": "Vinaigre balsamique",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/5-recettes-marinades73.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2/3 t (160 ml) de vinaigre balsamique",
+    "1/3 t (80 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de romarin frais, haché finement",
+    "4 gousses d'ail hachées finement",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Pour le poulet, le porc et l'agneau. Donne environ 1 t (250 ml). Dans un petit bol, à l'aide d'un fouet, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6452,
+  "livreId": 26,
+  "titre": "Marinade à la thaïe",
+  "page": 73,
+  "categorie": "Marinade",
+  "ingredientPrincipal": "Lait de coco",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/5-recettes-marinades73.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) de lait de coco non sucré",
+    "1/2 tige de citronnelle parée, hachée grossièrement ou 1/2 c. à thé (2 ml) de zeste de citron râpé finement",
+    "3 c. à table (45 ml) de jus de lime",
+    "2 c. à table (30 ml) de sauce de poisson ou de sauce soja",
+    "2 à 4 c. à table (30 à 60 ml) de pâte de cari rouge (de type thaïe)",
+    "2 c. à thé (10 ml) de sucre"
+  ],
+  "preparation": [
+    "Pour les biftecks et le poisson. Donne environ 1 t (250 ml). Au robot culinaire ou au mélangeur, mélanger tous les ingrédients jusqu'à ce que la préparation soit lisse."
+  ]
+},
+{
+  "id": 6453,
+  "livreId": 26,
+  "titre": "Marinade au citron et aux fines herbes",
+  "page": 73,
+  "categorie": "Marinade",
+  "ingredientPrincipal": "Citron",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/5-recettes-marinades73.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 t (125 ml) de jus de citron",
+    "1/4 t (60 ml) d'eau",
+    "3 c. à table (45 ml) de fines herbes fraîches (origan, thym, persil, romarin, sarriette ou basilic, ou un mélange), hachées finement",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "2 gousses d'ail hachées finement",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Pour le poulet, le porc et le poisson. Donne environ 1 t (250 ml). Dans un petit bol, à l'aide d'un fouet, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6454,
+  "livreId": 26,
+  "titre": "Marinade des Caraïbes",
+  "page": 73,
+  "categorie": "Marinade",
+  "ingredientPrincipal": "Orange",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/5-recettes-marinades73.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3/4 t (180 ml) de jus d'orange",
+    "3 c. à table (45 ml) de jus de lime",
+    "3 c. à table (45 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de persil frais, haché",
+    "2 c. à thé (10 ml) de menthe fraîche, hachée",
+    "2 c. à thé (10 ml) d'origan frais, haché",
+    "2 gousses d'ail hachées finement",
+    "1/2 c. à thé (2 ml) de sel",
+    "1/2 c. à thé (2 ml) de gingembre moulu",
+    "1/8 c. à thé (0,5 ml) de piment de la Jamaïque moulu"
+  ],
+  "preparation": [
+    "Pour le porc et les fruits de mer. Donne environ 1 1/4 t (310 ml). Au robot culinaire ou au mélangeur, mélanger tous les ingrédients en actionnant et en arrêtant successivement l'appareil jusqu'à ce que la marinade soit homogène."
+  ]
+},
+{
+  "id": 6455,
+  "livreId": 26,
+  "titre": "Mélange d'épices africain",
+  "page": 75,
+  "categorie": "Épices",
+  "ingredientPrincipal": "Paprika",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-epices75.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/4 t (60 ml) de paprika fumé ou doux",
+    "2 c. à table (30 ml) de cumin moulu",
+    "1 c. à table (15 ml) de cannelle moulue",
+    "1 c. à table (15 ml) de poivre noir moulu grossièrement",
+    "2 c. à thé (10 ml) de flocons de piment fort",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de cardamome (ou de clou de girofle) moulue"
+  ],
+  "preparation": [
+    "Pour l'agneau et le poulet. Donne environ 1/2 t (125 ml). Dans un petit bol, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6456,
+  "livreId": 26,
+  "titre": "Mélange d'épices cajun",
+  "page": 75,
+  "categorie": "Épices",
+  "ingredientPrincipal": "Thym",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-epices75.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3 c. à table (45 ml) de thym séché",
+    "2 c. à table (30 ml) de paprika",
+    "2 c. à table (30 ml) de cassonade tassée",
+    "1 c. à table (15 ml) de cumin moulu",
+    "1 c. à table (15 ml) de moutarde en poudre",
+    "1 c. à table (15 ml) de flocons de piment fort",
+    "1 c. à thé (5 ml) de sel"
+  ],
+  "preparation": [
+    "Pour les crevettes, le poulet et le porc. Donne environ 1/2 t (125 ml). Dans un petit bol, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6457,
+  "livreId": 26,
+  "titre": "Mélange d'épices mexicain",
+  "page": 75,
+  "categorie": "Épices",
+  "ingredientPrincipal": "Assaisonnement au chili",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-epices75.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/4 t (60 ml) d'assaisonnement au chili",
+    "2 c. à table (30 ml) de poudre de cacao non sucrée",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "1/2 c. à thé (2 ml) de piment de Cayenne",
+    "1/2 c. à thé (2 ml) de cannelle moulue",
+    "1/4 c. à thé (1 ml) de piment de la Jamaïque moulu"
+  ],
+  "preparation": [
+    "Pour les biftecks et le poulet. Donne environ 1/2 t (125 ml). Dans un petit bol, mélanger tous les ingrédients."
+  ]
+},
+{
+  "id": 6458,
+  "livreId": 26,
+  "titre": "Mélange d'épices au gingembre et à l'orange",
+  "page": 75,
+  "categorie": "Épices",
+  "ingredientPrincipal": "Orange",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-epices75.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "3 c. à table (45 ml) de zeste d'orange râpé finement",
+    "2 c. à table (30 ml) de moutarde en poudre",
+    "2 c. à table (30 ml) de gingembre moulu",
+    "4 c. à thé (20 ml) de piment de la Jamaïque moulu",
+    "1 c. à thé (5 ml) de sel",
+    "1/2 c. à thé (2 ml) de piment de Cayenne"
+  ],
+  "preparation": [
+    "Pour le porc et le poisson. Donne environ 1/2 t (125 ml). Étendre le zeste d'orange dans une assiette et laisser reposer pendant environ 1 heure ou jusqu'à ce qu'il soit sec. Dans un petit bol, mélanger le zeste d'orange avec le reste des ingrédients."
+  ]
+},
+{
+  "id": 6459,
+  "livreId": 26,
+  "titre": "Sauce barbecue piquante",
+  "page": 77,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Pâte de tomates",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/3-recettes-sauce77.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 1/4 t (310 ml) d'eau",
+    "1 boîte de pâte de tomates (5 1/2 oz/156 ml)",
+    "1/2 t (125 ml) de mélasse",
+    "1/2 t (125 ml) de sirop de maïs",
+    "1/4 t (60 ml) de vinaigre",
+    "1/4 t (60 ml) de miel liquide",
+    "1 c. à table (15 ml) de whisky ou de bourbon (de type Jack Daniel's) (facultatif)",
+    "1 c. à table (15 ml) de sauce Worcestershire",
+    "2 c. à thé (10 ml) de paprika",
+    "1 c. à thé (5 ml) de sel d'ail",
+    "1 c. à thé (5 ml) de fumée liquide",
+    "1 c. à thé (5 ml) de sauce tabasco",
+    "1/2 c. à thé (2 ml) d'assaisonnement au chili",
+    "1/4 à 1/2 c. à thé (1 à 2 ml) de piment de Cayenne",
+    "1/4 c. à thé (1 ml) de poudre d'oignon"
+  ],
+  "preparation": [
+    "Pour les côtes levées de porc et de bœuf. Donne environ 2 t (500 ml). Dans une casserole, mélanger tous les ingrédients. Porter au point d'ébullition. Réduire à feu moyen-doux et cuire, en brassant souvent, pendant environ 45 minutes ou jusqu'à ce que la sauce ait la consistance désirée."
+  ]
+},
+{
+  "id": 6460,
+  "livreId": 26,
+  "titre": "Sauce à l'ananas à l'asiatique",
+  "page": 77,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Ananas",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/3-recettes-sauce77.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à thé (10 ml) d'huile végétale",
+    "2 gousses d'ail hachées finement",
+    "1/2 t (125 ml) de cassonade tassée",
+    "1/2 t (125 ml) de whisky ou de bourbon (de type Jack Daniel's)",
+    "1/4 t (60 ml) de sauce hoisin",
+    "1/4 t (60 ml) de sauce soja",
+    "1/4 t (60 ml) de jus d'ananas concentré surgelé",
+    "1/4 t (60 ml) de vinaigre de riz",
+    "1/4 c. à thé (1 ml) de gingembre moulu"
+  ],
+  "preparation": [
+    "Pour les biftecks, le porc et le poulet. Donne environ 1 t (250 ml). Dans une casserole, chauffer l'huile à feu moyen. Ajouter l'ail et cuire, en brassant, pendant 1 minute. Ajouter la cassonade, le whisky, la sauce hoisin, la sauce soja, le jus d'ananas concentré, le vinaigre de riz et le gingembre. Porter à ébullition. Réduire le feu et laisser mijoter, en brassant de temps à autre, de 25 à 30 minutes ou jusqu'à ce que la sauce ait réduit à environ 1 t (250 ml)."
+  ]
+},
+{
+  "id": 6461,
+  "livreId": 26,
+  "titre": "Sauce à la mangue et aux poivrons",
+  "page": 77,
+  "categorie": "Sauce, Barbecue",
+  "ingredientPrincipal": "Mangue",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/3-recettes-sauce77.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) d'huile végétale",
+    "2 t (500 ml) de poivrons rouges hachés",
+    "1/2 t (125 ml) d'oignon haché",
+    "2 t (500 ml) de mangue pelée et hachée",
+    "1/4 t (60 ml) de cassonade tassée",
+    "1/2 c. à thé (2 ml) de flocons de piment fort",
+    "1/4 c. à thé (1 ml) de sel",
+    "3 c. à table (45 ml) de vinaigre de riz",
+    "2 c. à table (30 ml) d'oignon vert haché finement"
+  ],
+  "preparation": [
+    "Pour le poulet et le porc. Donne environ 2 t (500 ml). Dans un grand poêlon, chauffer l'huile à feu moyen. Ajouter les poivrons et l'oignon et cuire, en brassant, pendant environ 5 minutes ou jusqu'à ce qu'ils aient ramolli. Ajouter la mangue, la cassonade, les flocons de piment fort et le sel et mélanger. Porter à ébullition. Réduire le feu et laisser mijoter pendant environ 10 minutes ou jusqu'à ce que les poivrons soient tendres. Ajouter le vinaigre de riz et mélanger. Laisser refroidir légèrement.",
+    "Au robot culinaire ou au mélangeur, réduire la préparation en purée presque lisse. Ajouter l'oignon vert et mélanger."
+  ]
+},
+{
+  "id": 6462,
+  "livreId": 26,
+  "titre": "Salsa aux tomates fraîches et aux tomatillos",
+  "page": 78,
+  "categorie": "Sauce, Salsa",
+  "ingredientPrincipal": "Tomates",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-salsas78-79.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 tomates",
+    "4 tomatillos frais ou en conserve, égouttés",
+    "1/2 petit oignon rouge, coupé en dés",
+    "2 piments chilis frais (de type jalapeño), épépinés et hachés finement",
+    "1 gousse d'ail hachée finement",
+    "2/3 t (160 ml) de coriandre fraîche, hachée",
+    "1/4 t (60 ml) d'huile d'olive",
+    "3 c. à table (45 ml) de jus d'orange",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "Pour le poisson et les crevettes. Donne environ 3 t (750 ml) ou 4 à 6 portions. Dans une casserole d'eau bouillante, blanchir les tomates pendant environ 30 secondes ou juste assez longtemps pour que la peau se détache. Plonger aussitôt les tomates dans de l'eau glacée, puis les peler, les épépiner et les hacher (vous devriez obtenir environ 2 t/500 ml de tomates hachées). Si désiré, mettre dans une passoire et laisser égoutter pendant environ 5 minutes.",
+    "Entre-temps, hacher les tomatillos (vous devriez obtenir environ 1 t/250 ml de tomatillos hachés). Dans un bol, mélanger les tomates, les tomatillos, l'oignon, les piments chilis, l'ail, la coriandre, l'huile, le jus d'orange, le sel et le poivre. Couvrir et réfrigérer jusqu'au moment de servir. Égoutter avant d'utiliser."
+  ]
+},
+{
+  "id": 6463,
+  "livreId": 26,
+  "titre": "Salsa aux champignons rôtis",
+  "page": 79,
+  "categorie": "Sauce, Salsa",
+  "ingredientPrincipal": "Champignons",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-salsas78-79.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 gros champignons portobello (6 oz/180 g en tout)",
+    "2 piments chilis frais (de type jalapeño)",
+    "8 oz (250 g) de champignons café ou blancs",
+    "8 oz (250 g) de champignons shiitake, les pieds enlevés",
+    "1 petit oignon rouge, coupé en quatre",
+    "1/3 t (80 ml) d'huile d'olive",
+    "2 gousses d'ail hachées finement",
+    "1 c. à thé (5 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "1/4 t (60 ml) de persil frais, haché",
+    "2 c. à table (30 ml) de vinaigre de xérès ou de vin blanc",
+    "1 c. à thé (5 ml) d'origan frais, haché ou 1/2 c. à thé (2 ml) d'origan séché"
+  ],
+  "preparation": [
+    "Pour les biftecks et le porc. Donne environ 4 t (1 L) ou 6 à 8 portions. Nettoyer les champignons portobello avec des essuie-tout. À l'aide d'une cuillère, retirer les lamelles sous les chapeaux, couper les chapeaux en quatre et les mettre dans un grand bol. Réserver. Couper les piments chilis en deux sur la longueur et retirer les graines (les jeter). Mettre les piments avec les champignons réservés. Ajouter les champignons café et shiitake, l'oignon, la moitié de l'huile, l'ail, le sel et le poivre et mélanger pour bien enrober tous les ingrédients.",
+    "Étendre le mélange de champignons sur une plaque de cuisson et cuire sous le gril préchauffé du four, à environ 8 po (20 cm) de la source de chaleur, pendant environ 10 minutes ou jusqu'à ce que les champignons soient dorés et dégagent leur arôme (brasser de temps à autre). Laisser reposer pendant environ 5 minutes ou jusqu'à ce qu'ils aient suffisamment refroidi pour être manipulés.",
+    "Couper les champignons et l'oignon en tranches de 1/4 po (5 mm) d'épaisseur et les remettre dans le bol. Couper les piments chilis en tranches fines et les mettre dans le bol. Ajouter le persil, le vinaigre de xérès, l'origan et le reste de l'huile et mélanger pour bien enrober tous les ingrédients. Servir chaud."
+  ]
+},
+{
+  "id": 6464,
+  "livreId": 26,
+  "titre": "Salsa aux tomates et au fenouil",
+  "page": 79,
+  "categorie": "Sauce, Salsa",
+  "ingredientPrincipal": "Tomates",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-salsas78-79.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1/2 c. à thé (2 ml) de graines de fenouil",
+    "2 lb (1 kg) de grosses tomates (de type cœur de bœuf), coupées en tranches de 1 po (2,5 cm) d'épaisseur",
+    "1 oignon blanc coupé en tranches de 1 po (2,5 cm) d'épaisseur",
+    "2 gousses d'ail hachées finement",
+    "1/4 t (60 ml) d'huile d'olive",
+    "2 c. à table (30 ml) de jus de citron",
+    "1 c. à thé (5 ml) de vinaigre balsamique",
+    "1/4 c. à thé (1 ml) de sel"
+  ],
+  "preparation": [
+    "Pour le poulet et le poisson. Donne environ 4 t (1 L) ou 6 à 8 portions. Chauffer un grand poêlon en fonte à feu vif de 3 à 4 minutes ou jusqu'à ce qu'une goutte d'eau jetée dans le poêlon grésille. Ajouter les graines de fenouil et les faire griller, en secouant le poêlon, de 1 à 2 minutes ou jusqu'à ce qu'elles dégagent leur arôme. Dans un mortier, à l'aide d'un pilon, broyer les graines de fenouil et les mettre dans un grand bol. Laisser refroidir.",
+    "Dans le poêlon, cuire les tranches de tomates et d'oignon à feu vif, en plusieurs fois, pendant environ 3 minutes ou jusqu'à ce que les légumes aient ramolli et noirci (les retourner à la mi-cuisson). Laisser refroidir dans une assiette. Couper les tomates et l'oignon en dés et les ajouter aux graines de fenouil refroidies. Ajouter l'ail, l'huile, le jus de citron, le vinaigre balsamique et le sel et mélanger pour bien enrober tous les ingrédients. Servir à la température ambiante."
+  ]
+},
+{
+  "id": 6465,
+  "livreId": 26,
+  "titre": "Salsa à la tomate verte et à l'avocat",
+  "page": 79,
+  "categorie": "Sauce, Salsa",
+  "ingredientPrincipal": "Avocat",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/4-recettes-salsas78-79.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 tomate verte coupée en dés",
+    "1/3 t (80 ml) d'oignon doux (de type Vidalia) ou espagnol, coupé en dés",
+    "2 c. à table (30 ml) de coriandre fraîche, hachée finement",
+    "1 c. à table (15 ml) de jus de lime",
+    "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+    "1/2 c. à thé (2 ml) de sel",
+    "1 avocat coupé en dés"
+  ],
+  "preparation": [
+    "Pour les crevettes et le poulet. Donne environ 2 1/3 t (580 ml) ou 4 à 6 portions. Dans un bol, mélanger la tomate, l'oignon, la coriandre, le jus de lime, le piment chili et le sel. Ajouter l'avocat et mélanger délicatement. Couvrir et réfrigérer jusqu'au moment de servir."
+  ]
+},
+{
+  "id": 6466,
+  "livreId": 26,
+  "titre": "Brochettes de pétoncles, salsa verte",
+  "page": 87,
+  "categorie": "Poisson, Barbecue, Entrée",
+  "ingredientPrincipal": "Pétoncles",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Brochettes-petoncles87.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "16 gros pétoncles frais, rincés et épongés (1 1/2 à 2 lb/750 g à 1 kg en tout)",
+    "1 c. à table (15 ml) d'huile d'olive",
+    "1/2 c. à thé (2 ml) d'assaisonnement au chili",
+    "1/2 c. à thé (2 ml) de paprika fumé",
+    "1/2 boîte de tomatillos rincés et égouttés (la moitié d'une boîte de 794 g)",
+    "1/3 t (80 ml) d'oignon rouge haché grossièrement",
+    "1/3 t (80 ml) de coriandre fraîche, légèrement tassée",
+    "1 petit piment chili frais (de type jalapeño), épépiné et haché",
+    "1 c. à table (15 ml) de jus de lime",
+    "4 gousses d'ail coupées en deux",
+    "3/4 c. à thé (4 ml) de cumin moulu",
+    "1/4 c. à thé (1 ml) de sel",
+    "4 oz (125 g) de fromage frais mexicain (de type queso fresco) ou de fromage feta, émietté (environ 1 t/250 ml)"
+  ],
+  "preparation": [
+    "8 portions. Sur deux brochettes de bois préalablement trempées dans l'eau et placées côte à côte, enfiler deux pétoncles en les espaçant légèrement. Répéter l'opération avec le reste des pétoncles de manière à obtenir huit portions. Badigeonner les pétoncles de l'huile et les parsemer de l'assaisonnement au chili et du paprika. Déposer les brochettes dans une assiette, couvrir et réfrigérer pendant 30 minutes.",
+    "Entre-temps, au robot culinaire ou au mélangeur, mélanger les tomatillos, l'oignon, la coriandre, le piment chili, le jus de lime, l'ail, le cumin et le sel jusqu'à ce que la préparation ait la consistance d'une sauce avec de gros morceaux.",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes sur la grille huilée du barbecue. Fermer le couvercle et cuire de 3 à 4 minutes ou jusqu'à ce que les pétoncles soient opaques et dorés (les retourner à la mi-cuisson).",
+    "Répartir la salsa dans huit assiettes. Déposer les brochettes sur la salsa et parsemer du fromage."
+  ]
+},
+{
+  "id": 6467,
+  "livreId": 26,
+  "titre": "Tacos au bifteck grillé, guacamole et crème sure à la lime",
+  "page": 89,
+  "categorie": "Bœuf, Barbecue",
+  "ingredientPrincipal": "Bifteck de flanc",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Tacos89.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 oignon haché",
+    "1/3 t (80 ml) de jus de lime",
+    "2 c. à table (30 ml) de cumin moulu",
+    "6 gousses d'ail hachées finement",
+    "2 c. à thé (10 ml) d'assaisonnement au chili",
+    "1/2 c. à thé (2 ml) de sel",
+    "1 ou 2 biftecks de flanc ou de bavette (environ 3 1/2 lb/1,75 kg en tout)",
+    "1 chou nappa coupé en fines lanières",
+    "16 à 20 tortillas de farine blanche de 6 à 8 po (15 à 20 cm) de diamètre, chaudes",
+    "2 tomates épépinées et hachées",
+    "1/2 oignon rouge coupé en quatre, puis en tranches fines",
+    "1 t (250 ml) de coriandre fraîche",
+    "Guacamole classique (voir recette)",
+    "Crème sure à la lime (voir recette)"
+  ],
+  "preparation": [
+    "Au robot culinaire ou au mélangeur, mélanger l'oignon haché, le jus de lime, le cumin, l'ail, l'assaisonnement au chili et le sel jusqu'à ce que la préparation forme une pâte. À l'aide d'un couteau bien aiguisé, faire des entailles peu profondes à 1 po (2,5 cm) d'intervalle sur chaque côté du bifteck de manière à former des losanges. Étendre la pâte d'oignon sur chaque côté du bifteck et frotter avec les doigts pour la faire pénétrer. Mettre le bifteck dans un sac de plastique refermable (de type Ziploc), fermer hermétiquement et le déposer dans un plat peu profond. Laisser reposer au réfrigérateur pendant 2 heures. (Vous pouvez préparer le bifteck jusqu'à cette étape. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le bifteck sur la grille huilée du barbecue et fermer le couvercle. Cuire de 12 à 14 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (le retourner à la mi-cuisson). Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis le couper en lanières.",
+    "Répartir le chou sur les tortillas. Garnir du bifteck, des tomates, de l'oignon rouge et de la coriandre. Servir les tacos accompagnés du guacamole et de la crème sure à la lime."
+  ]
+},
+{
+  "id": 9404,
+  "livreId": 26,
+  "titre": "Guacamole classique",
+  "page": 89,
+  "categorie": "Entrée, Sauce",
+  "ingredientPrincipal": "Avocat",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 avocats mûrs, dénoyautés et coupés en deux",
+    "1/2 t (125 ml) de tomate italienne, épépinée et hachée",
+    "1/2 petit oignon rouge, haché finement",
+    "1/2 t (125 ml) de coriandre fraîche, hachée grossièrement",
+    "2 c. à table (30 ml) de jus de lime",
+    "1/2 c. à thé (2 ml) de sel"
+  ],
+  "preparation": [
+    "Donne environ 2 t (500 ml). Dans un bol, à l'aide d'une fourchette, réduire la chair des avocats en purée. Ajouter la tomate, l'oignon, la coriandre, le jus de lime et le sel et mélanger délicatement. (Vous pouvez préparer le guacamole à l'avance et couvrir directement sa surface d'une pellicule de plastique. Il se conservera jusqu'à 4 heures au réfrigérateur.)"
+  ]
+},
+{
+  "id": 9408,
+  "livreId": 26,
+  "titre": "Crème sure à la lime",
+  "page": 89,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Crème sure",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 t (250 ml) de crème sure",
+    "3 c. à table (45 ml) de jus de lime"
+  ],
+  "preparation": [
+    "Donne 1 t (250 ml). Dans un petit bol, mélanger la crème sure et le jus de lime jusqu'à ce que la préparation soit homogène. (Vous pouvez préparer la crème sure à l'avance et la couvrir. Elle se conservera jusqu'à 4 heures au réfrigérateur.)"
+  ]
+},
+{
+  "id": 9409,
+  "livreId": 26,
+  "titre": "Tarte à la lime et à la tequila",
+  "page": 91,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Lime",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Tarte-lime91.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "Croûte à la vanille :",
+    "1 boîte de biscuits à la vanille (de type Nilla) (312 g)",
+    "1/3 t (80 ml) de pignons",
+    "1/2 t (125 ml) de beurre non salé, fondu",
+    "Garniture à la lime :",
+    "2 blancs d'œufs",
+    "1 c. à table (15 ml) de sucre",
+    "4 jaunes d'œufs",
+    "1 boîte de lait concentré sucré (de type Eagle Brand) (300 ml)",
+    "1/2 t (125 ml) de jus de lime",
+    "1/4 t (60 ml) de tequila",
+    "5 tranches de lime",
+    "Crème fouettée (facultatif)"
+  ],
+  "preparation": [
+    "Préparation de la croûte : au robot culinaire ou au mélangeur, mélanger les biscuits et les pignons jusqu'à ce que la préparation ait la texture d'une chapelure fine. Mettre le mélange de biscuits dans un bol, ajouter le beurre et mélanger jusqu'à ce que la préparation soit bien humectée. Réserver 3 c. à table (45 ml) de la préparation de biscuits. Presser le reste de la préparation dans le fond et sur la paroi d'un moule à flan (moule à tarte à fond amovible) de 10 po (25 cm) de diamètre.",
+    "Préparation de la garniture : dans un autre bol, à l'aide d'un batteur électrique, battre les blancs d'œufs avec le sucre à vitesse élevée jusqu'à ce que la préparation forme des pics mous. Réserver.",
+    "Dans un grand bol, à l'aide d'un fouet, mélanger les jaunes d'œufs, le lait concentré, le jus de lime et la tequila jusqu'à ce que le mélange soit homogène. À l'aide d'une spatule, incorporer les blancs d'œufs réservés en soulevant délicatement la masse. Verser la garniture à la lime dans la croûte.",
+    "Cuire au four préchauffé à 350 °F (180 °C) pendant 25 minutes. Déposer le moule sur une grille et laisser refroidir complètement. (Vous pouvez préparer la tarte jusqu'à cette étape et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Au moment de servir, démouler la tarte. Parsemer le dessus de la préparation de biscuits réservée et garnir des tranches de lime. Garnir chaque portion de crème fouettée, si désiré."
+  ]
+},
+{
+  "id": 9410,
+  "livreId": 26,
+  "titre": "Sangria aux mûres",
+  "page": 93,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Mûres",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Sangria-mures93.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 t (500 ml) de mûres fraîches (environ)",
+    "1/4 t (60 ml) de sucre",
+    "3/4 t (180 ml) d'eau",
+    "1 pincée de sel",
+    "1 bouteille de vin rosé (750 ml)",
+    "1/2 t (125 ml) de cognac ou de brandy",
+    "2 c. à table (30 ml) de jus de citron ou de lime",
+    "1 1/2 t (375 ml) de pêches ou de prunes fraîches, coupées en quartiers (environ)",
+    "Brins de menthe fraîche (facultatif)"
+  ],
+  "preparation": [
+    "Quantité : 6 t (1,5 L). Dans une casserole autre qu'en aluminium, mélanger 1 t (250 ml) des mûres, le sucre, l'eau et le sel et porter à ébullition. Réduire le feu et laisser mijoter, en brassant de temps à autre, pendant 10 minutes. Retirer la casserole du feu et laisser refroidir légèrement. Dans une passoire fine placée sur un bol, filtrer la préparation en pressant délicatement sur les mûres sans les écraser (jeter les graines). Laisser refroidir le sirop.",
+    "Dans un grand pichet, mélanger le sirop de mûres refroidi, le vin, le cognac, le jus de citron, le reste des mûres, les pêches et quelques brins de menthe, si désiré. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer la sangria à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Au moment de servir, répartir la sangria dans des verres contenant des glaçons. Si désiré, garnir chaque portion d'une ou deux mûres, d'un quartier de pêche et d'un brin de menthe."
+  ]
+},
+{
+  "id": 9411,
+  "livreId": 26,
+  "titre": "Crème de concombre à la menthe",
+  "page": 93,
+  "categorie": "Soupe, Entrée",
+  "ingredientPrincipal": "Concombre",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 concombres pelés et hachés grossièrement",
+    "1 t (250 ml) de yogourt nature réduit en matières grasses",
+    "1 c. à table (15 ml) de jus de lime",
+    "1 c. à thé (5 ml) de miel liquide",
+    "1/2 c. à thé (2 ml) de cumin moulu",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/3 t (80 ml) de feuilles de menthe fraîche, hachées finement",
+    "Concombre râpé"
+  ],
+  "preparation": [
+    "4 portions. Au robot culinaire ou au mélangeur, réduire les concombres hachés en purée lisse avec le yogourt, le jus de lime, le miel, le cumin et le sel. Verser la préparation dans un grand bol et incorporer la menthe. Couvrir et réfrigérer pendant 2 heures. (Vous pouvez préparer la crème à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Au moment de servir, bien mélanger la crème et la répartir dans des bols. Garnir de concombre râpé."
+  ]
+},
+{
+  "id": 9412,
+  "livreId": 26,
+  "titre": "Tranches de filet de porc grillées au fromage bleu",
+  "page": 95,
+  "categorie": "Porc, Barbecue",
+  "ingredientPrincipal": "Filet de porc",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Porc-fromage-bleu95.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 filets de porc (environ 1 1/2 lb/750 g en tout)",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "1 c. à thé (5 ml) de romarin ou de thym frais, haché",
+    "1 gousse d'ail hachée finement",
+    "1/2 c. à thé (2 ml) de sel",
+    "1/2 c. à thé (2 ml) de poivre noir du moulin",
+    "6 oz (180 g) de fromage bleu (de type bleubry ou borgonzola) à la température ambiante, coupé en quatre tranches",
+    "4 c. à thé (20 ml) de ciboulette (ou de persil) fraîche, hachée finement"
+  ],
+  "preparation": [
+    "4 portions. Couper les filets de porc en deux sur la largeur, puis couper chaque morceau dans la longueur jusqu'au centre (ne pas couper complètement). Ouvrir les filets de porc à la manière d'un livre et les placer entre deux pellicules de plastique. À l'aide d'un maillet ou d'un poêlon en fonte, aplatir chaque filet uniformément à environ 1/2 po (1 cm) d'épaisseur. Retirer la pellicule de plastique.",
+    "Dans un petit bol, mélanger l'huile, le romarin, l'ail, le sel et le poivre. Frotter chaque côté des tranches de porc du mélange d'huile.",
+    "Régler le barbecue au gaz à puissance élevée. Mettre les tranches de porc sur la grille huilée du barbecue. Fermer le couvercle et cuire de 2 à 3 minutes ou jusqu'à ce que le dessous soit doré. Retourner les tranches de porc et couvrir chacune d'une tranche de fromage. Poursuivre la cuisson de 2 à 3 minutes ou jusqu'à ce que le porc soit encore légèrement rosé à l'intérieur.",
+    "Au moment de servir, parsemer de la ciboulette."
+  ]
+},
+{
+  "id": 9413,
+  "livreId": 26,
+  "titre": "Pêches au vin blanc et au basilic",
+  "page": 97,
+  "categorie": "Desserts",
+  "ingredientPrincipal": "Pêches",
+  "image": "livres/026-coup-de-pouce-cuisine-barbecue-no-14-ete-2011/images/Peches97.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "5 pêches ou nectarines fraîches, non pelées",
+    "1/2 t (125 ml) de vin blanc fruité (de type gewurztraminer ou riesling) ou de jus de pomme",
+    "1/3 t (80 ml) de feuilles de basilic frais",
+    "1 à 2 c. à table (15 à 30 ml) de sucre",
+    "Brins de basilic frais (facultatif)"
+  ],
+  "preparation": [
+    "4 portions. Hacher deux des pêches. Dans une casserole, mélanger les pêches hachées, le vin, les feuilles de basilic et le sucre et porter à ébullition. Réduire le feu et laisser mijoter à découvert de 12 à 15 minutes ou jusqu'à ce que la préparation ait légèrement épaissi. Retirer le basilic de la préparation (le jeter). Au robot culinaire ou au mélangeur, réduire la préparation de pêches en purée lisse.",
+    "Au moment de servir, couper le reste des pêches en quartiers et les répartir dans quatre bols à dessert. Ajouter la sauce aux pêches. Garnir de brins de basilic, si désiré."
+  ]
+}
 ]
+
+
+
+  
