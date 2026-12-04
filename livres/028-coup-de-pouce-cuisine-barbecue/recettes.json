@@ -1,1 +1,2267 @@
-[]
+[
+[
+  {
+    "id": 6531,
+    "livreId": 28,
+    "titre": "Ailes de poulet à la thaïe",
+    "page": 9,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Ailes9.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 boîte de lait de coco (398 ml)",
+      "1 c. à table (15 ml) de pâte de cari rouge (de type thaïe)",
+      "2 c. à thé (10 ml) de sucre",
+      "1/3 t (80 ml) de coriandre fraîche, hachée finement",
+      "2 gousses d'ail hachées finement",
+      "2 c. à thé (10 ml) de zeste de lime râpé",
+      "1/4 t (60 ml) de jus de lime",
+      "1 c. à table (15 ml) d'huile de sésame",
+      "2 c. à thé (10 ml) de sauce de poisson",
+      "1 c. à thé (5 ml) de purée de citronnelle en pot ou de zeste de lime râpé",
+      "1 c. à thé (5 ml) de gingembre frais, râpé",
+      "3/4 c. à thé (4 ml) de sel",
+      "3 lb (1,5 kg) d'ailes de poulet",
+      "1/2 c. à thé (2 ml) de piment chili frais, épépiné et haché ou de flocons de piment fort (facultatif)"
+    ],
+    "preparation": [
+      "Dans une casserole, à l'aide d'un fouet, mélanger le lait de coco, la pâte de cari et le sucre. Porter à ébullition. Réduire le feu et laisser mijoter pendant environ 20 minutes ou jusqu'à ce que le lait ait réduit à environ 1 t (250 ml) (photo A). Laisser refroidir légèrement.",
+      "Dans un grand plat en verre peu profond, mélanger le mélange de lait de coco refroidi avec 1/4 t (60 ml) de la coriandre, l'ail, le zeste et le jus de lime, l'huile de sésame, la sauce de poisson, la purée de citronnelle, le gingembre et le sel. Ajouter les ailes de poulet et les retourner pour bien les enrober (photo B). Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 4 heures. (Vous pouvez préparer les ailes de poulet jusqu'à cette étape et les couvrir. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne. Retirer les ailes de poulet de la marinade (réserver la marinade), les mettre sur la grille huilée du barbecue (ou dans un panier, ou sur une plaque à griller) et fermer le couvercle. Cuire pendant environ 30 minutes ou jusqu'à ce que les ailes de poulet soient croustillantes et que le jus qui s'en écoule lorsqu'on les pique avec une fourchette soit clair (les retourner de temps à autre et les badigeonner de la marinade réservée à la mi-cuisson).",
+      "Au moment de servir, parsemer les ailes de poulet du piment chili, si désiré, et du reste de la coriandre.",
+      "Note : Dans cette recette, il est important d'utiliser un lait de coco ordinaire (et non léger) parce qu'il sera plus épais après avoir réduit. On trouve la pâte de cari de type thaïe et la citronnelle en pot dans les supermarchés, au rayon des produits asiatiques ou exotiques."
+    ]
+  },
+  {
+    "id": 6532,
+    "livreId": 28,
+    "titre": "Poulet barbecue classique",
+    "page": 11,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Poulet-bbq11.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "4 oignons verts hachés",
+      "4 gousses d'ail",
+      "2 piments chilis frais (de type jalapeño), épépinés et hachés",
+      "1/2 t (125 ml) de feuilles de basilic frais, tassées",
+      "1/4 t (60 ml) d'huile d'olive",
+      "2 c. à table (30 ml) de vinaigre de vin blanc",
+      "1 c. à thé (5 ml) de sel",
+      "1 c. à thé (5 ml) de paprika fumé ou doux",
+      "1/2 c. à thé (2 ml) de flocons de piment fort",
+      "3 1/2 lb (1,75 kg) de morceaux de poulet non désossés (hauts de cuisses, ailes, pilons et poitrines), le gras enlevé"
+    ],
+    "preparation": [
+      "Au robot culinaire ou au mélangeur, mélanger les oignons verts, l'ail, les piments chilis, le basilic, l'huile, le vinaigre de vin, le sel, le paprika et les flocons de piment fort jusqu'à ce que le mélange forme une pâte (racler les parois du récipient quelques fois) (photo A). Mettre la pâte d'épices dans un grand bol. Ajouter les morceaux de poulet et mélanger pour bien les enrober (photo B). Couvrir le bol d'une pellicule de plastique et laisser mariner au réfrigérateur pendant au moins 6 heures (retourner le poulet de temps à autre). (Vous pouvez préparer le poulet jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Préparer le barbecue pour une cuisson indirecte (voir encadré) et le régler à puissance moyenne. Mettre les morceaux de poulet, les os dessous, sur la grille huilée du barbecue, du côté éteint, et fermer le couvercle. Cuire pendant environ 15 minutes ou jusqu'à ce que le dessous du poulet soit marqué. Retourner les morceaux de poulet, fermer le couvercle et poursuivre la cuisson pendant environ 15 minutes ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur. Poursuivre la cuisson en cuisson directe à puissance moyenne, le couvercle fermé, pendant environ 5 minutes ou jusqu'à ce que le poulet soit doré et croustillant.",
+      "Note : Le truc pour obtenir des morceaux de poulet bien croustillants et juteux? Les faire griller en cuisson indirecte, puis terminer en cuisson directe pour bien les colorer. Aussi, il est important que les morceaux soient à peu près tous de grosseur comparable (au besoin, on peut couper les poitrines en deux).",
+      "Cuisson indirecte : C'est la méthode idéale pour cuire les plus grosses découpes (rôtis, poulet entier ou en morceaux) ou pour fumer les grillades avec des copeaux. Avant d'allumer le barbecue, il est préférable de déposer un moule en métal ou en aluminium sous la grille, à l'endroit où on mettra la viande, pour recueillir le gras. Avec un barbecue au gaz, il suffit d'allumer un seul brûleur et de mettre la viande sur la grille du côté éteint, puis de fermer le couvercle. Avec un barbecue au charbon de bois, il faut repousser les braises de manière à laisser le centre ou un côté sans feu. On met ensuite la viande sur la grille au-dessus de la section sans braises et on ferme le couvercle."
+    ]
+  },
+  {
+    "id": 6533,
+    "livreId": 28,
+    "titre": "Salade de pommes de terre nouvelles",
+    "page": 11,
+    "categorie": "Salade, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Pommes de terre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 1/2 lb (750 g) de pommes de terre nouvelles rouges (de type grelot), brossées",
+      "2 c. à table (30 ml) de vinaigre de vin blanc",
+      "2 c. à thé (10 ml) de moutarde à l'ancienne",
+      "1 gousse d'ail hachée finement",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1/4 t (60 ml) d'huile d'olive",
+      "1/2 t (125 ml) de poivron rouge coupé en dés",
+      "1/2 t (125 ml) de céleri coupé en dés",
+      "1/2 t (125 ml) d'olives vertes coupées en tranches fines",
+      "1/4 t (60 ml) d'oignons verts coupés en tranches"
+    ],
+    "preparation": [
+      "Dans une casserole d'eau bouillante salée, cuire les pommes de terre nouvelles pendant environ 10 minutes ou jusqu'à ce qu'elles soient tendres. Égoutter et laisser refroidir. Au besoin, couper les pommes de terre en deux ou en quatre.",
+      "Dans un grand bol, à l'aide d'un fouet, mélanger le vinaigre de vin blanc, la moutarde à l'ancienne, l'ail, le sel et le poivre. Ajouter petit à petit l'huile d'olive en fouettant.",
+      "Ajouter les pommes de terre, le poivron rouge, le céleri, les olives vertes et les oignons verts. Mélanger pour bien enrober tous les ingrédients. (Vous pouvez préparer la salade à l'avance et la couvrir. Elle se conservera jusqu'à 4 heures au réfrigérateur.)",
+      "Note : 4 à 6 portions. Recette « Pour compléter délicieusement » qui accompagne le poulet barbecue classique."
+    ]
+  },
+  {
+    "id": 6534,
+    "livreId": 28,
+    "titre": "Salade de poulet grillé à l'orge",
+    "page": 12,
+    "categorie": "Salade, Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Salade-poulet12.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) d'huile d'olive",
+      "2 c. à table (30 ml) de vinaigre de vin blanc",
+      "1 c. à table (15 ml) de moutarde de Dijon",
+      "1/2 c. à thé (2 ml) de mélange de fines herbes séchées à l'italienne",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "2 poitrines de poulet désossées, la peau et le gras enlevés (environ 1/2 lb/250 g)",
+      "2/3 t (160 ml) d'orge perlé",
+      "1 1/2 t (375 ml) de haricots verts parés, hachés",
+      "1 t (250 ml) de tomates raisins coupées en deux",
+      "1/4 t (60 ml) d'oignon rouge haché finement",
+      "2 c. à table (30 ml) de basilic frais, haché"
+    ],
+    "preparation": [
+      "Dans un saladier, mélanger l'huile, le vinaigre de vin, la moutarde de Dijon, le mélange de fines herbes, le sel et le poivre (photo A). Mettre 2 c. à table (30 ml) de la vinaigrette dans un plat en verre peu profond. Ajouter les poitrines de poulet et les retourner pour bien les enrober. Couvrir d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 10 minutes. (Vous pouvez préparer le poulet jusqu'à cette étape. Il se conservera jusqu'à 8 heures au réfrigérateur.)",
+      "Entre-temps, dans une casserole d'eau bouillante salée, cuire l'orge à couvert pendant 10 minutes. Ajouter les haricots verts et poursuivre la cuisson pendant 10 minutes ou jusqu'à ce que les haricots soient tendres mais encore légèrement croquants et que l'orge soit tendre. Égoutter l'orge et les haricots et les mettre dans le saladier.",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Retirer les poitrines de poulet de la marinade (jeter la marinade), les mettre sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur (le retourner à la mi-cuisson). Mettre les poitrines de poulet sur une planche à découper et laisser refroidir légèrement.",
+      "Au moment de servir, couper les poitrines de poulet en cubes (photo B) et les mettre dans le saladier. Ajouter les tomates, l'oignon et le basilic et mélanger délicatement pour bien enrober tous les ingrédients.",
+      "Note : 4 portions. Préparation : 30 min. Temps de marinade : 10 min. Cuisson : 30 min."
+    ]
+  },
+  {
+    "id": 6535,
+    "livreId": 28,
+    "titre": "Poitrines de poulet grillées, sauce au yogourt et au concombre",
+    "page": 13,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Poitrines-concombre13.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 t (250 ml) de yogourt nature",
+      "1/4 t (60 ml) d'oignons verts coupés en tranches fines",
+      "2 c. à thé (10 ml) de menthe fraîche, hachée, ou 1/2 c. à thé (2 ml) de menthe séchée, émiettée",
+      "1/2 c. à thé (2 ml) de cumin moulu",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1 t (250 ml) de concombre épépiné, haché",
+      "4 poitrines de poulet désossées, la peau et le gras enlevés (1 à 1 1/4 lb/500 à 625 g en tout)"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger le yogourt, les oignons verts, la menthe, le cumin, le sel et 1/8 c. à thé (0,5 ml) du poivre. Verser la moitié de la sauce dans un bol et réserver. Ajouter le concombre au reste de la sauce et mélanger (photo A). Réserver.",
+      "Parsemer les poitrines de poulet du reste du poivre. Régler le barbecue au gaz à puissance moyenne. Mettre les poitrines de poulet sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 12 à 15 minutes ou jusqu'à ce qu'elles aient perdu leur teinte rosée à l'intérieur (photo B) (les retourner et les badigeonner de la sauce sans concombre réservée à la mi-cuisson; jeter le reste de la sauce). Servir avec la sauce au concombre.",
+      "Note : 4 portions. Préparation : 15 min. Cuisson : 12 à 15 min."
+    ]
+  },
+  {
+    "id": 6536,
+    "livreId": 28,
+    "titre": "Poulet à la citronnelle et au gingembre",
+    "page": 14,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Poulet-citronelle14.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 ou 2 tiges de citronnelle ou 1/2 c. à thé (2 ml) de zeste de citron râpé finement",
+      "1/4 t (60 ml) d'oignons verts coupés en tranches",
+      "1 c. à table (15 ml) de gingembre frais, râpé",
+      "6 gousses d'ail",
+      "2 c. à table (30 ml) de jus de lime",
+      "2 c. à table (30 ml) d'huile végétale",
+      "4 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 1/4 lb/625 g en tout)",
+      "quartiers de lime (facultatif)"
+    ],
+    "preparation": [
+      "Déposer les tiges de citronnelle sur une planche à découper. À l'aide d'un couteau, couper en tranches fines la partie la plus tendre de la citronnelle, soit de 2 1/2 à 3 po (6 à 8 cm) à partir de la base (photo A) (vous devriez obtenir 1/4 t/60 ml de citronnelle).",
+      "Au robot culinaire ou au mélangeur, mélanger les oignons verts, la citronnelle, le gingembre, l'ail, le jus de lime et l'huile jusqu'à ce que la préparation forme une pâte. Frotter les poitrines de poulet de la pâte de citronnelle.",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les poitrines de poulet sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 12 à 15 minutes ou jusqu'à ce qu'elles aient perdu leur teinte rosée à l'intérieur (les retourner à la mi-cuisson).",
+      "Au moment de servir, couper les poitrines de poulet en tranches sur le biais (photo B). Accompagner de quartiers de lime, si désiré.",
+      "Note : Souvent utilisée dans la cuisine asiatique, la citronnelle est très aromatique. Ses longues tiges un peu coriaces doivent être coupées finement ou, comme ici, réduites en pâte au robot. On trouve la citronnelle dans les épiceries asiatiques et certaines fruiteries. 4 portions. Préparation : 20 min. Cuisson : 12 à 15 min."
+    ]
+  },
+  {
+    "id": 6537,
+    "livreId": 28,
+    "titre": "Nouilles de riz à la coriandre",
+    "page": 14,
+    "categorie": "Accompagnement, Pâtes et nouilles, Barbecue",
+    "ingredientPrincipal": "Nouilles de riz",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "8 oz (250 g) de nouilles de riz",
+      "1/4 t (60 ml) de sauce de poisson",
+      "3 c. à table (45 ml) de jus de lime",
+      "2 c. à table (30 ml) de cassonade tassée",
+      "1 ou 2 gousses d'ail hachées finement",
+      "1 t (250 ml) de carottes râpées",
+      "1/4 t (60 ml) de coriandre fraîche, hachée",
+      "1/4 t (60 ml) d'arachides"
+    ],
+    "preparation": [
+      "Dans une grande casserole d'eau bouillante salée, cuire les nouilles de riz de 3 à 4 minutes ou jusqu'à ce qu'elles soient al dente. Bien égoutter.",
+      "Entre-temps, dans un grand bol, mélanger la sauce de poisson, le jus de lime, la cassonade et l'ail jusqu'à ce que la cassonade soit dissoute.",
+      "Ajouter les nouilles de riz, les carottes râpées, la coriandre fraîche et les arachides et mélanger délicatement pour bien enrober les ingrédients.",
+      "Note : 4 portions. Recette « Pour compléter délicieusement » qui accompagne le poulet à la citronnelle et au gingembre."
+    ]
+  },
+  {
+    "id": 6538,
+    "livreId": 28,
+    "titre": "Brochettes de poulet aux pommes",
+    "page": 15,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Poulet-pommes15.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 t (250 ml) de gelée de pomme",
+      "2 c. à table (30 ml) de miel liquide",
+      "2 c. à table (30 ml) de jus de citron",
+      "2 c. à table (30 ml) de beurre",
+      "1 c. à thé (5 ml) de cannelle moulue",
+      "1/4 c. à thé (1 ml) de clou de girofle moulu",
+      "1 lb (500 g) de poitrines de poulet désossées, la peau et le gras enlevés, coupées en cubes de 1 po (2,5 cm)",
+      "1 c. à thé (5 ml) de poudre d'ail",
+      "1/2 c. à thé (2 ml) de sel de céleri",
+      "1/2 à 1 c. à thé (2 à 5 ml) de poivre noir du moulin",
+      "1 oignon coupé en huit quartiers",
+      "1 poivron vert coupé en carrés de 1 po (2,5 cm)",
+      "1 pomme rouge coupée en huit quartiers",
+      "1 c. à table (15 ml) d'huile d'olive"
+    ],
+    "preparation": [
+      "Dans une casserole, mélanger la gelée de pomme, le miel, le jus de citron, le beurre, la cannelle et le clou de girofle. Porter à ébullition. Réduire le feu et laisser mijoter à découvert, en fouettant souvent, de 6 à 8 minutes ou jusqu'à ce que la glace ait réduit à environ 1 1/3 t (330 ml). Réserver.",
+      "Parsemer le poulet de la poudre d'ail, du sel de céleri et du poivre. Sur huit brochettes de métal ou de bois préalablement trempées dans l'eau, enfiler les cubes de poulet en alternant avec l'oignon, le poivron et les quartiers de pomme et en laissant un espace d'environ 1/4 po (5 mm) entre chaque morceau (photo A). Arroser les brochettes de l'huile.",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes de poulet sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant 10 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur et que les légumes soient tendres mais encore croquants (retourner les brochettes souvent).",
+      "Badigeonner les brochettes de poulet de la glace aux pommes réservée (photo B) et poursuivre la cuisson pendant 2 minutes. Servir avec le reste de la glace aux pommes.",
+      "Note : 4 portions. Préparation : 25 min. Cuisson : 16 à 18 min."
+    ]
+  },
+  {
+    "id": 6539,
+    "livreId": 28,
+    "titre": "Salade de poulet, d'endives et de verdures, sauce crémeuse au tahini",
+    "page": 16,
+    "categorie": "Salade, Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Salade-poulet-endives16.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "POULET GRILLÉ",
+      "1 citron",
+      "1/4 t (60 ml) d'aneth frais, haché",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "1 échalote française (ou 1/2 oignon), hachée finement",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "4 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 lb/500 g en tout)",
+      "SAUCE CRÉMEUSE",
+      "1/4 t (60 ml) de yogourt nature épais (de type balkan)",
+      "1/4 t (60 ml) de tahini (beurre de sésame)",
+      "3 c. à table (45 ml) de jus de citron",
+      "2 c. à table (30 ml) d'eau chaude",
+      "1/2 c. à thé (2 ml) de cumin moulu",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "SALADE D'ENDIVES ET DE VERDURES",
+      "2 endives parées",
+      "1 botte de cresson, les tiges dures enlevées, hachée grossièrement",
+      "1/2 radicchio haché",
+      "1 branche de céleri, coupée en tranches fines",
+      "1 oignon vert coupé en tranches fines",
+      "1 t (250 ml) de tomates raisins ou tomates cerises coupées en deux",
+      "1/4 t (60 ml) de pistaches non salées ou amandes en bâtonnets",
+      "2 c. à table (30 ml) de menthe fraîche (ou persil), hachée"
+    ],
+    "preparation": [
+      "PRÉPARATION DU POULET : À l'aide d'un zesteur, retirer le zeste du citron de manière à en obtenir 1 c. à table (15 ml) (photo A). Réserver.",
+      "Dans un plat en verre peu profond, mélanger l'aneth, l'huile, l'échalote, le zeste de citron réservé, le sel et le poivre. Ajouter les poitrines de poulet et les retourner pour bien les enrober de la marinade. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 4 heures (retourner le poulet de temps à autre). (Vous pouvez préparer le poulet jusqu'à cette étape. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "PRÉPARATION DE LA SAUCE CRÉMEUSE : Dans un bol, mélanger le yogourt, le tahini, le jus de citron, l'eau chaude, le cumin, le sel et le poivre jusqu'à ce que la préparation soit homogène. Réserver. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Retirer les poitrines de poulet de la marinade (jeter la marinade), les mettre sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant 10 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur (le retourner à la mi-cuisson). Mettre les poitrines de poulet sur une planche à découper et laisser refroidir légèrement.",
+      "PRÉPARATION DE LA SALADE : Entre-temps, couper les endives en tranches fines (photo B). Dans un grand bol, mélanger les endives, le cresson, le radicchio, le céleri, l'oignon vert, les tomates, la moitié des pistaches et la menthe. Réserver 2 c. à table (30 ml) de la sauce crémeuse, verser le reste sur la salade et mélanger délicatement pour bien enrober tous les ingrédients.",
+      "Couper les poitrines de poulet en tranches fines sur le biais. Au moment de servir, répartir la salade dans des assiettes. Garnir du poulet et arroser de la sauce crémeuse réservée. Parsemer du reste des pistaches."
+    ]
+  },
+  {
+    "id": 6540,
+    "livreId": 28,
+    "titre": "Brochettes de poulet au citron et à l'ail",
+    "page": 18,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Poulet-citron18.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3/4 t (180 ml) de yogourt nature",
+      "1 c. à thé (5 ml) de paprika",
+      "2 gousses d'ail hachées finement",
+      "3/4 c. à thé (4 ml) de zeste de citron râpé finement",
+      "1/8 c. à thé (0,5 ml) de piment de Cayenne moulu",
+      "1 lb (500 g) de poitrines de poulet désossées, la peau et le gras enlevés, coupées en lanières",
+      "2 c. à table (30 ml) de coriandre (ou persil) fraîche, hachée"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger le yogourt, le paprika, l'ail, le zeste de citron et le piment de Cayenne (photo A). Réserver 1/3 t (80 ml) de la sauce pour servir en guise de trempette. Enfiler les lanières de poulet en accordéon sur quatre brochettes de métal ou de bois préalablement trempées dans l'eau (photo B). Mettre les brochettes de poulet dans un plat en verre peu profond, les napper du reste de la sauce et les retourner pour bien les enrober. Laisser mariner au réfrigérateur pendant 10 minutes. (Vous pouvez préparer les brochettes jusqu'à cette étape et les couvrir. Elles se conserveront jusqu'à 4 heures au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes de poulet sur la grille huilée du barbecue et fermer le couvercle. Cuire de 8 à 10 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur (retourner les brochettes à la mi-cuisson).",
+      "Au moment de servir, parsemer les brochettes de poulet de la coriandre. Servir avec la sauce réservée.",
+      "Note : 4 portions. Préparation : 15 min. Temps de marinade : 10 min. Cuisson : 8 à 10 min."
+    ]
+  },
+  {
+    "id": 6541,
+    "livreId": 28,
+    "titre": "Canapés au fromage et aux olives noires",
+    "page": 19,
+    "categorie": "Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Olives noires",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 t (250 mL) d'olives noires dénoyautées",
+      "1/2 t (125 mL) d'oignons verts, émincés",
+      "1 t (250 mL) de roquette",
+      "1 1/2 t (375 mL) de cheddar fort, râpé",
+      "1/2 t (125 mL) de mayonnaise",
+      "1 c. à thé (5 mL) de poudre de cari",
+      "2 à 3 gouttes de sauce piquante",
+      "1 c. à thé (5 mL) de Herbamare Original"
+    ],
+    "preparation": [
+      "Mélanger tous les ingrédients. Tartiner sur des pains pitas ou des muffins anglais, grillés. Cuire au four 10 minutes à 450°F (230°C) puis faire fondre le fromage sous le gril.",
+      "Note : Recette tirée d'une publicité Herbamare (A.Vogel)."
+    ]
+  },
+  {
+    "id": 6542,
+    "livreId": 28,
+    "titre": "Pommes de terre Nouvelle-Orléans",
+    "page": 19,
+    "categorie": "Accompagnement, Barbecue",
+    "ingredientPrincipal": "Pommes de terre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3-4 t (750 mL-1 L) de pommes de terre non pelées, en dés",
+      "1 1/2 c. à soupe (22,5 mL) d'huile d'olive extra vierge",
+      "1/2 c. à thé (2,5 mL) chacun de Herbamare Bombay, de cumin, de poudre de chili, de paprika, d'origan et de poivre"
+    ],
+    "preparation": [
+      "Préchauffer le four à 425°F (220°C).",
+      "Dans un grand bol, mélanger l'huile aux épices et aux herbes. Ajouter les pommes de terre et bien les enrober du mélange.",
+      "Déposer les pommes de terre sur une plaque à rôtir, en une seule couche, et cuire 25 minutes. Retourner une fois durant la cuisson.",
+      "Note : Recette tirée d'une publicité Herbamare (A.Vogel)."
+    ]
+  },
+  {
+    "id": 6543,
+    "livreId": 28,
+    "titre": "Médaillons de boeuf grillés, beurre au poivre et au parmesan",
+    "page": 23,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Boeuf-poivre23.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à thé (10 ml) de grains de poivre mélangés",
+      "1/4 t (60 ml) de beurre ramolli",
+      "2 c. à table (30 ml) de parmesan râpé finement",
+      "1/2 c. à table (7 ml) de romarin frais, haché finement",
+      "4 biftecks de filet mignon de 1 1/2 po (4 cm) d'épaisseur (environ 6 oz/180 g chacun)",
+      "sel"
+    ],
+    "preparation": [
+      "Dans un mortier, à l'aide d'un pilon, concasser légèrement les grains de poivre (photo A). Dans un petit bol, mélanger le beurre, le parmesan, le romarin et le poivre concassé. À l'aide d'une cuillère, mettre le beurre au centre d'une pellicule de plastique et le façonner en rouleau (photo B). Envelopper le rouleau de beurre dans la pellicule de plastique en serrant bien et en tordant les extrémités. Réfrigérer pendant au moins 1 heure ou jusqu'à ce qu'il soit ferme. (Vous pouvez préparer le beurre à l'avance. Il se conservera jusqu'à 2 semaines au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Saler les biftecks, les mettre sur la grille huilée du barbecue et fermer le couvercle. Cuire de 2 à 3 minutes et retourner les biftecks. Poursuivre la cuisson de 3 à 4 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré.",
+      "Au moment de servir, couper le beurre en tranches et les déposer sur les biftecks.",
+      "Note : Parfumé au romarin, ce beurre savoureux relèvera aussi avec brio les côtelettes d'agneau."
+    ]
+  },
+  {
+    "id": 6544,
+    "livreId": 28,
+    "titre": "Oignons caramélisés au balsamique",
+    "page": 23,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Oignons",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) d'huile d'olive",
+      "1/4 t (60 ml) de vinaigre balsamique",
+      "2 c. à table (30 ml) de miel liquide",
+      "sel et poivre",
+      "2 oignons"
+    ],
+    "preparation": [
+      "Dans un grand bol, mélanger l'huile d'olive, le vinaigre balsamique et le miel liquide. Saler et poivrer.",
+      "Couper les oignons en rondelles épaisses. Ajouter les tranches d'oignons dans le bol et mélanger délicatement pour bien les enrober. Laisser reposer à la température ambiante pendant 30 minutes.",
+      "Retirer les oignons de la glace et les étendre sur une plaque à griller perforée. Cuire sur le barbecue préchauffé à puissance moyenne-élevée de 10 à 12 minutes ou jusqu'à ce que les oignons soient tendres et caramélisés (les retourner de temps à autre et les badigeonner du reste de la glace).",
+      "Note : 4 portions. Recette « Pour compléter délicieusement » qui accompagne les médaillons de boeuf."
+    ]
+  },
+  {
+    "id": 6545,
+    "livreId": 28,
+    "titre": "Pommes de terre grillées",
+    "page": 23,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Pommes de terre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 1/2 lb (750 g) de pommes de terre nouvelles, brossées",
+      "1 gousse d'ail hachée finement",
+      "1 c. à table (15 ml) de romarin frais, haché",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "sel et poivre"
+    ],
+    "preparation": [
+      "Dans une grande casserole d'eau bouillante salée, cuire les pommes de terre nouvelles de 5 à 7 minutes ou jusqu'à ce qu'elles aient légèrement ramolli. Égoutter et rafraîchir sous l'eau froide.",
+      "Couper les pommes de terre en quartiers, puis les mettre dans un grand bol. Ajouter l'ail, le romarin et l'huile d'olive. Saler et poivrer. Mélanger délicatement pour bien enrober les pommes de terre et les étendre sur une plaque à griller perforée.",
+      "Cuire sur le barbecue préchauffé à puissance moyenne-élevée de 8 à 10 minutes ou jusqu'à ce que les pommes de terre soient dorées (les retourner de temps à autre).",
+      "Note : 4 portions. Recette « Pour compléter délicieusement » qui accompagne les médaillons de boeuf."
+    ]
+  },
+  {
+    "id": 6546,
+    "livreId": 28,
+    "titre": "Bifteck de surlonge fumé, sauce crémeuse au raifort",
+    "page": 25,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Surlonge-fume25.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "4 gousses d'ail hachées finement",
+      "3/4 c. à thé (4 ml) de cumin moulu",
+      "1/2 c. à thé (2 ml) de grains de poivre noir broyés",
+      "1/4 c. à thé (1 ml) de sel",
+      "1 bifteck de surlonge de 1 1/2 po (4 cm) d'épaisseur, le gras enlevé (2 à 2 1/2 lb/1 à 1,25 kg)",
+      "1/3 t (80 ml) de crème sure",
+      "2 c. à table (30 ml) de moutarde de Dijon",
+      "1 c. à table (15 ml) de ciboulette fraîche, hachée",
+      "2 c. à thé (10 ml) de raifort en crème",
+      "1/4 t (60 ml) de crème à 35 %, fouettée"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger l'ail, le cumin, le poivre et le sel. Parsemer un côté du bifteck du mélange d'épices, puis frotter pour le faire pénétrer. Couvrir et laisser reposer au réfrigérateur pendant 1 heure. (Vous pouvez préparer le bifteck jusqu'à cette étape et le couvrir. Il se conservera jusqu'à 4 heures au réfrigérateur.)",
+      "Au moins 1 heure avant la cuisson, faire tremper 3 t (750 ml) de copeaux de bois dans de l'eau (photo A). Préparer le barbecue au gaz pour une cuisson indirecte (voir encadré, p. 11) et le régler à puissance moyenne. Égoutter les copeaux de bois. Mettre la moitié des copeaux dans une boîte fumoir et la placer sur les pierres de lave. Mettre le bifteck, les épices vers le haut, sur la grille huilée du barbecue, fermer le couvercle et cuire de 20 à 22 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le bifteck à la mi-cuisson; ajouter des copeaux de bois toutes les 15 minutes).",
+      "Entre-temps, dans un bol, mélanger la crème sure, la moutarde de Dijon, la ciboulette et le raifort. Incorporer la crème fouettée en soulevant délicatement la masse.",
+      "Au moment de servir, couper le bifteck en tranches fines sur le biais (photo B). Servir avec la sauce crémeuse au raifort.",
+      "Note : Oui, il est possible de fumer les grillades, même sans fumoir! En suivant la technique expliquée ici, elles acquerront une saveur incomparable.",
+      "Les copeaux de bois : La cuisson avec copeaux de bois donne un fumet différent aux grillades selon la variété de bois utilisée. On trouve principalement les copeaux de hickory et de mesquite dans les centres de jardinage. La technique consiste à cuire lentement la viande en la fumant en cuisson indirecte. Pour un barbecue au gaz, il faut mettre les copeaux dans une boîte fumoir (plateau pour fumer), qu'on place sur les pierres de lave. On peut aussi mettre les copeaux dans une papillote de papier d'aluminium piquée de petits trous qu'on place sur les pierres de lave, le côté perforé sur le dessus. Pour un barbecue au charbon de bois, il suffit de répartir les copeaux de bois préalablement trempés dans l'eau directement sur les braises."
+    ]
+  },
+  {
+    "id": 6547,
+    "livreId": 28,
+    "titre": "Biftecks de contre-filet, beurre au bleu",
+    "page": 26,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Contre-filet26.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) de fromage bleu (de type gorgonzola), émietté",
+      "2 c. à table (30 ml) de fromage à la crème à l'oignon et à la ciboulette",
+      "1 à 2 c. à table (15 à 30 ml) de beurre ramolli",
+      "1 c. à table (15 ml) de pignons (ou noix de Grenoble) grillés, hachés",
+      "4 biftecks de contre-filet de 1 po (2,5 cm) d'épaisseur, le gras enlevé",
+      "sel"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger le fromage bleu, le fromage à la crème, le beurre et les pignons (photo A). À l'aide d'une cuillère, mettre le beurre au centre d'une pellicule de plastique et le façonner en rouleau. Envelopper le rouleau de beurre dans la pellicule de plastique en serrant bien et en tordant les extrémités. Réfrigérer pendant au moins 1 heure ou jusqu'à ce qu'il soit ferme. (Vous pouvez préparer le beurre à l'avance. Il se conservera jusqu'à 2 semaines au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire de 10 à 12 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner les biftecks à la mi-cuisson). Saler les biftecks.",
+      "Au moment de servir, couper le beurre au bleu en huit tranches (photo B). Déposer une ou deux tranches de beurre sur chaque bifteck.",
+      "Note : 4 portions. Préparation : 20 min. Réfrigération : 1 h. Cuisson : 10 à 12 min."
+    ]
+  },
+  {
+    "id": 6548,
+    "livreId": 28,
+    "titre": "Biftecks d'aloyau au poivre",
+    "page": 27,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Aloyau-poivre27.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) d'huile d'olive",
+      "2 c. à table (30 ml) de grains de poivre mélangés, broyés grossièrement",
+      "2 gousses d'ail hachées finement",
+      "2 biftecks d'aloyau de 1 1/2 po (4 cm) d'épaisseur (environ 2 lb/1 kg en tout)",
+      "1 1/2 c. à thé (7 ml) de gros sel de mer"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger la moitié de l'huile, le poivre et l'ail. Frotter les biftecks du mélange de poivre (photo A). (Vous pouvez préparer les biftecks jusqu'à cette étape et les couvrir. Ils se conserveront jusqu'à 2 heures au réfrigérateur.) Parsemer les biftecks du gros sel, puis frotter pour le faire pénétrer.",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 16 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner les biftecks à la mi-cuisson).",
+      "Mettre les biftecks dans une assiette et les couvrir de papier d'aluminium, sans serrer (photo B). Laisser reposer pendant 5 minutes, puis les couper en tranches fines. Arroser du reste de l'huile.",
+      "Note : Avec cette recette, on propose un bifteck d'aloyau, un grand classique du barbecue, en version familiale, c'est-à-dire très épais. Si on préfère une coupe sans os (voir photo A), on choisit un bifteck de contre-filet d'environ 2 po (5 cm) d'épaisseur. 4 à 6 portions. Préparation : 20 min. Cuisson : 16 min."
+    ]
+  },
+  {
+    "id": 6549,
+    "livreId": 28,
+    "titre": "Brochettes de boeuf haché, sauce au concombre",
+    "page": 29,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf haché",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Boeuf-hache-concombre29.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 lb (500 g) de boeuf ou agneau haché maigre",
+      "1/4 t (60 ml) de raisins de Corinthe ou autres raisins secs hachés",
+      "1/4 t (60 ml) de chapelure nature",
+      "1 c. à table (15 ml) de gingembre frais, pelé et haché finement",
+      "1 c. à table (15 ml) d'ail haché finement",
+      "2 c. à table (30 ml) de coriandre fraîche, hachée finement",
+      "1/2 c. à thé (2 ml) de cannelle moulue",
+      "1/2 c. à thé (2 ml) de poivre noir du moulin",
+      "1/2 c. à thé (2 ml) d'origan séché",
+      "1/2 c. à thé (2 ml) de thym séché",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de cumin moulu",
+      "4 pains pitas",
+      "2 t (500 ml) de laitue rouge frisée ou romaine déchiquetée",
+      "sauce au concombre (voir recette)"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger le boeuf haché, les raisins de Corinthe, la chapelure, le gingembre, l'ail, la coriandre, la cannelle, le poivre, l'origan, le thym, le sel et le cumin. Façonner la préparation en 12 boulettes de la forme d'un oeuf et les aplatir légèrement (photo A).",
+      "Enfiler les boulettes de boeuf sur des brochettes de métal ou de bois préalablement trempées dans l'eau. Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes de boeuf sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce que les boulettes de boeuf aient perdu leur teinte rosée à l'intérieur (retourner les brochettes deux fois).",
+      "Entre-temps, faire griller les pains pitas pendant environ 2 minutes de chaque côté ou jusqu'à ce qu'ils soient légèrement croustillants (photo B). Servir les brochettes de boeuf accompagnées de la laitue, de la sauce au concombre et des pains pitas grillés."
+    ]
+  },
+  {
+    "id": 6550,
+    "livreId": 28,
+    "titre": "Sauce au concombre",
+    "page": 29,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Concombre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 t (250 ml) de yogourt nature épais (de type balkan)",
+      "1/2 t (125 ml) de concombre pelé, râpé",
+      "1 oignon vert coupé en tranches fines",
+      "1 c. à thé (5 ml) de jus de citron",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/2 c. à thé (2 ml) de sucre"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger tous les ingrédients. Laisser reposer pendant 10 minutes avant de servir. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Note : Donne environ 1 1/3 t (330 ml). Accompagne les brochettes de boeuf haché."
+    ]
+  },
+  {
+    "id": 6551,
+    "livreId": 28,
+    "titre": "Carrés d'agneau à la gremolata",
+    "page": 31,
+    "categorie": "Plat principal, Agneau, Barbecue",
+    "ingredientPrincipal": "Agneau",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/2-recettes-page-31.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "GREMOLATA",
+      "1/2 t (125 ml) de persil italien frais, haché finement",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "4 c. à thé (20 ml) de zeste de citron râpé",
+      "1/2 c. à thé (2 ml) de coriandre moulue",
+      "2 gousses d'ail hachées finement",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "CARRÉS D'AGNEAU GRILLÉS",
+      "2 carrés d'agneau (environ 1 1/4 lb/625 g chacun)",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin"
+    ],
+    "preparation": [
+      "PRÉPARATION DE LA GREMOLATA : Dans un bol, mélanger tous les ingrédients. Réserver. (Vous pouvez préparer la gremolata à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+      "PRÉPARATION DES CARRÉS D'AGNEAU : À l'aide d'un couteau bien aiguisé, dégager les os des carrés d'agneau sur une longueur d'environ 2 po (5 cm) (photo A). Retirer tout le gras visible des carrés d'agneau et les parsemer du sel et du poivre. Presser la gremolata sur le côté arrondi des carrés d'agneau (photo B). Préparer le barbecue au gaz pour une cuisson indirecte (voir encadré, p. 11) et le régler à puissance moyenne. Mettre les carrés d'agneau sur la grille huilée du barbecue, la gremolata vers le haut, et fermer le couvercle. Cuire pendant environ 25 minutes pour une viande rosée ou jusqu'à ce qu'un thermomètre à viande inséré au centre des carrés d'agneau indique 145°F (63°C) (retourner les carrés d'agneau à la mi-cuisson).",
+      "Mettre les carrés d'agneau sur une planche à découper et les couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 10 minutes, puis les couper en tranches entre les os."
+    ]
+  },
+  {
+    "id": 6552,
+    "livreId": 28,
+    "titre": "Médaillons d'agneau, beurre à la menthe",
+    "page": 31,
+    "categorie": "Plat principal, Agneau, Barbecue",
+    "ingredientPrincipal": "Agneau",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/2-recettes-page-31.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) de beurre ramolli",
+      "1 c. à table (15 ml) de menthe fraîche (ou persil frais), hachée",
+      "2 c. à thé (10 ml) de vinaigre de vin blanc",
+      "1 échalote française hachée finement",
+      "1/2 c. à thé + 1 c. à table (17 ml) de grains de poivre noir broyés grossièrement",
+      "8 médaillons ou côtelettes d'agneau (environ 1 1/4 lb/625 g en tout)",
+      "2 c. à thé (10 ml) d'huile végétale"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger le beurre, la menthe, le vinaigre de vin, l'échalote et 1/2 c. à thé (2 ml) du poivre. À l'aide d'une cuillère, mettre le beurre au centre d'une pellicule de plastique et le façonner en rouleau. Envelopper le rouleau de beurre dans la pellicule de plastique en serrant bien et en tordant les extrémités. Réfrigérer pendant au moins 1 heure ou jusqu'à ce qu'il soit ferme. (Vous pouvez préparer le beurre à l'avance. Il se conservera jusqu'à 2 semaines au réfrigérateur.)",
+      "Frotter les médaillons d'agneau de l'huile et les parsemer du reste du poivre (photo A). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les médaillons sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 8 minutes pour une viande rosée (photo B) ou jusqu'au degré de cuisson désiré (retourner les médaillons à la mi-cuisson).",
+      "Au moment de servir, couper le beurre à la menthe en huit tranches. Déposer une tranche de beurre sur chaque médaillon d'agneau."
+    ]
+  },
+  {
+    "id": 6553,
+    "livreId": 28,
+    "titre": "Brochettes d'agneau aux figues",
+    "page": 32,
+    "categorie": "Plat principal, Entrée et hors-d'oeuvre, Agneau, Barbecue",
+    "ingredientPrincipal": "Agneau",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 gigot d'agneau désossé (environ 2 1/2 lb/1,25 kg)",
+      "6 figues séchées coupées en quatre sur la longueur",
+      "3/4 t (180 ml) de vin rouge sec",
+      "3/4 t (180 ml) de vinaigre balsamique",
+      "3 c. à table (45 ml) d'huile végétale",
+      "1 1/2 c. à thé (7 ml) de sel",
+      "1 1/2 c. à thé (7 ml) de poivre noir du moulin"
+    ],
+    "preparation": [
+      "À l'aide d'un couteau bien aiguisé, couper le gigot d'agneau en cubes de 1 1/2 po (4 cm) de côté (photo A). Dans un bol, mélanger l'agneau, les figues, 2 c. à table (30 ml) du vin, 2 c. à table (30 ml) du vinaigre balsamique, l'huile, le sel et le poivre. Couvrir et laisser mariner au réfrigérateur pendant 1 heure. (Vous pouvez préparer l'agneau jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Entre-temps, dans une casserole, porter à ébullition le reste du vin et du vinaigre balsamique à feu moyen. Réduire le feu et laisser mijoter pendant environ 6 minutes ou jusqu'à ce que le mélange ait réduit à environ 3/4 t (180 ml). Laisser refroidir. Verser la moitié de la glace balsamique dans un petit bol de service. Réserver.",
+      "Sur 24 petites brochettes de bois préalablement trempées dans l'eau, enfiler en alternant deux cubes d'agneau et un morceau de figue (photo B). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes d'agneau sur la grille huilée du barbecue et les badigeonner du reste de la glace balsamique. Fermer le couvercle et cuire pendant environ 10 minutes ou jusqu'à ce que l'agneau soit encore légèrement rosé à l'intérieur (retourner les brochettes à la mi-cuisson). Servir les brochettes d'agneau avec la glace balsamique réservée.",
+      "Note : On peut bien sûr servir ces brochettes comme plat principal, mais elles sont aussi parfaites en guise d'amuse-gueule. Donne 24 brochettes. Préparation : 30 min. Temps de marinade : 1 h. Cuisson : 16 min."
+    ]
+  },
+  {
+    "id": 6554,
+    "livreId": 28,
+    "titre": "Côtelettes d'agneau et légumes grillés aux fines herbes",
+    "page": 33,
+    "categorie": "Plat principal, Agneau, Barbecue",
+    "ingredientPrincipal": "Agneau",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Cotelettes-agneau-fines-herbes33.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3 ou 4 brins de thym frais",
+      "3 ou 4 brins de sauge fraîche",
+      "3 ou 4 brins de persil frais",
+      "1/4 t (60 ml) de vinaigre balsamique blanc",
+      "1/4 t (60 ml) d'huile d'olive",
+      "4 gousses d'ail hachées finement",
+      "3 c. à table (45 ml) de romarin frais, haché finement",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/2 c. à thé (2 ml) de poivre noir du moulin",
+      "8 côtelettes d'agneau parées (environ 1 1/2 lb/750 g en tout)",
+      "2 poivrons rouges ou jaunes",
+      "1 lb (500 g) d'asperges parées",
+      "1/2 t (125 ml) de fromage feta émietté"
+    ],
+    "preparation": [
+      "À l'aide d'un couteau bien aiguisé, hacher finement le thym, la sauge et le persil (photo A) (vous devriez obtenir 1 c. à table/15 ml de chacun). Dans un plat en verre peu profond, mélanger le vinaigre balsamique, l'huile, l'ail, les fines herbes hachées, le sel et le poivre. Verser 3 c. à table (45 ml) de la marinade dans un autre plat en verre peu profond pour les légumes. Réserver.",
+      "Ajouter les côtelettes d'agneau au reste de la marinade et les retourner pour bien les enrober. Couvrir le plat d'une pellicule de plastique et laisser mariner au réfrigérateur pendant 30 minutes. (Vous pouvez préparer les côtelettes jusqu'à cette étape et les couvrir. Elles se conserveront jusqu'à 4 heures au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Retirer les côtelettes d'agneau de la marinade (jeter la marinade) et les mettre sur la grille huilée du barbecue. Fermer le couvercle et cuire pendant environ 8 minutes pour une viande rosée ou jusqu'au degré de cuisson désiré (retourner les côtelettes à la mi-cuisson). Mettre les côtelettes dans une assiette, les couvrir de papier d'aluminium et laisser reposer pendant 5 minutes.",
+      "Entre-temps, couper les poivrons en deux et en retirer le coeur (photo B). Couper les demi-poivrons en quatre lanières. Ajouter les asperges et les poivrons à la marinade réservée et les retourner pour les enrober. Étendre les légumes sur une plaque à griller perforée. Mettre la plaque sur la grille du barbecue et fermer le couvercle. Cuire à puissance moyenne-élevée pendant environ 8 minutes ou jusqu'à ce que les légumes soient tendres mais encore croquants (les retourner une fois).",
+      "Au moment de servir, déposer les côtelettes d'agneau sur les légumes grillés. Parsemer du fromage feta.",
+      "Note : On peut remplacer le vinaigre balsamique blanc dans cette recette par 1/4 t (60 ml) de vinaigre de vin blanc additionné de 1 c. à thé (5 ml) de sucre. Ici, la plaque à griller perforée est bien pratique pour empêcher les légumes de passer à travers la grille. 4 portions. Préparation : 25 min. Temps de marinade : 30 min. Cuisson : 8 min."
+    ]
+  },
+  {
+    "id": 6555,
+    "livreId": 28,
+    "titre": "Côtelettes de porc à l'ananas",
+    "page": 34,
+    "categorie": "Plat principal, Porc, Barbecue",
+    "ingredientPrincipal": "Porc",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Porc-ananas34.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 ananas",
+      "4 côtelettes de longe de porc désossées de 3/4 po (2 cm) d'épaisseur",
+      "3 c. à table (45 ml) de marmelade d'oranges",
+      "1/2 t (125 ml) de yogourt nature",
+      "1/4 t (60 ml) de noix de cajou grillées, hachées grossièrement",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "À l'aide d'un long couteau, retirer les deux extrémités de l'ananas. Mettre l'ananas à la verticale et retirer l'écorce de haut en bas, en enlevant le moins de chair possible (photo A). Couper l'ananas en deux verticalement, puis retirer le coeur. Couper les deux moitiés d'ananas en tranches horizontalement.",
+      "Saler et poivrer les côtelettes de porc. Régler le barbecue au gaz à puissance moyenne. Mettre les côtelettes de porc sur la grille huilée du barbecue et cuire, sans fermer le couvercle, pendant 4 minutes. Retourner les côtelettes et ajouter les tranches d'ananas sur la grille. Badigeonner les côtelettes et l'ananas de 2 c. à table (30 ml) de la marmelade (photo B) et cuire de 3 à 5 minutes ou jusqu'à ce que les côtelettes soient dorées à l'extérieur et encore légèrement rosées à l'intérieur (retourner les tranches d'ananas à la mi-cuisson).",
+      "Entre-temps, dans un petit bol, mélanger le yogourt et le reste de la marmelade. Au moment de servir, répartir les tranches d'ananas et les côtelettes de porc dans quatre assiettes. Garnir du mélange de yogourt et parsemer des noix de cajou.",
+      "Note : 4 portions. Préparation : 20 min. Cuisson : 7 à 9 min."
+    ]
+  },
+  {
+    "id": 6556,
+    "livreId": 28,
+    "titre": "Côtes levées, sauce barbecue",
+    "page": 36,
+    "categorie": "Plat principal, Porc, Barbecue",
+    "ingredientPrincipal": "Porc",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Cotelettes-porc-et-cotes-levees36.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "SAUCE BARBECUE",
+      "1 t (250 ml) de ketchup",
+      "2/3 t (160 ml) de vinaigre de cidre",
+      "1/4 t (60 ml) de cassonade tassée",
+      "1/4 t (60 ml) de mélasse",
+      "1 c. à table (15 ml) de sauce Worcestershire",
+      "2 c. à thé (10 ml) de poudre d'oignon",
+      "2 c. à thé (10 ml) de moutarde en poudre",
+      "2 c. à thé (10 ml) de fumée liquide naturelle",
+      "1/2 c. à thé (2 ml) de sel d'ail",
+      "1/2 c. à thé (2 ml) de poivre noir du moulin",
+      "CÔTES LEVÉES GRILLÉES",
+      "4 1/2 lb (2,25 kg) de côtes levées de porc",
+      "1 oignon coupé en quatre",
+      "2 gousses d'ail",
+      "12 grains de poivre",
+      "1/2 c. à thé (2 ml) de sel",
+      "1 feuille de laurier"
+    ],
+    "preparation": [
+      "PRÉPARATION DE LA SAUCE : Dans une casserole, mélanger tous les ingrédients. Porter à ébullition à feu moyen-vif. Réduire le feu et laisser mijoter, en brassant de temps à autre, pendant 10 minutes (vous devriez obtenir 2 t/500 ml de sauce). (Vous pouvez préparer la sauce à l'avance, la laisser refroidir et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "PRÉPARATION DES CÔTES LEVÉES : Entre-temps, couper les côtes levées en portions d'une ou deux côtes (photo A). Dans une grande casserole, mettre les côtes levées, l'oignon, l'ail, les grains de poivre, le sel et la feuille de laurier. Ajouter suffisamment d'eau pour couvrir les côtes levées et porter à ébullition à feu moyen-vif. Réduire le feu et laisser mijoter pendant 45 minutes, en écumant la mousse à la surface de temps à autre. Égoutter les côtes levées et laisser refroidir. Réserver. (Vous pouvez préparer les côtes levées jusqu'à cette étape et les couvrir. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Badigeonner le côté chair des côtes levées de la sauce barbecue (photo B) et les mettre sur la grille huilée du barbecue, le côté chair dessous. Cuire, sans fermer le couvercle, pendant 5 minutes. Badigeonner les côtes levées de la sauce, les retourner et poursuivre la cuisson pendant 5 minutes. Badigeonner de nouveau le côté chair des côtes levées, les retourner et cuire pendant 5 minutes ou jusqu'à ce qu'elles soient bien dorées et croustillantes. Servir avec le reste de la sauce.",
+      "Note : Pour donner un arôme incomparable à nos côtes levées, on propose de les assaisonner avec de la fumée liquide. On la trouve dans les épiceries fines, dans la section des sauces et épices à barbecue. 6 portions. Préparation : 30 min. Cuisson : 1 h 10."
+    ]
+  },
+  {
+    "id": 6557,
+    "livreId": 28,
+    "titre": "Côtelettes de porc, sauce aux pêches",
+    "page": 36,
+    "categorie": "Plat principal, Porc, Barbecue",
+    "ingredientPrincipal": "Porc",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Cotelettes-porc-et-cotes-levees36.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 c. à table (15 ml) d'huile végétale",
+      "1 oignon haché",
+      "2 gousses d'ail hachées",
+      "1 1/2 t (375 ml) de confiture de pêches",
+      "6 c. à table (90 ml) de brandy (facultatif)",
+      "1/4 t (60 ml) de vinaigre de cidre",
+      "1/4 t (60 ml) de cassonade",
+      "1/4 c. à thé (1 ml) de piment de Cayenne",
+      "1 c. à table (15 ml) de fécule de maïs",
+      "1 c. à table (15 ml) d'eau",
+      "1 c. à table (15 ml) de vin blanc sec",
+      "6 côtelettes de côte de porc (environ 4 1/2 lb/2,25 kg en tout)",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin"
+    ],
+    "preparation": [
+      "Dans une casserole, chauffer l'huile à feu moyen. Ajouter l'oignon et l'ail et cuire, en brassant, pendant 5 minutes ou jusqu'à ce qu'ils aient ramolli. Ajouter la confiture de pêches, le brandy, si désiré, le vinaigre de cidre, la cassonade et le piment de Cayenne. Porter à ébullition à feu moyen-vif. Réduire le feu et laisser mijoter, en brassant de temps à autre, pendant 10 minutes (photo A).",
+      "Dans un petit bol, délayer la fécule de maïs dans l'eau. Ajouter le mélange de fécule à la sauce et laisser mijoter pendant 1 minute. Retirer la casserole du feu. Ajouter le vin et mélanger (vous devriez obtenir environ 2 t/500 ml de sauce). Laisser refroidir, couvrir et réfrigérer jusqu'au moment d'utiliser. (Vous pouvez préparer la sauce aux pêches à l'avance. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Réserver 2/3 t (160 ml) de la sauce aux pêches. Badigeonner les côtelettes de porc de 2/3 t (160 ml) du reste de la sauce aux pêches, et les parsemer du sel et du poivre. Couvrir et laisser mariner au réfrigérateur pendant 30 minutes. Régler le barbecue au gaz à puissance moyenne. Mettre les côtelettes sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 10 à 12 minutes ou jusqu'à ce qu'elles soient dorées à l'extérieur (photo B) et encore légèrement rosées à l'intérieur (les retourner et les badigeonner du reste de la sauce à la mi-cuisson). Servir avec la sauce aux pêches réservée.",
+      "Note : 6 portions. Préparation : 30 min. Temps de marinade : 30 min. Cuisson : 30 min."
+    ]
+  },
+  {
+    "id": 6558,
+    "livreId": 28,
+    "titre": "Filet de saumon grillé, sauce au concombre et à l'aneth",
+    "page": 41,
+    "categorie": "Plat principal, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Saumon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Saumon-grille41.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 filet de saumon avec la peau (environ 1 1/2 lb/750 g)",
+      "1 c. à table (15 ml) de cassonade tassée",
+      "1 c. à thé (5 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "sauce au concombre et à l'aneth (voir recette)"
+    ],
+    "preparation": [
+      "Mettre le filet de saumon, la peau dessous, dans un plat peu profond. Dans un petit bol, mélanger la cassonade, le sel et le poivre. Étendre uniformément le mélange de cassonade sur le filet de saumon (le faire pénétrer avec les doigts) (photo A). Couvrir et laisser mariner au réfrigérateur de 8 à 24 heures.",
+      "Préparer le barbecue pour une cuisson indirecte (voir encadré, p. 11) et le régler à puissance moyenne. Mettre une planche de fumage préalablement trempée dans l'eau (voir encadré, ci-contre) directement sur la grille, du côté éteint, et fermer le couvercle. Chauffer pendant environ 5 minutes et déposer le filet de saumon sur la planche, la peau dessous (photo B). Fermer le couvercle et cuire de 15 à 20 minutes ou jusqu'à ce que la chair du saumon se défasse facilement à la fourchette.",
+      "Au moment de servir, couper le filet de saumon en 4 à 6 morceaux. Glisser une spatule entre la chair du poisson et la peau pour détacher chaque morceau de la planche. Servir avec la sauce au concombre et à l'aneth.",
+      "Note : Une recette toute simple, mais avec un fumet inégalable grâce à la cuisson sur planche de bois. Une technique de plus en plus populaire dont on donne ici tous les secrets.",
+      "L'ABC de la cuisson sur planche de bois — Comment choisir une planche de fumage? On choisit une planche faite de bois dur aromatique non traité, tel que le cèdre rouge, l'érable, l'aune, le chêne, ou de bois fruitier. On évite le bois mou tel que le pin, qui contient de la résine et produit une fumée âcre. Les planches sont vendues en différents formats et épaisseurs dans les grandes surfaces, les quincailleries et sur certains sites Internet (www.langevinforest.com). La plupart des planches sont assez grandes pour recevoir quatre portions de 4 oz (125 g). On peut couper sa propre planche, mais on doit s'assurer que le bois n'a pas été traité avec des produits chimiques ou de préservation. On privilégie une épaisseur d'au moins 3/8 po (1 cm). Les prix varient selon l'essence de bois choisie. On peut se procurer deux planches de cèdre pour environ 4,95 $.",
+      "L'ABC de la cuisson sur planche de bois — Comment l'utiliser? On fait tremper la planche dans l'eau de 1 à 2 heures en la maintenant sous l'eau avec des poids (tels que des boîtes de conserve). Pour ne pas produire trop de fumée, on chauffe le barbecue à puissance moyenne. On met la planche directement sur la grille et on ferme le couvercle. Quand elle commence à craquer et à fumer, on y dépose les aliments à griller. La planche peut noircir et fumer, mais elle ne doit pas s'enflammer. On garde un vaporisateur d'eau à proximité au cas où elle commencerait à brûler. On peut réutiliser une planche si elle n'est pas trop noircie ou craquelée : on la lave à l'eau chaude savonneuse, on la rince et on la garde dans un endroit sec. On la fait tremper avant chaque utilisation. Lorsque la planche est trop noircie ou fendue, on la coupe en petits morceaux qu'on utilise en guise de copeaux de bois aromatiques (voir encadré, p. 25)."
+    ]
+  },
+  {
+    "id": 6559,
+    "livreId": 28,
+    "titre": "Sauce au concombre et à l'aneth",
+    "page": 41,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Concombre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/3 t (80 ml) de concombre haché finement",
+      "3 c. à table (45 ml) de yogourt nature",
+      "2 c. à table (30 ml) de mayonnaise",
+      "2 c. à thé (10 ml) d'aneth frais, haché finement",
+      "2 c. à thé (10 ml) de raifort en crème"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger tous les ingrédients. Couvrir et réfrigérer. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'à 4 heures au réfrigérateur.)",
+      "Note : Donne 2/3 t (160 ml). Accompagne le filet de saumon grillé."
+    ]
+  },
+  {
+    "id": 6560,
+    "livreId": 28,
+    "titre": "Filets de thon à la mangue et au cari",
+    "page": 43,
+    "categorie": "Plat principal, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Thon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Thon-mangue43.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "6 morceaux de filet de thon frais (environ 2 1/4 lb/1,125 kg en tout)",
+      "sauce au cari (voir recette)",
+      "1 grosse mangue, coupée en dés",
+      "brins de coriandre fraîche (facultatif)",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Saler et poivrer les morceaux de thon. Mettre environ 1/2 t (125 ml) de la sauce au cari dans un plat peu profond (réserver le reste de la sauce). Ajouter les morceaux de thon et les retourner pour bien les enrober (photo A).",
+      "Régler le barbecue au gaz à puissance moyenne. Retirer le poisson de la sauce et le mettre dans un panier à griller huilé ou directement sur la grille huilée du barbecue. Cuire de 7 à 9 minutes ou jusqu'à ce que le thon soit doré mais encore légèrement rosé à l'intérieur (photo B) (le retourner délicatement à la mi-cuisson). Servir avec la sauce au cari réservée et les dés de mangue. Garnir de brins de coriandre, si désiré."
+    ]
+  },
+  {
+    "id": 6561,
+    "livreId": 28,
+    "titre": "Sauce au cari",
+    "page": 43,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Cari",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) de cari",
+      "1/3 t (80 ml) de chutney à la mangue",
+      "1/4 t (60 ml) de vin de riz (de type mirin)",
+      "2 c. à table (30 ml) de vinaigre de riz",
+      "2 c. à thé (10 ml) de zeste de lime râpé finement",
+      "2 c. à table (30 ml) de jus de lime",
+      "4 c. à thé (20 ml) de sauce soja",
+      "1 c. à table (15 ml) de coriandre fraîche, hachée",
+      "1 1/2 c. à thé (7 ml) de gingembre frais, râpé",
+      "1 gousse d'ail hachée finement"
+    ],
+    "preparation": [
+      "Chauffer un poêlon à feu moyen-vif. Ajouter le cari et cuire, en brassant, de 1 à 2 minutes ou jusqu'à ce qu'il dégage son arôme.",
+      "Dans un petit bol, mélanger le cari, le chutney, le vin et le vinaigre de riz, le zeste et le jus de lime, la sauce soja, la coriandre, le gingembre et l'ail. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'à 1 semaine au réfrigérateur.)",
+      "Note : Donne 1 t (250 ml). Accompagne les filets de thon à la mangue."
+    ]
+  },
+  {
+    "id": 6562,
+    "livreId": 28,
+    "titre": "Salade de nouilles de riz au gingembre et aux agrumes",
+    "page": 43,
+    "categorie": "Salade, Accompagnement, Pâtes et nouilles, Barbecue",
+    "ingredientPrincipal": "Nouilles de riz",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) de vinaigre de riz",
+      "1/2 c. à thé (2 ml) de zeste de lime râpé finement",
+      "1/2 c. à thé (2 ml) de zeste d'orange râpé finement",
+      "2 c. à table (30 ml) de jus d'orange",
+      "1 c. à table (15 ml) de jus de lime",
+      "1 c. à table (15 ml) de sauce soja",
+      "1 c. à table (15 ml) de gingembre frais, haché finement",
+      "1 gousse d'ail hachée finement",
+      "1/2 c. à thé (2 ml) d'huile de sésame",
+      "3 c. à table (45 ml) d'huile végétale",
+      "1 t (250 ml) de haricots verts, coupés en morceaux",
+      "5 oz (150 g) de nouilles de riz fines",
+      "1/2 oignon rouge coupé en fines lanières",
+      "1/2 carotte râpée grossièrement"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger le vinaigre de riz, le zeste de lime, le zeste d'orange, le jus d'orange, le jus de lime, la sauce soja, le gingembre, l'ail, l'huile de sésame et l'huile végétale. Réserver.",
+      "Dans une casserole d'eau bouillante salée, cuire les haricots verts, coupés en morceaux, pendant 5 minutes. À l'aide d'une écumoire, retirer les haricots et les rincer sous l'eau froide. Réserver.",
+      "Dans la casserole, cuire les nouilles de riz fines pendant environ 5 minutes ou jusqu'à ce qu'elles soient al dente. Égoutter et rincer sous l'eau froide. Mettre les nouilles dans un grand bol et les couper à l'aide de ciseaux.",
+      "Ajouter les haricots verts réservés, l'oignon rouge, la carotte et la vinaigrette réservée. Mélanger délicatement pour bien enrober les ingrédients. Couvrir et réfrigérer pendant 2 heures.",
+      "Note : 6 portions. Recette « Pour compléter délicieusement » qui accompagne les filets de thon à la mangue et au cari."
+    ]
+  },
+  {
+    "id": 6563,
+    "livreId": 28,
+    "titre": "Filets de truite, salsa aux tomates et aux tomatilles",
+    "page": 44,
+    "categorie": "Plat principal, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Truite",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Truite-salsa44.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 tomates",
+      "3 à 4 tomatilles fraîches ou en conserve",
+      "1/2 petit oignon rouge, coupé en dés",
+      "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+      "1 gousse d'ail hachée finement",
+      "1/3 t (80 ml) de coriandre fraîche, hachée",
+      "2 c. à table (30 ml) de jus d'orange",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "1/4 c. à thé (1 ml) de sel (environ)",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin (environ)",
+      "1 c. à table (15 ml) d'huile végétale",
+      "1/2 c. à thé (2 ml) de coriandre moulue",
+      "1/2 c. à thé (2 ml) de cumin moulu",
+      "4 filets de truite (environ 2 lb/1 kg en tout)"
+    ],
+    "preparation": [
+      "Plonger les tomates dans l'eau bouillante pendant environ 30 secondes, puis les refroidir sous l'eau froide. Peler les tomates, les épépiner (photo A) et les hacher (vous devriez en obtenir environ 1 t/250 ml). Hacher les tomatilles (vous devriez en obtenir environ 1/2 t/125 ml).",
+      "Dans un bol, mélanger les tomates, les tomatilles, l'oignon rouge, le piment chili, l'ail, la coriandre, le jus d'orange, l'huile d'olive, une pincée du sel et une pincée du poivre. (Vous pouvez préparer la salsa à l'avance et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 jours au réfrigérateur. Égoutter la salsa avant de l'utiliser.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Dans un petit bol, mélanger l'huile végétale, la coriandre, le cumin, et le reste du sel et du poivre. Badigeonner les filets de truite du mélange d'huile (photo B) et les mettre, la peau dessous, sur une plaque à griller perforée. Mettre la plaque sur la grille du barbecue. Fermer le couvercle et cuire pendant environ 8 minutes ou jusqu'à ce que la chair du poisson se défasse facilement à la fourchette (retourner les filets à la mi-cuisson). Servir la truite avec la salsa.",
+      "Note : La tomatille est un fruit vert acidulé de la grosseur d'une tomate cerise. Elle est recouverte d'une membrane fine comme une feuille de papier, qu'on retire avant utilisation. Ingrédient parfait pour les sauces vertes de type mexicaines, on la trouve fraîche à la fin de l'été ou en conserve toute l'année, dans les épiceries latino-américaines et certaines épiceries fines. À défaut de tomatilles, utilisez la moitié d'une tomate et remplacez le jus d'orange par du jus de lime. 4 portions. Préparation : 25 min. Cuisson : 9 min."
+    ]
+  },
+  {
+    "id": 6564,
+    "livreId": 28,
+    "titre": "Filets de saumon grillés, mayonnaise aux légumes",
+    "page": 45,
+    "categorie": "Plat principal, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Saumon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Saumon-mayonnaise45.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "4 morceaux de filet de saumon avec la peau (environ 1 1/2 lb/750 g en tout)",
+      "12 oz (375 g) d'asperges blanchies",
+      "1 c. à table (15 ml) d'huile d'olive",
+      "mayonnaise aux légumes (voir recette)",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Mettre les morceaux de saumon et les asperges sur une plaque à griller perforée et les badigeonner de l'huile (photo A). Saler et poivrer. Régler le barbecue au gaz à puissance moyenne. Déposer la plaque sur la grille du barbecue et fermer le couvercle. Cuire de 8 à 12 minutes ou jusqu'à ce que les asperges soient tendres et que la chair du saumon se défasse facilement à la fourchette (retourner les morceaux de saumon à la mi-cuisson et les asperges de temps à autre en cours de cuisson).",
+      "Au moment de servir, répartir les asperges dans quatre assiettes. Déposer les morceaux de saumon sur les asperges et garnir de la mayonnaise aux légumes.",
+      "Note : Pour attendrir les asperges cuites sur le barbecue, on suggère de les blanchir au préalable. Il suffit de les plonger dans l'eau bouillante salée pendant environ 1 minute, puis de les rincer sous l'eau froide et de bien les éponger. 4 portions. Préparation : 30 min. Cuisson : 8 à 12 min."
+    ]
+  },
+  {
+    "id": 6565,
+    "livreId": 28,
+    "titre": "Mayonnaise aux légumes",
+    "page": 45,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Mayonnaise",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 t (125 ml) de céleri haché finement",
+      "1/4 t (60 ml) d'oignon vert coupé en tranches fines",
+      "1/3 t (80 ml) de mayonnaise",
+      "1 c. à table (15 ml) de jus de citron",
+      "2 c. à thé (10 ml) d'estragon frais, haché finement, ou 1/2 c. à thé (2 ml) d'estragon séché"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger tous les ingrédients (photo B). (Vous pouvez préparer la mayonnaise à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Note : Donne 3/4 t (180 ml). Accompagne les filets de saumon grillés."
+    ]
+  },
+  {
+    "id": 6566,
+    "livreId": 28,
+    "titre": "Mini-brochettes de crevettes, sauce cocktail classique",
+    "page": 46,
+    "categorie": "Entrée et hors-d'oeuvre, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Crevettes",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Crevettes46.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "16 grosses crevettes décortiquées (grosseur 21-25)",
+      "1/3 t (80 ml) de ketchup",
+      "2 c. à thé (10 ml) de raifort en crème",
+      "1 c. à thé (5 ml) de jus de lime",
+      "1/4 c. à thé (1 ml) de sauce Worcestershire",
+      "1/4 t (60 ml) d'huile d'olive",
+      "1 c. à table (15 ml) de thym frais, haché, ou 1 c. à thé (5 ml) de thym séché",
+      "1 c. à table (15 ml) de persil frais, haché",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/2 c. à thé (2 ml) de poivre noir du moulin",
+      "1 gousse d'ail hachée finement",
+      "8 quartiers de lime"
+    ],
+    "preparation": [
+      "À l'aide d'un petit couteau, faire une légère incision sur le dos de chaque crevette, de la queue à la tête. Retirer la veine intestinale avec la pointe du couteau (photo A).",
+      "Dans un petit bol, mélanger le ketchup, le raifort, le jus de lime et la sauce Worcestershire. (Vous pouvez préparer la sauce cocktail à l'avance et la couvrir. Elle se conservera jusqu'à 5 jours au réfrigérateur.)",
+      "Dans un bol, mélanger l'huile, le thym, le persil, le sel, le poivre et l'ail. Ajouter les crevettes et mélanger délicatement pour bien les enrober. Égoutter les crevettes (réserver la marinade) et les enfiler sur des mini-brochettes de bois préalablement trempées dans l'eau (en mettre deux par mini-brochette) (photo B). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 5 minutes ou jusqu'à ce que les crevettes soient rosées (retourner les brochettes et badigeonner les crevettes de la marinade réservée à la mi-cuisson).",
+      "Mettre le bol de sauce cocktail au centre d'une assiette de service et disposer les brochettes de crevettes autour. Servir avec les quartiers de lime.",
+      "Note : 4 portions. Préparation : 20 min. Cuisson : 5 min."
+    ]
+  },
+  {
+    "id": 6567,
+    "livreId": 28,
+    "titre": "Steak grillé sauce au poivre",
+    "page": 49,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "steaks d'environ 2,5 cm (1 pouce) d'épaisseur",
+      "SAUCE",
+      "30 ml (2 c. à table) d'échalotes sèches ciselées",
+      "30 ml (2 c. à table) de beurre",
+      "2 ml (1/2 c. à thé) de thym frais, haché",
+      "30-45 ml (2 à 3 c. à table) de poivre noir en mignonnette, concassé",
+      "30 ml (2 c. à table) de brandy ou cognac",
+      "120 ml (1 sachet) de sauce Demi-glace de l'Académie Culinaire",
+      "120 ml (1/2 tasse) de crème 35 %",
+      "15 ml (1 c. à table) de moutarde de Dijon",
+      "sel au goût"
+    ],
+    "preparation": [
+      "SAUCE : Dans une casserole, faire suer les échalotes dans le beurre. Ajouter le thym et le poivre.",
+      "Ajouter le brandy ou cognac et faire flamber et réduire de moitié. Ajouter la Demi-glace et la crème et laisser mijoter quelques minutes.",
+      "Ajouter la moutarde hors du feu.",
+      "VIANDE : Griller le steak sur une surface propre et à feu vif en le déposant en diagonale, la pointe vers la gauche. Après 2 minutes, le faire pivoter avec les pinces vers l'autre diagonale.",
+      "Après 2 minutes, tourner le steak de l'autre côté et répéter les opérations.",
+      "Retirer et servir avec la sauce.",
+      "Note : 4 portions. Temps de préparation : 10 minutes. Temps de cuisson : varie selon la cuisson de la viande. Recette tirée d'une publicité de l'Académie Culinaire."
+    ]
+  },
+  {
+    "id": 6568,
+    "livreId": 28,
+    "titre": "Légumes grillés à l'espagnole",
+    "page": 52,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Légumes",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Legumes-grilles52.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3 poivrons rouges coupés en quatre",
+      "4 aubergines asiatiques coupées sur la longueur en tranches de 1/2 po (1 cm) d'épaisseur ou 2 aubergines moyennes, coupées sur la largeur en tranches de 1/2 po (1 cm) d'épaisseur",
+      "4 courgettes vertes ou jaunes, coupées sur la longueur en tranches de 1/3 po (8 mm) d'épaisseur",
+      "1/2 t (125 ml) d'huile d'olive",
+      "2 gousses d'ail hachées finement",
+      "1/2 c. à thé (2 ml) de flocons de piment fort",
+      "1/2 t (125 ml) de chapelure nature",
+      "2 c. à table (30 ml) de vinaigre de xérès",
+      "1/4 t (60 ml) de persil italien frais, haché",
+      "2 c. à table (30 ml) d'origan frais, haché",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Badigeonner les poivrons, les aubergines et les courgettes de 2 c. à table (30 ml) de l'huile. Saler et poivrer. Régler le barbecue au gaz à puissance moyenne. Mettre les poivrons sur la grille huilée du barbecue, la peau vers le bas, et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce que la peau des poivrons soit noircie et boursouflée par endroits. Entre-temps, mettre les aubergines et les courgettes sur la grille du barbecue. Cuire de 5 à 6 minutes ou jusqu'à ce qu'elles soient tendres et bien grillées (les retourner de temps à autre). Mettre les poivrons dans un sac de plastique, fermer le sac et laisser reposer pendant environ 30 minutes (photo A). Mettre les aubergines et les courgettes dans une assiette de service et réserver. Retirer la peau des poivrons et les réserver dans l'assiette, avec les autres légumes.",
+      "Dans un poêlon, chauffer 3 c. à table (45 ml) du reste de l'huile à feu moyen. Ajouter l'ail et les flocons de piment fort et cuire, en brassant, pendant environ 30 secondes. Ajouter la chapelure et poursuivre la cuisson, en brassant, pendant environ 3 minutes ou jusqu'à ce qu'elle soit dorée (photo B). Saler. Retirer le poêlon du feu. Ajouter le vinaigre de xérès, le reste de l'huile, le persil, l'origan et mélanger. Saler. Parsemer les légumes réservés du mélange de chapelure.",
+      "Note : Pour leur ajouter saveur et texture, on parsème ces légumes grillés d'un mélange de chapelure, de fines herbes et d'ail, en s'inspirant d'un assaisonnement typiquement espagnol, la picada. Simple et original!"
+    ]
+  },
+  {
+    "id": 6569,
+    "livreId": 28,
+    "titre": "Darnes de flétan, relish au maïs et aux poivrons",
+    "page": 48,
+    "categorie": "Plat principal, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Flétan",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Fletan48.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "4 darnes de flétan de 1 po (2,5 cm) d'épaisseur",
+      "3 c. à table (45 ml) d'huile d'olive",
+      "4 c. à table (60 ml) de persil frais, haché",
+      "1 c. à table (15 ml) d'origan frais, haché",
+      "1 1/2 t (375 ml) de maïs en grains frais ou surgelé",
+      "1 t (250 ml) de poivron rouge haché finement",
+      "1 t (250 ml) de poivron vert haché finement",
+      "2 gousses d'ail hachées finement",
+      "1/4 c. à thé (1 ml) de gros sel",
+      "1/8 c. à thé (0,5 ml) de piment de Cayenne",
+      "1/2 t (125 ml) de tomate épépinée et hachée",
+      "1/4 t (60 ml) d'oignon rouge haché finement",
+      "1 c. à table (15 ml) de vinaigre de vin blanc",
+      "brins d'origan frais (facultatif)",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Saler et poivrer les darnes de flétan. Dans un petit bol, mélanger 1 c. à table (15 ml) de l'huile, 1 c. à table (15 ml) du persil et l'origan. Badigeonner les darnes du mélange au persil. Réserver.",
+      "Dans un grand poêlon, chauffer 1 c. à table (15 ml) du reste de l'huile à feu moyen-vif. Ajouter le maïs et cuire, en brassant de temps à autre, pendant environ 4 minutes ou jusqu'à ce qu'il commence à dorer (photo A). Ajouter les poivrons et cuire, en brassant, pendant 2 minutes. Ajouter l'ail, le gros sel et le piment de Cayenne et cuire, en brassant, pendant 1 minute. Retirer le poêlon du feu et laisser refroidir légèrement.",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les darnes de flétan sur la grille huilée du barbecue. Fermer le couvercle et cuire de 8 à 12 minutes ou jusqu'à ce que la chair du poisson se défasse facilement à la fourchette (photo B) (retourner les darnes à la mi-cuisson).",
+      "Dans un bol, mélanger la préparation de maïs, la tomate, l'oignon rouge, le reste du persil, le vinaigre de vin et le reste de l'huile. (Vous pouvez préparer la relish à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Servir les darnes de flétan avec la relish au maïs et aux poivrons. Garnir de brins d'origan, si désiré.",
+      "Note : 4 portions. Préparation : 20 min. Cuisson : 16 à 20 min."
+    ]
+  },
+  {
+    "id": 6570,
+    "livreId": 28,
+    "titre": "Salade de pâtes aux légumes grillés, vinaigrette à l'ail rôti",
+    "page": 55,
+    "categorie": "Salade, Pâtes et nouilles, Légumes, Barbecue",
+    "ingredientPrincipal": "Pâtes",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Salade-pates55.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 poivrons rouges ou jaunes, coupés en deux sur la longueur",
+      "2 aubergines asiatiques coupées en deux sur la longueur ou 1 aubergine moyenne, coupée sur la largeur en tranches de 1/2 po (1 cm) d'épaisseur",
+      "2 courgettes jaunes ou vertes, coupées en deux sur la longueur",
+      "1 c. à table (15 ml) d'huile d'olive",
+      "2 t (500 ml) de penne, rigatoni ou autres pâtes courtes",
+      "vinaigrette à l'ail rôti (voir recette)",
+      "3/4 t (180 ml) de fromage fontina coupé en cubes (environ 3 oz/90 g)",
+      "1 à 2 c. à table (15 à 30 ml) de persil italien frais, haché",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Badigeonner les poivrons, les aubergines et les courgettes de l'huile. Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les poivrons, les aubergines et les courgettes sur la grille huilée du barbecue (photo A) et fermer le couvercle. Cuire de 8 à 12 minutes ou jusqu'à ce que les légumes soient tendres (les retourner de temps à autre). Mettre les légumes sur une planche à découper et laisser refroidir légèrement. Couper les légumes en morceaux de 1 po (2,5 cm) et réserver.",
+      "Entre-temps, dans une grande casserole d'eau bouillante salée, cuire les pâtes de 8 à 10 minutes ou jusqu'à ce qu'elles soient al dente. Égoutter les pâtes et les passer sous l'eau froide. Égoutter de nouveau. Dans un saladier, mélanger les pâtes égouttées et les légumes réservés. Ajouter la vinaigrette et mélanger délicatement pour bien enrober tous les ingrédients. Saler et poivrer. Ajouter le fromage et mélanger. Au moment de servir, parsemer du persil.",
+      "Note : Pour donner un goût incomparable à notre vinaigrette, on fait ici rôtir un bulbe d'ail sur le barbecue. Comme on en prend seulement une petite quantité dans cette recette, on peut utiliser le reste de la pulpe d'ail en l'étendant sur du pain grillé ou comme condiment avec le poulet grillé. Vraiment savoureux!"
+    ]
+  },
+  {
+    "id": 6571,
+    "livreId": 28,
+    "titre": "Vinaigrette à l'ail rôti",
+    "page": 55,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Ail",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 bulbe d'ail",
+      "3 c. à table (45 ml) d'huile d'olive",
+      "3 c. à table (45 ml) de vinaigre balsamique ou vinaigre de vin rouge",
+      "1 c. à table (15 ml) d'eau",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin"
+    ],
+    "preparation": [
+      "Peler le bulbe d'ail et le défaire en gousses. À l'aide d'un petit couteau, couper une fine tranche à la base de chaque gousse, sans les peler (photo B). Déposer les gousses sur un carré de papier d'aluminium et les arroser de 1 c. à table (15 ml) de l'huile. Replier le papier d'aluminium sur l'ail de manière à former une papillote. Cuire sur la grille du barbecue à puissance élevée pendant environ 1 heure ou jusqu'à ce que l'ail soit tendre et caramélisé. Laisser refroidir 10 minutes. Récupérer la pulpe d'ail rôti en pressant sur les gousses. (Vous pouvez préparer l'ail rôti à l'avance et le couvrir. Il se conservera jusqu'à 2 jours au réfrigérateur dans un contenant hermétique.)",
+      "Dans un pot, mélanger 1 c. à thé (5 ml) de la pulpe d'ail rôti, le reste de l'huile, le vinaigre balsamique, l'eau, le sel et le poivre. Agiter vigoureusement. (Vous pouvez préparer la vinaigrette à l'avance et la mettre dans un contenant hermétique. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Note : Donne environ 1/3 t (80 ml). Accompagne la salade de pâtes aux légumes grillés."
+    ]
+  },
+  {
+    "id": 6572,
+    "livreId": 28,
+    "titre": "Salade libanaise aux courgettes et aux poivrons grillés",
+    "page": 56,
+    "categorie": "Salade, Légumes, Barbecue",
+    "ingredientPrincipal": "Courgettes",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Libanaise56.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3 poivrons orange ou rouges coupés en quatre",
+      "4 à 5 courgettes coupées en deux sur la longueur",
+      "2 pains pitas séparés en deux",
+      "3 c. à table + 1/2 t (170 ml) d'huile d'olive",
+      "1 concombre pelé, épépiné et coupé en cubes de 1/2 po (1 cm)",
+      "12 tomates cerises coupées en deux",
+      "3 oignons verts coupés en tranches fines",
+      "1 t (250 ml) d'olives noires (de type kalamata), coupées en deux",
+      "1/2 t (125 ml) de feuilles de menthe fraîche, tassées, hachées",
+      "1/3 t (80 ml) de coriandre fraîche, hachée",
+      "1/4 t (60 ml) de jus de citron",
+      "1 c. à thé (5 ml) de cumin moulu",
+      "4 oz (125 g) de fromage feta coupé en cubes de 1/2 po (1 cm) (environ 1 t/250 ml)",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Badigeonner les poivrons, les courgettes et les pains pitas de 3 c. à table (45 ml) de l'huile. Saler et poivrer. Régler le barbecue au gaz à puissance moyenne. Mettre les poivrons et les courgettes sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 6 minutes ou jusqu'à ce que les légumes soient tendres et légèrement grillés (les retourner souvent). Entre-temps, mettre les pains pitas sur la grille du barbecue et cuire pendant environ 3 minutes ou jusqu'à ce qu'ils soient légèrement grillés et croustillants, sans plus. Mettre les poivrons, les courgettes et les pains pitas sur une planche à découper et laisser refroidir légèrement. Briser les pains pitas en morceaux de 1 po (2,5 cm) (photo A). Réserver. Couper les poivrons et les courgettes en morceaux de 1/2 po (1 cm) (photo B). (Vous pouvez préparer les légumes et les pains pitas à l'avance, les laisser refroidir et les couvrir séparément d'une pellicule de plastique. Ils se conserveront jusqu'à 2 heures à la température ambiante.)",
+      "Dans un saladier, mettre les poivrons, les courgettes, le concombre, les tomates cerises, les oignons verts, les olives, la menthe et la coriandre et mélanger. Ajouter les morceaux de pains pitas réservés. Dans un petit bol, à l'aide d'un fouet, mélanger le reste de l'huile, le jus de citron et le cumin. Saler et poivrer. Verser la vinaigrette sur la salade et mélanger délicatement pour bien enrober les ingrédients. Ajouter le fromage feta et mélanger.",
+      "Note : Garnie de morceaux de pain grillé, cette salade nourrissante s'inspire du fattoush, un plat traditionnel du Moyen-Orient. Ici, on peut remplacer les pains pitas par deux tranches de pain de campagne italien de 1/2 po (1 cm) d'épaisseur. 4 à 6 portions. Préparation : 25 min. Cuisson : 6 min."
+    ]
+  },
+  {
+    "id": 6573,
+    "livreId": 28,
+    "titre": "Salade d'aubergine, de tomates et de mozzarella",
+    "page": 57,
+    "categorie": "Salade, Légumes, Barbecue",
+    "ingredientPrincipal": "Aubergine",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Aubergine57.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 aubergine coupée sur la largeur en tranches de 1/2 po (1 cm) d'épaisseur",
+      "2 c. à table + 1/4 t (90 ml) d'huile d'olive",
+      "1 tomate italienne",
+      "1/3 t (80 ml) de basilic frais, haché",
+      "1 c. à table (15 ml) de vinaigre de vin blanc",
+      "16 oz (500 g) de fromage mozzarella frais (ou bocconcini), égoutté et coupé en tranches fines",
+      "4 tomates rouges ou jaunes, coupées en tranches fines",
+      "brins de basilic frais",
+      "sel et poivre noir du moulin"
+    ],
+    "preparation": [
+      "Badigeonner l'aubergine de 2 c. à table (30 ml) de l'huile. Saler et poivrer. Régler le barbecue au gaz à puissance moyenne. Mettre l'aubergine sur la grille huilée du barbecue, fermer le couvercle et cuire pendant environ 5 minutes ou jusqu'à ce qu'elle soit tendre et légèrement grillée (la retourner de temps à autre). Réserver l'aubergine dans une assiette. Mettre la tomate italienne sur la grille du barbecue et cuire pendant environ 5 minutes ou jusqu'à ce que la peau soit légèrement noircie et fendue (la retourner souvent) (photo A). Mettre la tomate italienne dans l'assiette, avec l'aubergine, et laisser refroidir. Couper la tomate italienne en deux et l'épépiner.",
+      "Au robot culinaire ou au mélangeur, mélanger la tomate italienne, le basilic, le vinaigre de vin et le reste de l'huile jusqu'à ce que la préparation soit lisse. Saler et poivrer. Verser la vinaigrette dans un petit bol (photo B). (Vous pouvez préparer l'aubergine et la vinaigrette à l'avance et les couvrir séparément. Elles se conserveront jusqu'à 2 heures à la température ambiante.)",
+      "Au moment de servir, disposer les tranches d'aubergine réservées et les tranches de fromage et de tomates sur des assiettes individuelles ou une assiette de service, en les faisant se chevaucher légèrement. Saler, poivrer et arroser de la vinaigrette. Garnir de brins de basilic.",
+      "Note : On trouve la mozzarella fraîche (ou mozzarina) dans certains supermarchés et dans les épiceries italiennes. C'est un fromage frais vraiment moelleux, habituellement conservé dans l'eau, dans un emballage sous vide. 6 portions. Préparation : 30 min. Cuisson : 10 min."
+    ]
+  },
+  {
+    "id": 6574,
+    "livreId": 28,
+    "titre": "Hamburgers au saumon, mayonnaise tartare",
+    "page": 61,
+    "categorie": "Sandwich et hamburger, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Saumon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Hamburgers-saumon61.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 t (125 ml) de mayonnaise légère",
+      "1/3 t (80 ml) de tomate épépinée et hachée finement",
+      "1 c. à table (15 ml) de persil frais, haché finement",
+      "1 1/2 c. à thé (7 ml) de câpres hachées finement",
+      "1/2 c. à thé (2 ml) de jus de citron",
+      "1 trait de sauce tabasco",
+      "1 lb (500 g) de filet de saumon",
+      "1 oignon haché finement",
+      "2 c. à table (30 ml) de chapelure nature",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "8 tranches de pain de seigle ou 4 pains à hamburger de blé entier",
+      "4 feuilles de laitue"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger la mayonnaise, la tomate, le persil, les câpres, le jus de citron et la sauce tabasco. Réserver. (Vous pouvez préparer la mayonnaise tartare à l'avance et la couvrir. Elle se conservera jusqu'à 6 heures au réfrigérateur.)",
+      "Mettre le filet de saumon, la peau dessous, sur une planche à découper. En commençant par le côté étroit du saumon, à l'aide d'un couteau, faire une légère incision entre la peau et la chair, pour pouvoir tenir la peau. En tenant fermement la peau et en plaçant le couteau à plat légèrement incliné, tirer sur la peau vers l'extérieur dans un mouvement de va-et-vient (photo A). Couper le saumon en morceaux.",
+      "Au robot culinaire, mélanger le saumon, 1/4 t (60 ml) de la mayonnaise tartare réservée, l'oignon, la chapelure, le sel et le poivre jusqu'à ce que le saumon soit haché finement (photo B). Façonner la préparation en quatre pâtés de 3/4 po (2 cm) d'épaisseur. (Vous pouvez préparer les pâtés à l'avance et les mettre dans un contenant hermétique en les séparant d'une feuille de papier ciré. Ils se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les pâtés de saumon sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce qu'ils soient dorés (retourner les pâtés à la mi-cuisson).",
+      "Entre-temps, mettre les tranches de pain sur la grille du barbecue et cuire pendant 3 minutes ou jusqu'à ce qu'elles soient légèrement croustillantes (les retourner à la mi-cuisson). Mettre quatre tranches de pain sur une surface de travail. Garnir chacune d'une feuille de laitue, d'un pâté de saumon et du reste de la mayonnaise tartare. Couvrir du reste des tranches de pain.",
+      "Note : Recette en page couverture. 4 portions. Préparation : 25 min."
+    ]
+  },
+  {
+    "id": 6575,
+    "livreId": 28,
+    "titre": "Hamburgers aux lentilles et au cari",
+    "page": 62,
+    "categorie": "Sandwich et hamburger, Végétarien, Barbecue",
+    "ingredientPrincipal": "Lentilles",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Burgers-lentilles62.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 t (125 ml) de noix de cajou non salées ou noix de Grenoble",
+      "1 c. à table (15 ml) d'huile végétale",
+      "4 t (1 L) de champignons hachés finement",
+      "1 oignon haché",
+      "1 gousse d'ail hachée finement",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1 boîte de lentilles, égouttées et rincées (19 oz/540 ml)",
+      "1 c. à table (15 ml) de pâte de cari (de type Patak's)",
+      "1/4 à 1/2 t (60 à 125 ml) de chapelure nature",
+      "1/4 t (60 ml) de coriandre fraîche, hachée",
+      "4 tranches fines de gouda aux graines de cumin",
+      "4 pains à hamburger",
+      "4 feuilles de laitue",
+      "4 tranches d'oignon rouge",
+      "tranches de radis (facultatif)"
+    ],
+    "preparation": [
+      "Dans un poêlon, faire griller les noix de cajou à feu moyen-doux pendant environ 5 minutes ou jusqu'à ce qu'elles dégagent leur arôme. Mettre les noix dans le récipient d'un robot culinaire. Dans le poêlon, chauffer l'huile à feu moyen-vif. Ajouter les champignons, l'oignon haché, l'ail, le sel et le poivre et cuire, en brassant de temps à autre, pendant environ 5 minutes ou jusqu'à ce que le liquide des champignons se soit complètement évaporé. Mettre la préparation de champignons dans le récipient du robot. Ajouter les lentilles et la pâte de cari et mélanger jusqu'à ce que la préparation soit lisse. Ajouter 1/4 t (60 ml) de la chapelure et la coriandre et mélanger. Façonner la préparation en quatre pâtés de 1 po (2,5 cm) d'épaisseur (photo A) (incorporer un peu du reste de la chapelure si les pâtés ne se tiennent pas). (Vous pouvez préparer les pâtés à l'avance et les mettre dans un contenant hermétique en les séparant d'une feuille de papier ciré. Ils se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les pâtés de lentilles sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 10 minutes ou jusqu'à ce qu'ils soient dorés et croustillants (retourner les pâtés à la mi-cuisson) (photo B). Mettre une tranche de fromage sur chaque pâté, fermer le couvercle du barbecue et poursuivre la cuisson jusqu'à ce que le fromage ait fondu.",
+      "Entre-temps, mettre les pains sur la grille du barbecue et cuire pendant 2 minutes ou jusqu'à ce qu'ils soient dorés. Mettre une feuille de laitue et un pâté de lentilles dans chaque pain. Garnir d'une tranche d'oignon rouge et de tranches de radis, si désiré.",
+      "Note : 4 portions. Préparation : 30 min. Cuisson : 22 min."
+    ]
+  },
+  {
+    "id": 6576,
+    "livreId": 28,
+    "titre": "Sandwichs au poulet grillé, mayonnaise aux câpres",
+    "page": 65,
+    "categorie": "Sandwich et hamburger, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Sandwichs-poulet65.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) d'huile d'olive",
+      "1 c. à table (15 ml) de zeste de citron râpé",
+      "3 c. à table + 2 c. à thé (55 ml) de jus de citron",
+      "1 gousse d'ail hachée finement",
+      "1 c. à thé (5 ml) d'aneth séché",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "4 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 1/2 lb/750 g en tout)",
+      "1/4 t (60 ml) de mayonnaise légère",
+      "2 c. à table (30 ml) de persil frais, haché",
+      "2 c. à table (30 ml) de câpres rincées et égouttées, hachées",
+      "1 pain baguette",
+      "8 feuilles de laitue",
+      "2 tomates coupées en tranches"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger l'huile, le zeste et 3 c. à table (45 ml) du jus de citron, l'ail, l'aneth, le sel et le poivre. Ajouter les poitrines de poulet et les retourner pour bien les enrober (photo A). Laisser mariner pendant 10 minutes au réfrigérateur. (Vous pouvez préparer les poitrines de poulet jusqu'à cette étape et les couvrir. Elles se conserveront jusqu'à 4 heures au réfrigérateur.)",
+      "Entre-temps, dans un bol, mélanger la mayonnaise, le persil, les câpres et le reste du jus de citron. Réserver. (Vous pouvez préparer la mayonnaise à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les poitrines de poulet sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 12 minutes ou jusqu'à ce qu'elles aient perdu leur teinte rosée à l'intérieur (retourner les poitrines à la mi-cuisson).",
+      "Couper le pain baguette en deux sur la longueur, puis en quatre sur la largeur. Garnir la partie inférieure des morceaux de pain des feuilles de laitue, des tranches de tomates, d'une poitrine de poulet grillée (photo B) et de la mayonnaise aux câpres réservée. Couvrir de la partie supérieure des morceaux de pain."
+    ]
+  },
+  {
+    "id": 6577,
+    "livreId": 28,
+    "titre": "Pitas au boeuf et aux légumes grillés",
+    "page": 66,
+    "categorie": "Sandwich et hamburger, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Pita-boeuf66.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) d'huile végétale",
+      "1 gousse d'ail hachée finement",
+      "1 c. à thé (5 ml) de cumin moulu",
+      "1 c. à thé (5 ml) de coriandre moulue",
+      "1/4 c. à thé (1 ml) de cannelle moulue",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1 lb (500 g) de bifteck de haut de surlonge coupé en cubes de 1 po (2,5 cm)",
+      "1/2 t (125 ml) de yogourt nature épais (de type balkan)",
+      "2 c. à table (30 ml) de menthe fraîche, hachée, ou 1 c. à thé (5 ml) de menthe séchée",
+      "2 c. à thé (10 ml) de jus de citron",
+      "1/4 c. à thé (1 ml) de sauce tabasco (facultatif)",
+      "1 poivron vert coupé en carrés de 1 po (2,5 cm)",
+      "1/2 oignon rouge coupé en carrés de 1 po (2,5 cm)",
+      "2 grands pains pitas",
+      "2 t (500 ml) de laitue romaine déchiquetée",
+      "1 tomate coupée en tranches"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger l'huile, l'ail, le cumin, la coriandre, la cannelle, le sel et le poivre. Ajouter les cubes de boeuf et mélanger pour bien les enrober. Laisser mariner pendant 10 minutes au réfrigérateur. (Vous pouvez préparer le boeuf jusqu'à cette étape et le couvrir. Il se conservera jusqu'à 4 heures au réfrigérateur.)",
+      "Entre-temps, dans un petit bol, mélanger le yogourt, la menthe, le jus de citron et la sauce tabasco, si désiré. Réserver. (Vous pouvez préparer la sauce à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Sur quatre brochettes de métal ou de bois préalablement trempées dans l'eau, enfiler les cubes de boeuf en alternant avec le poivron et l'oignon (photo A). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les brochettes de boeuf sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 12 minutes pour une viande encore rosée à l'intérieur (retourner les brochettes trois fois).",
+      "Couper les pains pitas en deux. Ouvrir chaque moitié de manière à former une pochette. Répartir la laitue et les tranches de tomate dans les pochettes. Ajouter les cubes de boeuf et les légumes grillés (photo B) et garnir de la sauce au yogourt réservée.",
+      "Note : 4 portions. Préparation : 25 min. Temps de marinade : 10 min. Cuisson : 12 min."
+    ]
+  },
+  {
+    "id": 6578,
+    "livreId": 28,
+    "titre": "Sandwichs au filet de saumon grillé à la lime",
+    "page": 67,
+    "categorie": "Sandwich et hamburger, Poisson et fruits de mer, Barbecue",
+    "ingredientPrincipal": "Saumon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Sandwichs-saumon67.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 c. à thé (2 ml) de zeste de lime râpé finement",
+      "2 c. à table (30 ml) de jus de lime",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/8 c. à thé (0,5 ml) de poivre noir du moulin",
+      "4 morceaux de filet de saumon, la peau enlevée (environ 1 1/2 à 2 lb/750 g à 1 kg en tout)",
+      "4 petits pains au levain ou petits pains croûtés, coupés en deux horizontalement et grillés",
+      "salade de chou et de pomme (voir recette)"
+    ],
+    "preparation": [
+      "Dans un petit bol, mélanger le zeste et le jus de lime, le sel et le poivre. Éponger les morceaux de saumon à l'aide d'essuie-tout (photo A) et les badigeonner du mélange de jus de lime.",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre une planche de fumage préalablement trempée dans l'eau (voir L'abc de la cuisson sur planche de bois, p. 41) directement sur la grille. Chauffer pendant environ 5 minutes et déposer les morceaux de saumon sur la planche. Fermer le couvercle et cuire de 15 à 20 minutes ou jusqu'à ce que la chair du saumon se défasse facilement à la fourchette.",
+      "Répartir les morceaux de saumon sur la moitié inférieure des petits pains. Garnir de la salade de chou et couvrir de la moitié supérieure des petits pains.",
+      "Note : 4 portions. Préparation : 25 min. Cuisson : 15 à 20 min. Réfrigération : 1 h (salade)."
+    ]
+  },
+  {
+    "id": 6579,
+    "livreId": 28,
+    "titre": "Salade de chou et de pomme",
+    "page": 67,
+    "categorie": "Salade, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Chou",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 pomme rouge",
+      "1/2 c. à thé (2 ml) de zeste de lime râpé finement",
+      "2 c. à table (30 ml) de jus de lime",
+      "1 c. à table (15 ml) d'huile d'olive",
+      "1/8 c. à thé (0,5 ml) de sel",
+      "1 t (250 ml) de chou vert coupé en fines lanières",
+      "4 fines tranches d'oignon, défaites en rondelles",
+      "1 c. à table (15 ml) de coriandre fraîche, hachée finement"
+    ],
+    "preparation": [
+      "À l'aide d'un couteau, couper la pomme en deux et retirer le coeur. Couper les demi-pommes en fines tranches (photo B).",
+      "Dans un bol, mélanger le zeste et le jus de lime, l'huile et le sel. Ajouter la pomme, le chou, l'oignon et la coriandre et mélanger pour bien enrober les ingrédients. Couvrir et réfrigérer pendant 1 heure (remuer la salade une fois). (Vous pouvez préparer la salade à l'avance et la couvrir. Elle se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Note : Donne environ 2 t (500 ml). Accompagne les sandwichs au filet de saumon grillé à la lime."
+    ]
+  },
+  {
+    "id": 6580,
+    "livreId": 28,
+    "titre": "Pitas aux légumes grillés à la grecque",
+    "page": 68,
+    "categorie": "Sandwich et hamburger, Végétarien, Légumes, Barbecue",
+    "ingredientPrincipal": "Champignons",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Pita-legumes68.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) de vinaigre balsamique",
+      "2 c. à thé (10 ml) d'huile d'olive",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "8 oz (250 g) de champignons portobello frais",
+      "1/2 poivron jaune ou rouge",
+      "1/2 t (125 ml) de tomates hachées",
+      "2 grands pains pitas de blé entier",
+      "16 feuilles d'épinards frais",
+      "16 feuilles de basilic",
+      "2/3 t (160 ml) de fromage feta ou fromage de chèvre émietté"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger le vinaigre balsamique, l'huile, le sel et le poivre. Badigeonner les champignons et le poivron de la moitié du mélange d'huile (photo A).",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les champignons et le poivron sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 10 à 12 minutes ou jusqu'à ce qu'ils soient légèrement grillés et tendres (les retourner souvent). Entre-temps, dans un bol, mélanger le reste du mélange d'huile et les tomates pour bien les enrober. Couper les champignons et le poivron en lanières (photo B), les ajouter au mélange de tomates, puis brasser délicatement pour bien les enrober.",
+      "Couper les pains pitas en deux. Ouvrir chaque moitié de manière à former une pochette. Tapisser les pochettes des feuilles d'épinards et de basilic et les remplir du mélange de légumes grillés. Parsemer du fromage feta.",
+      "Note : 4 portions. Préparation : 15 min. Cuisson : 10 à 12 min."
+    ]
+  },
+  {
+    "id": 6581,
+    "livreId": 28,
+    "titre": "Hamburgers au dindon à la thaïe",
+    "page": 70,
+    "categorie": "Sandwich et hamburger, Volaille, Barbecue",
+    "ingredientPrincipal": "Dindon",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Burgers-dindon70.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 oeuf battu",
+      "1/4 t (60 ml) de chapelure nature",
+      "1 c. à thé (5 ml) de cari",
+      "1 lb (500 g) de dindon ou poulet haché",
+      "1 mangue",
+      "4 petits pains croûtés ou pains à hamburger",
+      "3/4 t (180 ml) de basilic frais",
+      "2 c. à table (30 ml) de sauce aux arachides du commerce"
+    ],
+    "preparation": [
+      "Dans un bol, mélanger l'oeuf, la chapelure, le cari et le dindon. Façonner la préparation en quatre pâtés de 3/4 po (2 cm) d'épaisseur. (Vous pouvez préparer les pâtés à l'avance et les mettre dans un contenant hermétique en les séparant d'une feuille de papier ciré. Ils se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre les pâtés de dindon sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 14 à 18 minutes ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur (retourner les pâtés à la mi-cuisson).",
+      "Entre-temps, à l'aide d'un couteau bien aiguisé, couper la mangue en deux en longeant chaque côté du noyau (photo A). Peler les demi-mangues et les couper en tranches fines.",
+      "Si désiré, mettre les petits pains sur la grille du barbecue et cuire pendant 2 minutes ou jusqu'à ce qu'ils soient dorés (photo B). Garnir la moitié inférieure des petits pains du basilic, des pâtés de dindon, de la sauce aux arachides et des tranches de mangue. Couvrir de la moitié supérieure des petits pains.",
+      "Note : 4 portions. Préparation : 25 min. Cuisson : 14 à 18 min."
+    ]
+  },
+  {
+    "id": 6582,
+    "livreId": 28,
+    "titre": "Sandwichs roulés au poulet grillé, salsa à la tomate et au maïs",
+    "page": 71,
+    "categorie": "Sandwich et hamburger, Volaille, Barbecue",
+    "ingredientPrincipal": "Poulet",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Sandwichs-roules71.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 lb/500 g en tout)",
+      "2 épis de maïs",
+      "1 c. à table (15 ml) d'huile végétale",
+      "2 c. à thé (10 ml) de mélange d'épices à la cajun",
+      "1 tomate hachée",
+      "1/4 t (60 ml) d'oignon rouge haché finement",
+      "1 gousse d'ail hachée finement",
+      "1 piment chili frais (de type jalapeño), épépiné et haché finement",
+      "2 c. à table (30 ml) de coriandre fraîche, hachée",
+      "2 c. à table (30 ml) de jus de lime",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "8 feuilles de laitue",
+      "1 avocat haché",
+      "4 grandes tortillas de blé entier"
+    ],
+    "preparation": [
+      "Badigeonner les poitrines de poulet et les épis de maïs de l'huile et les parsemer du mélange d'épices (photo A). Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les poitrines de poulet et les épis de maïs sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 12 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur et que les épis de maïs soient tendres (retourner le poulet et le maïs à la mi-cuisson).",
+      "Entre-temps, dans un petit bol, mélanger la tomate, l'oignon, l'ail, le piment chili, la coriandre, le jus de lime, le sel et le poivre. À l'aide d'un couteau bien aiguisé, détacher les grains de maïs des épis (photo B). Ajouter le maïs à la préparation de tomate et mélanger. Couper les poitrines de poulet sur la longueur en fines lanières. Répartir le poulet, la laitue, l'avocat et la salsa sur les tortillas, puis rouler.",
+      "Note : On trouve le mélange d'épices à la cajun dans certains supermarchés et dans les épiceries fines. On peut faire notre propre mélange en combinant à parts égales paprika, sel, poudre d'ail, cumin, thym, coriandre et marjolaine. 4 portions. Préparation : 25 min. Cuisson : 12 min."
+    ]
+  },
+  {
+    "id": 6583,
+    "livreId": 28,
+    "titre": "Sandwichs au dindon grillé, sauce César",
+    "page": 73,
+    "categorie": "Sandwich et hamburger, Volaille, Barbecue",
+    "ingredientPrincipal": "Dindon",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 t (125 ml) de sauce César (voir recette)",
+      "2 filets de dindon coupés en deux sur la longueur (environ 8 oz/250 g chacun) ou 4 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 lb/500 g en tout)",
+      "4 c. à thé (20 ml) d'huile d'olive",
+      "1 gousse d'ail hachée finement",
+      "4 pains plats (de type foccacia), coupés en deux horizontalement",
+      "feuilles de laitue romaine",
+      "2 tomates coupées en tranches",
+      "1 avocat coupé en tranches (facultatif)",
+      "parmesan râpé"
+    ],
+    "preparation": [
+      "Réserver la moitié de la sauce César. Régler le barbecue au gaz à puissance moyenne. Mettre les filets de dindon sur la grille huilée du barbecue et cuire, sans fermer le couvercle, de 12 à 15 minutes ou jusqu'à ce qu'ils aient perdu leur teinte rosée à l'intérieur (les retourner à la mi-cuisson et les badigeonner de la sauce réservée pendant les 5 dernières minutes de cuisson) (photo A).",
+      "Entre-temps, dans un petit bol, mélanger l'huile et l'ail. Badigeonner un côté des demi-pains de ce mélange (photo B). Mettre les demi-pains sur la grille du barbecue, le côté badigeonné dessous, et cuire de 2 à 3 minutes ou jusqu'à ce qu'ils soient légèrement marqués.",
+      "Répartir les feuilles de laitue sur le côté grillé de la moitié des demi-pains. Garnir des filets de dindon, des tranches de tomates et des tranches d'avocat, si désiré. Arroser de la sauce César réservée et parsemer du parmesan. Couvrir du reste des demi-pains. Au moment de servir, couper les sandwichs en quatre."
+    ]
+  },
+  {
+    "id": 6584,
+    "livreId": 28,
+    "titre": "Sauce César",
+    "page": 73,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Mayonnaise",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/4 t (60 ml) de mayonnaise",
+      "1/4 t (60 ml) de parmesan râpé",
+      "1 c. à table (15 ml) de jus de citron",
+      "1 c. à thé (5 ml) de moutarde de Dijon",
+      "2 gousses d'ail hachées finement",
+      "2 filets d'anchois rincés et épongés, hachés finement"
+    ],
+    "preparation": [
+      "Dans un petit bol, à l'aide d'un fouet, mélanger tous les ingrédients jusqu'à ce que la préparation soit lisse. (Vous pouvez préparer la sauce à l'avance et la mettre dans un contenant hermétique. Elle se conservera jusqu'au lendemain au réfrigérateur. Fouetter avant d'utiliser.)",
+      "Note : Donne environ 1/2 t (125 ml). Accompagne les sandwichs au dindon grillé."
+    ]
+  },
+  {
+    "id": 6585,
+    "livreId": 28,
+    "titre": "Fajitas au bifteck et aux légumes grillés",
+    "page": 74,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Faitas-bifteck74.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 1/2 lb (750 g) de bifteck de flanc",
+      "1/4 t + 1 c. à table (75 ml) de jus de lime",
+      "2 c. à table (30 ml) de sauce soja",
+      "2 c. à table (30 ml) d'huile végétale",
+      "1 gousse d'ail hachée finement",
+      "1 avocat haché grossièrement",
+      "1/4 t (60 ml) de salsa maison ou du commerce",
+      "1 c. à table (15 ml) de coriandre fraîche, hachée finement",
+      "1/4 c. à thé (1 ml) de sauce tabasco",
+      "12 tortillas de farine blanche de 8 po (20 cm) de diamètre",
+      "2 oignons coupés en tranches",
+      "2 poivrons verts coupés en lanières",
+      "1/2 t (125 ml) de crème sure",
+      "1 tomate hachée grossièrement"
+    ],
+    "preparation": [
+      "À l'aide d'un couteau bien aiguisé, faire des entailles peu profondes à 1 po (2,5 cm) d'intervalle sur les deux côtés du bifteck de manière à former des losanges (photo A). Dans un grand sac en plastique refermable (de type Ziploc), mélanger 1/4 t (60 ml) du jus de lime, la sauce soja, 1 c. à table (15 ml) de l'huile et l'ail. Ajouter le bifteck, fermer le sac hermétiquement et retourner pour bien l'enrober. Placer le sac dans un plat peu profond et laisser mariner au réfrigérateur pendant 6 heures (retourner le sac de temps à autre). (Vous pouvez préparer le bifteck jusqu'à cette étape. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Dans un bol, mélanger l'avocat, la salsa, la coriandre, le reste du jus de lime et la sauce tabasco. Couvrir et réfrigérer jusqu'au moment d'utiliser. Envelopper les tortillas dans du papier d'aluminium et réserver.",
+      "Mettre les oignons et les poivrons au centre d'une feuille de papier d'aluminium résistant ou d'une double épaisseur de papier d'aluminium de 18 po (45 cm) de longueur et les arroser du reste de l'huile. Plier le papier d'aluminium de manière à former une papillote et sceller hermétiquement (photo B).",
+      "Régler le barbecue au gaz à puissance moyenne. Mettre la papillote de légumes sur la grille du barbecue, fermer le couvercle et cuire pendant 10 minutes ou jusqu'à ce que les légumes soient tendres mais encore légèrement croquants. Entre-temps, retirer le bifteck de la marinade (réserver la marinade) et le mettre sur la grille huilée du barbecue. Fermer le couvercle et cuire de 10 à 12 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (badigeonner le bifteck de la marinade réservée et le retourner à la mi-cuisson). Mettre le bifteck sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes. Entre-temps, mettre les tortillas réservées sur la grille du barbecue et cuire de 2 à 3 minutes ou jusqu'à ce qu'elles soient chaudes.",
+      "Couper le bifteck en lanières. Répartir les lanières de bifteck, les oignons et les poivrons au centre de chaque tortilla. Garnir de la préparation d'avocat refroidie, de la crème sure et de la tomate. Replier les tortillas sur la garniture."
+    ]
+  },
+  {
+    "id": 6586,
+    "livreId": 28,
+    "titre": "Poitrine de canard grillée au vinaigre balsamique",
+    "page": 74,
+    "categorie": "Plat principal, Volaille, Barbecue",
+    "ingredientPrincipal": "Canard",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 poitrines de Canards du Lac Brome avec peau",
+      "125 ml (1/2 tasse) de vinaigre balsamique",
+      "125 ml (1/2 tasse) de fond de canard ou de veau",
+      "30 ml (2 c. à soupe) de miel",
+      "15 ml (1 c. à soupe) de gingembre frais râpé",
+      "sel et poivre du moulin au goût"
+    ],
+    "preparation": [
+      "À l'aide d'un couteau bien aiguisé, faire quelques incisions en damier à tous les 2 cm (3/4 po) sur la peau des poitrines de canard. S'assurer de ne pas atteindre la chair. Mélanger le vinaigre balsamique, le fond de canard ou de veau, le miel et le gingembre. Verser dans un plat creux et y déposer les poitrines, peau vers le dessus. Laisser mariner au moins 20 minutes au réfrigérateur. (On peut laisser mariner jusqu'à 2 heures.)",
+      "Préchauffer le BBQ en allumant le feu d'un seul côté à intensité maximale. Griller les poitrines à feu direct (côté allumé) pendant 1 1/2 minute en débutant la cuisson du côté peau et en tournant une fois. Continuer la cuisson à feu indirect, couvercle fermé, côté peau sur la grille, pendant 8 à 10 minutes. Terminer la cuisson à feu direct, couvercle ouvert, côté chair sur la grille, pendant 2 à 4 minutes.",
+      "Saler, poivrer les poitrines et les laisser reposer 5 minutes recouvertes d'une feuille d'aluminium.",
+      "SAUCE : Verser la marinade dans une poêle et faire réduire de moitié. (Attention aux vapeurs de vinaigre, elles disparaîtront en cours de cuisson.)",
+      "Couper les poitrines en tranches et napper de sauce. Servir avec vos légumes préférés en papillotes.",
+      "Note : Pour 2 personnes. Recette tirée d'une publicité des Canards du Lac Brome (page 73, « Bon à griller. Le Canard du Lac Brome, de quoi succomber! »). Astuce : la poitrine de canard sans peau est deux fois plus maigre que le filet de boeuf, avec seulement 90 calories/100 g contre 200 calories/100 g pour le boeuf."
+    ]
+  },
+  {
+    "id": 6587,
+    "livreId": 28,
+    "titre": "Aïoli au basilic",
+    "page": 79,
+    "categorie": "Sauce et vinaigrette, Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Basilic",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Aioli-basilic79.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2/3 t (160 ml) de feuilles de basilic frais, légèrement tassées",
+      "1/3 t (80 ml) d'huile d'olive",
+      "1 gousse d'ail hachée finement",
+      "1 c. à table (15 ml) de jus de citron",
+      "1 trait de sauce tabasco",
+      "1 1/2 t (375 ml) de mayonnaise"
+    ],
+    "preparation": [
+      "Au robot culinaire ou au mélangeur, réduire en purée lisse le basilic, l'huile, l'ail, le jus de citron et la sauce tabasco. Ajouter la mayonnaise et mélanger. (Vous pouvez préparer l'aïoli à l'avance et le mettre dans un contenant hermétique. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Note : Le basilic frais donne une couleur et une saveur incomparables à cette trempette. On choisit une variété de légumes (carottes, fenouil, haricots verts, poivrons, navets et courgettes) et on les coupe de manière à obtenir 6 t (1,5 L) de bâtonnets. Pour une jolie présentation, on suggère de mettre les bâtonnets de crudités debout dans un pot ou un verre large. Quantité : environ 2 t (500 ml). Préparation : 10 min. Cuisson : aucune. Premier plat du menu pour 6 à 8 : crudités et aïoli au basilic, melon et prosciutto, gigot d'agneau grillé sauce à l'abricot et au poivron, pommes de terre à l'huile d'olive, salade de verdures du potager, tarte rustique aux pêches."
+    ]
+  },
+  {
+    "id": 6588,
+    "livreId": 28,
+    "titre": "Melon et prosciutto",
+    "page": 79,
+    "categorie": "Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Melon",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 cantaloup ou melon miel",
+      "6 oz (180 g) de fines tranches de prosciutto"
+    ],
+    "preparation": [
+      "Couper 1/2 cantaloup ou melon miel en gros cubes, ou encore faire des boules à l'aide d'une cuillère parisienne. Enfiler les cubes ou les boules de cantaloup sur de petites brochettes en bois, en alternant avec 6 oz (180 g) de fines tranches de prosciutto, coupées en lanières et pliées en accordéon. (Vous pouvez préparer les brochettes à l'avance et les couvrir. Elles se conserveront jusqu'à 4 heures au réfrigérateur.)",
+      "Note : Recette « Pour compléter délicieusement ». À l'heure de l'apéro, ces petites bouchées ont toujours un grand succès. Et elles se font en un tournemain."
+    ]
+  },
+  {
+    "id": 6589,
+    "livreId": 28,
+    "titre": "Gigot d'agneau grillé, sauce à l'abricot et au poivron",
+    "page": 81,
+    "categorie": "Plat principal, Agneau, Barbecue",
+    "ingredientPrincipal": "Agneau",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Gigot-agneau81.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 petit oignon, haché",
+      "4 gousses d'ail hachées finement",
+      "1/3 t (80 ml) de persil frais, haché",
+      "1/4 t (60 ml) d'huile d'olive",
+      "3 c. à table (45 ml) de fines herbes fraîches (thym, sauge, romarin ou un mélange des trois), hachées, ou 2 c. à thé (10 ml) de fines herbes séchées",
+      "1 gigot d'agneau désossé, coupe papillon (environ 3 lb/1,5 kg)",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/2 c. à thé (2 ml) de poivre noir du moulin",
+      "sauce à l'abricot et au poivron (voir recette)"
+    ],
+    "preparation": [
+      "Dans un grand bol en verre, mélanger l'oignon, l'ail, le persil, l'huile et les fines herbes. Ajouter le gigot d'agneau et bien l'enrober de la marinade. Couvrir et réfrigérer pendant 4 heures. (Vous pouvez préparer le gigot jusqu'à cette étape. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Retirer le gigot d'agneau de la marinade, le parsemer du sel et du poivre et le mettre sur la grille huilée du barbecue. Fermer le couvercle et cuire pendant environ 25 minutes ou jusqu'à ce qu'un thermomètre à viande inséré au centre du gigot indique 145°F (63°C) pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner le gigot à la mi-cuisson).",
+      "Mettre le gigot d'agneau sur une planche à découper et le couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 10 minutes. Couper en tranches fines dans le sens contraire des fibres de la viande et accompagner de la sauce à l'abricot et au poivron.",
+      "Note : Des fines herbes fraîches en quantité et une sauce aigre-douce rehaussent ici la saveur de l'agneau. Et en optant pour une coupe désossée (on demande à notre boucher de la préparer pour nous), le gigot se coupe comme un charme au moment de servir, en plus de cuire plus rapidement. On peut aussi le faire rôtir au four préchauffé à 425°F (220°C) de 30 à 35 minutes. Menu pour 6 à 8. Portions : 6 à 8. Préparation : 45 min. Temps de marinade : 4 h. Cuisson : 1 h. Repos : 25 min."
+    ]
+  },
+  {
+    "id": 6590,
+    "livreId": 28,
+    "titre": "Sauce à l'abricot et au poivron",
+    "page": 81,
+    "categorie": "Sauce et vinaigrette, Barbecue",
+    "ingredientPrincipal": "Abricot",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1 poivron rouge",
+      "1/4 t (60 ml) d'abricots secs hachés",
+      "1/4 t (60 ml) d'eau bouillante",
+      "3 c. à table (45 ml) d'huile d'olive",
+      "3 échalotes françaises coupées en tranches ou 1/4 t (60 ml) d'oignon haché",
+      "3 gousses d'ail coupées en tranches",
+      "1 piment chili frais (de type Scotch Bonnet ou jalapeño), épépiné et haché",
+      "2 c. à table (30 ml) de vinaigre de vin blanc",
+      "1 pincée de sel",
+      "1 pincée de sucre"
+    ],
+    "preparation": [
+      "Régler le barbecue au gaz à puissance moyenne-élevée. Mettre le poivron sur la grille huilée du barbecue et cuire pendant environ 15 minutes ou jusqu'à ce que la peau soit noircie (le retourner souvent en cours de cuisson). Laisser refroidir légèrement le poivron, le peler, l'épépiner et le hacher.",
+      "Entre-temps, faire tremper les abricots secs dans l'eau bouillante pendant 15 minutes.",
+      "Dans un poêlon, chauffer l'huile à feu moyen-doux. Ajouter les échalotes, l'ail, le piment chili et le poivron et cuire pendant environ 15 minutes ou jusqu'à ce que les légumes soient très tendres. Au robot culinaire, mélanger les légumes, le vinaigre, le sel, le sucre, les abricots et leur liquide de trempage jusqu'à ce que la préparation soit homogène avec quelques gros morceaux.",
+      "Note : Donne 1 t (250 ml). Accompagne le gigot d'agneau grillé. La suite de la recette n'était pas visible sur la page photographiée (la dernière étape est suivie d'une flèche de continuation)."
+    ]
+  },
+  {
+    "id": 6591,
+    "livreId": 28,
+    "titre": "Salade de verdures du potager",
+    "page": 82,
+    "categorie": "Salade, Légumes, Barbecue",
+    "ingredientPrincipal": "Laitue",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "4 t (1 L) de laitue Boston déchiquetée",
+      "4 t (1 L) de radicchio déchiqueté",
+      "2 t (500 ml) d'endives coupées en tranches",
+      "2 t (500 ml) de scarole ou laitue frisée déchiquetée",
+      "1 oignon vert coupé en tranches",
+      "1/3 t (80 ml) d'huile d'olive",
+      "1/4 t (60 ml) de vinaigre de vin rouge ou vinaigre de cidre",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin"
+    ],
+    "preparation": [
+      "Dans un saladier, mélanger la laitue Boston, le radicchio, les endives, la scarole et l'oignon vert. Arroser de l'huile et du vinaigre, parsemer du sel et du poivre et bien mélanger.",
+      "Note : Portions : 6 à 8. Préparation : 10 min. Cuisson : aucune. Fait partie du menu pour 6 à 8."
+    ]
+  },
+  {
+    "id": 6592,
+    "livreId": 28,
+    "titre": "Pommes de terre à l'huile d'olive",
+    "page": 82,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Pommes de terre",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "pommes de terre nouvelles (rouges, bleues, jaunes)",
+      "huile d'olive ou beurre fondu",
+      "sel de mer",
+      "poivre du moulin"
+    ],
+    "preparation": [
+      "Brosser les pommes de terre et les faire bouillir jusqu'à ce qu'elles soient tendres, puis les arroser d'huile d'olive ou de beurre fondu et les servir avec un petit bol de sel de mer et un moulin à poivre afin que les invités puissent les assaisonner à leur goût.",
+      "Note : Recette « Pour compléter délicieusement ». Depuis quelques années, tant les producteurs que les consommateurs redécouvrent les pommes de terre. On le constate sur les étals des marchés, qui en proposent une grande variété. Pendant l'été, on a le choix parmi plusieurs types de pommes de terre nouvelles (rouges, bleues, jaunes)."
+    ]
+  },
+  {
+    "id": 6593,
+    "livreId": 28,
+    "titre": "Tarte rustique aux pêches",
+    "page": 82,
+    "categorie": "Dessert, Fruits, Tarte, Barbecue",
+    "ingredientPrincipal": "Pêches",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Tarte-rustique82.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "CROÛTE DE TARTE AUX AMANDES",
+      "1 3/4 t (430 ml) de farine",
+      "3/4 t (180 ml) d'amandes moulues",
+      "2 c. à table (30 ml) de sucre",
+      "1/2 c. à thé (2 ml) de sel",
+      "3/4 t (180 ml) de beurre non salé froid, coupé en cubes",
+      "1/2 t (125 ml) de babeurre (environ)",
+      "GARNITURE AUX PÊCHES",
+      "7 t (1,75 L) de pêches pelées, dénoyautées et coupées en tranches (environ 8 pêches)",
+      "1/2 t (125 ml) de sucre",
+      "1/2 t (125 ml) de farine",
+      "2 c. à table (30 ml) de liqueur de pêche (de type Peachtree Schnapps) ou liqueur d'amande (de type amaretto)",
+      "1/4 t (60 ml) de chapelure nature",
+      "1 c. à table (15 ml) de beurre ramolli, coupé en dés",
+      "DORURE",
+      "1 jaune d'oeuf",
+      "1 c. à table (15 ml) d'eau",
+      "2 c. à table (30 ml) de sucre"
+    ],
+    "preparation": [
+      "PRÉPARATION DE LA CROÛTE : Dans un bol, mélanger la farine, les amandes, le sucre et le sel. Ajouter le beurre et, à l'aide d'un coupe-pâte ou de deux couteaux, travailler la préparation jusqu'à ce qu'elle ait la texture d'une chapelure grossière. Arroser la préparation de farine du babeurre et mélanger à la fourchette jusqu'à ce que la pâte commence à se tenir (au besoin, ajouter jusqu'à 1 c. à table/15 ml de babeurre). Façonner la pâte en une boule, l'aplatir en un disque et l'envelopper d'une pellicule de plastique. Réfrigérer pendant 30 minutes ou jusqu'à ce que la pâte soit froide. (Vous pouvez préparer la pâte à l'avance. Elle se conservera jusqu'à 3 jours au réfrigérateur ou jusqu'à 3 mois au congélateur dans un sac de congélation. Laisser reposer la pâte à la température ambiante pendant 15 minutes avant de l'abaisser.)",
+      "PRÉPARATION DE LA GARNITURE AUX PÊCHES : Dans un grand bol, mélanger les pêches, le sucre, la farine et la liqueur de pêche. Réserver.",
+      "Mettre une feuille de papier-parchemin de 20 po x 15 po (50 cm x 38 cm) sur une surface de travail et y saupoudrer un peu de farine. Mettre la pâte au centre du papier-parchemin. À l'aide d'un rouleau à pâtisserie fariné, abaisser la pâte en un cercle de 14 po (35 cm) de diamètre (ne pas égaliser le pourtour). Glisser l'abaisse avec le papier-parchemin sur une plaque de cuisson sans rebord ou sur une plaque à pizza. Couper l'excédent de papier-parchemin.",
+      "Parsemer la chapelure sur l'abaisse en laissant une bordure de 4 po (10 cm) sur le pourtour. Étendre la garniture aux pêches sur la chapelure et parsemer du beurre. Relever délicatement la bordure de pâte et la replier sur la garniture de manière à former un cercle d'environ 10 po (25 cm) de diamètre (laisser le centre de la tarte découvert).",
+      "PRÉPARATION DE LA DORURE : Dans un petit bol, mélanger le jaune d'oeuf et l'eau et en badigeonner la pâte. Parsemer du sucre.",
+      "Cuire dans le tiers inférieur du four préchauffé à 425°F (220°C) pendant 10 minutes. Réduire la température à 350°F (180°C) et poursuivre la cuisson pendant environ 50 minutes ou jusqu'à ce que la croûte soit dorée et que la garniture soit bouillonnante. Déposer la plaque sur une grille et laisser refroidir pendant 30 minutes. (Vous pouvez préparer la tarte à l'avance, la laisser refroidir pendant 30 minutes, puis la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Note : Pour apprécier encore davantage cette délectable tarte aux fruits, on la sert encore un peu chaude, coiffée d'une boule de crème glacée ou de yogourt glacé à la vanille. Toujours choisir des pêches bien mûres. 8 portions. Préparation : 40 min. Réfrigération : 30 min. Cuisson : 1 h. Les étapes de préparation se trouvent à la page 83."
+    ]
+  },
+  {
+    "id": 6594,
+    "livreId": 28,
+    "titre": "Biftecks d'aloyau au sel fumé",
+    "page": 85,
+    "categorie": "Plat principal, Boeuf, Barbecue",
+    "ingredientPrincipal": "Boeuf",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Bifteck-sel-fume85.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 biftecks d'aloyau de 2 po (5 cm) d'épaisseur (environ 2 lb/1 kg en tout)",
+      "2 c. à thé (10 ml) de sel de mer fumé ou nature",
+      "2 c. à thé (10 ml) de poivre noir moulu grossièrement",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "1 citron coupé en quartiers"
+    ],
+    "preparation": [
+      "Parsemer chaque côté des biftecks du sel et du poivre. Régler le barbecue au gaz à puissance moyenne-élevée. Mettre les biftecks sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 16 minutes pour une viande mi-saignante ou jusqu'au degré de cuisson désiré (retourner les biftecks à la mi-cuisson).",
+      "Mettre les biftecks sur une planche à découper et les couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis les couper en tranches. Disposer les tranches dans une assiette de service et les arroser de l'huile. Servir avec les quartiers de citron.",
+      "Note : Pour que ces biftecks soient vraiment délicieux, ils doivent être assez épais (environ 2 po/5 cm). L'idéal est de les commander chez notre boucher. On trouve le sel de mer fumé dans les épiceries fines. Menu pour 8 : crudités et trempette au yogourt, biftecks d'aloyau au sel fumé, frites et mayonnaise à la moutarde, salade César au bacon et au roquefort, petits shortcakes au chocolat et aux fraises. Portions : 8. Préparation : 15 min. Cuisson : 16 min."
+    ]
+  },
+  {
+    "id": 6595,
+    "livreId": 28,
+    "titre": "Frites et mayonnaise à la moutarde",
+    "page": 86,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Pommes de terre",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Frites-mayonnaise86.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "3 lb (1,5 kg) de pommes de terre brossées",
+      "1 t (250 ml) de mayonnaise",
+      "2 c. à table (30 ml) de moutarde à l'ancienne",
+      "3/4 c. à thé (4 ml) de jus de citron",
+      "huile végétale pour la friture",
+      "1/2 c. à thé (2 ml) de sel"
+    ],
+    "preparation": [
+      "Couper les pommes de terre non pelées sur la longueur en tranches de 1/4 po (5 mm) d'épaisseur. Superposer deux ou trois tranches de pommes de terre, puis les couper sur la longueur en bâtonnets d'environ 1/4 po (5 mm) de largeur. Répéter avec le reste des tranches de pommes de terre.",
+      "Mettre les bâtonnets de pommes de terre dans une grande casserole d'eau bouillante salée. Lorsque l'ébullition reprend, cuire de 1 à 2 minutes pour blanchir les pommes de terre ou jusqu'à ce qu'elles soient à moitié cuites (le centre ne doit plus être cru). Égoutter et éponger avec un linge. (Vous pouvez préparer les pommes de terre jusqu'à cette étape, les étendre sur une plaque de cuisson tapissée de papier ciré et les congeler. Une fois congelées, les mettre dans un sac de congélation. Elles se conserveront jusqu'à 2 semaines. Ne pas décongeler les pommes de terre avant de les cuire.)",
+      "Dans un bol, mélanger la mayonnaise, la moutarde et le jus de citron. (Vous pouvez préparer la mayonnaise à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+      "Dans une grande casserole profonde ou une friteuse, verser suffisamment d'huile pour couvrir la paroi jusqu'aux deux tiers de sa hauteur et la chauffer à 375°F (190°C). Ajouter les bâtonnets de pommes de terre, par petites quantités, et les frire de 4 à 5 minutes ou jusqu'à ce qu'ils soient bien dorés. Égoutter les frites sur une plaque de cuisson tapissée d'essuie-tout. Parsemer du sel. Servir les frites avec la mayonnaise.",
+      "VARIANTE — FRITES AU FOUR : Mélanger les bâtonnets de pommes de terre blanchis ou congelés avec 2 c. à table (30 ml) d'huile végétale et 1/2 c. à thé (2 ml) de sel. Étendre les bâtonnets de pommes de terre sur une plaque de cuisson et cuire au four préchauffé à 450°F (230°C) de 35 à 40 minutes ou jusqu'à ce que les frites soient dorées et croustillantes (les retourner à la mi-cuisson).",
+      "Note : Pour des frites parfaites, on privilégie les variétés de pommes de terre Idaho et Yukon. Et, pour une cuisson uniforme et une texture croustillante, on suggère de blanchir nos bâtonnets de frites avant de les mettre dans la friteuse. Menu pour 8. Portions : 8. Préparation : 25 min. Cuisson : 20 min."
+    ]
+  },
+  {
+    "id": 6596,
+    "livreId": 28,
+    "titre": "Salade César au bacon et au roquefort",
+    "page": 87,
+    "categorie": "Salade, Barbecue",
+    "ingredientPrincipal": "Laitue romaine",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Salade-cesar87.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "VINAIGRETTE CÉSAR",
+      "3 c. à table (45 ml) d'huile d'olive",
+      "1 c. à table (15 ml) de vinaigre de vin blanc",
+      "1 1/2 c. à thé (7 ml) de pâte d'anchois",
+      "1 gousse d'ail hachée finement",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1/4 c. à thé (1 ml) de sauce Worcestershire",
+      "1 pincée de sel",
+      "CROÛTONS À L'AIL",
+      "3 t (750 ml) de cubes de pain baguette ou de pain italien",
+      "2 c. à table (30 ml) d'huile d'olive",
+      "1 gousse d'ail hachée finement",
+      "1 pincée de sel",
+      "1 pincée de poivre noir du moulin",
+      "SALADE ROMAINE AU BACON ET AU ROQUEFORT",
+      "12 t (3 L) de laitue romaine déchiquetée",
+      "4 tranches de bacon cuit et haché",
+      "1 t (250 ml) de tomates cerises ou tomates raisins coupées en deux",
+      "1/2 t (125 ml) de roquefort ou autre fromage bleu émietté"
+    ],
+    "preparation": [
+      "PRÉPARATION DE LA VINAIGRETTE : Dans un petit bol, à l'aide d'un fouet, mélanger l'huile, le vinaigre de vin, la pâte d'anchois, l'ail, le poivre, la sauce Worcestershire et le sel. (Vous pouvez préparer la vinaigrette à l'avance et la couvrir. Elle se conservera jusqu'au lendemain au réfrigérateur.)",
+      "PRÉPARATION DES CROÛTONS : Dans un bol, mélanger les cubes de pain, l'huile, l'ail, le sel et le poivre. Étendre les cubes de pain sur une plaque de cuisson et cuire au four préchauffé à 400°F (200°C) pendant environ 12 minutes ou jusqu'à ce qu'ils soient dorés. Laisser refroidir. (Vous pouvez préparer les croûtons à l'avance et les mettre dans un contenant hermétique. Ils se conserveront jusqu'au lendemain à la température ambiante.)",
+      "PRÉPARATION DE LA SALADE : Dans un grand bol, mélanger la laitue et la vinaigrette César. Ajouter les croûtons, le bacon, les tomates et le roquefort et mélanger délicatement.",
+      "Note : Portions : 8. Préparation : 30 min. Cuisson : 12 min. Fait partie du menu pour 8."
+    ]
+  },
+  {
+    "id": 6597,
+    "livreId": 28,
+    "titre": "Petits shortcakes au chocolat et aux fraises",
+    "page": 88,
+    "categorie": "Dessert, Fruits, Chocolat, Barbecue",
+    "ingredientPrincipal": "Fraises",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Shortcakes-choco88.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "BISCUITS AU CHOCOLAT",
+      "2 1/4 t (560 ml) de farine",
+      "1/2 t (125 ml) de poudre de cacao non sucrée",
+      "1/2 t + 2 c. à thé (135 ml) de sucre",
+      "2 1/2 c. à thé (12 ml) de poudre à pâte",
+      "1/2 c. à thé (2 ml) de bicarbonate de sodium",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/2 t (125 ml) de beurre non salé froid, coupé en cubes",
+      "1 t (250 ml) de babeurre",
+      "1 oeuf",
+      "1 c. à thé (5 ml) de vanille",
+      "1 c. à table (15 ml) de crème à 35 %",
+      "GARNITURE AUX FRAISES ET AU CHOCOLAT",
+      "3 t (750 ml) de fraises coupées en tranches",
+      "3 c. à table (45 ml) de sucre",
+      "4 t (1 L) de crème glacée à la vanille",
+      "1/2 t (125 ml) de sauce au chocolat"
+    ],
+    "preparation": [
+      "PRÉPARATION DES BISCUITS : Dans un grand bol, mélanger la farine, la poudre de cacao, 1/2 t (125 ml) du sucre, la poudre à pâte, le bicarbonate de sodium et le sel. Ajouter le beurre et, à l'aide d'un coupe-pâte ou de deux couteaux, travailler la préparation jusqu'à ce qu'elle ait la texture d'une chapelure grossière. Dans un bol, à l'aide d'un fouet, mélanger le babeurre, l'oeuf et la vanille. Ajouter le mélange de babeurre à la préparation de farine et mélanger à l'aide d'une fourchette jusqu'à ce que la pâte commence à se tenir. Avec les mains farinées, façonner la pâte en boule.",
+      "Sur une surface légèrement farinée, pétrir délicatement la pâte 10 fois, puis l'aplatir en un disque d'environ 1 po (2,5 cm) d'épaisseur. À l'aide d'un emporte-pièce rond de 3 po (8 cm) de diamètre, découper des cercles dans la pâte (rassembler les retailles, les aplatir de nouveau et découper d'autres cercles dans la pâte de manière à obtenir huit cercles en tout). Mettre les cercles de pâte sur une plaque de cuisson tapissée de papier-parchemin, les badigeonner de la crème et les parsemer du reste du sucre. Cuire au centre du four préchauffé à 400°F (200°C) de 15 à 20 minutes ou jusqu'à ce que les biscuits aient gonflé et qu'un cure-dents inséré au centre en ressorte propre. Mettre la plaque de cuisson sur une grille et laisser refroidir. (Vous pouvez préparer les biscuits à l'avance. Ils se conserveront jusqu'à 6 heures à la température ambiante.)",
+      "PRÉPARATION DE LA GARNITURE : Entre-temps, mélanger les fraises et le sucre. Couvrir et laisser reposer pendant 20 minutes à la température ambiante ou jusqu'à ce que les fraises deviennent juteuses. (Vous pouvez préparer les fraises à l'avance. Elles se conserveront jusqu'au lendemain au réfrigérateur.)",
+      "ASSEMBLAGE : Couper les biscuits refroidis en deux horizontalement. Garnir la partie inférieure des biscuits du mélange de fraises et de la crème glacée. Couvrir de la partie supérieure des biscuits et arroser de la sauce au chocolat.",
+      "Note : Menu pour 8. Portions : 8. Préparation : 45 min. Cuisson : 15 à 20 min. Repos : 20 min (fraises)."
+    ]
+  },
+  {
+    "id": 6598,
+    "livreId": 28,
+    "titre": "Tranches de courgettes frites",
+    "page": 91,
+    "categorie": "Accompagnement, Légumes, Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Courgettes",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Courgettes-frites91.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/2 t + 1/3 t (205 ml) de farine",
+      "1 c. à thé (5 ml) de poudre à pâte",
+      "1/4 c. à thé + 1/2 c. à thé (3 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "3/4 t (180 ml) d'eau",
+      "2 petites courgettes (8 oz/250 g en tout)",
+      "huile végétale"
+    ],
+    "preparation": [
+      "Dans un grand bol, à l'aide d'un fouet, mélanger 1/2 t (125 ml) de la farine, la poudre à pâte, 1/4 c. à thé (1 ml) du sel et le poivre. Ajouter l'eau et fouetter jusqu'à ce que la pâte soit lisse. Couvrir et laisser reposer pendant 1 heure à la température ambiante.",
+      "À l'aide d'une mandoline, couper les courgettes sur le biais en tranches très fines. Dans un bol peu profond, mélanger le reste de la farine et du sel. Dans une grande casserole profonde ou une friteuse, chauffer l'huile à 350°F (180°C).",
+      "Fouetter la pâte légèrement. À l'aide d'une pince, passer les tranches de courgettes une à une dans le mélange de farine (secouer pour enlever l'excédent), puis les tremper dans la pâte (laisser égoutter l'excédent). Plonger les tranches de courgettes, environ six à la fois, dans l'huile chaude et les frire pendant environ 1 1/2 minute ou jusqu'à ce qu'elles soient croustillantes et légèrement dorées (au besoin, retirer les résidus de pâte cuite entre chaque cuisson). Égoutter les tranches de courgettes sur une plaque de cuisson tapissée d'essuie-tout. Réserver au chaud jusqu'au moment de servir.",
+      "Note : Le secret pour faire de belles tranches de courgettes très fines : utiliser une mandoline (dans les boutiques d'accessoires de cuisine et dans les épiceries asiatiques). Et, pour réussir cet accompagnement typique, il est bien sûr recommandé d'avoir une friteuse. Quantité : environ 90 morceaux. Préparation : 25 min. Repos : 1 h. Cuisson : 30 min. Menu pour 8 : tranches de courgettes frites, salade grecque aux tomates et au fromage feta, olives au citron et à l'origan, tzatziki à la menthe et pains pitas, feuilles de vigne farcies, salade d'aubergines grillées aux noix de Grenoble, mini-poivrons grillés, filets de doré grillés à l'origan, pouding au lait, aux noix de Grenoble et à la cannelle."
+    ]
+  },
+  {
+    "id": 6599,
+    "livreId": 28,
+    "titre": "Salade grecque aux tomates et au fromage feta",
+    "page": 93,
+    "categorie": "Salade, Légumes, Barbecue",
+    "ingredientPrincipal": "Tomates",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Olives-et-salade-grecque93-et-salade-aubergines95.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "8 petites tomates",
+      "12 olives noires séchées au soleil (de type marocaines ou grecques)",
+      "1/4 concombre anglais coupé en tranches fines",
+      "12 oz (375 g) de fromage feta émietté",
+      "1/4 t (60 ml) d'huile d'olive",
+      "1 c. à table (15 ml) de persil frais, haché"
+    ],
+    "preparation": [
+      "Couper chaque tomate en huit quartiers en partant de la tige vers la base et en laissant la base intacte, de manière à ouvrir la tomate comme une fleur. Disposer les tomates dans une assiette de service.",
+      "Mettre une olive au centre de chaque tomate et parsemer le reste des olives autour des tomates. Ajouter les tranches de concombre et parsemer du fromage feta. Arroser de l'huile et parsemer du persil.",
+      "Note : Portions : 8. Préparation : 15 min. Cuisson : aucune. Menu pour 8."
+    ]
+  },
+  {
+    "id": 6600,
+    "livreId": 28,
+    "titre": "Olives au citron et à l'origan",
+    "page": 93,
+    "categorie": "Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Olives",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Olives-et-salade-grecque93-et-salade-aubergines95.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 c. à table (30 ml) d'huile d'olive",
+      "1/4 t (60 ml) d'oignon rouge haché finement",
+      "2 gousses d'ail hachées finement",
+      "1 1/2 t (375 ml) de grosses olives vertes, égouttées",
+      "1 c. à table (15 ml) d'origan frais, haché",
+      "2 c. à table (30 ml) de jus de citron",
+      "quartiers de citron"
+    ],
+    "preparation": [
+      "Dans un poêlon, chauffer l'huile à feu moyen. Ajouter l'oignon rouge et l'ail et cuire, en brassant de temps à autre, pendant environ 3 minutes ou jusqu'à ce qu'ils aient ramolli. Ajouter les olives et l'origan et cuire, en brassant, pendant environ 3 minutes ou jusqu'à ce qu'elles soient chaudes et bien enrobées. Ajouter le jus de citron et cuire pendant 1 minute ou jusqu'à ce que le liquide se soit évaporé. Mettre les olives dans un bol de service. Garnir des quartiers de citron.",
+      "Note : Quantité : 1 1/2 t (375 ml). Préparation : 10 min. Cuisson : 7 min. Menu pour 8."
+    ]
+  },
+  {
+    "id": 6601,
+    "livreId": 28,
+    "titre": "Tzatziki à la menthe",
+    "page": 93,
+    "categorie": "Sauce et vinaigrette, Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Yogourt",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 t (500 ml) de yogourt nature épais (de type balkan)",
+      "1 gousse d'ail hachée finement",
+      "1 c. à table (15 ml) de menthe fraîche, hachée",
+      "1 c. à table (15 ml) d'huile d'olive",
+      "1/4 c. à thé (1 ml) de sel",
+      "1/2 t (125 ml) de concombre pelé, épépiné et coupé en dés"
+    ],
+    "preparation": [
+      "Mettre 2 t (500 ml) de yogourt nature épais dans une passoire fine tapissée d'étamine (coton à fromage) et placée sur un bol. Couvrir et laisser égoutter au réfrigérateur pendant environ 2 heures ou jusqu'à ce que le yogourt ait épaissi (jeter le liquide). Dans le bol, mélanger le yogourt, l'ail, la menthe, l'huile, le sel et le concombre. (Vous pouvez préparer le tzatziki à l'avance et le couvrir. Il se conservera jusqu'à 2 jours au réfrigérateur.)",
+      "Note : Recette « Pour compléter délicieusement ». Donne environ 2 t (500 ml)."
+    ]
+  },
+  {
+    "id": 6602,
+    "livreId": 28,
+    "titre": "Feuilles de vigne farcies",
+    "page": 94,
+    "categorie": "Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Feuilles de vigne",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Feuilles-vigne94.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "1/3 t (80 ml) d'huile d'olive",
+      "3 oignons verts coupés en tranches fines",
+      "2 gousses d'ail hachées finement",
+      "1 oignon haché finement",
+      "2/3 t (160 ml) de riz à grain rond",
+      "2 c. à table (30 ml) de raisins de Corinthe",
+      "2 c. à table (30 ml) de pignons",
+      "2 c. à table (30 ml) de jus de citron",
+      "1/2 c. à thé (2 ml) de sel",
+      "1/4 c. à thé (1 ml) de cannelle moulue",
+      "1 t (250 ml) d'eau bouillante",
+      "1 c. à table (15 ml) d'aneth frais, haché",
+      "1 c. à table (15 ml) de menthe fraîche, hachée",
+      "1 pot de feuilles de vigne (500 ml)"
+    ],
+    "preparation": [
+      "Dans un poêlon, chauffer la moitié de l'huile à feu moyen. Ajouter les oignons verts, l'ail et l'oignon et cuire, en brassant de temps à autre, pendant environ 5 minutes ou jusqu'à ce qu'ils aient ramolli. Ajouter le riz, les raisins de Corinthe, les pignons, le jus de citron, le sel et la cannelle et mélanger. Verser l'eau bouillante et porter à ébullition. Couvrir, réduire à feu doux et laisser mijoter pendant environ 10 minutes ou jusqu'à ce que le riz ait ramolli légèrement. Ajouter l'aneth et la menthe et mélanger. Laisser refroidir.",
+      "Entre-temps, égoutter et séparer les feuilles de vigne. Mettre 32 des plus grosses feuilles intactes dans un grand bol rempli d'eau bouillante (réserver le reste des feuilles) et laisser tremper pendant 10 minutes. Égoutter et refroidir sous l'eau froide. Égoutter de nouveau et éponger à l'aide d'essuie-tout.",
+      "Étendre une feuille de vigne, le côté brillant dessous, sur une surface de travail. Mettre 1 c. à table (15 ml) de la garniture au riz au centre de la feuille, près de la tige. Replier les côtés de la feuille sur la garniture au riz, puis rouler. Procéder de la même manière avec le reste des feuilles de vigne et de la garniture au riz. Déposer les rouleaux de feuilles de vigne, l'ouverture dessous, dans un poêlon.",
+      "Arroser les rouleaux de feuilles de vigne du reste de l'huile, puis ajouter suffisamment d'eau dans le poêlon pour les couvrir aux deux tiers. Couvrir de quelques feuilles de vigne réservées. Couvrir le poêlon et porter à ébullition. Réduire le feu et laisser mijoter pendant environ 35 minutes ou jusqu'à ce que le riz soit tendre et que presque tout le liquide soit absorbé. Retirer le couvercle et laisser refroidir. (Vous pouvez préparer les feuilles de vigne à l'avance et les mettre dans un contenant hermétique. Elles se conserveront jusqu'à 2 jours au réfrigérateur.)",
+      "Note : On trouve les feuilles de vigne en pot dans les épiceries grecques et moyen-orientales. Pour se simplifier la tâche, on peut également se procurer des feuilles de vigne déjà farcies dans ces épiceries et même dans certains supermarchés. Quantité : 32 morceaux. Préparation : 1 h. Trempage : 10 min. Cuisson : 50 min."
+    ]
+  },
+  {
+    "id": 6603,
+    "livreId": 28,
+    "titre": "Salade d'aubergines grillées aux noix de Grenoble",
+    "page": 95,
+    "categorie": "Salade, Légumes, Entrée et hors-d'oeuvre, Barbecue",
+    "ingredientPrincipal": "Aubergines",
+    "image": "livres/028-coup-de-pouce-cuisine-barbecue/images/Olives-et-salade-grecque93-et-salade-aubergines95.jpeg",
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "2 aubergines (2 lb/1 kg en tout)",
+      "4 oignons verts coupés en tranches fines",
+      "1/4 t (60 ml) de persil frais, haché",
+      "1/4 t (60 ml) de coriandre fraîche, hachée",
+      "2 gousses d'ail hachées finement",
+      "1/4 t (60 ml) d'huile d'olive",
+      "2 c. à table (30 ml) de jus de citron",
+      "3/4 c. à thé (4 ml) de sel",
+      "1/4 c. à thé (1 ml) de poivre noir du moulin",
+      "1/3 t (80 ml) de noix de Grenoble grillées, hachées grossièrement"
+    ],
+    "preparation": [
+      "À l'aide d'une fourchette, piquer les aubergines sur toute leur surface. Régler le barbecue au gaz à puissance moyenne-faible. Mettre les aubergines sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 50 minutes ou jusqu'à ce que les aubergines aient ramolli et que leur peau soit noircie (les retourner souvent). Laisser refroidir dans une assiette.",
+      "Peler les aubergines refroidies (jeter la peau et le jus) et les hacher grossièrement. Mettre les aubergines dans un bol de service. Ajouter les oignons verts, le persil, la coriandre, l'ail, l'huile, le jus de citron, le sel et le poivre et mélanger. (Vous pouvez préparer la salade d'aubergines à l'avance et la couvrir. Elle se conservera jusqu'à 8 heures au réfrigérateur.) Au moment de servir, parsemer la salade d'aubergines des noix de Grenoble.",
+      "Note : Quantité : 3 1/2 t (875 ml). Préparation : 20 min. Cuisson : 50 min. Menu pour 8."
+    ]
+  },
+  {
+    "id": 9407,
+    "livreId": 28,
+    "titre": "Mini-poivrons grillés",
+    "page": 95,
+    "categorie": "Accompagnement, Légumes, Barbecue",
+    "ingredientPrincipal": "Poivrons",
+    "image": null,
+    "favori": false,
+    "note": null,
+    "statut": null,
+    "source": null,
+    "ingredients": [
+      "12 à 16 mini-poivrons rouges et jaunes",
+      "1 c. à table (15 ml) d'huile d'olive",
+      "sel (facultatif)"
+    ],
+    "preparation": [
+      "Badigeonner 12 à 16 mini-poivrons rouges et jaunes de l'huile d'olive. Régler le barbecue au gaz à puissance moyenne. Mettre les mini-poivrons sur la grille huilée du barbecue et fermer le couvercle. Cuire pendant environ 8 minutes ou jusqu'à ce que les poivrons aient ramolli et soient marqués (les retourner de temps à autre). Disposer les poivrons dans un plateau de service. (Si on a utilisé de gros poivrons, les laisser refroidir suffisamment pour pouvoir les manipuler, puis les couper en grosses lanières.) Saler, si désiré. Servir les poivrons chauds, tièdes ou à la température ambiante.",
+      "Note : Recette « Pour compléter délicieusement ». 8 portions. Pour faire joli, on choisit ici les mignons petits poivrons de couleur disponibles dans les marchés l'été (sinon, on peut les remplacer par 4 ou 5 gros poivrons)."
+    ]
+  }
+
+  
+]
+
+
