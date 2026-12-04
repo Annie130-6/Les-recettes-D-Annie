@@ -1,75 +1,319 @@
 [
-{"id": 6531, "livreId": 28, "titre": "Brochettes d'agneau aux figues", "page": 32, "categorie": "Agneau", "ingredientPrincipal": "agneau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6532, "livreId": 28, "titre": "Carrés d'agneau à la gremolata", "page": 31, "categorie": "Agneau", "ingredientPrincipal": "agneau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6533, "livreId": 28, "titre": "Côtelettes d'agneau et légumes grillés aux fines herbes", "page": 33, "categorie": "Agneau", "ingredientPrincipal": "agneau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6534, "livreId": 28, "titre": "Gigot d'agneau grillé, sauce à l'abricot et au poivron", "page": 81, "categorie": "Agneau", "ingredientPrincipal": "agneau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6535, "livreId": 28, "titre": "Médaillons d'agneau, beurre à la menthe", "page": 31, "categorie": "Agneau", "ingredientPrincipal": "agneau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6536, "livreId": 28, "titre": "Bifteck de surlonge fumé, sauce crémeuse au raifort", "page": 25, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6537, "livreId": 28, "titre": "Biftecks d'aloyau au poivre", "page": 27, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6538, "livreId": 28, "titre": "Biftecks d'aloyau au sel fumé", "page": 85, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6539, "livreId": 28, "titre": "Biftecks de contre-filet, beurre au bleu", "page": 26, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6540, "livreId": 28, "titre": "Brochettes de boeuf haché, sauce au concombre", "page": 29, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6541, "livreId": 28, "titre": "Médaillons de boeuf grillés, beurre au poivre et au parmesan", "page": 23, "categorie": "Boeuf", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6542, "livreId": 28, "titre": "Aïoli au basilic", "page": 79, "categorie": "Condiments et salsa", "ingredientPrincipal": "basilic", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6543, "livreId": 28, "titre": "Mayonnaise aux légumes", "page": 45, "categorie": "Condiments et salsa", "ingredientPrincipal": "légumes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6544, "livreId": 28, "titre": "Tzatziki à la menthe", "page": 93, "categorie": "Condiments et salsa", "ingredientPrincipal": "yogourt", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6545, "livreId": 28, "titre": "Petits shortcakes au chocolat et aux fraises", "page": 88, "categorie": "Desserts", "ingredientPrincipal": "fraises", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6546, "livreId": 28, "titre": "Pouding au lait, aux noix de Grenoble et à la cannelle", "page": 97, "categorie": "Desserts", "ingredientPrincipal": "noix de Grenoble", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6547, "livreId": 28, "titre": "Tarte rustique aux pêches", "page": 82, "categorie": "Desserts", "ingredientPrincipal": "pêches", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6548, "livreId": 28, "titre": "Feuilles de vigne farcies", "page": 94, "categorie": "Entrées et hors-d'oeuvre", "ingredientPrincipal": "feuilles de vigne", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6549, "livreId": 28, "titre": "Melon et prosciutto", "page": 79, "categorie": "Entrées et hors-d'oeuvre", "ingredientPrincipal": "melon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6550, "livreId": 28, "titre": "Olives au citron et à l'origan", "page": 93, "categorie": "Entrées et hors-d'oeuvre", "ingredientPrincipal": "olives", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6551, "livreId": 28, "titre": "Frites au four", "page": 86, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "pommes de terre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6552, "livreId": 28, "titre": "Frites et mayonnaise à la moutarde", "page": 86, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "pommes de terre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6553, "livreId": 28, "titre": "Légumes grillés à l'espagnole", "page": 52, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "légumes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6554, "livreId": 28, "titre": "Mini-poivrons grillés", "page": 95, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "poivrons", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6555, "livreId": 28, "titre": "Nouilles de riz à la coriandre", "page": 14, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "nouilles de riz", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6556, "livreId": 28, "titre": "Oignons caramélisés au balsamique", "page": 23, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "oignons", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6557, "livreId": 28, "titre": "Pommes de terre à l'huile d'olive", "page": 82, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "pommes de terre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6558, "livreId": 28, "titre": "Pommes de terre grillées", "page": 23, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "pommes de terre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6559, "livreId": 28, "titre": "Tranches de courgettes frites", "page": 91, "categorie": "Légumes et accompagnements", "ingredientPrincipal": "courgettes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6560, "livreId": 28, "titre": "Darnes de flétan, relish au maïs et aux poivrons", "page": 48, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "flétan", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6561, "livreId": 28, "titre": "Filet de saumon grillé, sauce au concombre et à l'aneth", "page": 41, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "saumon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6562, "livreId": 28, "titre": "Filets de doré grillés à l'origan", "page": 96, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "doré", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6563, "livreId": 28, "titre": "Filets de saumon grillés, mayonnaise aux légumes", "page": 45, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "saumon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6564, "livreId": 28, "titre": "Filets de thon à la mangue et au cari", "page": 43, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "thon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6565, "livreId": 28, "titre": "Filets de truite, salsa aux tomates et aux tomatilles", "page": 44, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "truite", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6566, "livreId": 28, "titre": "Mini-brochettes de crevettes, sauce cocktail classique", "page": 46, "categorie": "Poissons et fruits de mer", "ingredientPrincipal": "crevettes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6567, "livreId": 28, "titre": "Côtelettes de porc à l'ananas", "page": 34, "categorie": "Porc", "ingredientPrincipal": "porc", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6568, "livreId": 28, "titre": "Côtelettes de porc, sauce aux pêches", "page": 36, "categorie": "Porc", "ingredientPrincipal": "porc", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6569, "livreId": 28, "titre": "Côtes levées, sauce barbecue", "page": 36, "categorie": "Porc", "ingredientPrincipal": "porc", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6570, "livreId": 28, "titre": "Salade César au bacon et au roquefort", "page": 87, "categorie": "Salades", "ingredientPrincipal": "laitue", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6571, "livreId": 28, "titre": "Salade d'aubergine, de tomates et de mozzarella", "page": 57, "categorie": "Salades", "ingredientPrincipal": "aubergine", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6572, "livreId": 28, "titre": "Salade d'aubergines grillées aux noix de Grenoble", "page": 95, "categorie": "Salades", "ingredientPrincipal": "aubergine", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6573, "livreId": 28, "titre": "Salade de chou et de pomme", "page": 67, "categorie": "Salades", "ingredientPrincipal": "chou", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6574, "livreId": 28, "titre": "Salade de nouilles de riz au gingembre et aux agrumes", "page": 43, "categorie": "Salades", "ingredientPrincipal": "nouilles de riz", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6575, "livreId": 28, "titre": "Salade de pâtes aux légumes grillés, vinaigrette à l'ail rôti", "page": 55, "categorie": "Salades", "ingredientPrincipal": "pâtes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6576, "livreId": 28, "titre": "Salade de pommes de terre nouvelles", "page": 11, "categorie": "Salades", "ingredientPrincipal": "pommes de terre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6577, "livreId": 28, "titre": "Salade de poulet grillé à l'orge", "page": 12, "categorie": "Salades", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6578, "livreId": 28, "titre": "Salade de poulet, d'endives et de verdures, sauce crémeuse au tahini", "page": 16, "categorie": "Salades", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6579, "livreId": 28, "titre": "Salade de verdures du potager", "page": 82, "categorie": "Salades", "ingredientPrincipal": "verdures", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6580, "livreId": 28, "titre": "Salade grecque aux tomates et au fromage feta", "page": 93, "categorie": "Salades", "ingredientPrincipal": "tomates", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6581, "livreId": 28, "titre": "Salade libanaise aux courgettes et aux poivrons grillés", "page": 56, "categorie": "Salades", "ingredientPrincipal": "courgettes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6582, "livreId": 28, "titre": "Fajitas au bifteck et aux légumes grillés", "page": 74, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6583, "livreId": 28, "titre": "Hamburgers au dindon à la thaïe", "page": 70, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "dindon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6584, "livreId": 28, "titre": "Hamburgers au saumon, mayonnaise tartare", "page": 61, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "saumon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6585, "livreId": 28, "titre": "Hamburgers aux lentilles et au cari", "page": 62, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "lentilles", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6586, "livreId": 28, "titre": "Pitas au boeuf et aux légumes grillés", "page": 66, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "boeuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6587, "livreId": 28, "titre": "Pitas aux légumes grillés à la grecque", "page": 68, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "légumes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6588, "livreId": 28, "titre": "Sandwichs au dindon grillé, sauce César", "page": 73, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "dindon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6589, "livreId": 28, "titre": "Sandwichs au filet de saumon grillé à la lime", "page": 67, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "saumon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6590, "livreId": 28, "titre": "Sandwichs au poulet grillé, mayonnaise aux câpres", "page": 65, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6591, "livreId": 28, "titre": "Sandwichs roulés au poulet grillé, salsa à la tomate et au maïs", "page": 71, "categorie": "Sandwichs et hamburgers", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6592, "livreId": 28, "titre": "Sauce à l'abricot et au poivron", "page": 81, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "abricot", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6593, "livreId": 28, "titre": "Sauce au cari", "page": 43, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "cari", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6594, "livreId": 28, "titre": "Sauce au concombre", "page": 29, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "concombre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6595, "livreId": 28, "titre": "Sauce au concombre et à l'aneth", "page": 41, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "concombre", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6596, "livreId": 28, "titre": "Sauce César", "page": 73, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "mayonnaise", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6597, "livreId": 28, "titre": "Vinaigrette à l'ail rôti", "page": 55, "categorie": "Sauces et vinaigrettes", "ingredientPrincipal": "ail", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6598, "livreId": 28, "titre": "Ailes de poulet à la thaïe", "page": 9, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6599, "livreId": 28, "titre": "Brochettes de poulet au citron et à l'ail", "page": 18, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6600, "livreId": 28, "titre": "Brochettes de poulet aux pommes", "page": 15, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6601, "livreId": 28, "titre": "Poitrines de poulet grillées, sauce au yogourt et au concombre", "page": 13, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6602, "livreId": 28, "titre": "Poulet à la citronnelle et au gingembre", "page": 14, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 6603, "livreId": 28, "titre": "Poulet barbecue classique", "page": 11, "categorie": "Volaille", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"}
+{
+  "id": 6531,
+  "livreId": 28,
+  "titre": "Filets de porc, sauce aux champignons",
+  "page": 8,
+  "categorie": "Porc",
+  "ingredientPrincipal": "porc",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Porc-champignons8.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 paquet de mélange de champignons séchés (14 g)",
+    "2 filets de porc (environ 1 lb/500 g en tout)",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "2 c. à table (30 ml) d'huile végétale",
+    "1 échalote française hachée finement ou 1/2 oignon haché finement",
+    "3 gousses d'ail hachées finement",
+    "2 c. à table (30 ml) de brandy ou de bouillon de poulet",
+    "2 c. à table (30 ml) de crème à 10 %"
+  ],
+  "preparation": [
+    "Dans un petit bol à l'épreuve de la chaleur, faire tremper les champignons dans 1 t (250 ml) d'eau bouillante pendant environ 10 minutes ou jusqu'à ce qu'ils aient ramolli. À l'aide d'une écumoire, retirer les champignons de l'eau, les éponger et les hacher grossièrement. Réserver. Dans une passoire fine placée sur une tasse à mesurer, filtrer le liquide des champignons. Ajouter suffisamment d'eau dans la tasse pour obtenir 3/4 t (180 ml) de liquide. Réserver.",
+    "Parsemer les filets de porc du sel et du poivre. Dans un grand poêlon allant au four, chauffer la moitié de l'huile à feu moyen-vif. Ajouter les filets de porc et les faire dorer de tous les côtés pendant environ 6 minutes. Poursuivre la cuisson au four préchauffé à 400°F (200°C) pendant environ 15 minutes ou jusqu'à ce que le porc soit encore légèrement rosé à l'intérieur. Mettre les filets de porc dans une assiette et les couvrir de papier d'aluminium, sans serrer. Laisser reposer pendant 5 minutes, puis les couper en tranches de 1 po (2,5 cm) d'épaisseur.",
+    "Entre-temps, dans le poêlon, chauffer le reste de l'huile à feu moyen-doux. Ajouter l'échalote, l'ail et les champignons réservés et cuire, en brassant de temps à autre, pendant environ 6 minutes ou jusqu'à ce que les légumes soient dorés et aient ramolli. Ajouter le brandy et laisser bouillir pendant environ 30 secondes ou jusqu'à ce qu'il soit presque entièrement évaporé. Ajouter le liquide des champignons réservé et la crème et laisser mijoter pendant 10 minutes ou jusqu'à ce que la sauce ait réduit à environ 1/2 t (125 ml). Ajouter le jus de cuisson des filets de porc et mélanger. Servir le porc avec la sauce aux champignons."
+  ]
+},
+{
+  "id": 6532,
+  "livreId": 28,
+  "titre": "Linguine, sauce crémeuse au saumon fumé",
+  "page": 10,
+  "categorie": "Pâtes",
+  "ingredientPrincipal": "saumon fumé",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Linguine-saumon10.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "16 oz (500 g) de linguine",
+    "1 1/2 t (375 ml) de crème à 35 %",
+    "1 c. à thé (5 ml) de flocons d'oignon séché",
+    "1 paquet d'asperges surgelées, décongelées et coupées en morceaux de 3/4 po (2 cm) (10 oz/300 g)",
+    "2 paquets de pavé de saumon fumé (de type Atkins), la chair émiettée (135 g chacun) ou 9 oz (270 g) de saumon fumé en tranches, coupé en lanières",
+    "1 t (250 ml) de parmesan râpé",
+    "sel et poivre noir du moulin"
+  ],
+  "preparation": [
+    "Dans une grande casserole d'eau bouillante salée, cuire les pâtes de 8 à 10 minutes ou jusqu'à ce qu'elles soient al dente. Égoutter les pâtes et les remettre dans la casserole.",
+    "Entre-temps, dans une autre casserole, porter à ébullition la crème et les flocons d'oignon. Ajouter les asperges et le saumon fumé et cuire à feu doux jusqu'à ce qu'ils soient chauds. Retirer du feu, ajouter 1/2 t (125 ml) du parmesan et mélanger. Saler et poivrer. Ajouter la sauce aux pâtes égouttées et mélanger pour bien les enrober. Parsemer chaque portion du reste du parmesan."
+  ]
+},
+{
+  "id": 6533,
+  "livreId": 28,
+  "titre": "Filets de tilapia aux fines herbes à l'italienne",
+  "page": 11,
+  "categorie": "Poisson",
+  "ingredientPrincipal": "tilapia",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Tilapia11.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 filets de tilapia ou autre poisson blanc (environ 1 1/2 lb/750 g en tout)",
+    "2 c. à table (30 ml) de mayonnaise légère",
+    "2 c. à thé (10 ml) de jus de citron",
+    "1 c. à thé (5 ml) de mélange de fines herbes séchées à l'italienne",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin"
+  ],
+  "preparation": [
+    "À l'aide d'essuie-tout, éponger les filets de tilapia et les étendre sur une plaque de cuisson huilée. Dans un petit bol, mélanger la mayonnaise, le jus de citron, le mélange de fines herbes, le sel et le poivre. Badigeonner les filets de tilapia du mélange de mayonnaise.",
+    "Cuire sous le gril préchauffé du four pendant environ 8 minutes ou jusqu'à ce que la chair du poisson se défasse facilement à la fourchette."
+  ]
+},
+{
+  "id": 6534,
+  "livreId": 28,
+  "titre": "Salade verte au radicchio",
+  "page": 11,
+  "categorie": "Salade",
+  "ingredientPrincipal": "laitue",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 c. à table (30 ml) d'huile d'olive",
+    "1 c. à table (15 ml) de vinaigre de vin rouge",
+    "1 c. à thé (5 ml) de moutarde de Dijon",
+    "1 pincée de sucre",
+    "1 pincée de sel",
+    "1 pincée de poivre noir du moulin",
+    "6 t (1,5 L) de laitue Boston déchiquetée",
+    "1 t (250 ml) de radicchio déchiqueté",
+    "1/2 t (125 ml) de céleri coupé en tranches"
+  ],
+  "preparation": [
+    "Dans un grand bol, à l'aide d'un fouet, mélanger l'huile d'olive, le vinaigre de vin rouge, la moutarde de Dijon et 1 pincée chacun de sucre, de sel et de poivre noir du moulin. Ajouter la laitue Boston, le radicchio et le céleri et mélanger pour bien enrober tous les ingrédients."
+  ]
+},
+{
+  "id": 6535,
+  "livreId": 28,
+  "titre": "Poulet et riz à la mexicaine",
+  "page": 12,
+  "categorie": "Poulet",
+  "ingredientPrincipal": "poulet",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Poulet-riz12.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "8 hauts de cuisses de poulet désossés, la peau et le gras enlevés (environ 1 1/2 lb/750 g en tout)",
+    "1 1/2 t (375 ml) de salsa",
+    "1/4 t (60 ml) de piments chilis en conserve (de type jalapeño), coupés en tranches",
+    "1 boîte de haricots rouges, égouttés et rincés (19 oz/540 ml)",
+    "1 1/2 t (375 ml) de riz brun cuit, chaud",
+    "coriandre fraîche, hachée (facultatif)"
+  ],
+  "preparation": [
+    "Dans un plat allant au four, mettre les hauts de cuisses de poulet. Badigeonner chacun de 2 c. à table (30 ml) de la salsa et les couvrir de la moitié des piments chilis. Cuire au four préchauffé à 375°F (190°C) de 20 à 25 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur.",
+    "Entre-temps, dans une casserole, chauffer le reste de la salsa et des piments chilis avec les haricots rouges pendant environ 2 minutes ou jusqu'à ce que les haricots soient chauds. Dans un grand bol, mélanger le riz avec la préparation de haricots rouges. Servir le poulet sur le riz. Garnir de coriandre, si désiré."
+  ]
+},
+{
+  "id": 6536,
+  "livreId": 28,
+  "titre": "Quesadillas aux crevettes",
+  "page": 13,
+  "categorie": "Sandwich",
+  "ingredientPrincipal": "crevettes",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Quesadillas-crevettes13.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 tortillas de 8 po (20 cm) de diamètre",
+    "1/3 t (80 ml) de hummus aux poivrons rouges",
+    "6 oz (180 g) de crevettes déveinées et décortiquées, cuites",
+    "1 pot de coeurs d'artichauts marinés, égouttés et hachés grossièrement (6 oz/170 ml)",
+    "4 oz (125 g) de fromage feta émietté",
+    "1 c. à thé (5 ml) d'huile végétale"
+  ],
+  "preparation": [
+    "Mettre les tortillas sur une surface de travail et les couvrir de l'hummus. Garnir la moitié de la surface des tortillas des crevettes, des coeurs d'artichauts et du fromage feta. Plier les tortillas en deux sur la garniture, en les pressant légèrement.",
+    "Dans un grand poêlon à surface antiadhésive, chauffer l'huile à feu moyen pendant 1 minute. Ajouter les quesadillas, deux à la fois, et cuire de 4 à 6 minutes ou jusqu'à ce qu'elles soient dorées et chaudes (les retourner à la mi-cuisson). Au moment de servir, couper les quesadillas en quatre pointes."
+  ]
+},
+{
+  "id": 6537,
+  "livreId": 28,
+  "titre": "Filets de saumon épicés aux graines de coriandre",
+  "page": 14,
+  "categorie": "Poisson",
+  "ingredientPrincipal": "saumon",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Saumon-coriandre14.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 filets de saumon, la peau enlevée (environ 1 1/2 lb/750 g en tout)",
+    "1 c. à table (15 ml) de graines de coriandre broyées grossièrement",
+    "1 c. à table (15 ml) de cassonade tassée",
+    "1 c. à thé (5 ml) de poivre au citron",
+    "quartiers de citron (facultatif)",
+    "coriandre fraîche (facultatif)"
+  ],
+  "preparation": [
+    "Étendre les filets de saumon sur une plaque de cuisson huilée. Dans un petit bol, mélanger les graines de coriandre, la cassonade et le poivre au citron. Parsemer uniformément les filets de saumon du mélange d'épices en frottant avec les doigts.",
+    "Cuire au four préchauffé à 450°F (230°C) de 8 à 12 minutes ou jusqu'à ce que la chair du saumon se défasse facilement à la fourchette. Garnir de quartiers de citron et de coriandre, si désiré.",
+    "Variante, filets de saumon aux graines de sésame : remplacer les graines de coriandre par 1 c. à table (15 ml) de graines de sésame grillées et 1/4 c. à thé (1 ml) de cumin moulu.",
+    "Note : on trouve le poivre au citron dans la plupart des supermarchés, au rayon des épices. Sinon, on peut le remplacer par une même quantité de poivre noir du moulin et de zeste de citron finement râpé (moitié-moitié)."
+  ]
+},
+{
+  "id": 6538,
+  "livreId": 28,
+  "titre": "Riz tropical",
+  "page": 14,
+  "categorie": "Riz",
+  "ingredientPrincipal": "riz brun",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "2 t (500 ml) de riz brun cuit, chaud",
+    "1 mangue hachée",
+    "1 c. à table (15 ml) de coriandre fraîche, hachée",
+    "1 c. à thé (5 ml) de zeste de citron râpé finement"
+  ],
+  "preparation": [
+    "Dans un bol, mélanger le riz brun, la mangue, la coriandre et le zeste de citron."
+  ]
+},
+{
+  "id": 6539,
+  "livreId": 28,
+  "titre": "Tofu grillé, sauce aux poivrons rouges",
+  "page": 15,
+  "categorie": "Végétarien",
+  "ingredientPrincipal": "tofu",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Tofu15.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 pot de poivrons rouges grillés (piments doux rôtis), égouttés, rincés et épongés (370 ml)",
+    "2 c. à table (30 ml) d'huile d'olive",
+    "2 c. à table (30 ml) d'eau",
+    "2 gousses d'ail hachées finement",
+    "1 c. à thé (5 ml) de paprika",
+    "1/4 c. à thé (1 ml) de sel",
+    "1/4 c. à thé (1 ml) de poivre noir du moulin",
+    "1 paquet de tofu extra-ferme, épongé et coupé en tranches de 1/2 po (1 cm) d'épaisseur (454 g)",
+    "1 c. à table (15 ml) d'huile végétale"
+  ],
+  "preparation": [
+    "Au robot culinaire, réduire en purée lisse les poivrons grillés, l'huile d'olive, l'eau, l'ail, le paprika, le sel et le poivre. Verser la purée de poivrons dans un plat en verre peu profond allant au four. Ajouter les tranches de tofu en les retournant pour bien les enrober et laisser mariner pendant 10 minutes à la température ambiante. (Vous pouvez préparer le tofu jusqu'à cette étape et le couvrir. Il se conservera jusqu'au lendemain au réfrigérateur.)",
+    "Racler la purée de poivrons qui couvre le tofu (la laisser dans le plat). Dans un poêlon, chauffer l'huile végétale à feu moyen-vif. Ajouter le tofu, quelques tranches à la fois, et cuire pendant environ 6 minutes ou jusqu'à ce qu'il soit doré (retourner les tranches de tofu à la mi-cuisson et ajouter de l'huile, au besoin). Déposer le tofu dans la purée de poivrons dans le plat et poursuivre la cuisson au four préchauffé à 350°F (180°C) pendant 15 minutes.",
+    "Note : le meilleur moyen d'obtenir la texture parfaite pour poêler le tofu est de le congeler. Pour ce faire, on le coupe en tranches de 1/2 po (1 cm) d'épaisseur, qu'on met en une seule couche dans un contenant hermétique (il se conservera jusqu'à 1 mois)."
+  ]
+},
+{
+  "id": 6540,
+  "livreId": 28,
+  "titre": "Couscous aux oignons verts",
+  "page": 15,
+  "categorie": "Accompagnement",
+  "ingredientPrincipal": "couscous",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "1 1/4 t (310 ml) d'eau",
+    "1/4 c. à thé (1 ml) de sel",
+    "1 t (250 ml) de couscous",
+    "2 oignons verts hachés"
+  ],
+  "preparation": [
+    "Dans une casserole, porter à ébullition l'eau et le sel. Ajouter le couscous et les oignons verts et mélanger. Retirer du feu, couvrir et laisser reposer pendant 5 minutes ou jusqu'à ce que le liquide soit absorbé. Détacher les grains avec une fourchette."
+  ]
+},
+{
+  "id": 6541,
+  "livreId": 28,
+  "titre": "Poulet et brocoli, sauce au citron",
+  "page": 16,
+  "categorie": "Poulet",
+  "ingredientPrincipal": "poulet",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Poulet-brocoli16.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "4 poitrines de poulet désossées, la peau et le gras enlevés (environ 1 1/4 lb/625 g en tout)",
+    "1 c. à table (15 ml) d'huile d'olive ou végétale",
+    "8 oz (250 g) de champignons coupés en tranches",
+    "1 citron",
+    "3 t (750 ml) de bouquets de brocoli",
+    "1 contenant de sauce Alfredo réfrigérée (de type O Sole Mio) (300 ml)",
+    "sel et poivre noir du moulin"
+  ],
+  "preparation": [
+    "Saler et poivrer les poitrines de poulet. Dans un grand poêlon, chauffer l'huile à feu moyen. Ajouter les poitrines de poulet et les champignons et cuire pendant 4 minutes ou jusqu'à ce que le poulet soit doré (retourner les poitrines à la mi-cuisson).",
+    "Entre-temps, râper le zeste du citron de manière à en obtenir 2 c. à thé (10 ml). Réserver le zeste de citron. Couper le citron en tranches. Ajouter le brocoli et les tranches de citron dans le poêlon. Couvrir et poursuivre la cuisson pendant 8 minutes ou jusqu'à ce que le poulet ait perdu sa teinte rosée à l'intérieur et que le brocoli soit tendre mais encore croquant. Répartir les poitrines de poulet et le brocoli dans les assiettes et réserver au chaud.",
+    "Dans le poêlon, ajouter la sauce Alfredo et le zeste de citron réservé. Poivrer et laisser mijoter jusqu'à ce que la sauce soit chaude. Napper les poitrines de poulet réservées de la sauce."
+  ]
+},
+{
+  "id": 6542,
+  "livreId": 28,
+  "titre": "Omelettes au bacon et au fromage de chèvre",
+  "page": 18,
+  "categorie": "Déjeuner",
+  "ingredientPrincipal": "oeufs",
+  "image": "livres/025-coup-de-pouce-cuisine-rapide-no-2-automne-200/images/Omelette-bacon18.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": null,
+  "ingredients": [
+    "8 oeufs",
+    "2 c. à table (30 ml) de ciboulette fraîche, hachée",
+    "2 c. à table (30 ml) de crème à 15 %",
+    "1 pincée de muscade moulue",
+    "5 tranches de bacon coupées en morceaux",
+    "4 c. à table (60 ml) de fromage de chèvre coupé en dés",
+    "brins de ciboulette fraîche (facultatif)",
+    "sel et poivre noir du moulin"
+  ],
+  "preparation": [
+    "Dans un bol, à l'aide d'un fouet, mélanger les oeufs, la ciboulette hachée et la crème. Saler, poivrer et ajouter la muscade. Réserver.",
+    "Dans un poêlon, cuire le bacon à feu moyen, en brassant de temps à autre, pendant 5 minutes ou jusqu'à ce qu'il soit croustillant. Mettre le bacon dans une assiette tapissée d'essuie-tout et laisser égoutter.",
+    "Dégraisser le poêlon en conservant environ 1 c. à thé (5 ml) du gras et chauffer à feu moyen. Dans le poêlon, verser 2/3 t (160 ml) de la préparation aux oeufs réservée, puis parsemer la moitié de l'omelette de 1 c. à table (15 ml) du fromage de chèvre et du quart du bacon. Cuire pendant 2 minutes, puis, à l'aide d'une spatule, plier l'omelette en deux sur la garniture. Poursuivre la cuisson pendant 2 minutes ou jusqu'à ce que les oeufs aient pris. Glisser l'omelette dans une assiette et réserver au chaud. Cuire les trois autres omelettes de la même manière. Au moment de servir, garnir chacune de brins de ciboulette, si désiré."
+  ]
+}
 ]
+
+
+
+
+  
