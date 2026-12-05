@@ -1049,7 +1049,7 @@ function toutesLesCategories() {
     "Accompagnement","Agneau","Apéro", "Asiatique","Autocuiseur",
     "Bœuf","Biscuits", "Boisson",
     "Canard", "Cerf", "Charcuterie","Comment faire","Conserve/Condiment","Crêpes", "Curry",
-    "Dessert","Dindon",
+    "Déjeuner", "Dessert","Dindon",
     "Entrée", "Été", "Fondue","Fromage maison","Fruits de mer","Fumoir", "Gateau",
     "Indien","Légumes",
     "Marinade","Mélange d'épices","Mexicain","Mijoteuse", "Mijoté", "Muffin",
