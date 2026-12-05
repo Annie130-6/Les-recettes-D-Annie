@@ -152,8 +152,17 @@
 {"id": 151, "titre": "La cuisine des Saisons de Clodine - Symphonie d'automne", "langue": "fr", "editeur": "TVA", "nbRecettes": 48, "statut": "En cours", "couverture": "livres/151-la-cuisine-des-saisons-de-clodine-symphonie-d-automne/images/Page-couverture.jpeg", "dossier": "151-la-cuisine-des-saisons-de-clodine-symphonie-d-automne"},
   {"id": 152, "titre": "Ricardo - L'automne qui fait du bien", "langue": "fr", "editeur": "Ricardo", "nbRecettes": 37, "statut": "Complet", "couverture": "livres/152-ricardo-l-automne-qui-fait-du-bien/images/Page-couverture.jpeg", "dossier": "152-ricardo-l-automne-qui-fait-du-bien"},
 {"id": 153, "titre": "Ricardo - En route vers l'été !", "langue": "fr", "editeur": "Ricardo", "nbRecettes": 38, "statut": "Complet", "couverture": "livres/153-ricardo-en-route-vers-l-ete/images/Page-couverture.jpeg", "dossier": "153-ricardo-en-route-vers-l-ete"},
-  {"id":154,"titre":"Ricardo - Une rentrée colorée","langue":"fr","editeur":"Ricardo","nbRecettes":45,"statut":"Complet","couverture":"livres/154-ricardo-une-rentree-coloree/images/Page-couverture.jpeg","dossier":"154-ricardo-une-rentree-coloree"}
-
+  {"id":154,"titre":"Ricardo - Une rentrée colorée","langue":"fr","editeur":"Ricardo","nbRecettes":45,"statut":"Complet","couverture":"livres/154-ricardo-une-rentree-coloree/images/Page-couverture.jpeg","dossier":"154-ricardo-une-rentree-coloree"},
+{
+  "id": 155,
+  "titre": "À compléter",
+  "langue": "français",
+  "editeur": "À compléter",
+  "nbRecettes": 0,
+  "statut": "En cours",
+  "couverture": "Page-couverture.jpeg",
+  "dossier": "155-à-compléter"
+}
 ]
 
 
