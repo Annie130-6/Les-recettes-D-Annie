@@ -153,17 +153,9 @@
   {"id": 152, "titre": "Ricardo - L'automne qui fait du bien", "langue": "fr", "editeur": "Ricardo", "nbRecettes": 37, "statut": "Complet", "couverture": "livres/152-ricardo-l-automne-qui-fait-du-bien/images/Page-couverture.jpeg", "dossier": "152-ricardo-l-automne-qui-fait-du-bien"},
 {"id": 153, "titre": "Ricardo - En route vers l'été !", "langue": "fr", "editeur": "Ricardo", "nbRecettes": 38, "statut": "Complet", "couverture": "livres/153-ricardo-en-route-vers-l-ete/images/Page-couverture.jpeg", "dossier": "153-ricardo-en-route-vers-l-ete"},
   {"id":154,"titre":"Ricardo - Une rentrée colorée","langue":"fr","editeur":"Ricardo","nbRecettes":45,"statut":"Complet","couverture":"livres/154-ricardo-une-rentree-coloree/images/Page-couverture.jpeg","dossier":"154-ricardo-une-rentree-coloree"},
-{
-  "id": 155,
-  "titre": "À compléter",
-  "langue": "français",
-  "editeur": "À compléter",
-  "nbRecettes": 0,
-  "statut": "En cours",
-  "couverture": "Page-couverture.jpeg",
-  "dossier": "155-à-compléter"
-}
-]
+{"id":155,"titre":"Tout simplement Clodine - Septembre 2011","langue":"fr","editeur":"Clodine","nbRecettes":0,"statut":"En cours","couverture":"livres/155-tout-simplement-clodine-septembre-2011/images/Page-couverture.jpeg","dossier":"155-tout-simplement-clodine-septembre-2011"}
+  
+ ]
 
 
   
