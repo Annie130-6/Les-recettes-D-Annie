@@ -45,20 +45,39 @@ async function chargerDonnees() {
     }
 
     // Chaque livre a son propre fichier : si l'un est abîmé, seul ce livre est touché.
+
+    // Chaque livre a son fichier principal, et peut avoir des fichiers supplémentaires (recettes-2.json, ...).
+    const FICHIERS_SUPPLEMENTAIRES = ["recettes-2.json"];
+
     const morceaux = await Promise.all(livres.map(async (livre) => {
       if (!livre.dossier) return [];
+      let resultat = [];
       try {
         const r = await fetch(`livres/${livre.dossier}/recettes.json?v=${version}`);
         if (!r.ok) throw new Error(`fichier introuvable (${r.status})`);
         const data = await r.json();
         if (!Array.isArray(data)) throw new Error("le fichier n'est pas une liste");
-        return data;
+        resultat = data;
       } catch (err) {
         echecs.push(`${livre.titre} (${err.message})`);
-        return [];
       }
+      // Fichiers supplémentaires : absents = normal, on ignore. Abîmés = avertissement.
+      for (const nom of FICHIERS_SUPPLEMENTAIRES) {
+        try {
+          const r = await fetch(`livres/${livre.dossier}/${nom}?v=${version}`);
+          if (r.status === 404) continue;
+          if (!r.ok) throw new Error(`erreur ${r.status}`);
+          const data = await r.json();
+          if (!Array.isArray(data)) throw new Error("le fichier n'est pas une liste");
+          resultat = resultat.concat(data);
+        } catch (err) {
+          echecs.push(`${livre.titre} / ${nom} (${err.message})`);
+        }
+      }
+      return resultat;
     }));
-
+    
+    
     recettes = morceaux.flat().sort((a, b) => a.id - b.id);
     if (echecs.length) {
       afficherAvertissement(`⚠️ ${echecs.length} livre(s) n'ont pas pu être chargés : ${echecs.join(" ; ")}`);
