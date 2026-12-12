@@ -9938,7 +9938,25 @@
     "1 c. à thé de sel",
     "1 c. à thé de sucre",
     "2 gousses d'ail",
-    "30 g de beurre"{
+    "30 g de beurre"
+  ],
+  "preparation": [
+    "PRÉPAREZ LA PÂTE",
+    "1) Tamiser la farine dans un bol et créer un puits au milieu. Dans ce puits, ajouter le yaourt, la poudre à pâte, le sucre et le sel. Mélanger les ingrédients ensemble en incorporant graduellement la farine des côtés jusqu'à ce qu'elle soit complètement absorbée.",
+    "FORMEZ LES BOULES",
+    "2) Pétrir le mélange en une pâte molle et le diviser en 8 boules. Les laisser reposer 5 minutes.",
+    "DÉPLOYEZ LA PÂTE",
+    "3) Rouler chaque boule en un disque fin et les empiler, en plaçant une feuille de papier cuisson entre chaque pain plat pour éviter de coller.",
+    "EN TRAIN DE CUISINER LES PAINS PLATS",
+    "4) Chauffer une casserole à feu moyen/élevé (niveau 7-8 sur 9). Huiler légèrement et faire cuire chaque pain plat pendant environ une minute de chaque côté.",
+    "AIL ET BEURRE",
+    "5) Une fois retirés, graisser généreusement avec du beurre et frotter avec des gousses d'ail tranchées. Si vous préférez, vous pouvez aussi hacher l'ail et le saupoudrer sur les pains plats chauds et fraîchement faits.",
+    "EN SERVICE",
+    "6) Servir et consommer immédiatement, car les pains plats à l'ail et au beurre ont tendance à devenir plus difficiles une fois qu'ils se refroidissent."
+  ]
+},
+
+  {
   "id": 22019,
   "livreId": 146,
   "titre": "Trempette au homard (crema di astice)",
@@ -9983,27 +10001,6 @@
     "10) Servez la trempette avec les croûtons."
   ]
 },
-
-    
-  ],
-  "preparation": [
-    "PRÉPAREZ LA PÂTE",
-    "1) Tamiser la farine dans un bol et créer un puits au milieu. Dans ce puits, ajouter le yaourt, la poudre à pâte, le sucre et le sel. Mélanger les ingrédients ensemble en incorporant graduellement la farine des côtés jusqu'à ce qu'elle soit complètement absorbée.",
-    "FORMEZ LES BOULES",
-    "2) Pétrir le mélange en une pâte molle et le diviser en 8 boules. Les laisser reposer 5 minutes.",
-    "DÉPLOYEZ LA PÂTE",
-    "3) Rouler chaque boule en un disque fin et les empiler, en plaçant une feuille de papier cuisson entre chaque pain plat pour éviter de coller.",
-    "EN TRAIN DE CUISINER LES PAINS PLATS",
-    "4) Chauffer une casserole à feu moyen/élevé (niveau 7-8 sur 9). Huiler légèrement et faire cuire chaque pain plat pendant environ une minute de chaque côté.",
-    "AIL ET BEURRE",
-    "5) Une fois retirés, graisser généreusement avec du beurre et frotter avec des gousses d'ail tranchées. Si vous préférez, vous pouvez aussi hacher l'ail et le saupoudrer sur les pains plats chauds et fraîchement faits.",
-    "EN SERVICE",
-    "6) Servir et consommer immédiatement, car les pains plats à l'ail et au beurre ont tendance à devenir plus difficiles une fois qu'ils se refroidissent."
-  ]
-},
-
-  
-
   
 
   {
