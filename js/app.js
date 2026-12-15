@@ -10,6 +10,48 @@ const results = document.getElementById("results");
 const pageEpicerie = document.getElementById("pageEpicerie");
 
 
+// ===== TEMPORAIRE : afficher l'id des recettes d'un seul livre =====
+// Pour retirer l'affichage de l'id : remplacer 146 par null.
+const LIVRE_ID_VISIBLE = 146;
+
+// ===== Bouton X pour effacer une recherche d'un seul clic =====
+(function () {
+  const st = document.createElement("style");
+  st.textContent = `
+    .champ-recherche { position:relative; max-width:500px; margin:10px 0; }
+    .champ-recherche input { width:100% !important; max-width:none !important; margin:0 !important; box-sizing:border-box; padding-right:48px !important; }
+    .champ-recherche .btn-effacer { position:absolute; right:4px; top:50%; transform:translateY(-50%); width:40px; height:40px; border:none; background:transparent; font-size:1.3em; color:#888; cursor:pointer; padding:0; }
+    .champ-recherche input:placeholder-shown + .btn-effacer { display:none; }
+    .id-temp { display:inline-block; background:#fff3cd; color:#7a5b00; border:1px solid #e0c36a; border-radius:6px; padding:1px 7px; font-size:0.85em; font-weight:bold; margin-left:6px; vertical-align:middle; }
+  `;
+  document.head.appendChild(st);
+})();
+
+function ajouterBoutonEffacer(champ) {
+  if (!champ || champ.parentElement.classList.contains("champ-recherche")) return;
+  const boite = document.createElement("div");
+  boite.className = "champ-recherche";
+  champ.parentNode.insertBefore(boite, champ);
+  boite.appendChild(champ);
+  const bouton = document.createElement("button");
+  bouton.type = "button";
+  bouton.className = "btn-effacer";
+  bouton.setAttribute("aria-label", "Effacer la recherche");
+  bouton.textContent = "✕";
+  bouton.addEventListener("click", () => {
+    champ.value = "";
+    champ.dispatchEvent(new Event("input", { bubbles: true }));
+    champ.focus();
+  });
+  boite.appendChild(bouton);
+}
+ajouterBoutonEffacer(search);
+
+
+
+
+
+
 function afficherAvertissement(message) {
   document.body.insertAdjacentHTML('afterbegin', `<p style="background:#fff3cd;color:#664d03;padding:10px;margin:0">${message}</p>`);
 }
@@ -181,6 +223,9 @@ function afficherLivres() {
     <div id="zoneLivres"></div>`;
 
   const champ = document.getElementById("searchLivres");
+
+    ajouterBoutonEffacer(champ);
+  
   champ.addEventListener("input", () => {
     clearTimeout(timerRechercheLivres);
     timerRechercheLivres = setTimeout(() => {
