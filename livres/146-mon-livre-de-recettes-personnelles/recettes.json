@@ -14836,27 +14836,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19567,
-  "livreId": 146,
-  "titre": "Crème de citron (Lemon curd)",
-  "categorie": "Dessert",
-  "ingredients": [
-    "2 oeufs entiers",
-    "4 jaunes d'oeufs",
-    "zeste de 4 citrons",
-    "2/3 tasse de sucre",
-    "1 c. à thé d'extrait de vanille tahitienne",
-    "1 pincée de sel",
-    "2/3 tasse de jus de citron frais",
-    "6 c. à soupe de beurre"
-  ],
-  "image": "IMG_6041.png",
-  "source": "https://chefjeanpierre.com/recipes/dessert/how-to-make-lemon-curd/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19571,
   "livreId": 146,
   "titre": "Choux à la crème parfaits (Meilleure recette ! Choux à la crème croustillants, choux au craquelin)",
@@ -19704,32 +19683,6 @@
     "1 lime",
     "15 ml (1 c. à soupe) de graine de sésame grillée",
     "2.5 ml (½ c. à thé) de flocon de piment fort"
-  ]
-},
-{
-  "id": 19918,
-  "livreId": 146,
-  "titre": "Trempette chaude aux artichauts et au crabe",
-  "page": null,
-  "categorie": "Poisson, Trempette",
-  "ingredientPrincipal": "Crabe",
-  "image": "IMG_7581.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lapetitebette.com/recette/trempette-chaude-aux-artichauts-et-au-crabe/",
-  "ingredients": [
-    "1 bloc (225g) de fromage à la crème",
-    "1/2 tasse (125ml) de mayonnaise",
-    "1/2 tasse (125ml) de yogourt nature",
-    "1/3 de tasse (35g) de fromage parmesan",
-    "3/4 de tasse (85g) de monterey jack ou mozzarella",
-    "1 boite ou environ 300g d'artichauts en conserve ou surgelés",
-    "1 c. à soupe (15ml) de jus de citron",
-    "10g ou 2 c. à soupe de ciboulette tranchée",
-    "225g (1/2 livre) environ de chair de crabe des neige cuit puis décortiqué",
-    "1/2 c. à thé (2.5g) d'assaisonnement Old Bay",
-    "une baguette de croûtons de pain (frais ou grillés)"
   ]
 },
 {
