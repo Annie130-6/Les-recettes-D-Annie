@@ -7986,36 +7986,6 @@
   ]
 },
 {
-  "id": 19250,
-  "livreId": 146,
-  "titre": "Cannoli",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Ricotta",
-  "image": "IMG_4602.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "",
-  "ingredients": [
-    "— Coquilles :",
-    "4 c. à soupe (1/4 tasse) de beurre non salé",
-    "1/4 tasse de cassonade légère",
-    "3 c. à soupe de miel",
-    "1/4 tasse de farine tout usage",
-    "1/4 c. à thé de sel",
-    "1/2 c. à thé d'extrait de vanille",
-    "— Garniture au fromage :",
-    "2 tasses de ricotta, égouttée pour retirer le plus d'humidité possible",
-    "1 tasse de sucre en poudre",
-    "1 c. à thé d'extrait de vanille",
-    "1 c. à thé de zeste d'orange (facultatif)",
-    "1/3 tasse de mini pépites de chocolat",
-    "— Pour servir :",
-    "Mini pépites de chocolat et pistaches finement hachées"
-  ]
-},
-{
   "id": 19251,
   "livreId": 146,
   "titre": "Dumpling lasagne",
@@ -12746,36 +12716,6 @@
   ]
 },
 {
-  "id": 19433,
-  "livreId": 146,
-  "titre": "Caponata di Melanzane",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Aubergine",
-  "image": "IMG_5445.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pastagrammar.com/post/caponata-siciliana-authentic-italian-eggplant-recipe",
-  "ingredients": [
-    "1/4 tasse (40g) de raisins secs",
-    "1 grosse aubergine, coupée en cubes de 1/2 pouce",
-    "Huile de friture (de préférence olive, mais l'huile végétale fonctionnera)",
-    "4 cuillères à soupe de pignons de pin",
-    "3-4 cuillères à soupe d'huile d'olive extra vierge",
-    "1/2 oignon rouge, tranché finement",
-    "2 branches de céleri, hachées",
-    "10-15 grandes olives vertes, dénoyautées et coupées en deux (les olives kalamata fonctionnent également bien)",
-    "2 cuillères à soupe de câpres",
-    "4 tomates de vigne, coupées en quartiers",
-    "Sel",
-    "1/4 de tasse (60 ml) de vinaigre de vin blanc",
-    "1 1/2 cuillère à soupe de sucre",
-    "1 cuillère à soupe de pâte de tomate",
-    "Basilic frais"
-  ]
-},
-{
   "id": 19434,
   "livreId": 146,
   "titre": "Pomodori Arrosto",
@@ -13142,29 +13082,6 @@
   ]
 },
 {
-  "id": 19450,
-  "livreId": 146,
-  "titre": "Canelés bordelais",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Lait",
-  "image": "IMG_5517.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=W9mPMrY6_OQ",
-  "ingredients": [
-    "500g de lait entier",
-    "25g de beurre",
-    "1 gousse de vanille",
-    "2 oeufs",
-    "180g de sucre",
-    "100g de farine",
-    "1 pincée de sel",
-    "20g à 30g de rhum"
-  ]
-},
-{
   "id": 19451,
   "livreId": 146,
   "titre": "Kouign-amann",
@@ -13183,30 +13100,6 @@
     "180ml (3/4 tasse) d'eau tiède",
     "170g (3/4 tasse) de beurre salé, tempéré 30 minutes",
     "160g (3/4 tasse) de sucre, et plus pour saupoudrer"
-  ]
-},
-{
-  "id": 19452,
-  "livreId": 146,
-  "titre": "Cannelés",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Lait",
-  "image": "IMG_5528.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=w3jyvJSsmOY",
-  "ingredients": [
-    "500ml de lait entier",
-    "50g de beurre doux",
-    "1 gousse de vanille bien charnue",
-    "100 à 125g de farine T55",
-    "200g de sucre blanc",
-    "50g de cassonade",
-    "2 oeufs entiers",
-    "2 jaunes d'oeufs",
-    "5cl de rhum ambré"
   ]
 },
 {
@@ -14210,27 +14103,6 @@
   ]
 },
 {
-  "id": 19501,
-  "livreId": 146,
-  "titre": "Carotte et daikon marinées",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Carotte",
-  "image": "IMG_5734.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "carottes",
-    "daikon",
-    "30 ml de sel",
-    "marinade - 250 ml d'eau",
-    "marinade - 500 ml de vinaigre",
-    "marinade - 250 ml de sucre"
-  ]
-},
-{
   "id": 19502,
   "livreId": 146,
   "titre": "Pâté de la mère brûlée",
@@ -14250,31 +14122,6 @@
     "1 boîte de soupe aux tomates",
     "15 ml de moutarde",
     "pommes de terre"
-  ]
-},
-{
-  "id": 19503,
-  "livreId": 146,
-  "titre": "Brie coulant au pesto et aux noix",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Brie",
-  "image": "IMG_5739.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.coupdepouce.com/cuisine/entrees-et-accompagnements/recette/brie-coulant-au-pesto-et-aux-noix",
-  "ingredients": [
-    "1 brie rond",
-    "30 ml de pesto",
-    "15 ml de noix de pin légèrement grillées",
-    "1 petit oignon émincé",
-    "15 ml de beurre",
-    "30 ml d'huile d'olive",
-    "poivre du moulin",
-    "30 ml de basilic frais, ciselé",
-    "12 tranches de pain baguette",
-    "1 gousse d'ail, dégermée et coupée en deux"
   ]
 },
 {
@@ -14684,37 +14531,6 @@
     "sauce - 65 ml (1/2 tasse) de canneberges séchées",
     "sauce - 65 ml (1/4 tasse) de crème 35%",
     "sauce - sel et poivre au goût"
-  ]
-},
-{
-  "id": 19519,
-  "livreId": 146,
-  "titre": "Cannoli",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fromage ricotta",
-  "image": "IMG_5826.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/579-cannoli",
-  "ingredients": [
-    "pâte - 325 ml (1 1/3 tasse) de farine",
-    "pâte - 5 ml (1 c. à thé) de poudre à pâte",
-    "pâte - 30 ml (2 c. à soupe) de beurre, mou",
-    "pâte - 30 ml (2 c. à soupe) de sucre",
-    "pâte - 5 ml (1 c. à thé) d'essence de vanille",
-    "pâte - 45 ml (3 c. à soupe) de vin blanc",
-    "pâte - 1 œuf, battu",
-    "pâte - 1 œuf battu, pour badigeonner",
-    "pâte - huile végétale, pour la friture",
-    "garniture - 475 g de fromage ricotta, égoutté",
-    "garniture - 125 ml (1/2 tasse) de sucre",
-    "garniture - 5 ml (1 c. à thé) d'essence de vanille",
-    "garniture - 60 ml (1/4 tasse) de fruits confits mélangés, hachés finement",
-    "garniture - 60 ml (1/4 tasse) d'écorces d'agrumes confites, hachées finement",
-    "garniture - 30 g (1 oz) de chocolat noir, haché finement",
-    "garniture - sucre à glacer"
   ]
 },
 {
@@ -16356,30 +16172,6 @@
   "note": 0,
   "page": null,
   "statut": "Indexé"
-},
-{
-  "id": 19587,
-  "livreId": 146,
-  "titre": "Cake au citron et au thé",
-  "ingredients": [
-    "265 g (1 3/4 tasse) de farine tout usage non blanchie",
-    "2 sachets ou environ 15 ml (1 c. à soupe) de thé earl grey",
-    "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
-    "1 ml (1/4 c. à thé) de sel",
-    "265 g (1 1/4 tasse) de sucre",
-    "1 citron, le zeste râpé finement et le jus",
-    "125 ml (1/2 tasse) d'huile végétale",
-    "2 oeufs",
-    "180 ml (3/4 tasse) de yogourt nature",
-    "100 g (3/4 tasse) de sucre à glacer",
-    "au goût, fleur comestible"
-  ],
-  "image": "IMG_6124.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/9014/cake-citron-the",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Dessert"
 },
 {
   "id": 19588,
@@ -19637,35 +19429,6 @@
   "favori": false
 },
 {
-  "id": 19734,
-  "livreId": 146,
-  "titre": "Burgers de saumon",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "180 ml (3/4 tasse) de mayonnaise",
-    "20 ml (4 c. à thé) de jus de citron",
-    "20 ml (4 c. à thé) de câpres, hachées",
-    "1 petite gousse d'ail, hachée finement",
-    "675 g (1 1/2 lb) de saumon sans la peau, haché au couteau",
-    "2 oignons verts, hachés finement",
-    "75 ml (1/3 tasse) de chapelure",
-    "1 oeuf, légèrement battu",
-    "30 ml (2 c. à soupe) de persil plat ciselé",
-    "30 ml (2 c. à soupe) de mayonnaise",
-    "10 ml (2 c. à thé) de jus de citron",
-    "5 ml (1 c. à thé) de moutarde en poudre",
-    "6 pains à hamburger",
-    "6 feuilles de laitue frisée",
-    "12 longues tranches fines de concombre anglais"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6782.png",
-  "source": "https://www.ricardocuisine.com/recettes/5361-burgers-de-saumon",
-  "favori": false
-},
-{
   "id": 19736,
   "livreId": 146,
   "titre": "Crevette au curry de Wang",
@@ -20136,33 +19899,6 @@
   "favori": false
 },
 {
-  "id": 19757,
-  "livreId": 146,
-  "titre": "Bruschetta aux tomates et au fenouil caramélisé à la bière blanche",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredients": [
-    "1 baguette de pain français, coupée en croûtons de 1cm",
-    "1/2 tasse d'huile d'olive",
-    "1 c. à thé d'épices italiennes",
-    "1 bulbe de fenouil, haché grossièrement",
-    "3 c. à thé d'oignon blanc haché finement",
-    "3 gousses d'ail, hachées finement",
-    "2 pincées de thym séché",
-    "1/4 tasse de bière blanche",
-    "1 c. à soupe de vinaigre balsamique",
-    "2 grosses tomates rouges épépinées, coupées en dés",
-    "1 casseau (551ml) de tomates raisins orange, coupées en dés",
-    "1 bouquet de basilic frais, haché finement",
-    "Sel et poivre du moulin"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6876.png",
-  "source": "https://lecoupdegrace.ca/recette/bruschetta-aux-tomates-et-au-fenouil-caramelise-a-la-biere-blanche/",
-  "favori": false
-},
-{
   "id": 19758,
   "livreId": 146,
   "titre": "Gâteau basque, la vraie recette",
@@ -20480,35 +20216,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19773,
-  "livreId": 146,
-  "titre": "Canard laqué avec crêpes chinoises 100% maison",
-  "ingredients": [
-    "pâte à crêpes - 272 g de farine",
-    "pâte à crêpes - 240 ml d'eau bouillante",
-    "pâte à crêpes - 3 cuillères à soupe d'huile végétale",
-    "canard - 3 cuillères à soupe de sirop (peut se remplacer par du miel)",
-    "canard - 1 cuillère à soupe de 5 épices chinoises",
-    "canard - 1.5 cuillère à soupe de vin shaoxing",
-    "canard - 4 cuillères à soupe de sauce huitre",
-    "canard - 1 cuillère à café de vinaigre de riz",
-    "canard - 1 canard entier d'environs 1 kg",
-    "canard - 1 cannette fermée (de coca, bière, redbull, etc)",
-    "sirop - 100 ml d'eau",
-    "sirop - 100 g de sucre en poudre",
-    "sirop - 10 crêpes chinoises",
-    "sirop - 1 cuillère à soupe d'huile de sésame",
-    "sirop - 2 parties blanches de poireaux",
-    "sirop - 1 concombre",
-    "sirop - 2 cuillères à soupe de sauce hoisin"
-  ],
-  "categorie": "Asiatique, Canard",
-  "source": "https://marcwiner.com/canard-laque/",
-  "image": "images/app-complete/IMG_6941.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
   "id": 19774,
   "livreId": 146,
   "titre": "Ganache café pour macarons, entremets, bûches, roulés",
@@ -20576,29 +20283,6 @@
     "125 ml (½ tasse) de beurre non salé",
     "15 ml (1 c. à soupe) d'extrait de vanille",
     "30 à 45 ml (2 à 3 c. à soupe) de miel"
-  ]
-},
-{
-  "id": 19777,
-  "livreId": 146,
-  "titre": "Cake ultime au citron",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citron",
-  "image": "IMG_6958.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lacuisinedebernard.com/le-cake-ultime-au-citron/",
-  "ingredients": [
-    "200 g de sucre",
-    "120 g de beurre fondu",
-    "1 zeste de citron jaune",
-    "165 g d'oeuf",
-    "150 g de farine",
-    "80 g de jus de citron",
-    "25 g de jus de citron",
-    "130 g de sucre glace"
   ]
 },
 {
@@ -21765,37 +21449,6 @@
     "montage - laitue hachée",
     "montage - tomates en tranchées",
     "montage - oignons rouges tranchés finement"
-  ]
-},
-{
-  "id": 19829,
-  "livreId": 146,
-  "titre": "Cari de jarrets d'agneau braisé",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_7189.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lecoupdegrace.ca/recette/cari-de-jarrets-dagneau-braise/",
-  "ingredients": [
-    "4 jarrets d'agneau du Québec",
-    "huile d'olive",
-    "1 gros oignon jaune, haché finement",
-    "3 grosses gousses d'ail, hachées finement",
-    "1 tasse de vin blanc",
-    "2 cannes de 398 ml de lait de coco léger",
-    "1/4 tasse de pâte de cari rouge",
-    "3 c. à soupe de miel",
-    "3 c. à soupe de poudre de cari",
-    "1 c. à soupe de coriandre moulue",
-    "1 c. à soupe de curcuma",
-    "1 c. à soupe de graines de fenouil",
-    "2 anis étoilés entiers",
-    "environ 2 tasses de fond de veau (ou de bouillon de boeuf)",
-    "coriandre fraîche pour le service",
-    "sel et poivre du moulin"
   ]
 },
 {
@@ -23590,33 +23243,6 @@
   ]
 },
 {
-  "id": 19897,
-  "livreId": 146,
-  "titre": "Bûche Jos Louis",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Gâteau",
-  "image": "IMG_7488.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/5819/buche-jos-louis",
-  "ingredients": [
-    "gâteau - 6 oeufs",
-    "gâteau - 250 ml (1 tasse) de sucre",
-    "gâteau - 250 ml (1 tasse) de farine",
-    "gâteau - 15 ml (1 c. à soupe) de poudre à pâte",
-    "gâteau - 80 ml (1/3 tasse) de cacao",
-    "gâteau - 15 ml (1 c. à soupe) de colorant alimentaire",
-    "crème au mascarpone - 500 g (1 lb) de mascarpone",
-    "crème au mascarpone - 625 ml (2 ½ tasses) de crème 35%",
-    "crème au mascarpone - 200 ml (¾ tasse) de sucre à glacer",
-    "crème au mascarpone - 1 gousse de vanille",
-    "chocolat fleur de sel - 500 g (1 lb) de chocolat 70%",
-    "chocolat fleur de sel - 5 à 10 ml (1 à 2 c. à thé) de fleur de sel"
-  ]
-},
-{
   "id": 19898,
   "livreId": 146,
   "titre": "Soupe poulet coconut et galanga",
@@ -24682,28 +24308,6 @@
     "125 ml (½ tasse) de miel",
     "1 pincée garam masala",
     "30 ml (2 c. à soupe) de jus de citron"
-  ]
-},
-{
-  "id": 19937,
-  "livreId": 146,
-  "titre": "Café latté à la citrouille épicée",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_7665.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/2492/cafe-latte-citrouille-epicee",
-  "ingredients": [
-    "1 morceau de 2,5 cm (1 po) de gingembre frais",
-    "2 bâtons de cannelle",
-    "3 ou 4 (facultatif) clous de girofle",
-    "750 ml (3 tasses) de lait",
-    "125 ml (½ tasse, voir NOTES) de purée de citrouille",
-    "45 ml (3 c. à soupe) de sirop d'érable",
-    "Au goût de café espresso"
   ]
 },
 {
@@ -25984,28 +25588,6 @@
   ]
 },
 {
-  "id": 19985,
-  "livreId": 146,
-  "titre": "Café latté à la citrouille épicée",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_7665.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/2492/cafe-latte-citrouille-epicee",
-  "ingredients": [
-    "1 morceau de 2,5 cm (1 po) gingembre frais",
-    "2 bâtons de cannelle",
-    "3 ou 4 (facultatif) clous de girofle",
-    "750 ml (3 tasses) de lait",
-    "125 ml (1/2 tasse) de purée de citrouille",
-    "45 ml (3 c. à soupe) de sirop d'érable",
-    "Au goût café espresso"
-  ]
-},
-{
   "id": 19986,
   "livreId": 146,
   "titre": "Pain challah",
@@ -26157,31 +25739,6 @@
     "65 ml (1/4 tasse) de crème 15%",
     "45 ml (3 c. à soupe) de coriandre fraîche",
     "Sel et poivre, au goût"
-  ]
-},
-{
-  "id": 19992,
-  "livreId": 146,
-  "titre": "Braisé de jarrets d'agneau aux tomates et au fenouil",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_7696.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/3219-braise-de-jarrets-d-agneau-aux-tomates-et-au-fenouil",
-  "ingredients": [
-    "4 jarrets d'agneau",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "2 bulbes de fenouil sans les tiges, coupés en quartiers",
-    "1 gros oignon, émincé",
-    "3 gousses d'ail, émincées finement",
-    "60 ml (1/4 tasse) de Pernod ou autres liqueurs à l'anis",
-    "1 boîte de 796 ml (28 oz) de tomates étuvées",
-    "2 branches de romarin frais",
-    "2 boîtes de 398 ml (14 oz) de flageolets rincés et égouttés",
-    "Sel et poivre"
   ]
 },
 {
@@ -27052,25 +26609,6 @@
   ]
 },
 {
-  "id": 20024,
-  "livreId": 146,
-  "titre": "Café glacé vietnamien (cà phê sữa đá)",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Café",
-  "image": "app-complete-2/IMG_7849.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/cafe-glace-vietnamien/",
-  "ingredients": [
-    "3 c. à table (20g) de café vietnamien moulu",
-    "2-3 c. à table de lait condensé (au goût)",
-    "eau bouillante",
-    "glaçons"
-  ]
-},
-{
   "id": 20025,
   "livreId": 146,
   "titre": "Soupe Tom Yum",
@@ -27280,50 +26818,6 @@
     "4 anis étoilés",
     "1 canette (520 ml) d'eau de coco",
     "2 tasses (500 ml) de bouillon de boeuf"
-  ]
-},
-{
-  "id": 20031,
-  "livreId": 146,
-  "titre": "Café glacé aux coconut",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Café",
-  "image": "app-complete-2/IMG_7891.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://hot-thai-kitchen.com/toasted-coconut-cold-brew/",
-  "ingredients": [
-    "café froid - 3/4 tasse de grains de café (torréfaction non acide)",
-    "café froid - 4 tasses d'eau potable",
-    "sirop de noix de coco grillé - 1/4 tasse de noix de coco séchée râpée, non sucrée",
-    "sirop de noix de coco grillé - eau potable",
-    "sirop de noix de coco grillé - 1/3 à 1/2 tasse de sucre de palme ou sucre granulé",
-    "pour servir - 1 tasse de café à froid",
-    "pour servir - 1 1/2 à 2 c. à soupe de sirop de noix de coco grillé",
-    "pour servir - 3 c. à soupe de lait de coco",
-    "pour servir - glace"
-  ]
-},
-{
-  "id": 20032,
-  "livreId": 146,
-  "titre": "Brie, melon d'eau, roquette",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Brie",
-  "image": "app-complete-2/IMG_7895.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/bouchees-de-brie-au-melon-deau/",
-  "ingredients": [
-    "la moitié d'un petit melon d'eau en petites tranches",
-    "1/2 tasse (125 ml) de feuille de roquette",
-    "1/2 fromage brie",
-    "1/2 tasse (125 ml) de vinaigre balsamique",
-    "3 cuillères à soupe de sucre"
   ]
 },
 {
@@ -27709,26 +27203,6 @@
     "500 ml (2 tasses) de vin blanc",
     "60 ml (1/4 tasse) de miel",
     "1 pêche (facultatif)"
-  ]
-},
-{
-  "id": 20048,
-  "livreId": 146,
-  "titre": "Café fouetté Dalgona",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Café instantané",
-  "image": "app-complete-2/IMG_7975.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/cafe-fouette-dalgona",
-  "ingredients": [
-    "2 c. à soupe de café instantané",
-    "2 c. à soupe de sucre de canne",
-    "2 c. à soupe d'eau bouillante",
-    "2 tasses de lait",
-    "6 glaçons (environ)"
   ]
 },
 {
@@ -28329,27 +27803,6 @@
     "porc - 15 cl d'eau",
     "porc - 10 g de coriandre",
     "porc - 50 g de cacahuètes grillées concassées"
-  ]
-},
-{
-  "id": 20074,
-  "livreId": 146,
-  "titre": "Carottes glacées",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Carotte",
-  "image": "app-complete-2/IMG_8261.png",
-  "favori": false,
-  "note": 5,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2341-carottes-glacees",
-  "ingredients": [
-    "250 ml (1 tasse) de bouillon de poulet",
-    "12 petites carottes fanes, pelées (ou 8 grosses coupées en 2 sur la longueur)",
-    "30 ml (2 c. à soupe) de beurre",
-    "15 ml (1 c. à soupe) de miel",
-    "5 ml (1 c. à thé) de ciboulette fraîche, ciselée",
-    "Sel et poivre"
   ]
 },
 {
@@ -29049,66 +28502,6 @@
   ]
 },
 {
-  "id": 20103,
-  "livreId": 146,
-  "titre": "Brioches renversées au caramel",
-  "page": null,
-  "categorie": "Dessert, Pain",
-  "ingredientPrincipal": "Cassonade",
-  "image": "app-complete-2/IMG_8208.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7507-brioches-renversees-au-caramel",
-  "ingredients": [
-    "310 ml (1 1/4 tasse) de lait de beurre",
-    "55 g (1/4 tasse) de sucre",
-    "12,5 ml (2 1/2 c. à thé) de levure instantanée",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "640 g (4 1/4 tasses) de farine tout usage non blanchie",
-    "2 œufs",
-    "170 g (3/4 tasse) de beurre non salé ramolli",
-    "165 g (3/4 tasse) de cassonade légèrement tassée",
-    "55 g (1/4 tasse) de beurre non salé fondu",
-    "60 ml (1/4 tasse) de sirop de maïs clair",
-    "30 ml (2 c. à soupe) d'eau",
-    "2,5 ml (1/2 c. à thé) de cannelle moulue",
-    "105 g (1/2 tasse) de cassonade légèrement tassée",
-    "10 ml (2 c. à thé) de cannelle moulue",
-    "Lait de beurre pour badigeonner"
-  ]
-},
-{
-  "id": 20104,
-  "livreId": 146,
-  "titre": "Brioches à la cannelle (et à la pomme de terre)",
-  "page": null,
-  "categorie": "Dessert, Pain",
-  "ingredientPrincipal": "Pomme de terre",
-  "image": "app-complete-2/IMG_8212.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5038-brioches-a-la-cannelle-et-a-la-pomme-de-terre-",
-  "ingredients": [
-    "1 grosse pomme de terre non pelée (ou 2 moyennes)",
-    "250 ml (1 tasse) de lait tiède",
-    "125 ml (1/2 tasse) de sucre",
-    "1,180 litre (4 3/4 tasses) de farine tout usage non blanchie",
-    "12,5 ml (2 1/2 c. à thé) de levure instantanée",
-    "5 ml (1 c. à thé) de sel",
-    "2 œufs",
-    "60 ml (1/4 tasse) de beurre non salé fondu",
-    "45 ml (3 c. à soupe) d'huile de canola",
-    "375 ml (1 1/2 tasse) de cassonade",
-    "15 ml (1 c. à soupe) de cannelle moulue",
-    "30 ml (2 c. à soupe) de beurre non salé fondu",
-    "Lait pour badigeonner",
-    "250 ml (1 tasse) de sucre à glacer",
-    "15 ml (1 c. à soupe) de lait"
-  ]
-},
-{
   "id": 20106,
   "livreId": 146,
   "titre": "Muffins anglais au levain",
@@ -29190,40 +28583,6 @@
     "1/2 c. à thé de cannelle moulue",
     "1/4 c. à thé de piment de la Jamaïque",
     "1/8 c. à thé de clou de girofle moulu"
-  ]
-},
-{
-  "id": 20109,
-  "livreId": 146,
-  "titre": "Burger de poulet et chutney de jalapenos",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8238.png",
-  "favori": false,
-  "note": 5,
-  "statut": "Indexé",
-  "source": "https://www.salutbonjour.ca/2020/07/17/burger-de-poulet-et-chutney-de-jalapenos",
-  "ingredients": [
-    "Chutney - 6 jalapenos (graines et membranes retirées), hachés fin",
-    "Chutney - 250 ml (1 tasse) d'oignon haché",
-    "Chutney - 2 gousses d'ail hachées",
-    "Chutney - 60 ml (4 c. à table) de vinaigre blanc",
-    "Chutney - 125 ml (1/2 tasse) de sucre",
-    "Chutney - 125 ml (1/2 tasse) d'eau, de jus d'orange ou de jus de pomme",
-    "Chutney - Sel et poivre au goût",
-    "Poulet - 4 poitrines de poulet",
-    "Poulet - 1 gousse d'ail hachée",
-    "Poulet - 30 ml (2 c. à table) de miel",
-    "Poulet - 15 ml (1 c. à table) de paprika fumé doux",
-    "Poulet - 1 citron, le jus",
-    "Poulet - 90 ml (6 c. à table) d'huile d'olive",
-    "Poulet - 15 ml (1 c. à table) de mélange d'herbes de Provence",
-    "Poulet - Sel et poivre au goût",
-    "Garnitures - 4 pains à burger",
-    "Garnitures - 60 ml (4 c. à table) de mayonnaise",
-    "Garnitures - Feuilles de laitue",
-    "Garnitures - Fromage en tranches"
   ]
 },
 {
@@ -29347,31 +28706,6 @@
     "7 g (1/4 oz) de graines de cardamome",
     "1 étoile d'anis étoilé",
     "7 g (1/4 oz) de poivre de Sichuan"
-  ]
-},
-{
-  "id": 20115,
-  "livreId": 146,
-  "titre": "Bruschetta au brie fondant",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Brie",
-  "image": "app-complete-2/IMG_8269.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/bruschetta-au-brie-fondant",
-  "ingredients": [
-    "Pain",
-    "Huile d'olive",
-    "Ail",
-    "Brie",
-    "3 tomates",
-    "1/4 tasse de basilic",
-    "2 c. à soupe de persil",
-    "2 c. à thé d'ail",
-    "1/4 tasse d'huile d'olive",
-    "Sel et poivre"
   ]
 },
 {
@@ -30500,37 +29834,6 @@
   ]
 },
 {
-  "id": 20168,
-  "livreId": 146,
-  "titre": "Calmars frits à la bière, sauce au concombre",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Calmars",
-  "image": "app-complete-2/IMG_8492.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/421-calmars-frits-a-la-biere-sauce-au-concombre",
-  "ingredients": [
-    "1 bouteille de 341 ml de bière blonde",
-    "375 ml (1 1/2 tasse) de farine tout usage",
-    "15 ml (1 c. à soupe) d'origan séché",
-    "10 ml (2 c. à thé) de sel",
-    "Poivre",
-    "60 ml (1/4 tasse) de chapelure de biscuits Graham",
-    "454 g de calmars",
-    "Huile d'arachide, d'olive ou huile de canola pour la friture",
-    "125 ml (1/2 tasse) de concombre anglais, épépiné et coupé en dés",
-    "60 ml (1/4 tasse) d'oignon rouge, haché finement",
-    "1 gousse d'ail, hachée très finement",
-    "125 ml (1/2 tasse) de mayonnaise",
-    "60 ml (1/4 tasse) de yogourt nature",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "Quelques gouttes de tabasco",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 20169,
   "livreId": 146,
   "titre": "Morue poêlée au gingembre, courgette et avocat",
@@ -31200,130 +30503,6 @@
     "30 ml (2 c. à soupe) d'huile végétale",
     "30 ml (2 c. à soupe) d'huile d'olive",
     "2,5 ml (1/2 c. à thé) d'estragon séché",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20195,
-  "livreId": 146,
-  "titre": "Calzone aux légumes et au salami de Calabre (calabrese)",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Salami",
-  "image": "app-complete-2/IMG_8606.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2055-calzone-aux-legumes-et-au-salami-de-calabre-calabrese",
-  "ingredients": [
-    "500 ml (2 tasses) de champignons portobello, coupés en morceaux",
-    "4 oignons verts, hachés",
-    "60 ml (1/4 tasse) de tomates séchées dans l'huile, égouttées et hachées",
-    "4 gousses d'ail, hachées",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "1 litre (4 tasses) d'épinards frais",
-    "1 recette de pâte à pizza pour 4",
-    "90 ml (6 c. à soupe) de sauce à pizza",
-    "60 g (2 oz) de salami de Calabre, coupé en petits morceaux",
-    "250 ml (1 tasse) de fromage mozzarella râpé",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20196,
-  "livreId": 146,
-  "titre": "Calmars frits maison",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Calmars",
-  "image": "app-complete-2/IMG_8610.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/calmars-frits-avec-mayonnaise-coriandre-et-lime",
-  "ingredients": [
-    "sauce - 125 ml (1/2 tasse) de mayonnaise",
-    "sauce - 30 ml (2 c. à soupe) de coriandre hachée",
-    "sauce - 1/2 lime, pour le jus",
-    "sauce - 1 pincée de sambal oelek",
-    "6 calmars entiers, nettoyés, avec les têtes",
-    "250 ml (1 tasse) de lait",
-    "45 ml (3 c. à soupe) de semoule de maïs",
-    "45 ml (3 c. à soupe) de farine tout usage",
-    "5 ml (1 c. à thé) de sel d'ail",
-    "5 ml (1 c. à thé) de paprika",
-    "1 citron"
-  ]
-},
-{
-  "id": 20197,
-  "livreId": 146,
-  "titre": "Brie fondant aux pacanes, aux canneberges et au chocolat noir",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage brie",
-  "image": "app-complete-2/IMG_8614.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.iga.net/fr/recettes_inspirantes/recettes/brie_fondant_aux_pacanes_aux_canneberges_et_a",
-  "ingredients": [
-    "2 carrés de chocolat Lindt Excellence noir 70 % cacao haché grossièrement",
-    "30 ml (2 c. à soupe) de canneberges séchées",
-    "60 ml (1/4 tasse) de pacanes entières",
-    "15 ml (1 c. à soupe) d'amaretto",
-    "30 ml (2 c. à soupe) de sirop d'érable",
-    "1 fromage brie rond de 200 g"
-  ]
-},
-{
-  "id": 20198,
-  "livreId": 146,
-  "titre": "Boulettes de porc extra moelleuses",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8618.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8430-boulettes-de-porc-extra-moelleuses",
-  "ingredients": [
-    "2 œufs",
-    "250 ml (1 tasse) de lait",
-    "60 g (2 tasses) de céréales de riz croquant (de type Rice Krispies)",
-    "1 kg (2,2 lb) de porc haché maigre",
-    "35 g (1/2 tasse) de fromage parmesan frais râpé finement",
-    "45 ml (3 c. à soupe) de moutarde de Dijon",
-    "15 ml (1 c. à soupe) de sambal oelek",
-    "5 ml (1 c. à thé) de sel",
-    "1 ml (1/4 c. à thé) de muscade moulue",
-    "1 pincée de clou de girofle moulu",
-    "Poivre"
-  ]
-},
-{
-  "id": 20199,
-  "livreId": 146,
-  "titre": "Boulettes de porc à la courge et à la crème",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8622.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8431-boulettes-de-porc-a-la-courge-et-a-la-creme",
-  "ingredients": [
-    "1 courge Butternut d'environ 1,4 kg (3 lb), pelée, les graines retirées et coupée en cubes",
-    "1 oignon, haché finement",
-    "15 ml (1 c. à soupe) d'huile végétale",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "1 boîte de 284 ml (10 oz) de bouillon de poulet concentré",
-    "60 ml (1/4 tasse) de crème 35 %",
-    "1/2 recette de boulettes de porc extra moelleuses, cuites et chaudes",
-    "45 ml (3 c. à soupe) de feuilles de persil plat",
-    "45 ml (3 c. à soupe) de fromage parmesan frais râpé",
     "Sel et poivre"
   ]
 },
