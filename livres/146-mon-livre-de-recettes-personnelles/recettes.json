@@ -12823,55 +12823,6 @@
   ]
 },
 {
-  "id": 19445,
-  "livreId": 146,
-  "titre": "Lasagne aux fruits de mer",
-  "page": null,
-  "categorie": "Poisson, Pâte",
-  "ingredientPrincipal": "Fruits de mer",
-  "image": "IMG_5498.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/9662/lasagne-fruits-mer",
-  "ingredients": [
-    "Pâte nature: 300g (2/3 lb) de farine 00",
-    "Pâte nature: 2 oeufs",
-    "Pâte nature: 2 jaunes d'oeufs",
-    "Pâte épinard: 300g (2/3 lb) de farine 00",
-    "Pâte épinard: 2 oeufs",
-    "Pâte épinard: 2 jaunes d'oeufs",
-    "Pâte épinard: 125ml (1/2 tasse) d'épinard",
-    "Moules: 900g (2 lb) de moules",
-    "Moules: 250ml (1 tasse) de vin blanc",
-    "Moules: 2 échalotes françaises",
-    "Moules: 40g (3 c. à soupe) de beurre non salé",
-    "Palourdes: 900g (2 lb) de palourdes",
-    "Palourdes: 250ml (1 tasse) de vin blanc",
-    "Palourdes: 2 échalotes françaises",
-    "Palourdes: 40g (3 c. à soupe) de beurre non salé",
-    "Fruits de mer: 8 pétoncles",
-    "Fruits de mer: sel au goût",
-    "Fruits de mer: 8 bourgots",
-    "Fruits de mer: 150g (1/3 lb) de crevette nordique",
-    "Fruits de mer: 450g (1 lb) de pleurote king",
-    "Fruits de mer: 30ml (2 c. à soupe) d'huile",
-    "Fruits de mer: sel et poivre au goût",
-    "Sauce: 45ml (3 c. à soupe) de beurre non salé",
-    "Sauce: 4 blancs de poireau",
-    "Sauce: 1 chou-fleur",
-    "Sauce: 250ml (1 tasse) de crème 35%",
-    "Sauce: 250ml (1 tasse) de lait",
-    "Sauce: sel et poivre au goût",
-    "Sauce: 250ml (1 tasse) de fromage",
-    "Garniture: 1 botte de ciboulette",
-    "Garniture: 1 botte de persil",
-    "Garniture: 450g (1 lb) de fromage",
-    "Garniture: basilic au goût",
-    "Garniture: huile d'olive au goût"
-  ]
-},
-{
   "id": 19446,
   "livreId": 146,
   "titre": "TOP : 10 recettes de brochettes de poulet sur le BBQ",
@@ -12940,27 +12891,6 @@
     "2 échalotes françaises, émincées",
     "persil frais, au goût",
     "1 boîte de crème de tomates"
-  ]
-},
-{
-  "id": 19451,
-  "livreId": 146,
-  "titre": "Kouign-amann",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5524.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/10198-kouign-amann",
-  "ingredients": [
-    "250g (1 2/3 tasse) de farine tout usage non blanchie",
-    "10ml (2 c. à thé) de levure instantanée",
-    "2,5ml (1/2 c. à thé) de sel",
-    "180ml (3/4 tasse) d'eau tiède",
-    "170g (3/4 tasse) de beurre salé, tempéré 30 minutes",
-    "160g (3/4 tasse) de sucre, et plus pour saupoudrer"
   ]
 },
 {
@@ -13491,41 +13421,6 @@
     "30 ml de beurre non salé, fondu",
     "10 ml d'extrait de vanille",
     "750 ml (330 g) de moitiés de noix de pécan"
-  ]
-},
-{
-  "id": 19490,
-  "livreId": 146,
-  "titre": "Lahmajoun arménien",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_5689.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtube.com/watch?v=fY4kiRJxV70&si=ZZf488_UXn3hdW5r",
-  "ingredients": [
-    "680 g de bœuf haché 93% maigre",
-    "5 tomates grandes ou moyennes",
-    "2 oignons de grande taille",
-    "2 grappes de persil",
-    "4 gousses d'ail",
-    "1 poivron vert",
-    "1 poivron rouge",
-    "30 ml de pâte de tomate",
-    "30 ml de pâte de piment",
-    "30 ml de sel",
-    "15 ml de poivre noir",
-    "5 ml de paprika",
-    "5 ml de poudre de chili",
-    "1,25 ml de poivre de Cayenne",
-    "10 ml d'huile d'olive",
-    "pâte - 1,5 l de farine tout usage",
-    "pâte - 5 ml de sel",
-    "pâte - 5 ml de sucre",
-    "pâte - 2,5 ml de levure",
-    "pâte - 750 ml d'eau chaude"
   ]
 },
 {
@@ -14071,45 +13966,6 @@
     "sauce - 65 ml (1/2 tasse) de canneberges séchées",
     "sauce - 65 ml (1/4 tasse) de crème 35%",
     "sauce - sel et poivre au goût"
-  ]
-},
-{
-  "id": 19520,
-  "livreId": 146,
-  "titre": "La seule recette de gâteau aux carottes dont vous aurez besoin : parfaite à chaque fois",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Dessert",
-  "ingredientPrincipal": "Carottes",
-  "image": "IMG_5837.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/dessert/carrot-cake/",
-  "ingredients": [
-    "gâteau - 2 1/2 tasses de farine tout usage",
-    "gâteau - 2 c. à café de levure chimique",
-    "gâteau - 1 c. à café de bicarbonate de soude",
-    "gâteau - 1 c. à café de sel",
-    "gâteau - 1/4 tasse de sucre blanc",
-    "gâteau - 3/4 tasse de sucre brun, emballé",
-    "gâteau - 1 c. à café de cannelle",
-    "gâteau - 1/4 c. à café de clous de girofle",
-    "gâteau - 1/4 c. à café de noix de muscade",
-    "gâteau - 4 gros œufs",
-    "gâteau - 3/4 tasse d'huile de pépins de raisin",
-    "gâteau - 3/4 tasse de compote de pommes",
-    "gâteau - 2 c. à café d'extrait de vanille",
-    "gâteau - 1/4 tasse de miel (le chef a utilisé de l'acacia)",
-    "gâteau - 3/4 tasse de noix, hachées",
-    "gâteau - 3/4 tasse de noix de pécan, hachées",
-    "gâteau - 1 livre de carottes, râpées (environ 4 grosses carottes)",
-    "sirop - 1 tasse de sucre granulé",
-    "sirop - 1 tasse d'eau",
-    "sirop - 1/4 tasse de rhum (ou autant que vous le souhaitez)",
-    "glaçage - 1 livre de fromage à la crème, température ambiante",
-    "glaçage - 3 tasses de crème à fouetter épaisse",
-    "glaçage - 2 tasses de sucre en poudre",
-    "glaçage - 2 c. à café d'extrait de vanille"
   ]
 },
 {
@@ -15157,24 +15013,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19568,
-  "livreId": 146,
-  "titre": "Je n'achète plus de pain ! La nouvelle recette parfaite de pain rapide",
-  "categorie": "Pas bon",
-  "ingredients": [
-    "farine à pain: 2 1/2 tasses (320 grammes)",
-    "eau: 3/4 tasse + 2 c. à soupe (210 ml) + 30 ml",
-    "levure de bière: 1 c. à thé (3g) ou levure sèche: 1/2 c. à thé (2g)",
-    "sucre: 1 c. à thé",
-    "sel: 1 c. à thé"
-  ],
-  "image": "IMG_6045.png",
-  "source": "https://youtube.com/watch?v=5SSLShM1eKU",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19570,
   "livreId": 146,
   "titre": "Le meilleur pain au beurre en pâte feuilletée (autant de couches comme celles faites à la machine)",
@@ -15660,28 +15498,6 @@
   "categorie": "Chef Jean-Pierre, Pâte"
 },
 {
-  "id": 19598,
-  "livreId": 146,
-  "titre": "La meilleure recette de beurre noisette et poisson blanc au monde (super facile!)",
-  "ingredients": [
-    "4 cuillères à soupe de beurre",
-    "1 cuillère à soupe de jus de citron",
-    "sel et poivre (au goût)",
-    "2 filets de poisson blanc (doré, tilapia, sole, morue, etc.)",
-    "sel et poivre",
-    "2 cuillères à soupe de farine",
-    "2 cuillères à soupe d'huile (style Canola)",
-    "quartier de citron",
-    "persil frais"
-  ],
-  "image": "IMG_6190.png",
-  "source": "https://chefcuisto.com/recette/beurre-noisette-et-poisson-blanc/",
-  "note": 2,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Sauce"
-},
-{
   "id": 19599,
   "livreId": 146,
   "titre": "Sauté de champignons",
@@ -16014,28 +15830,6 @@
   "note": 0,
   "image": "IMG_6293.png",
   "source": "https://chefjeanpierre.com/recipes/ham-and-cheese-omelet-recipe/",
-  "page": null
-},
-{
-  "id": 19621,
-  "livreId": 146,
-  "titre": "Lait de poule (Eggnog)",
-  "ingredients": [
-    "2 tasses de lait entier",
-    "1 tasse de crème à fouetter épaisse",
-    "6 œufs séparés",
-    "2/3 tasse de sucre divisé",
-    "1/4 cuillère à café de cannelle",
-    "1/4 cuillère à café de muscade moulue",
-    "1 pincée de sel",
-    "1 cuillère à soupe de vanille de Tahiti",
-    "2 onces de bourbon",
-    "2 onces de rhum"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6297.png",
-  "source": "https://chefjeanpierre.com/recipes/eggnog/",
   "page": null
 },
 {
@@ -16882,28 +16676,6 @@
   "image": "IMG_6515.png",
   "source": "https://chefjeanpierre.com/recipes/dessert/strawberry-mousse/",
   "note": 2,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19669,
-  "titre": "Le meilleur bouillon de poulet maison",
-  "ingredients": [
-    "8 à 10 livres d'os et de parties de poulet (dos, cou, carcasse, cuisses)",
-    "4 à 5 oignons moyens hachés grossièrement",
-    "2 poireaux bien rincés pour enlever le sable (coupés en morceaux, parties vertes et blanches)",
-    "2 céleris entiers coupés en morceaux de 1/2 pouce",
-    "assez d'eau pour couvrir tous les ingrédients plus 2 pouces supplémentaires",
-    "10 à 12 carottes (frottées et coupées en morceaux de 1/2 pouce)",
-    "12 brins de persil (y compris les tiges)",
-    "4 brins de thym frais",
-    "2 grandes feuilles de laurier",
-    "14 grains de poivre noir entiers"
-  ],
-  "image": "IMG_6520.png",
-  "source": "https://chefjeanpierre.com/recipes/chicken-stock-recipe/",
-  "note": 3,
   "page": null,
   "statut": "Indexé"
 },
@@ -17915,54 +17687,6 @@
   "favori": false
 },
 {
-  "id": 19721,
-  "livreId": 146,
-  "titre": "Lasagne au fromage bleu",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredients": [
-    "1 recette de béchamel (voir recette)",
-    "12 pâtes à lasagne, cuites et huilées",
-    "500 ml (2 tasses) de fromage mozzarella râpé",
-    "454 g (1 lb) de champignons blancs, coupés en quartiers",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "125 ml (1/2 tasse) de vin blanc",
-    "3 échalotes françaises, hachées",
-    "2 sacs de 171 g (6 oz) d'épinards frais, hachés",
-    "Sel et poivre",
-    "1 oignon, haché",
-    "15 ml (1 c. à soupe) de beurre",
-    "150 g (5 oz) de fromage bleu, coupé en cubes",
-    "475 g (17 oz) de fromage ricotta",
-    "125 ml (1/2 tasse) de basilic frais",
-    "1 oeuf"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6737.png",
-  "source": "https://www.ricardocuisine.com/recettes/6381-lasagne-au-fromage-bleu",
-  "favori": false
-},
-{
-  "id": 19722,
-  "livreId": 146,
-  "titre": "Jambon au four à l'érable",
-  "page": null,
-  "categorie": "Jambon",
-  "ingredients": [
-    "1 jambon fumé dans l'épaule avec l'os d'environ 3 kg (6,6 lb)",
-    "1 boîte de 540 ml de sirop d'érable",
-    "500 ml (2 tasses) de cidre",
-    "500 ml (2 tasses) de bouillon de poulet",
-    "Poivre noir moulu"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6741.png",
-  "source": "https://www.ricardocuisine.com/recettes/5054-jambon-au-four-a-l-erable",
-  "favori": false
-},
-{
   "id": 19723,
   "livreId": 146,
   "titre": "Huîtres sur écailles, sauce exotique",
@@ -17974,24 +17698,6 @@
     "30 ml (2 c. à soupe) de vinaigre de vin blanc",
     "15 ml (1 c. à soupe) de poivron rouge haché",
     "Une pincée de poivre frais moulu"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6746.png",
-  "source": "https://www.ricardocuisine.com/recettes/3277-huitres-sur-ecailles-et-sauces-d-accompagnement",
-  "favori": false
-},
-{
-  "id": 19724,
-  "livreId": 146,
-  "titre": "Huîtres sur écailles, sauce à l'asiatique",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "Huîtres",
-    "45 ml (3 c. à soupe) de sauce soya",
-    "10 ml (2 c. à thé) de gingembre frais râpé",
-    "1 oignon vert haché finement"
   ],
   "statut": "Indexé",
   "note": 0,
@@ -18033,30 +17739,6 @@
   "note": 0,
   "image": "IMG_6746.png",
   "source": "https://www.ricardocuisine.com/recettes/3277-huitres-sur-ecailles-et-sauces-d-accompagnement",
-  "favori": false
-},
-{
-  "id": 19727,
-  "livreId": 146,
-  "titre": "Huîtres fraîches et mousse à l'échalote",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "250 ml (1 tasse) d'échalotes françaises émincées",
-    "30 ml (2 c. à soupe) de beurre",
-    "60 ml (1/4 tasse) de vinaigre de vin blanc",
-    "1 jaune d'oeuf",
-    "180 ml (3/4 tasse) de crème 35%",
-    "Sel et poivre",
-    "24 à 36 huîtres fraîches, selon la grosseur, nettoyées",
-    "60 ml (1/4 tasse) de ciboulette fraîche, coupée en tronçons d'environ 1/2 cm (1/4 po)",
-    "1 cartouche d'oxyde nitreux (N2O) de couleur argent (cartouche à crème)",
-    "1 siphon d'une contenance d'environ 500 ml (2 tasses), froid"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6750.png",
-  "source": "http://www.ricardocuisine.com/recettes/2092-huitres-fraiches-et-mousse-a-l-echalote",
   "favori": false
 },
 {
@@ -19107,32 +18789,6 @@
   ]
 },
 {
-  "id": 19807,
-  "livreId": 146,
-  "titre": "Jambon au miel et aux épices",
-  "page": null,
-  "categorie": "Jambon",
-  "ingredientPrincipal": "Jambon",
-  "image": "IMG_7093.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7614-jambon-au-miel-et-aux-epices",
-  "ingredients": [
-    "1 jambon fumé dans l'épaule avec os d'environ 3,5 kg (7 1/2 lb)",
-    "2 oignons, hachés",
-    "4 gousses d'ail, hachées",
-    "4 fines tranches de gingembre frais",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "125 ml (1/2 tasse) de miel",
-    "5 ml (1 c. à thé) de poudre de cari",
-    "1 ml (1/4 c. à thé) de flocons de piment broyés",
-    "4 feuilles de laurier",
-    "1 bâton de cannelle",
-    "1 litre (4 tasses) de bouillon de poulet sans sel ajouté"
-  ]
-},
-{
   "id": 19814,
   "titre": "Vraie crème glacée aux camerises",
   "livreId": 146,
@@ -19342,33 +18998,6 @@
     "100 g (environ 1/2 tasse) de beurre froid en petits cubes",
     "2 oignons verts émincés",
     "kizami nori (algues séchées) au goût"
-  ]
-},
-{
-  "id": 19832,
-  "livreId": 146,
-  "titre": "Jarret d'agneau braisé",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Jarret d'agneau",
-  "image": "IMG_7203.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/3269/jarret-agneau-braise",
-  "ingredients": [
-    "4 jarret d'agneau",
-    "60 ml (1/4 tasse) de huile végétale",
-    "1 oignon",
-    "2 céleri",
-    "1 carotte",
-    "150 ml (2/3 tasse) de vin blanc",
-    "2 ail",
-    "1 recette bouquet garni de base",
-    "1 romarin",
-    "500 ml (2 tasses) de fond brun de veau de base",
-    "30 ml (2 c. à soupe) de persil",
-    "au goût sel et poivre"
   ]
 },
 {
@@ -20326,26 +19955,6 @@
     "500 ml (2 tasses) d'eau",
     "12 feuilles basilic frais",
     "Au goût sel et poivre"
-  ]
-},
-{
-  "id": 19878,
-  "livreId": 146,
-  "titre": "Homemade Sriracha Hot Sauce ซอสพริกศรีราชา",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Piments",
-  "image": "IMG_7409.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://hot-thai-kitchen.com/sriracha-hot-sauce/",
-  "ingredients": [
-    "150 g de piments forts rouges de votre choix, hachés grossièrement, en rondelle de 1 cm avec les graines (voir note)",
-    "10 gousses d'ail, pelées et écrasées jusqu'à ce qu'elles soient cassées",
-    "Environ 1 tasse de vinaigre distillé (5% de vinaigre)",
-    "Environ 1/4 tasse + 1-2 cuillères à soupe de sucre (76 grammes)",
-    "1 cuillère à café de sel"
   ]
 },
 {
@@ -21519,30 +21128,6 @@
     "2 gros oignons espagnols, coupés en demi-rondelles de 1 cm (1/2 po) d'épaisseur",
     "15 ml (1 c. à soupe) de vinaigre de cidre",
     "310 ml (1 1/4 tasse) de demi-glace"
-  ]
-},
-{
-  "id": 19933,
-  "livreId": 146,
-  "titre": "La recette facile de Sauce Worcestershire maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Sauce",
-  "image": "IMG_7647.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/sauce-worcestershire-maison/",
-  "ingredients": [
-    "1/2 tasse (125 ml) de vinaigre de cidre de pommes",
-    "2 cuillères à soupe de sauce soja",
-    "2 cuillères à soupe d'eau",
-    "1 cuillère à soupe de cassonade",
-    "1/4 de cuillère à thé de gingembre",
-    "1/4 de cuillère à thé de moutarde sèche",
-    "1/4 de cuillère à thé de poudre d'ail",
-    "1/8 de cuillère à thé de cannelle",
-    "1/8 de cuillère à thé de poivre"
   ]
 },
 {
@@ -23307,32 +22892,6 @@
   ]
 },
 {
-  "id": 20011,
-  "livreId": 146,
-  "titre": "Laab au boeuf - steak tartare façon laotienne",
-  "page": null,
-  "categorie": "Asiatique, Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_7787.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.cuisine-pied-noir.com/recette/recette_5617_laab-html/",
-  "ingredients": [
-    "600 g de viande hachée",
-    "3 échalotes hachées ou de la ciboule chinoise hachée",
-    "20 feuilles de menthe (environ)",
-    "les feuilles de 5 branches de coriandre (environ)",
-    "2 c.a.s. de jus de citron vert",
-    "2 c.a.s. de sauce de poisson (nuoc mam)",
-    "2 c.a.c. de sucre en poudre",
-    "1 piment rouge thaï frais (ou plus selon le goût, ça pique)",
-    "accompagnement - feuilles de salade",
-    "accompagnement - herbes aromatiques diverses : coriandre, menthe, coriandre chinoise, feuilles de shiso, basilic thaï, etc.",
-    "accompagnement - riz gluant ou riz parfumé"
-  ]
-},
-{
   "id": 20012,
   "livreId": 146,
   "titre": "Poulet frit sel et poivre",
@@ -24966,32 +24525,6 @@
   ]
 },
 {
-  "id": 20093,
-  "livreId": 146,
-  "titre": "Huîtres Rockefeller de Jean-François Vachon",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Huîtres",
-  "image": "app-complete-2/IMG_8167.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "http://recettes-de-chefs.ca/jean-francois-vachon/huitres-rockefeller/",
-  "ingredients": [
-    "16 à 24 huîtres fraîches",
-    "gros sel (pour la présentation)",
-    "beurre - 500 g de beurre salé tiédi",
-    "beurre - 1 botte d'oignon vert",
-    "beurre - 1 botte de persil plat",
-    "beurre - 1 botte d'estragon",
-    "beurre - 1 tasse de feuilles d'un céleri",
-    "beurre - 60 ml de pastis",
-    "beurre - 125 g de chapelure",
-    "beurre - 1 c. à soupe de Tabasco",
-    "beurre - sel au goût"
-  ]
-},
-{
   "id": 20095,
   "livreId": 146,
   "titre": "Petits gâteaux à l'ananas et noix de coco",
@@ -25621,31 +25154,6 @@
   ]
 },
 {
-  "id": 20133,
-  "livreId": 146,
-  "titre": "Ketchup aux fruits",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Tomate",
-  "image": null,
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "6 tomates rouges",
-    "6 pêches pelées",
-    "6 poires pelées",
-    "6 oignons blancs",
-    "1 céleri",
-    "3 piments verts",
-    "1 c. à soupe de sel",
-    "2 tasses de vinaigre",
-    "4 tasses de sucre",
-    "1 c. à soupe d'épices à marinades (dans une pochette)"
-  ]
-},
-{
   "id": 20134,
   "livreId": 146,
   "titre": "Poisson aux pistaches et aux tomates séchées, chou-fleur grillé",
@@ -25785,40 +25293,6 @@
     "crème pâtissière - 15 ml (1 c. à soupe) d'amaretto (liqueur d'amandes)",
     "crème pâtissière - 250 ml (1 tasse) de crème 35 %, fouettée",
     "décoration - 15 ml (1 c. à soupe) de sucre à glacer pour décorer"
-  ]
-},
-{
-  "id": 20147,
-  "livreId": 146,
-  "titre": "Lasagne al ragù à la béchamel",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": "app-complete-2/IMG_8397.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7899-lasagne-al-ragu-a-la-bechamel",
-  "ingredients": [
-    "4 gousses d'ail, pelées et coupées en deux",
-    "45 ml (3 c. à soupe) d'huile d'olive",
-    "1 oignon, coupé en morceaux",
-    "1 carotte, coupée en morceaux",
-    "1 branche de céleri, coupée en morceaux",
-    "225 g (1/2 lb) de bœuf haché maigre",
-    "250 ml (1 tasse) de vin rouge",
-    "1,5 litre (6 tasses) de bouillon de poulet",
-    "1 boîte de 796 ml (28 oz) de tomates en dés",
-    "125 ml (1/2 tasse) de pâte de tomates",
-    "2,5 ml (1/2 c. à thé) de flocons de piment broyé",
-    "2,5 ml (1/2 c. à thé) de romarin ciselé",
-    "85 g (6 c. à soupe) de beurre",
-    "75 g (1/2 tasse) de farine tout usage non blanchie",
-    "1 litre (4 tasses) de lait",
-    "200 g (2 tasses) de fromage mozzarella râpé",
-    "35 g (1/2 tasse) de fromage parmesan frais râpé",
-    "15 pâtes à lasagne sans précuisson",
-    "1 bouquet de branches d'herbes au choix (romarin, sauge, thym), facultatif"
   ]
 },
 {
