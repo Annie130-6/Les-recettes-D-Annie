@@ -12609,30 +12609,6 @@
   ]
 },
 {
-  "id": 19429,
-  "livreId": 146,
-  "titre": "Poulet à la crème et au citron",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5428.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/share/p/1JV8Z3v3DD/?mibextid=wwXIfr",
-  "ingredients": [
-    "4 cuisses de poulet",
-    "1 citron (jus et zeste)",
-    "200 ml de crème fraîche",
-    "1 oignon émincé",
-    "2 gousses d'ail hachées",
-    "1 cuillère à soupe d'huile d'olive",
-    "1 cuillère à soupe de beurre",
-    "Sel et poivre",
-    "Persil pour la déco"
-  ]
-},
-{
   "id": 19431,
   "livreId": 146,
   "titre": "Pain naan à l'ail (pain plat ail et beurre)",
@@ -12651,28 +12627,6 @@
     "1 cuillère à thé de sucre",
     "2 gousses d'ail",
     "30 g de beurre"
-  ]
-},
-{
-  "id": 19434,
-  "livreId": 146,
-  "titre": "Pomodori Arrosto",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Tomate",
-  "image": "IMG_5449.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pastagrammar.com/post/pomodori-arrosto-italian-baked-tomato-recipe",
-  "ingredients": [
-    "4 tomates Roma mûres",
-    "2-3 gousses d'ail, pelées",
-    "Sel",
-    "Poivre",
-    "Origan séché",
-    "Huile d'olive extra vierge",
-    "2-3 feuilles de basilic frais"
   ]
 },
 {
@@ -13590,39 +13544,6 @@
   ]
 },
 {
-  "id": 19513,
-  "livreId": 146,
-  "titre": "Poitrine de poulet sauce aux champignons",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Legumes, Poulet, Sauce",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5796.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/chicken-recipes/chicken-breast-dinner-recipe/",
-  "ingredients": [
-    "poulet - 2 grosses poitrines de poulet, 6 à 8 onces chacune",
-    "poulet - 2 c. à soupe de beurre",
-    "poulet - 8 oz de champignons Portobello, tranchés",
-    "sauce - 1/4 tasse d'échalotes, finement hachées",
-    "sauce - 2 c. à soupe d'huile d'olive à l'ail",
-    "sauce - 1 c. à café de sauge, séchée ou fraîche",
-    "sauce - 1 c. à soupe de vinaigre de figue Black Mission",
-    "sauce - 1/2 tasse de vin de Porto Ruby",
-    "sauce - 1 tasse de bouillon de bœuf ou de poulet",
-    "sauce - 1/4 tasse de rhum raisins secs",
-    "sauce - 1/4 tasse de crème",
-    "sauce - amidon de maïs, au besoin pour l'épaississement",
-    "haricots - 1 livre de haricots verts déjà cuits",
-    "haricots - 1/4 tasse de tomates séchées au soleil, hachées très finement",
-    "haricots - 1 c. à soupe d'ail, haché",
-    "haricots - 2 c. à soupe d'amandes grillées, hachées",
-    "haricots - 1 c. à soupe de persil haché",
-    "haricots - sel et poivre, au goût"
-  ]
-},
-{
   "id": 19514,
   "livreId": 146,
   "titre": "Saucisson de filet de porc séché",
@@ -13774,32 +13695,6 @@
     "1 c. à thé de tout-épice moulu (allspice)",
     "2 c. à table de clou de girofle entiers (attachés dans une gaze)",
     "Betteraves cuites, en quantité pour remplir les pots"
-  ]
-},
-{
-  "id": 19527,
-  "livreId": 146,
-  "titre": "Pétoncles, fenouil et tomate braisées",
-  "page": null,
-  "categorie": "Recette iles turquoise, Poisson",
-  "ingredientPrincipal": "pétoncles",
-  "image": "IMG_5865.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/seafood-recipes/how-to-cook-scallops/",
-  "ingredients": [
-    "2 c. à soupe de beurre clarifié",
-    "1/4 tasse d'échalotes tranchées",
-    "1 1/2 tasse de fenouil tranché très finement à la mandoline",
-    "1 tasse de petites tomates cerises coupées en deux",
-    "1 c. à soupe d'ail haché très finement",
-    "1/2 tasse de vin blanc",
-    "Zeste d'un citron",
-    "1 c. à soupe de jus de citron",
-    "1/4 tasse de persil frais haché",
-    "Fleur de sel, sel au goût",
-    "Poivre noir au goût"
   ]
 },
 {
@@ -14080,59 +13975,6 @@
   ]
 },
 {
-  "id": 19550,
-  "livreId": 146,
-  "titre": "Poulet à la française (Chicken Francaise)",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5977.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recipe30.com/chicken-francaise.html/",
-  "ingredients": [
-    "2 poitrines de poulet",
-    "1/2 tasse de farine nature",
-    "2 œufs",
-    "1 poignée de persil frais",
-    "50 g (2 oz) de parmesan",
-    "1 tasse de vin blanc (ou alternative)",
-    "1 tasse de bouillon de poulet",
-    "1 gousse d'ail",
-    "4 cuillères à soupe d'huile d'olive",
-    "4 cuillères à soupe de beurre",
-    "Demi-citron"
-  ]
-},
-{
-  "id": 19551,
-  "livreId": 146,
-  "titre": "Poulet à l'ail crémeux",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5982.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/chicken-recipes/creamy-garlic-chicken/",
-  "ingredients": [
-    "1 grosse poitrine de poulet d'environ 16 onces (ou 2 poitrines plus petites)",
-    "2 cuillères à soupe de beurre clarifié",
-    "2 cuillères à soupe d'échalotes hachées",
-    "4 onces de champignons tranchés",
-    "2 tasses de feuilles d'épinards hachées",
-    "2 cuillères à soupe d'ail haché",
-    "1/2 tasse de bouillon de poulet",
-    "1/4 tasse de crème à fouetter lourde",
-    "Sel et poivre au goût",
-    "1 grosse pomme de terre au four, coupée en tranches épaisses",
-    "1 cuillère à soupe de persil haché",
-    "Farine, sel, poivre et fromage pour draguer le poulet"
-  ]
-},
-{
   "id": 19552,
   "livreId": 146,
   "titre": "Halloumi maison (avec cuisson)",
@@ -14389,26 +14231,6 @@
   ]
 },
 {
-  "id": 19562,
-  "livreId": 146,
-  "titre": "Pommes de terre Anna",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_6020.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/side-dishes/pommes-anna-recipe/",
-  "ingredients": [
-    "4 à 5 grosses pommes de terre de cuisson",
-    "4 cuillères à soupe de beurre, plus un supplément pour le graissage",
-    "Thym frais (5 ressorts entiers et 1 cuillère à soupe de feuilles seulement)",
-    "Sel et poivre noir fraîchement moulu, au goût",
-    "3/4 tasse de parmesan Reggiano ou Pecorino Romano, râpé"
-  ]
-},
-{
   "id": 19563,
   "livreId": 146,
   "titre": "Cheesesteak Tortellini à la sauce Provolone riche",
@@ -14509,40 +14331,6 @@
   "image": "IMG_6031.png",
   "source": "https://youtube.com/watch?v=GegV8ggmzbw",
   "note": 3,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19566,
-  "livreId": 146,
-  "titre": "Pizzas arméniennes à la viande (lahmajoun)",
-  "categorie": "Pizza",
-  "ingredients": [
-    "pâte - 300 ml (1 1/4 tasse) d'eau tiède à 38°C (100°F)",
-    "pâte - 1 1/2 c. à thé de levure sèche active",
-    "pâte - 1/2 c. à thé de sucre",
-    "pâte - 500 g (4 tasses) de farine tout usage non blanchie, et un peu pour le plan de travail",
-    "pâte - 1 c. à thé de sel fin",
-    "pâte - 2 c. à soupe d'huile végétale (canola, tournesol...)",
-    "garniture - 1 petit oignon jaune",
-    "garniture - 1/2 poivron rouge, équeuté et épépiné",
-    "garniture - 1 gousse d'ail, coupée en deux et dégermée",
-    "garniture - 250 g (2 tomates), blanchies et pelées",
-    "garniture - 40 g (1/4 de bouquet environ) de persil plat frais",
-    "garniture - 15 g (1/4 de bouquet environ) de menthe fraîche",
-    "garniture - 250 g (un peu plus de 1/2 lb) de bœuf finement haché",
-    "garniture - 1 c. à thé de piment d'Alep ou de paprika piquant ou doux",
-    "garniture - 1 c. à soupe de mélasse de grenade",
-    "garniture - 1/2 c. à soupe de tahini (beurre de sésame)",
-    "garniture - 1/2 c. à soupe de pâte de tomate",
-    "garniture - 1/2 c. à thé de cumin",
-    "garniture - 1/2 c. à thé de coriandre moulue",
-    "garniture - sel et poivre du moulin",
-    "pour servir - feuilles de laitue, rabioles marinées, rondelles de concombre libanais, tomates cerises coupées en deux, quartiers de citron, feuille de menthe, ayran"
-  ],
-  "image": "IMG_6037.png",
-  "source": "https://ici.radio-canada.ca/tele/ricardo/2015-2016/complements/recette/1066/pizza-aarmenienne-viande-lahmajoun-christelle-tanielian",
-  "note": 0,
   "page": null,
   "statut": "Indexé"
 },
@@ -14802,29 +14590,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19588,
-  "livreId": 146,
-  "titre": "Poulet \"adobo\"",
-  "description": "Le poulet ou le porc « adobo » est le plat national des Philippines. Chaque famille a sa propre recette qui peut demander ou non de mariner la viande, mais qui prévoit toujours de la frire (le mot « adobo » signifie « frire »). Il est surprenant qu'une recette aussi facile et tolérante, qui mérite son sobriquet de « poulet paresseux », puisse donner un résultat si délicieux.",
-  "ingredients": [
-    "8 pilons de poulet",
-    "4 gousses d'ail",
-    "1 oignon haché finement",
-    "1 c. à soupe d'huile d'olive",
-    "1/3 tasse de vinaigre de cidre (de pomme)",
-    "1/4 tasse d'eau",
-    "1/4 tasse de sauce soya",
-    "1/2 c. à thé de poivre en grains",
-    "2 feuilles de laurier"
-  ],
-  "image": "IMG_6128.png",
-  "source": "https://www.soscuisine.com/recette/poulet-adobo",
-  "note": 2,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Poulet"
-},
-{
   "id": 19590,
   "livreId": 146,
   "titre": "Meilleure recette de crème d'épinards",
@@ -14907,28 +14672,6 @@
   "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes"
 },
 {
-  "id": 19603,
-  "livreId": 146,
-  "titre": "Pétoncles aux pacanes caramélisées, oranges et fenouil - Je Cuisine",
-  "ingredients": [
-    "garniture aux pacanes - 60 ml (1/4 de tasse) de sirop d'érable",
-    "garniture aux pacanes - 125 ml (1/2 tasse) de pacanes en morceaux",
-    "garniture aux pacanes - 10 ml (2 c. à thé) de thym haché",
-    "pétoncles - 2 oranges",
-    "pétoncles - 1 fenouil",
-    "pétoncles - 30 ml (2 c. à soupe) d'huile d'olive",
-    "pétoncles - 16 gros pétoncles (calibre U10)",
-    "pétoncles - 1 oignon émincé",
-    "pétoncles - 500 ml (2 tasses) de bébés épinards"
-  ],
-  "image": "IMG_6214.png",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/entrees-et-bouchees/petoncles-aux-pacanes-caramelisees-oranges-et-fenouil/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Poisson"
-},
-{
   "id": 19605,
   "livreId": 146,
   "titre": "Salade d'amour",
@@ -14983,29 +14726,6 @@
   "page": null
 },
 {
-  "id": 19610,
-  "livreId": 146,
-  "titre": "Poulet à la française, sauce au beurre de citron et épinards au beurre",
-  "ingredients": [
-    "4 à 8 onces poitrine de poulet (chaque)",
-    "farine pour le dragage",
-    "4 cuillères à soupe de beurre sucré",
-    "1 cuillère à soupe d'huile d'olive au citron",
-    "2 œufs entiers",
-    "2 échalotes hachées",
-    "1 sac de feuilles d'épinards frais",
-    "2 cuillères à soupe de jus de citron",
-    "2 cuillères à soupe de beurre sucré",
-    "2 c. à soupe de vinaigre de citron sicilien",
-    "2 cuillères à soupe de persil haché"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6249.png",
-  "source": "https://chefjeanpierre.com/recipes/chicken-francaise-with-buttered-spinach/",
-  "page": null
-},
-{
   "id": 19612,
   "livreId": 146,
   "titre": "Recette de Zuppa Toscana : une soupe copieuse et réconfortante",
@@ -15052,24 +14772,6 @@
   "note": 0,
   "image": "IMG_6263.png",
   "source": "https://chefjeanpierre.com/beef-recipes/steak-marsala/",
-  "page": null
-},
-{
-  "id": 19615,
-  "livreId": 146,
-  "titre": "Pita maison",
-  "ingredients": [
-    "15 ml de levure sèche (12 grammes)",
-    "250 ml d'eau tiède",
-    "180 g de farine",
-    "30 ml d'huile",
-    "180 g de farine",
-    "5 ml de sel (8 grammes)"
-  ],
-  "statut": "Indexé",
-  "note": 4,
-  "image": "IMG_6268.png",
-  "source": "https://youtu.be/aX1jLfA5BJM",
   "page": null
 },
 {
@@ -15248,44 +14950,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19636,
-  "livreId": 146,
-  "titre": "Poitrine de canard farcie",
-  "categorie": "Chef Jean-Pierre, Canard",
-  "ingredients": [
-    "faire 1/2 pour 2",
-    "2 grosses poitrines de canard en peau, 8 à 12 onces",
-    "1 livre de bacon fumé au bois de pomme",
-    "2 cuisses de canard confit, vous aurez plus à déguster avec un risotto",
-    "1/2 tasse de chutney de bleuets",
-    "1 pomme Granny Smith coupée en grande julienne sautée au beurre",
-    "1 douzaine de GRANDES feuilles d'épinards rapidement pochées dans de l'eau",
-    "sauce - 2 cuillères à soupe de beurre sucré",
-    "sauce - 1 oignon tranché",
-    "sauce - 2 grandes échalotes, tranchées fines",
-    "sauce - 1 cuillère à soupe de feuilles de thym hachées",
-    "sauce - 1 cuillère à café d'ail haché",
-    "sauce - 1/2 tasse de bleuets secs",
-    "sauce - 1 blanc d'œuf",
-    "sauce - sel et poivre au goût",
-    "sauce - 2 cuillères à soupe de beurre sucré",
-    "sauce - 2 cuillères à soupe d'échalotes hachées",
-    "sauce - 2 cuillères à soupe d'estragon haché",
-    "sauce - 1/4 tasse de bleuets séchés",
-    "sauce - 2 cuillères à soupe de vinaigre balsamique vieilli (ou vinaigre sucré + 1 cuillère à soupe de cassonade)",
-    "sauce - 1/2 tasse de vin de Madère de bonne qualité",
-    "sauce - 1 cuillère à soupe de confiture de bleuets",
-    "sauce - 1 1/2 tasse de bœuf ou de canard ou de bouillon de poulet rôti",
-    "sauce - fécule de maïs pour épaissir UNIQUEMENT si nécessaire",
-    "sauce - 2 cuillères à soupe de beurre sucré à la dernière seconde"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/stuffed-duck-breast/",
-  "image": "IMG_6368.png",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19638,
   "livreId": 146,
   "titre": "Mignonette coriandre et lime pour huîtres",
@@ -15418,33 +15082,6 @@
     "Sauce au cognac"
   ],
   "note": 2,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19650,
-  "livreId": 146,
-  "titre": "Pétoncles au parfum de citron et de basilic",
-  "ingredients": [
-    "sauce - 250 ml (1 tasse) de crème 35 % à cuisson",
-    "sauce - 60 ml (1/4 tasse) de bouillon de poulet",
-    "sauce - le zeste râpé d'un citron",
-    "sauce - 5 ml (1 c. à thé) de jus de citron",
-    "sauce - sel et poivre",
-    "huile au basilic - 60 ml (1/4 tasse) d'huile d'olive",
-    "huile au basilic - 60 ml (1/4 tasse) de basilic frais, ciselé",
-    "huile au basilic - 2,5 ml (1/2 c. à thé) de jus de citron",
-    "huile au basilic - sel et poivre",
-    "légumes - 75 ml (1/3 tasse) de beurre",
-    "légumes - 6 carottes, pelées et coupées en julienne",
-    "légumes - 1 poireau, coupé en julienne",
-    "20 gros pétoncles",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "sel et poivre"
-  ],
-  "note": 3,
-  "image": "IMG_6428.png",
-  "source": "https://www.ricardocuisine.com/recettes/4499-petoncles-au-parfum-de-citron-et-de-basilic",
   "page": null,
   "statut": "Indexé"
 },
@@ -15681,28 +15318,6 @@
 },
 {
   "livreId": 146,
-  "id": 19678,
-  "titre": "Polenta au fromage de chèvre",
-  "ingredients": [
-    "2 tasses de bouillon de poulet",
-    "1 tasse de babeurre faible en gras",
-    "1 tasse de farine de maïs finement moulue (cuisinière rapide)",
-    "1 tasse de maïs",
-    "3 œufs entiers",
-    "1 cuillère à soupe d'ail finement haché ou 3 gousses d'ail",
-    "sauce piquante au goût",
-    "1/2 tasse de cheddar râpé",
-    "1/2 tasse de parmesan râpé de Reggiano",
-    "2 à 3 onces de fromage de chèvre"
-  ],
-  "image": "IMG_6564.png",
-  "source": "https://chefjeanpierre.com/recipes/goat-cheese-polenta/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
   "id": 19679,
   "titre": "Cake au saumon",
   "ingredients": [
@@ -15788,28 +15403,6 @@
   "page": null
 },
 {
-  "id": 19686,
-  "livreId": 146,
-  "titre": "Pouding au pain croissant riche et crémeux",
-  "categorie": "Chef Jean-Pierre, Dessert",
-  "ingredients": [
-    "8 ramequins individuels (5 à 6 onces chacun)",
-    "2 tasses environ de pain aux raisins secs OU de croissants coupés en cubes de 1/4 po",
-    "1 tasse de pépites de chocolat",
-    "2 tasses de crème à fouetter épaisse",
-    "1 cuillère à soupe d'extrait pur de vanille de Tahiti",
-    "8 gros œufs",
-    "1 ou 2 cuillères à soupe de Kalhua",
-    "1 tasse de sucre (ou ajustez à votre goût)",
-    "1 tasse de raisins secs marinés dans du rhum épicé"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6595.png",
-  "source": "https://chefjeanpierre.com/recipes/croissant-bread-pudding-recipe/",
-  "page": null
-},
-{
   "id": 19688,
   "livreId": 146,
   "titre": "Beef Short Ribs Recipe - Bourbon BBQ",
@@ -15840,26 +15433,6 @@
   "note": 3,
   "image": "IMG_6616.png",
   "source": "https://chefjeanpierre.com/recipes/bbq-bourbon-short-ribs/",
-  "page": null
-},
-{
-  "id": 19689,
-  "livreId": 146,
-  "titre": "Pita That Puffs (Perfect Pocket Every Time)",
-  "categorie": "Pain",
-  "ingredients": [
-    "150 g d'eau froide (température du réfrigérateur, environ 37F)",
-    "150 g de lait froid (température du réfrigérateur, environ 37F)",
-    "56 g d'huile d'olive",
-    "360 g de farine de pain (commencez par 330 g dans un climat sec)",
-    "60 g de farine de blé entier",
-    "2 c. à thé de levure instantanée SAF",
-    "2 c. à thé de sucre"
-  ],
-  "statut": "À indexer",
-  "note": 0,
-  "image": "IMG_6620.png",
-  "source": "https://youtube.com/watch?v=wrMDtRRWgkw",
   "page": null
 },
 {
@@ -16162,77 +15735,6 @@
   "note": 0,
   "image": "IMG_6661.png",
   "source": "https://www.ricardocuisine.com/recettes/418-rosaces-de-saumon-sur-fenouil-a-la-creme",
-  "favori": false
-},
-{
-  "id": 19706,
-  "livreId": 146,
-  "titre": "Pouding au sucre à la crème",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "310 ml (1 1/4 tasse) de farine tout usage non blanchie",
-    "6 ml (1 1/4 c. à thé) de poudre à pâte",
-    "1 pincée de sel",
-    "125 ml (1/2 tasse) d'huile de canola",
-    "60 ml (1/4 tasse) de cassonade",
-    "1 oeuf",
-    "150 ml (2/3 tasse) de lait",
-    "310 ml (1 1/4 tasse) de cassonade",
-    "250 ml (1 tasse) de sucre",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "375 ml (1 1/2 tasse) de crème 35%",
-    "5 ml (1 c. à thé) d'extrait de vanille"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6673.png",
-  "source": "https://www.ricardocuisine.com/recettes/4943-pouding-au-sucre-a-la-creme",
-  "favori": false
-},
-{
-  "id": 19707,
-  "livreId": 146,
-  "titre": "Pouding au caramel et crumble au Graham",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "60 ml (1/4 tasse) d'eau",
-    "180 ml (3/4 tasse) de sucre",
-    "125 ml (1/2 tasse) de crème 35%, tiède",
-    "30 ml (2 c. à soupe) de fécule de maïs",
-    "2 jaunes d'oeufs",
-    "375 ml (1 1/2 tasse) de lait",
-    "180 ml (3/4 tasse) de chapelure de biscuits Graham",
-    "60 ml (1/4 tasse) de beurre non salé, fondu"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6677.png",
-  "source": "https://www.ricardocuisine.com/recettes/5746-pouding-au-caramel-et-crumble-au-graham",
-  "favori": false
-},
-{
-  "id": 19708,
-  "livreId": 146,
-  "titre": "Porc braisé à l'oignon",
-  "page": null,
-  "categorie": "Porc",
-  "ingredients": [
-    "1 rôti de porc dans l'épaule de 1,8 kg (4 lb) désossé et non ficelé",
-    "75 ml (1/3 tasse) d'huile d'olive",
-    "4 gros oignons espagnols, coupés en dés",
-    "30 ml (2 c. à soupe) de farine tout usage non blanchie",
-    "750 ml (3 tasses) de vin blanc",
-    "750 ml (3 tasses) de bouillon de poulet",
-    "60 ml (1/4 tasse) de moutarde de Dijon",
-    "60 ml (1/4 tasse) de moutarde à l'ancienne",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6681.png",
-  "source": "https://www.ricardocuisine.com/recettes/5620-porc-braise-a-l-oignon",
   "favori": false
 },
 {
@@ -16550,34 +16052,6 @@
   "favori": false
 },
 {
-  "id": 19746,
-  "livreId": 146,
-  "titre": "Pétoncles poêlées et champignons crinières de lion braisés au jus de veau avec poireaux fondants, frits et marinés",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "6 c. à soupe d'huile d'olive",
-    "1 livre de champignons crinière de lion",
-    "300 g (environ 1 1/2 tasses) + 4 cuillères à soupe de beurre non salé",
-    "177 ml (3/4 tasse) de fond de veau",
-    "Sel et poivre au goût",
-    "1 gros poireau",
-    "237 ml (1 tasse) de vin blanc (1/2 tasse)",
-    "4 c. à soupe de sucre",
-    "150 ml (2/3 tasse) d'eau",
-    "3 tasses de petits pois verts congelés",
-    "1/2 bouquet de menthe (en feuilles)",
-    "100 ml (1/2 tasse) de crème 35%",
-    "400 ml (environ 1 1/2 tasses) de demi-glace",
-    "400 g (environ 1 livre) de pétoncles 10/20"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6825.png",
-  "source": "https://www.zeste.ca/",
-  "favori": false
-},
-{
   "id": 19748,
   "livreId": 146,
   "titre": "Soufflé au foie gras",
@@ -16673,26 +16147,6 @@
   "note": 3,
   "image": "IMG_6863.png",
   "source": "https://www.mesinspirationsculinaires.com/article-vinaigrette-maison-salade-grecque.html",
-  "favori": false
-},
-{
-  "id": 19755,
-  "livreId": 146,
-  "titre": "Poitrines de poulet farcies aux pommes et au fromage gouda",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredients": [
-    "4 grosses poitrines de poulet (250g chacune), ouvertes en portefeuille",
-    "1 grosse pomme Cortland, pelée et le coeur enlevé, coupée en tranches de 3mm",
-    "150g de fromage gouda, coupé en tranches",
-    "2 c. à thé de thym frais",
-    "8 tranches de prosciutto (total 200g), minces",
-    "Sel et poivre du moulin"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6867.png",
-  "source": "https://lecoupdegrace.ca/recette/poitrines-de-poulet-farcies-aux-pommes-fromage-gouda/",
   "favori": false
 },
 {
@@ -17459,59 +16913,6 @@
   ]
 },
 {
-  "id": 19847,
-  "livreId": 146,
-  "titre": "Pouding chômeur aux fraises",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7265.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/desserts/pouding-chomeur-aux-fraises/",
-  "ingredients": [
-    "375 ml (1 1/2 tasse) de farine",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "1,25 ml (1/4 de c. à thé) de sel",
-    "250 ml (1 tasse) de sucre",
-    "5 ml (1 c. à thé) d'extrait de vanille",
-    "1 oeuf",
-    "60 ml (1/4 de tasse) de beurre fondu",
-    "180 ml (3/4 de tasse) de lait 2 %",
-    "675 g (environ 1 1/2 lb) de fraises coupées en deux ou en quatre",
-    "180 ml (3/4 de tasse) de sucre",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "5 ml (1 c. à thé) de fécule de maïs"
-  ]
-},
-{
-  "id": 19848,
-  "livreId": 146,
-  "titre": "Pennes aux champignons et à la pancetta (penne alla Gigi)",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Pancetta",
-  "image": "IMG_7269.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/6800/pennes-champignons-pancetta-alla-gigi",
-  "ingredients": [
-    "115 g (4 oz) de pancetta",
-    "225 g (1/2 lb) de champignon blanc",
-    "au goût poivre",
-    "4 ail",
-    "15 ml (1 c. à soupe) de pâte de tomates",
-    "2,5 ml (1/2 c. à thé) d'origan séché",
-    "1 ml (1/4 c. à thé), ou plus au goût de flocon de piment",
-    "1 boîte de 398 ml (14 oz) de tomate en dés",
-    "125 ml (1/2 tasse) de crème à cuisson",
-    "35 g (1/2 tasse), et plus pour le service de parmesan",
-    "340 g (3/4 lb) de penne"
-  ]
-},
-{
   "id": 19849,
   "livreId": 146,
   "titre": "Gâteau au fromage aux pommes et caramel",
@@ -17645,87 +17046,6 @@
   ]
 },
 {
-  "id": 19859,
-  "livreId": 146,
-  "titre": "Pizza tiède aux tomates étuvées et à la burrata coulante",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": "Pâte à pizza",
-  "image": "IMG_7322.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.salutbonjour.ca/2021/11/27/pizza-tiede-aux-tomates-etuvees-et-a-la-burrata-coulante",
-  "ingredients": [
-    "1 pâte à pizza",
-    "1 boîte de 796 ml de tomates étuvées en dés, très bien égouttées",
-    "1 c. à soupe de ketchup",
-    "2 c. à café d'origan séché",
-    "2 c. à café d'herbes salées",
-    "1/2 c. à café de sambal oelek ou de sriracha",
-    "sel",
-    "60 ml (1/4 tasse) d'huile d'olive extra vierge",
-    "1 c. à soupe de pesto",
-    "2 c. à soupe de vin rouge sec",
-    "1 burrata fraîche de 250 g (9 oz)",
-    "4 c. à soupe de parmesan frais, râpé",
-    "fleur de sel",
-    "poivre du moulin",
-    "quelques feuilles de basilic (pour garnir)",
-    "1 filet d'huile d'olive (pour garnir)"
-  ]
-},
-{
-  "id": 19860,
-  "livreId": 146,
-  "titre": "Pizza oignons caramélisés",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": "Champignons",
-  "image": "IMG_7326.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.signegourmand.com/recettes/plats-principaux/pizza-oignons-caramelises",
-  "ingredients": [
-    "340 g de mélange de champignons tranchés",
-    "2 ou 3 tiges de thym frais, effeuillées",
-    "1/3 à 1/2 tasse (80 à 125 ml) d'oignons caramélisés",
-    "60 g de fromage emmental ou suisse, râpé",
-    "1 échalote française émincée",
-    "1 tasse (250 ml) de roquette bien tassée",
-    "huile d'olive extra-vierge",
-    "sel et poivre"
-  ]
-},
-{
-  "id": 19861,
-  "livreId": 146,
-  "titre": "Pizza froide à la tomate",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": "Tomates",
-  "image": "IMG_7330.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/9381-pizza-froide-a-la-tomate",
-  "ingredients": [
-    "375 ml (1 1/2 tasse) d'eau tiède",
-    "15 ml (1 c. à soupe) de sucre",
-    "7,5 ml (1 1/2 c. à thé) de levure instantanée",
-    "500 g (3 1/3 tasses) de farine tout usage non blanchie",
-    "7,5 ml (1 1/2 c. à thé) de sel",
-    "2 gousses d'ail, hachées",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 boîte de 796 ml (28 oz) de tomates italiennes entières",
-    "30 g (3 c. à soupe) de farine de riz (voir note)",
-    "20 g (1/4 tasse) de fromage pecorino romano râpé finement",
-    "5 ml (1 c. à thé) d'origan séché",
-    "45 ml (3 c. à soupe) d'huile d'olive"
-  ]
-},
-{
   "id": 19864,
   "livreId": 146,
   "titre": "Soupe Khao Soi (Chiang Mai)",
@@ -17804,40 +17124,6 @@
     "2,5 ml (1/2 c. à thé) de cannelle moulue",
     "25 g (3 c. à soupe) de tapioca minute",
     "lait, pour badigeonner"
-  ]
-},
-{
-  "id": 19874,
-  "livreId": 146,
-  "titre": "Poisson frit sauce aigre-douce",
-  "page": null,
-  "categorie": "Asiatique, Poisson",
-  "ingredientPrincipal": "Poisson",
-  "image": "IMG_7390.png",
-  "favori": false,
-  "note": 2,
-  "statut": "À indexer",
-  "source": "https://christinapotvin.com/poisson-frit-sauce-aigre-douce/",
-  "ingredients": [
-    "Panure - 1/2lbs de filet poisson blanc (225g) – coupé en morceaux de 2-3 cm (ou poulet)",
-    "Panure - 1/2 tasse (60g) de farine tout-usage",
-    "Panure - 2 c. à table de fécule de maïs (16 gr)",
-    "Panure - 1 c. à thé de poudre à pâte (6 gr)",
-    "Panure - 1/4 c. à thé de sel (2 gr)",
-    "Panure - 1 c. à table d'huile végétale (16 gr)",
-    "Panure - 1/2 tasse (125ml) d'eau",
-    "Sauce - 1/2 tasse (125ml) d'eau",
-    "Sauce - 1/2 tasse (100g) de sucre",
-    "Sauce - 1/3 tasse (85ml) de vinaigre blanc (ou 1/4 tasse/65ml pour une sauce plus sucrée qu'acide)",
-    "Sauce - 2 c. à table de ketchup",
-    "Sauce - 2 c. à thé de sambal olek",
-    "Sauce - 2 c. à thé de fécule de maïs + 2 c. à table d'eau (à utiliser à la fin seulement)",
-    "Sauce - 1/4 c. à thé de sel",
-    "Légumes - 1 gousse d'ail – hachée",
-    "Légumes - 1/3 tasse de poivron rouge – coupé en morceaux de 2cm",
-    "Légumes - 1/3 tasse de poivron vert – coupé en morceaux de 2cm",
-    "Légumes - 15 morceaux d'ananas d'environ 2-3 cm",
-    "Légumes - 1/2 oignon jaune – coupé en morceaux de 2cm"
   ]
 },
 {
@@ -18069,51 +17355,6 @@
   ]
 },
 {
-  "id": 19890,
-  "livreId": 146,
-  "titre": "Porc satay en brochettes avec sauce aux arachides",
-  "page": null,
-  "categorie": "Asiatique, Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7456.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/porc-satay-en-brochettes-avec-sauce-aux-arachides/",
-  "ingredients": [
-    "Marinade - 750 g filet de porc (ou longe de porc)",
-    "Marinade - 100 ml lait de coco",
-    "Marinade - 4 c. à thé citronnelle (hachée)",
-    "Marinade - 2 c. à thé galanga (haché (et écrasé au mortier))",
-    "Marinade - 1 gousse d'ail (hachée très finement)",
-    "Marinade - 2 c. à table cassonade",
-    "Marinade - 2 c. à thé vinaigre de riz",
-    "Marinade - 1 1/2 c. à thé graines de coriandre moulues",
-    "Marinade - 1 1/2 c. à thé cumin moulu",
-    "Marinade - 1 c. à thé sauce de poisson (Squid)",
-    "Marinade - 1/2 c. à thé curcuma moulu",
-    "Marinade - 1/2 c. à thé poudre de piments chili",
-    "Marinade - 1/2 c. à thé sel",
-    "Marinade - 1/4 c. à thé poivre blanc",
-    "Sauce - 2 c. à table huile de coco",
-    "Sauce - 100g de notre pâte de curry maison",
-    "Sauce - 100g beurre d'arachides croquant",
-    "Sauce - 300 ml lait de coco",
-    "Sauce - 3 c. à table sucre",
-    "Sauce - 3 c. à table concentré de tamarin (l'ajouter graduellement au goût)",
-    "Sauce - 4 c. à thé sauce de poisson (Squid)",
-    "Sauce - 1 c. à table graines de sésame blanches grillées (broyées légèrement au mortier)",
-    "Sauce - 1 c. à table tahini (optionnel)",
-    "Sauce - 125 ml vinaigre blanc",
-    "Sauce - 80 g sucre",
-    "Sauce - 1/8 c. à thé sel",
-    "Salade - 1 concombre anglais (coupé en quartiers)",
-    "Salade - 1-2 échalotes françaises (ou de l'oignon rouge) (coupés en morceaux)",
-    "Salade - 10-12 rondelles de piment pas trop piquant",
-    "Accompagnement - 4 tranches de pain"
-  ]
-},
-{
   "id": 19891,
   "livreId": 146,
   "titre": "Sauce à pizza",
@@ -18308,32 +17549,6 @@
     "60 ml (1/4 de tasse) de jus de tamarin",
     "65 grammes (1/2 tasse) de farine de riz",
     "1 l d'huile végétale"
-  ]
-},
-{
-  "id": 19912,
-  "livreId": 146,
-  "titre": "Pouding chômeur à l'érable",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Érable",
-  "image": "IMG_7553.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8894-pouding-chomeur-a-l-erable",
-  "ingredients": [
-    "310 ml (1 1/4 tasse) de crème 35%",
-    "250 ml (1 tasse) de sirop d'érable",
-    "55 g (1/4 tasse) de cassonade",
-    "115 g (3/4 tasse) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "0,5 ml (1/8 c. à thé) de sel",
-    "85 g (6 c. à soupe) de sucre",
-    "60 ml (1/4 tasse) d'huile de canola",
-    "2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "1 oeuf",
-    "90 ml (6 c. à soupe) de lait"
   ]
 },
 {
@@ -19031,38 +18246,6 @@
   ]
 },
 {
-  "id": 19950,
-  "livreId": 146,
-  "titre": "Potage à la courge et aux crevettes cajuns",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Courge",
-  "image": "IMG_7726.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5215-potage-a-la-courge-et-aux-crevettes-cajuns",
-  "ingredients": [
-    "1 oignon, haché",
-    "1,5 litre (6 tasses) de courge Butternut, pelée et coupée en cubes",
-    "1 gousse d'ail, hachée",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "1,25 litre (5 tasses) de bouillon de poulet",
-    "1 petite pomme de terre, pelée et coupée en cubes",
-    "Sel et poivre",
-    "5 ml (1 c. à thé) de poudre de chili",
-    "1 ml (1/4 c. à thé) de graines de coriandre moulues",
-    "1 ml (1/4 c. à thé) de flocons de piment fort broyés",
-    "1 ml (1/4 c. à thé) d'herbes de Provence",
-    "454 g (1 lb) de petites crevettes crues, décortiquées et bien épongées",
-    "1 échalote française, émincée",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) jus de citron",
-    "2,5 ml (1/2 c. à thé) de sauce Worcestershire",
-    "30 ml (2 c. à soupe) de pacanes grillées concassées"
-  ]
-},
-{
   "id": 19951,
   "livreId": 146,
   "titre": "Soupe tonkinoise",
@@ -19258,32 +18441,6 @@
     "7 g coriandre",
     "garniture - arachides grillées non-salées, broyées",
     "accompagnement - chips de crevettes ou de crabe"
-  ]
-},
-{
-  "id": 19960,
-  "livreId": 146,
-  "titre": "Pouding chômeur à l'érable",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Sirop d'érable",
-  "image": "IMG_7553.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8894-pouding-chomeur-a-l-erable",
-  "ingredients": [
-    "310 ml (1 1/4 tasse) de crème 35 %",
-    "250 ml (1 tasse) de sirop d'érable",
-    "55 g (1/4 tasse) de cassonade",
-    "115 g (3/4 tasse) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "0,5 ml (1/8 c. à thé) de sel",
-    "85 g (6 c. à soupe) de sucre",
-    "60 ml (1/4 tasse) d'huile de canola",
-    "2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "1 œuf",
-    "90 ml (6 c. à soupe) de lait"
   ]
 },
 {
@@ -19984,38 +19141,6 @@
     "15 ml (1 c. à soupe) de pâte de tomates",
     "30 ml (2 c. à soupe) de coriandre fraîche ciselée",
     "2 oignons verts, hachés"
-  ]
-},
-{
-  "id": 19998,
-  "livreId": 146,
-  "titre": "Potage à la courge et aux crevettes cajuns",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Courge",
-  "image": "IMG_7726.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5215-potage-a-la-courge-et-aux-crevettes-cajuns",
-  "ingredients": [
-    "1 oignon, haché",
-    "1,5 litre (6 tasses) de courge Butternut, pelée et coupée en cubes",
-    "1 gousse d'ail, hachée",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "1,25 litre (5 tasses) de bouillon de poulet",
-    "1 petite pomme de terre, pelée et coupée en cubes",
-    "Sel et poivre",
-    "5 ml (1 c. à thé) de poudre de chili",
-    "1 ml (1/4 c. à thé) de graines de coriandre moulues",
-    "1 ml (1/4 c. à thé) de flocons de piment fort broyés",
-    "1 ml (1/4 c. à thé) d'herbes de Provence",
-    "454 g (1 lb) de petites crevettes crues (tachetées ou autre variété durable), décortiquées et bien épongées",
-    "1 échalote française, émincée",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) jus de citron",
-    "2,5 ml (1/2 c. à thé) de sauce Worcestershire",
-    "30 ml (2 c. à soupe) de pacanes grillées concassées"
   ]
 },
 {
@@ -21262,34 +20387,6 @@
   ]
 },
 {
-  "id": 20095,
-  "livreId": 146,
-  "titre": "Petits gâteaux à l'ananas et noix de coco",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Ananas",
-  "image": "app-complete-2/IMG_8176.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/desserts/petits-gateaux-a-lananas-et-noix-de-coco/",
-  "ingredients": [
-    "1 boîte d'ananas en dés de 398 ml",
-    "30 ml (2 c. à soupe) de beurre",
-    "30 ml (2 c. à soupe) de sucre",
-    "5 ml (1 c. à thé) de beurre fondu",
-    "gâteau - 80 ml (1/3 de tasse) de sucre",
-    "gâteau - 2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "gâteau - 2 œufs",
-    "gâteau - 80 ml (1/3 de tasse) de crème à cuisson 15%",
-    "gâteau - 310 ml (1 1/4 tasse) de noix de coco non sucrée râpée",
-    "gâteau - 60 ml (1/4 de tasse) de fécule de maïs",
-    "décoration - 30 ml (2 c. à soupe) de miel",
-    "décoration - 80 ml (1/3 de tasse) de copeaux de noix de coco",
-    "décoration - 15 ml (1 c. à soupe) de zeste de lime"
-  ]
-},
-{
   "id": 20097,
   "livreId": 146,
   "titre": "Soufflé glacé aux fraises",
@@ -21467,29 +20564,6 @@
   ]
 },
 {
-  "id": 20110,
-  "livreId": 146,
-  "titre": "Petits oignons marinés",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Oignons perlés",
-  "image": "app-complete-2/IMG_8242.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/accompagnements/petits-oignons-marines/",
-  "ingredients": [
-    "1,25 litre (5 tasses) d'oignons perlés (non marinés)",
-    "625 ml (2 1/2 tasses) de vinaigre de vin blanc",
-    "180 ml (3/4 de tasse) de sucre",
-    "180 ml (3/4 de tasse) d'eau",
-    "8 grains de poivre noir",
-    "10 ml (2 c. à thé) de sel",
-    "15 ml (1 c. à soupe) de grains de moutarde",
-    "12 tiges de thym frais"
-  ]
-},
-{
   "id": 20111,
   "livreId": 146,
   "titre": "Pain hamburger maison",
@@ -21516,33 +20590,6 @@
     "Pain - 45 g de beurre non salé mou",
     "Dorure (optionnel) - 1 blanc d'œuf + 1 c. à soupe d'eau + 1 pincée de sel",
     "Dorure (optionnel) - Graines de sésame"
-  ]
-},
-{
-  "id": 20117,
-  "livreId": 146,
-  "titre": "Pouding millefeuille aux biscuits Graham de ma cousine Caroline",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "app-complete-2/IMG_8278.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3710-pouding-millefeuille-aux-biscuits-graham-de-ma-cousine-caroline",
-  "ingredients": [
-    "60 ml (1/4 tasse) de sucre",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "15 ml (1 c. à soupe) de farine tout usage non blanchie",
-    "2 jaunes d'œufs",
-    "560 ml (2 1/4 tasses) de lait chaud",
-    "195 g (7 oz) de chocolat au lait, haché",
-    "30 ml (2 c. à soupe) de beurre non salé",
-    "375 ml (1 1/2 tasse) de crème 35 %",
-    "60 ml (1/4 tasse) de sucre",
-    "2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "18 biscuits Graham",
-    "15 ml (1 c. à soupe) de cacao"
   ]
 },
 {
@@ -21766,31 +20813,6 @@
   ]
 },
 {
-  "id": 20134,
-  "livreId": 146,
-  "titre": "Poisson aux pistaches et aux tomates séchées, chou-fleur grillé",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson blanc",
-  "image": "app-complete-2/IMG_8340.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4333-poisson-aux-pistaches-et-aux-tomates-sechees-chou-fleur-grille",
-  "ingredients": [
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "5 ml (1 c. à thé) de moutarde de Dijon",
-    "1 gousse d'ail hachée finement",
-    "1 chou-fleur, coupé en bouquets",
-    "4 pavés ou filets de poisson blanc au choix d'environ 2,5 cm (1 po) d'épaisseur (aiglefin, morue, mahi-mahi, tilapia, etc.)",
-    "10 ml (2 c. à thé) de moutarde de Dijon",
-    "125 ml (1/2 tasse) de pistaches grillées, concassées",
-    "60 ml (1/4 tasse) de tomates séchées dans l'huile, égouttées et hachées",
-    "30 ml (2 c. à soupe) d'olives noires séchées au soleil dans l'huile, égouttées et hachées"
-  ]
-},
-{
   "id": 20140,
   "livreId": 146,
   "titre": "Spanakopita aux épinards et feta",
@@ -21817,29 +20839,6 @@
     "8 feuilles de pâte phyllo",
     "90 ml (6 c. à table) de beurre non salé, fondu",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 20142,
-  "livreId": 146,
-  "titre": "Pétoncles et foie gras poêlés, sauce au cidre de glace et pomme verte",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "app-complete-2/IMG_8377.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7312-petoncles-et-foie-gras-poeles-sauce-au-cidre-de-glace-et-pomme-verte",
-  "ingredients": [
-    "12 pétoncles géants, épongés",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "60 ml (1/4 tasse) de cidre de glace",
-    "6 petites tranches de foie gras d'environ 30 g (1 oz) chacune",
-    "140 g (6 tasses) de bébés épinards frais",
-    "1/2 pomme verte, épépinée, coupée en julienne et légèrement citronnée",
-    "1/2 branche de céleri, coupée en julienne",
-    "Sel et poivre"
   ]
 },
 {
@@ -22097,55 +21096,6 @@
     "30 ml (2 c. à soupe) de beurre, fondu",
     "1,5 litre (6 tasses) de mâche",
     "60 ml (1/4 tasse) de copeaux de parmigiano reggiano"
-  ]
-},
-{
-  "id": 20162,
-  "livreId": 146,
-  "titre": "Pouding chômeur au café",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Café",
-  "image": "app-complete-2/IMG_8446.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.recettesjecuisine.com/fr/recettes/desserts/pouding-chomeur-au-cafe/",
-  "ingredients": [
-    "250 ml (1 tasse) de farine",
-    "7,5 ml (1/2 c. à soupe) de poudre à pâte",
-    "2 pincées de sel",
-    "30 ml (2 c. à soupe) de café soluble",
-    "80 ml (1/3 de tasse) de beurre ramolli",
-    "125 ml (1/2 tasse) de sucre",
-    "1 oeuf",
-    "5 ml (1 c. à thé) d'extrait de vanille",
-    "125 ml (1/2 tasse) de lait 2%",
-    "250 ml (1 tasse) d'eau",
-    "500 ml (2 tasses) de cassonade",
-    "125 ml (1/2 tasse) de crème à cuisson 15%"
-  ]
-},
-{
-  "id": 20163,
-  "livreId": 146,
-  "titre": "Pétoncles grillés sur crème fouettée au basilic",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "app-complete-2/IMG_8470.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2030-petoncles-grilles-sur-creme-fouettee-au-basilic",
-  "ingredients": [
-    "250 ml (1 tasse) de crème 35%",
-    "250 ml (1 tasse) de basilic frais, ciselé",
-    "Tabasco, au goût",
-    "30 petits pétoncles, parés",
-    "15 ml (1 c. à soupe) d'huile végétale",
-    "30 ml (2 c. à soupe) de beurre",
-    "Ciboulette fraîche et grains de poivre rose, pour décorer"
   ]
 },
 {
