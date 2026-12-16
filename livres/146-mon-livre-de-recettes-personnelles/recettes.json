@@ -1635,25 +1635,6 @@
   ]
 },
 {
-  "id": 18960,
-  "livreId": 146,
-  "titre": "Slush à la pêche et au vin blanc",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Pêches",
-  "image": "IMG_3437.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
-  "ingredients": [
-    "1 sac de 600 g (4 tasses) de pêches surgelées",
-    "500 ml (2 tasses) de vin blanc (voir NOTES)",
-    "60 ml (1/4 tasse) de miel",
-    "1 pêche, facultatif"
-  ]
-},
-{
   "id": 18961,
   "livreId": 146,
   "titre": "Cocktail au citron, à la lavande et à l'amaretto",
@@ -3068,31 +3049,6 @@
     "1 chou-fleur",
     "1/2 tasse de fromage mozzarella râpé",
     "persil frais (facultatif)"
-  ]
-},
-{
-  "id": 19021,
-  "livreId": 146,
-  "titre": "Sauce du diable",
-  "page": null,
-  "categorie": "Fondue, Sauce",
-  "ingredientPrincipal": "Sauce",
-  "image": "IMG_3684.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/sauce-du-diable",
-  "ingredients": [
-    "gousse d'ail",
-    "sel et poivre",
-    "sucre",
-    "moutarde",
-    "huile",
-    "vinaigre",
-    "ketchup",
-    "échalote",
-    "persil",
-    "crème de tomates"
   ]
 },
 {
@@ -12663,31 +12619,6 @@
   ]
 },
 {
-  "id": 19448,
-  "livreId": 146,
-  "titre": "Sauce du diable",
-  "page": null,
-  "categorie": "Fondue, Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": "IMG_5509.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/sauce-du-diable",
-  "ingredients": [
-    "2 gousses d'ail",
-    "sel et poivre au goût",
-    "1 c. à soupe de sucre",
-    "2 c. à thé de moutarde",
-    "1/2 tasse d'huile",
-    "1/4 tasse de vinaigre",
-    "1/2 tasse de ketchup",
-    "2 échalotes françaises, émincées",
-    "persil frais, au goût",
-    "1 boîte de crème de tomates"
-  ]
-},
-{
   "id": 19454,
   "livreId": 146,
   "titre": "Tomates confites et burrata",
@@ -12709,29 +12640,6 @@
     "1/2 c. à café de poivre noir",
     "1 burrata",
     "pain"
-  ]
-},
-{
-  "id": 19455,
-  "livreId": 146,
-  "titre": "Sauce Piri Piri",
-  "page": null,
-  "categorie": "Poulet, Sauce",
-  "ingredientPrincipal": "Piment",
-  "image": "IMG_5542.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.chilipeppermadness.com/chili-pepper-recipes/sauces/peri-peri-sauce/",
-  "ingredients": [
-    "1 livre de piments rouges hachés (poivrons African Bird's Eye)",
-    "4 gousses d'ail",
-    "1 c. à café de paprika fumé",
-    "1/2 tasse de coriandre hachée",
-    "1/4 tasse d'origan haché",
-    "1/2 tasse d'huile d'olive ou d'huile végétale",
-    "jus de 1 citron",
-    "sel au goût"
   ]
 },
 {
@@ -12782,29 +12690,6 @@
     "250ml (1 tasse) de crème 35% m.g.",
     "75ml (1/3 tasse) de sirop de maïs incolore",
     "75ml (1/3 tasse) de beurre non salé, ramolli"
-  ]
-},
-{
-  "id": 19463,
-  "livreId": 146,
-  "titre": "Sauce au citron pour poisson",
-  "page": null,
-  "categorie": "Poisson, Sauce",
-  "ingredientPrincipal": "Citron",
-  "image": "IMG_5580.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/sauce-au-citron-pour-poisson",
-  "ingredients": [
-    "2 citrons",
-    "100 ml de crème fraîche",
-    "50 g de beurre",
-    "1 cuillère à soupe de moutarde",
-    "1 cuillère à soupe de farine",
-    "Sel",
-    "Poivre",
-    "Persil haché (facultatif)"
   ]
 },
 {
@@ -13217,24 +13102,6 @@
   ]
 },
 {
-  "id": 19514,
-  "livreId": 146,
-  "titre": "Saucisson de filet de porc séché",
-  "page": null,
-  "categorie": "Charcuterie",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_5800.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lapetitebette.com/recipe/saucisson-de-filet-de-porc-seche/",
-  "ingredients": [
-    "1 kg de filet de porc",
-    "gros sel",
-    "épices, au choix"
-  ]
-},
-{
   "id": 19515,
   "livreId": 146,
   "titre": "Tartelettes de champignons sauvages",
@@ -13570,31 +13437,6 @@
     "2 cuillères à soupe d'huile d'olive à l'ail",
     "1 cuillère à café de zeste de citron",
     "Sel et poivre à ajuster au goût"
-  ]
-},
-{
-  "id": 19546,
-  "livreId": 146,
-  "titre": "Sauce Puttanesca aux crevettes",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Pâte",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_5958.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/pasta-alla-puttanesca-sauce-recipe/",
-  "ingredients": [
-    "1 livre de linguine, spaghetti ou pâtes fettuccine",
-    "2 livres de crevettes pelées, dévenchées et coupées en deux dans le sens de la longueur",
-    "2 cuillères à soupe d'huile d'olive à l'ail ou huile d'olive préférée",
-    "4 à 6 anchois hachés très finement",
-    "2 cuillères à soupe de câpres",
-    "1/4 tasse d'olives Kalamata dénoyautées",
-    "2 cuillères à soupe d'ail haché, plus 1 cuillère à café à ajouter à la fin avec les crevettes",
-    "1 boîte de 28 onces de tomates italiennes pelées (ou 2 tasses de tomates concassées, pelées et coupées en dés)",
-    "2 cuillères à soupe de persil haché",
-    "Sel et poivre au goût"
   ]
 },
 {
@@ -13987,36 +13829,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19578,
-  "livreId": 146,
-  "titre": "Salade de pâtes au pesto et caprese (orecchiette)",
-  "categorie": "Chef Jean-Pierre, Salade",
-  "ingredients": [
-    "pesto - 85 g (3 onces) Parmesan Reggiano",
-    "pesto - 60 g (2 onces) d'amandes en lamelles",
-    "pesto - 2 gousses d'ail",
-    "pesto - 50 g (2 tasses) de feuilles de basilic",
-    "pesto - 240 ml (1 tasse) d'huile d'olive nature",
-    "pesto - sel et poivre au goût",
-    "salade - 340 g (12 onces) de pâtes orecchiette cuites, refroidies mais non rincées",
-    "salade - 150 g (1 tasse) de tomates raisins ou cerises, coupées en deux",
-    "salade - 150 g (1 tasse) de boules de mini-mozzarella coupées en petits cubes",
-    "salade - 60 g (1/2 tasse) de fromage feta émietté",
-    "salade - zeste d'un citron",
-    "salade - 15 ml (1 c. à soupe) de jus de citron",
-    "salade - 1 filet de vinaigre balsamique vieilli",
-    "salade - 60 g (2 onces) de fromage de chèvre",
-    "salade - 60 g (1/2 tasse) d'olives Kalamata dénoyautées, coupées en deux dans le sens de la longueur",
-    "salade - sel et poivre noir fraîchement râpé au goût",
-    "salade - 2-3 filets d'anchois, hachés (facultatif)"
-  ],
-  "image": "IMG_6085.png",
-  "source": "https://chefjeanpierre.com/salad-recipes/3-best-pasta-salad-recipes/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19579,
   "livreId": 146,
   "titre": "Salade de pâtes tapenade (penne)",
@@ -14034,35 +13846,6 @@
     "90 g (3/4 de tasse) d'olives Kalamata dénoyautées, coupées en deux dans le sens de la longueur"
   ],
   "image": "IMG_6089.png",
-  "source": "https://chefjeanpierre.com/salad-recipes/3-best-pasta-salad-recipes/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19580,
-  "livreId": 146,
-  "titre": "Salade de pâtes grecque au salami (fusilli)",
-  "categorie": "Chef Jean-Pierre, Salade",
-  "ingredients": [
-    "vinaigrette - 15 ml (1 c. à soupe) de moutarde de Dijon",
-    "vinaigrette - 1 œuf entier",
-    "vinaigrette - 60 ml (1/4 de tasse) de crème sure",
-    "vinaigrette - 1 gousse d'ail, hachée",
-    "vinaigrette - 240 ml (1 tasse) d'ail ou d'huile d'olive nature",
-    "vinaigrette - sel et poivre au goût",
-    "salade - 340 g (12 onces) de pâtes fusilli cuites et refroidies (ou toute autre pâte en forme de spirale)",
-    "salade - 60 g (1/2 tasse) de poivrons rouges, coupés en petite julienne de 1 pouce",
-    "salade - 90 g (1/2 tasse) d'olives Kalamata dénoyautées, coupées en deux dans le sens de la longueur",
-    "salade - 150 g (1 tasse) de tomates raisins ou cerises, coupées en deux",
-    "salade - 115 g (4 onces) de salami de Gênes, coupé en julienne mince de 1 pouce",
-    "salade - 15 g (1/4 tasse) d'échalotes ou d'oignons rouges finement hachés",
-    "salade - 10 ml (2 c. à café) de jus de citron frais",
-    "salade - sel et poivre noir fraîchement râpé au goût",
-    "salade - 50 g (1/4 tasse) de fromage feta émietté (facultatif)",
-    "salade - 30 g (1/2 tasse) de poivron doux Cubanelle, coupé en julienne mince (facultatif)"
-  ],
-  "image": "IMG_6093.png",
   "source": "https://chefjeanpierre.com/salad-recipes/3-best-pasta-salad-recipes/",
   "note": 0,
   "page": null,
@@ -14117,36 +13900,6 @@
   "statut": "À indexer"
 },
 {
-  "id": 19584,
-  "livreId": 146,
-  "titre": "Saucisses maison à la citronnelle laotiennes",
-  "categorie": "Asiatique",
-  "ingredients": [
-    "2-2,5 m d'intestins de porc (boyaux)",
-    "1,36 kg de porc haché mi-maigre",
-    "75 g d'oignon jaune (coupé grossièrement)",
-    "65 g de citronnelle hachée",
-    "40 g de galanga (haché grossièrement)",
-    "25 g d'échalotes françaises (coupées grossièrement)",
-    "4 gousses d'ail",
-    "10 feuilles de lime kaffir (tiges retirées et feuilles hachées finement)",
-    "3 c. à table de sauce de poisson (marque Squid)",
-    "20 g d'oignons verts (hachés)",
-    "10 g de coriandre (hachée)",
-    "2 c. à table de sucre",
-    "1 c. à table de poudre de bouillon de poulet",
-    "2 c. à thé de poudre de piment chili",
-    "1 c. à thé de curcuma moulu",
-    "1 c. à thé de poivre noir moulu",
-    "1/2 c. à thé de sel"
-  ],
-  "image": "IMG_6111.png",
-  "source": "https://christinapotvin.com/saucisses-maison-a-la-citronnelle-laotiennes/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19585,
   "livreId": 146,
   "titre": "Comment faire fromage Mascarpone simple et rapide",
@@ -14160,30 +13913,6 @@
   "note": 0,
   "page": null,
   "statut": "Indexé"
-},
-{
-  "id": 19599,
-  "livreId": 146,
-  "titre": "Sauté de champignons",
-  "description": "Bonjour les amis, les champignons sautés sont si faciles à préparer, mais tant de gens font les erreurs les plus simples en les cuisinant! Laissez-moi vous enseigner quelques astuces simples pour réussir les meilleurs champignons sautés. Ces champignons sautés surpassent toute recette de steakhouse!",
-  "ingredients": [
-    "huile d'olive à l'ail ou huile d'olive extra vierge",
-    "1 livre de champignons coupés en quartiers",
-    "1 tasse d'oignon rouge coupé en dés",
-    "1 cuillère à soupe de thym et de romarin fraîchement hachés",
-    "1 cuillère à soupe d'ail haché",
-    "1 cuillère à soupe de jus de citron fraîchement pressé",
-    "2 onces de vin blanc, de vermouth blanc ou de bouillon de poulet",
-    "2 cuillères à soupe de persil fraîchement haché",
-    "1 zeste de citron",
-    "beurre (quantité non précisée)"
-  ],
-  "image": "IMG_6194.png",
-  "source": "https://chefjeanpierre.com/recipes/side-dishes/sauteed-mushrooms/",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes"
 },
 {
   "id": 19608,
@@ -14307,48 +14036,6 @@
   "page": null
 },
 {
-  "id": 19629,
-  "livreId": 146,
-  "titre": "Soufflé de Thanksgiving",
-  "categorie": "Chef Jean-Pierre",
-  "ingredients": [
-    "1/2 lb (8 tranches) de bacon, coupé en dés",
-    "2 tasses de patates douces, coupées en dés",
-    "2 1/2 tasses de courge musquée (butternut), coupée en dés",
-    "1 grosse échalote, tranchée finement",
-    "1,5 c. à soupe de sauge fraîche, hachée",
-    "7 à 8 champignons, hachés finement",
-    "sel et poivre au goût",
-    "8 gros œufs",
-    "8 onces de fromage râpé (cheddar, mozzarella, ou au choix)",
-    "24 onces de crème épaisse (35%)",
-    "1/2 c. à café de gingembre moulu",
-    "2 gousses d'ail, hachées",
-    "1/4 c. à café de sauce piquante, facultatif",
-    "enduit à cuisson antiadhésif ou beurre, pour graisser"
-  ],
-  "source": "https://chefjeanpierre.com/thanksgiving-side-dishes/thanksgiving-souffle/",
-  "image": "IMG_6343.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19630,
-  "livreId": 146,
-  "titre": "Sauce à pizza de Vito",
-  "categorie": "Pizza, Sauce",
-  "ingredients": [
-    "10 tomates italiennes",
-    "basilic",
-    "sel poivre"
-  ],
-  "image": "",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19632,
   "livreId": 146,
   "titre": "Souvlaki de poulet et sauce tzatziki",
@@ -14371,53 +14058,6 @@
   "source": "http://qc.allrecipes.ca/recette/17992/souvlaki-de-poulet-et-sauce-tzatziki.aspx",
   "image": "IMG_6348.png",
   "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19633,
-  "livreId": 146,
-  "titre": "Soufflé au chocolat",
-  "categorie": "Chef Jean-Pierre, Dessert",
-  "ingredients": [
-    "beurre doux et sucre pour graisser les moules",
-    "2 c. à soupe de beurre",
-    "1 c. à soupe de farine tout usage",
-    "une pincée de sel",
-    "1 c. à soupe de poudre de cacao",
-    "2 c. à soupe de sucre granulé, plus 3 c. à soupe supplémentaires pour les blancs d'œufs",
-    "1 c. à café d'extrait de vanille pure",
-    "1/2 tasse de lait",
-    "4 onces de chocolat noir 72%",
-    "3 gros œufs, séparés",
-    "zeste d'une demi-orange",
-    "1 c. à soupe de Grand Marnier ou de liqueur d'orange (facultatif)",
-    "sucre en poudre (pour le dépoussiérage)",
-    "crème anglaise (facultatif, pour servir)"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/dessert/easy-chocolate-souffle-recipe/",
-  "image": "IMG_6353.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19643,
-  "livreId": 146,
-  "titre": "Salade de tomates et d'oignons",
-  "categorie": "Recette iles turquoise, Salade",
-  "ingredients": [
-    "4 tomates Roma",
-    "1/2 oignon jaune",
-    "2 c. à soupe et demie d'huile d'olive",
-    "1/4 c. à thé de vinaigre balsamique",
-    "1 c. à thé d'origan",
-    "1 gousse d'ail émincée",
-    "1/2 c. à thé de sel fin"
-  ],
-  "source": "https://chefcuisto.com/recette/salade-de-tomates-et-doignons/",
-  "image": "IMG_6397.png",
-  "note": 3,
   "page": null,
   "statut": "Indexé"
 },
@@ -14460,25 +14100,6 @@
   "note": 3,
   "image": "IMG_6409.png",
   "source": "https://hallessaintefoy.ca/recette/entrees/tartare-de-boeuf-aux-tomates-sechees-parmesan-et-basilic/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19646,
-  "livreId": 146,
-  "titre": "Sauce au cognac pour poulet",
-  "ingredients": [
-    "1 échalote française, hachée",
-    "4 gousses d'ail, hachées",
-    "60 ml (1/4 tasse) de beurre (56,75 g)",
-    "45 ml (3 c. à soupe) de farine tout usage non blanchie",
-    "45 ml (3 c. à soupe) de cognac ou autre alcool brun (brandy, rhum brun)",
-    "10 ml (2 c. à thé) de moutarde de Dijon",
-    "1 litre (4 tasses) de bouillon de poulet"
-  ],
-  "note": 3,
-  "image": "IMG_6413.png",
-  "source": "https://www.ricardocuisine.com/recettes/6486-poulet-roti-de-l-action-de-grace",
   "page": null,
   "statut": "Indexé"
 },
@@ -14945,61 +14566,6 @@
   "favori": false
 },
 {
-  "id": 19699,
-  "livreId": 146,
-  "titre": "Sloppy Joe",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredients": [
-    "675 g (1 1/2 lb) de boeuf haché maigre",
-    "1 oignon, haché finement",
-    "1 petit poivron rouge, épépiné et haché finement",
-    "15 ml (1 c. à soupe) de poudre de chili",
-    "5 ml (1 c. à thé) de moutarde sèche",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "60 ml (1/4 tasse) de pâte de tomates",
-    "2 gousses d'ail, hachées finement",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "125 ml (1/2 tasse) de sauce chili",
-    "30 ml (2 c. à soupe) de vinaigre blanc",
-    "30 ml (2 c. à soupe) de cassonade",
-    "15 ml (1 c. à soupe) de sauce Worcestershire",
-    "Sel et poivre",
-    "4 gros pains hamburger"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6642.png",
-  "source": "https://www.ricardocuisine.com/recettes/1084-sloppy-joe",
-  "favori": false
-},
-{
-  "id": 19700,
-  "livreId": 146,
-  "titre": "Scones aux dattes et aux clémentines",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "125 ml (1/2 tasse) de lait",
-    "1 ou 2 clémentines (ou 1 orange), le zeste râpé seulement",
-    "60 ml (1/4 tasse) de jus de clémentine",
-    "500 ml (2 tasses) de farine tout usage non blanchie",
-    "60 ml (1/4 tasse) de cassonade",
-    "12,5 ml (2 1/2 c. à thé) de poudre à pâte",
-    "1 ml (1/4 c. à thé) de graines de fenouil concassées",
-    "1 ml (1/4 c. à thé) de sel",
-    "125 ml (1/2 tasse) de beurre non salé froid, coupé en cubes",
-    "125 ml (1/2 tasse) de fromage à la crème froid, coupé en cubes",
-    "125 ml (1/2 tasse) de dattes séchées dénoyautées et coupées en petits dés",
-    "15 ml (1 c. à soupe) de crème 35%"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6646.png",
-  "source": "https://www.ricardocuisine.com/recettes/5550-scones-aux-dattes-et-aux-clementines",
-  "favori": false
-},
-{
   "id": 19701,
   "livreId": 146,
   "titre": "Samoussas asiatiques",
@@ -15127,105 +14693,6 @@
   "favori": false
 },
 {
-  "id": 19739,
-  "livreId": 146,
-  "titre": "Sauté de crevettes au sésame",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "60 ml (1/4 tasse) de sauce hoisin",
-    "30 ml (2 c. à soupe) de vinaigre de riz",
-    "30 ml (2 c. à soupe) de sauce soya",
-    "675 g (1 1/2 lb) de crevettes décortiquées et déveinées",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "500 ml (2 tasses) de pois mange-tout parés et coupés en trois en biais",
-    "6 oignons verts, tranchés finement (le blanc et le vert séparés)",
-    "30 ml (2 c. à soupe) de graines de sésame",
-    "15 ml (1 c. à soupe) de gingembre frais haché",
-    "2 gousses d'ail, hachées",
-    "1 ml (1/4 c. à thé) de purée de piment fort ou au goût",
-    "30 ml (2 c. à soupe) d'huile de sésame"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6798.png",
-  "source": "https://www.ricardocuisine.com/recettes/3108-saute-de-crevettes-au-sesame",
-  "favori": false
-},
-{
-  "id": 19740,
-  "livreId": 146,
-  "titre": "Sauce rouge des restos chinois",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredients": [
-    "165 ml d'eau",
-    "1/2 tasse (115 g) de sucre",
-    "2 1/2 c. à table de ketchup (43 grammes)",
-    "4 c. à thé de vinaigre blanc (17,5 grammes)",
-    "1 c. à thé de sauce soya claire (8 grammes)",
-    "1/2 c. à thé de poudre de betterave (1 gramme) (ou quelques gouttes de colorant rouge)",
-    "1 pincée de sel",
-    "4 c. à thé de fécule de maïs (9 grammes)",
-    "4 c. à thé d'eau (20 grammes)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6802.png",
-  "source": "https://christinapotvin.com/sauce-rouge-des-restos-chinois/",
-  "favori": false
-},
-{
-  "id": 19741,
-  "livreId": 146,
-  "titre": "Sauce à pizza maison",
-  "page": null,
-  "categorie": "Pizza, Sauce",
-  "ingredients": [
-    "4 grosses tomates, coupées en cubes",
-    "2 c. à thé d'huile d'olive",
-    "1 oignon espagnol, haché finement",
-    "1 c. à soupe de vin blanc",
-    "2 grosses gousses d'ail, hachées finement",
-    "1 c. à soupe de sucre",
-    "1 c. à thé d'origan séché",
-    "1 c. à thé de basilic séché",
-    "1 c. à thé de sel",
-    "10 feuilles de basilic frais",
-    "Une pincée de piment de cayenne en flocons",
-    "Poivre du moulin"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6806.png",
-  "source": "https://lecoupdegrace.ca/recette/sauce-a-pizza-maison/",
-  "favori": false
-},
-{
-  "id": 19748,
-  "livreId": 146,
-  "titre": "Soufflé au foie gras",
-  "page": null,
-  "categorie": "Canard, Entrée",
-  "ingredients": [
-    "45 ml (3 c. à soupe) de beurre",
-    "45 ml (3 c. à soupe) de farine tout usage",
-    "250 ml (1 tasse) de lait",
-    "15 ml (1 c. à soupe) d'Armagnac",
-    "1 pincée de piment de la Jamaïque",
-    "150 g (1/3 lb) de foie gras mi-cuit",
-    "5 oeufs (jaunes et blancs séparés)",
-    "Sel et poivre du moulin (au goût)",
-    "Beurre mou (pour les ramequins) en quantité suffisante",
-    "Farine tout usage (pour les ramequins) en quantité suffisante"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6833.png",
-  "source": "https://www.zeste.ca/recettes/souffle-au-foie-gras",
-  "favori": false
-},
-{
   "id": 19751,
   "livreId": 146,
   "titre": "Tartare de foie gras à la pomme Granny Smith",
@@ -15300,46 +14767,6 @@
   "favori": false
 },
 {
-  "id": 19767,
-  "livreId": 146,
-  "titre": "Scones aux framboises",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "75 ml (1/3 tasse) de beurre",
-    "750 ml (3 tasses) de farine tout usage",
-    "140 ml (1/2 tasse + 1 c. à soupe), divisé de sucre",
-    "15 ml (1 c. à soupe) de poudre à pâte",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "375 ml (1 1/2 tasse) d'yogourt grec nature",
-    "5 ml (1 c. à thé) d'extrait de vanille",
-    "250 ml (1 tasse) de framboise surgelée"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6917.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/3492/scones-framboises",
-  "favori": false
-},
-{
-  "id": 19768,
-  "livreId": 146,
-  "titre": "Sorbet aux fraises",
-  "page": null,
-  "categorie": "Creme glacee, Dessert",
-  "ingredients": [
-    "450 g (1 lb) de fraise",
-    "60 g (1/3 tasse) de sucre",
-    "1 blanc d'oeuf",
-    "1/2, le jus seulement de citron"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6920.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/2649/sorbet-fraises",
-  "favori": false
-},
-{
   "id": 19775,
   "livreId": 146,
   "titre": "Tartelettes portugaises (pasteis de nata)",
@@ -15410,28 +14837,6 @@
     "400 ml d'eau tiède",
     "Presse à tortilla",
     "2 morceaux de plastique ronds découpés dans un sac de congélation"
-  ]
-},
-{
-  "id": 19779,
-  "livreId": 146,
-  "titre": "Sauce tomate pour taco",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": null,
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "1 à 2 tomates",
-    "3 piments rouges et longs",
-    "Une moitié d'oignon",
-    "Une gousse d'ail",
-    "Du cumin en poudre (une cuillère à café)",
-    "Une pincée de thym frais et une feuille de gros thym",
-    "Du Sel, un peu de poivre"
   ]
 },
 {
@@ -15667,31 +15072,6 @@
   "statut": "À indexer"
 },
 {
-  "id": 19815,
-  "titre": "Sandwich à la crème glacée basilic et citron",
-  "livreId": 146,
-  "categorie": "Dessert",
-  "ingredients": [
-    "parfait - 3 jaunes d'œufs",
-    "parfait - 95 g de sucre",
-    "parfait - zeste d'un citron",
-    "parfait - 25 ml de jus de citron",
-    "parfait - 100 ml de sirop de basilic",
-    "parfait - 3 blancs d'œufs",
-    "parfait - 135 ml de crème 35 %",
-    "parfait - 1/2 feuille (1 g) de gélatine",
-    "sirop de basilic - 50 g de feuilles de basilic",
-    "sirop de basilic - 90 ml d'eau",
-    "sirop de basilic - 70 g de sucre",
-    "sirop de basilic - 2 c. à thé de glucose",
-    "8 biscuits (sablés) au citron"
-  ],
-  "source": "http://recettes-de-chefs.ca/christian-lemelin/sandwich-a-la-creme-glacee-basilic-et-citron/",
-  "image": "IMG_7127.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
   "id": 19820,
   "titre": "Smoked fumée (brisket fumé)",
   "livreId": 146,
@@ -15725,26 +15105,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19824,
-  "titre": "Saumon fumé à froid",
-  "livreId": 146,
-  "categorie": "Fumoir, Poisson",
-  "ingredients": [
-    "1 filet de saumon de 400 g",
-    "60 g (2,10 oz) de sel kasher",
-    "40 g (1,40 oz) de sucre brut",
-    "2 baies de genièvre, écrasées",
-    "15 ml (1 c. à soupe) de graines de coriandre",
-    "20 ml (4 c. à thé) de poivre du moulin",
-    "1 botte d'aneth",
-    "25 ml (5 c. à thé) de Calvados ou de vodka"
-  ],
-  "source": "https://www.zeste.ca/recettes/saumon-fume-a-froid",
-  "image": "IMG_7165.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
   "id": 19826,
   "titre": "Café Daniel",
   "livreId": 146,
@@ -15758,53 +15118,6 @@
   ],
   "note": 2,
   "statut": "Indexé"
-},
-{
-  "id": 19828,
-  "livreId": 146,
-  "titre": "Shish-taouk maison",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7185.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://lecoupdegrace.ca/recette/shish-taouk-maison/",
-  "ingredients": [
-    "navets marinés - 1/2 tasse de vinaigre blanc",
-    "navets marinés - 1/2 tasse de vinaigre cidre",
-    "navets marinés - 3 1/2 tasses d'eau froide",
-    "navets marinés - 3 c. à soupe de sel",
-    "navets marinés - 1 c. à soupe de cassonade",
-    "navets marinés - 2 petites feuilles de laurier",
-    "navets marinés - 1 c. à thé de graine de coriandre",
-    "navets marinés - 2 grosses gousses d'ail, la peau retirée, écrasées",
-    "navets marinés - 2 petites betteraves, pelées et coupées en bâtonnets",
-    "navets marinés - 2 navets (800 g), pelés et coupés en bâtonnets",
-    "poulet - 800 g de hauts cuisses poulet parés et désossés",
-    "poulet - le jus de 1 citron",
-    "poulet - 1/2 tasse de yogourt grec",
-    "poulet - 4 grosses gousses d'ail, hachées finement",
-    "poulet - 3 c. à soupe d'huile d'olive",
-    "poulet - 1 c. à soupe de pâte de tomates",
-    "poulet - 1 c. à soupe de paprika fumé",
-    "poulet - 1 c. à thé d'origan séché",
-    "poulet - 1/2 c. à thé de cannelle",
-    "poulet - 1/2 c. à thé de gingembre moulu",
-    "poulet - sel et poivre du moulin",
-    "sauce à l'ail - 1 tasse de yogourt grecque",
-    "sauce à l'ail - 2 c. à soupe de menthe fraîche hachée finement",
-    "sauce à l'ail - 2 c. à soupe de ciboulette fraîche hachée finement",
-    "sauce à l'ail - 2 c. à soupe d'huile d'olive",
-    "sauce à l'ail - le jus de 1/2 citron",
-    "sauce à l'ail - 4 gousses d'ail, hachées ultra finement",
-    "montage - 6 pains pitas",
-    "montage - houmous",
-    "montage - laitue hachée",
-    "montage - tomates en tranchées",
-    "montage - oignons rouges tranchés finement"
-  ]
 },
 {
   "id": 19830,
@@ -15831,33 +15144,6 @@
     "100 g (environ 1/2 tasse) de beurre froid en petits cubes",
     "2 oignons verts émincés",
     "kizami nori (algues séchées) au goût"
-  ]
-},
-{
-  "id": 19833,
-  "livreId": 146,
-  "titre": "Salade grecque",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Salade grecque",
-  "image": "IMG_7207.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://zeste.ca/recettes/salade-grecque-1",
-  "ingredients": [
-    "4 tomates en quartiers",
-    "1 concombre anglais en cubes de 3 cm",
-    "1/2 oignon rouge émincé",
-    "1/2 poivron rouge en dés de 3 cm",
-    "1/2 poivron jaune en dés de 3 cm",
-    "125 ml (1/2 tasse) d'olives Kalamata dénoyautées",
-    "250 g (9 oz) de fromage feta en tranches",
-    "65 ml (1/4 tasse) d'huile d'olive extra-vierge (de qualité)",
-    "65 ml (1/4 tasse) de vinaigre de vin rouge",
-    "15 ml (1 c. à soupe) d'origan séché",
-    "6 feuilles de basilic ciselées",
-    "sel et poivre"
   ]
 },
 {
@@ -16011,140 +15297,6 @@
   ]
 },
 {
-  "id": 19850,
-  "livreId": 146,
-  "titre": "Soupe aux légumes à l'italienne",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Saucisses italiennes",
-  "image": "IMG_7278.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-aux-legumes-a-litalienne",
-  "ingredients": [
-    "2 carottes",
-    "2 ou 3 tiges de bette à carde (voir note)",
-    "1 oignon",
-    "250 g (1/2 lb) de saucisses italiennes douces",
-    "1,5 L (6 tasses) d'eau",
-    "1 boîte de 796 ml de tomates en dés",
-    "250 ml (1 tasse) de pâtes courtes",
-    "1 boîte de 540 ml de haricots rouges sans sel ajouté"
-  ]
-},
-{
-  "id": 19851,
-  "livreId": 146,
-  "titre": "Soupe au boeuf et à l'orge",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7283.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-a-l-orge-et-au-boeuf",
-  "ingredients": [
-    "bouillon - 454 g (1 lb) de jarrets de boeuf",
-    "bouillon - 1 os à moelle",
-    "bouillon - 2 petites carottes, pelées et coupées en tronçons",
-    "bouillon - 1 moyen oignon, pelé et coupé en 2",
-    "bouillon - 2 branches de céleri, lavées et coupées en tronçons",
-    "bouillon - 3 1/2 L (14 tasses) d'eau froide",
-    "soupe - 2 moyennes carottes, pelées et coupées en dés",
-    "soupe - 1 petit navet, pelé et coupé en dés",
-    "soupe - 2 moyens oignons, pelés et ciselés",
-    "soupe - 2 branches de céleri, lavés et coupés en dés",
-    "soupe - 1 feuille de laurier",
-    "soupe - 1 grosse branche de thym",
-    "soupe - 1 boîte de tomates en dés",
-    "soupe - 190 ml (3/4 tasse) d'orge, bien rincé",
-    "soupe - sel et poivre"
-  ]
-},
-{
-  "id": 19852,
-  "livreId": 146,
-  "titre": "Sauce crémeuse aux champignons",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Champignons",
-  "image": "IMG_7287.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.auxdelicesdupalais.net/sauce-cremeuse-aux-champignons.html",
-  "ingredients": [
-    "500 g de mélange de champignons forestiers ou champignons de paris",
-    "1 cuillère à soupe de beurre",
-    "2 cuillères à soupe d'huile",
-    "2 échalotes",
-    "2 gousses d'ail écrasées",
-    "1 brin de thym frais (1 c. soupe estragon séchée)",
-    "250 ml de crème entière",
-    "200 ml de bouillon de boeuf ou de lait",
-    "1 cuillère à soupe bombée de fécule de maïs (maïzena)",
-    "1 cuillère à café de jus de citron",
-    "sel et poivre au goût",
-    "2 cuillères à soupe de persil ciselé"
-  ]
-},
-{
-  "id": 19853,
-  "livreId": 146,
-  "titre": "Salade de poulpe et persil",
-  "page": null,
-  "categorie": "Poisson, Salade",
-  "ingredientPrincipal": "Poulpe",
-  "image": "IMG_7291.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettes-italiennes.org/salade-de-poulpe-et-persil/",
-  "ingredients": [
-    "500 g de poulpes",
-    "du persil",
-    "huile d'olive",
-    "du sel",
-    "jus de citron"
-  ]
-},
-{
-  "id": 19864,
-  "livreId": 146,
-  "titre": "Soupe Khao Soi (Chiang Mai)",
-  "page": null,
-  "categorie": "Asiatique, Soupe",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7344.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/soupe-khao-soi-chiang-mai/",
-  "ingredients": [
-    "1 lb (454 g) de hauts de cuisses de poulet désossés, coupés en gros morceaux",
-    "1 tasse (250 ml) de lait de coco",
-    "3 tasses (750 ml) de bouillon de poulet",
-    "2 c. à table de sauce soya Golden Mountain (ou autre sauce soya)",
-    "1 c. à table de sucre",
-    "4 portions de nouilles aux oeufs style wonton",
-    "1 paquet de pâtes à wonton (carrées)",
-    "curry - 6 piments chili séchés (ou quantité au goût, ressemble à des jalapeño rouge)",
-    "1/4 tasse (35 g) d'échalotes françaises, hachées grossièrement",
-    "1 gousse d'ail, hachée grossièrement",
-    "4-5 tranches (25 g) de gingembre, hachées grossièrement",
-    "1/2 c. à thé de curcuma",
-    "1/2 c. à thé de sel",
-    "1 c. à table de graines de coriandre",
-    "1 1/4 c. à thé de graines de cardamome noire",
-    "accompagnement - jus de lime",
-    "huile de piment",
-    "échalote française en gros morceaux",
-    "feuille de moutarde en morceaux"
-  ]
-},
-{
   "id": 19870,
   "livreId": 146,
   "titre": "Strudel aux pommes",
@@ -16189,73 +15341,6 @@
     "2,5 ml (1/2 c. à thé) de cannelle moulue",
     "25 g (3 c. à soupe) de tapioca minute",
     "lait, pour badigeonner"
-  ]
-},
-{
-  "id": 19875,
-  "livreId": 146,
-  "titre": "Sauce thaï chili sucrée",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Piments",
-  "image": "IMG_7394.png",
-  "favori": false,
-  "note": 3,
-  "statut": "À indexer",
-  "source": "https://christinapotvin.com/sauce-thai-chili-sucree/",
-  "ingredients": [
-    "1 tasse de piments doux – 1 piment rouge régulier coupés en petits morceaux, graines enlevées (2 longs piments rouges croches)",
-    "1 à 2 piments thaï (piments oiseaux)",
-    "6 gousses d'ail – coupées grossièrement",
-    "1/2 tasse de vinaigre de riz (125 ml)",
-    "1 tasse de sucre (350 ml)",
-    "3/4 tasse d'eau (180 ml)",
-    "1,5 c. à thé de sel",
-    "Épaississement - 1 c. à table de fécule de maïs",
-    "Épaississement - 2 c. à table d'eau"
-  ]
-},
-{
-  "id": 19876,
-  "livreId": 146,
-  "titre": "Sauce Cocktail de crevettes",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7398.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5572-cocktail-de-crevettes-classique",
-  "ingredients": [
-    "20 grosses crevettes tigrées crues non décortiquées (16/20) (454 g / 1 lb environ) (faciles à décortiquer)",
-    "125 ml (1/2 tasse) de sauce chili",
-    "15 ml (1 c. à soupe) de raifort préparé",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "5 ml (1 c. à thé) de sambal oelek",
-    "2,5 ml (1/2 c. à thé) de sauce Worcestershire"
-  ]
-},
-{
-  "id": 19877,
-  "livreId": 146,
-  "titre": "Sauce tomate classique",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": "IMG_7404.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/4704/sauce-tomate",
-  "ingredients": [
-    "1 oignon espagnol",
-    "3 ail",
-    "125 ml (1/2 tasse) de huile d'olive extra vierge",
-    "2 bouteilles de 700 ml (3 tasses) coulis de tomate",
-    "500 ml (2 tasses) d'eau",
-    "12 feuilles basilic frais",
-    "Au goût sel et poivre"
   ]
 },
 {
@@ -16354,32 +15439,6 @@
   ]
 },
 {
-  "id": 19891,
-  "livreId": 146,
-  "titre": "Sauce à pizza",
-  "page": null,
-  "categorie": "Pizza, Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": "IMG_7460.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/pates/sauce-a-pizza/",
-  "ingredients": [
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 oignon haché",
-    "15 ml (1 c. à soupe) d'ail haché",
-    "500 ml (2 tasses) de coulis de tomates",
-    "60 ml (1/4 de tasse) de pâte de tomates",
-    "15 ml (1 c. à soupe) d'origan frais haché",
-    "15 ml (1 c. à soupe) de basilic frais émincé",
-    "15 ml (1 c. à soupe) de sucre",
-    "10 ml (2 c. à thé) de paprika",
-    "1,25 ml (1/4 de c. à thé) de flocons de piment",
-    "Sel et poivre au goût"
-  ]
-},
-{
   "id": 19898,
   "livreId": 146,
   "titre": "Soupe poulet coconut et galanga",
@@ -16404,86 +15463,6 @@
     "1 cuillère à café de sucre de palme",
     "150 g pleurotes",
     "2-2,5 cuillères à soupe de jus de citron vert"
-  ]
-},
-{
-  "id": 19899,
-  "livreId": 146,
-  "titre": "Sauce d'échalotes (oignons verts)",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Sauce",
-  "image": "IMG_7497.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/sauce-dechalotes-oignons-verts/",
-  "ingredients": [
-    "3/4 tasse d'oignons verts – coupés en rondelles",
-    "4 c. à table d'huile végétale",
-    "2 c. à table de sucre",
-    "1/2 c. à thé de sel"
-  ]
-},
-{
-  "id": 19907,
-  "livreId": 146,
-  "titre": "Salade grecque classique",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Salade",
-  "image": "IMG_7530.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/vege/salade-grecque-classique/",
-  "ingredients": [
-    "1 concombre anglais",
-    "1 poivron rouge",
-    "1 poivron jaune",
-    "1 petit oignon rouge",
-    "18 à 20 tomates cerises de couleurs variées",
-    "16 olives noires ou Kalamata",
-    "1 contenant de feta de 200 g, coupée en quatre tranches",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "60 ml (1/4 de tasse) d'huile d'olive",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) de zestes de citron",
-    "30 ml (2 c. à soupe) de feuilles d'origan",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19908,
-  "livreId": 146,
-  "titre": "Salade de quinoa aux pommes, pois chiches et pacanes",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Salade",
-  "image": "IMG_7535.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/salades-et-vinaigrettes/salade-de-quinoa-aux-pommes-pois-chiches-et-pacanes/",
-  "ingredients": [
-    "250 ml (1 tasse) de quinoa, rincé et égoutté",
-    "sel et poivre au goût",
-    "80 ml (1/3 de tasse) de sirop d'érable",
-    "125 ml (1/2 tasse) de pacanes en morceaux",
-    "10 ml (2 c. à thé) d'huile d'olive",
-    "200 g (environ 1/2 lb) de halloumi coupé en petits cubes",
-    "2 pommes Gala coupées en tranches",
-    "2 branches de céleri coupées en dés",
-    "80 ml (1/3 de tasse) de canneberges séchées",
-    "1 boîte de pois chiches de 540 ml, rincés et égouttés",
-    "2 oignons verts émincés",
-    "375 ml (1 1/2 tasse) de bébés épinards",
-    "80 ml (1/3 de tasse) d'huile d'olive",
-    "30 ml (2 c. à soupe) de vinaigre de cidre",
-    "15 ml (1 c. à soupe) de miel",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "2,5 ml (1/2 c. à thé) de poudre d'ail",
-    "sel et poivre au goût"
   ]
 },
 {
@@ -16607,53 +15586,6 @@
   ]
 },
 {
-  "id": 19921,
-  "livreId": 146,
-  "titre": "Sauce au vin rouge",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Sauce",
-  "image": "IMG_7595.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/5805-sauce-au-vin-rouge",
-  "ingredients": [
-    "1 échalote française, hachée finement",
-    "1 gousse d'ail, hachée",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de beurre",
-    "15 ml (1 c. à soupe) de miel",
-    "125 ml (1/2 tasse) de vin rouge",
-    "250 ml (1 tasse) de demi-glace",
-    "5 ml (1 c. à thé) de grains de poivre mélangés, moulus",
-    "1 ml (1/4 c. à thé) d'anis étoilé, moulu",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 19924,
-  "livreId": 146,
-  "titre": "Sauce romarin-dijon pour agneau",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_7609.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.lcbo.com/lcbo/recette/carr%C3%A9s-d%E2%80%99agneau-r%C3%B4ti-avec-sauce-romarin-dijon/201105022",
-  "ingredients": [
-    "2 carrés d'agneau, bout des côtes dépouillé, surplus de gras supprimé, soit environ 750 g (1½ lb) en tout",
-    "Huile de canola",
-    "Gros sel et poivre noir concassé",
-    "3 longs brins de romarin frais",
-    "125 mL (1/2 tasse) de vin rouge",
-    "500 mL (2 tasses) de bouillon de bœuf, de préférence à faible teneur en sodium",
-    "30 mL (2 c. à soupe) de moutarde de Dijon"
-  ]
-},
-{
   "id": 19926,
   "livreId": 146,
   "titre": "Spaghettinis aux escargots à l'ail et à la bière",
@@ -16673,60 +15605,6 @@
     "Crème 35%",
     "Parmesan rapé",
     "125 ml (1/2 tasse) de bière blonde de type Tuborg"
-  ]
-},
-{
-  "id": 19927,
-  "livreId": 146,
-  "titre": "Soupe minestrone",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Haricots rouges",
-  "image": "IMG_7622.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-minestrone",
-  "ingredients": [
-    "95 ml (3/8 tasse) d'haricots rouges secs",
-    "65 ml (1/4 tasse) d'huile d'olive extra vierge",
-    "5 ml (1 c. à thé) de beurre non salé",
-    "190 ml (3/4 tasse) d'oignons jaunes, pelé et émincé finement",
-    "190 ml (3/4 tasse) de carottes, pelées et coupées en dés",
-    "190 ml (3/4 tasse) de céleri, pelé et coupé en dés",
-    "375 ml (1.5 tasses) de pommes de terre, pelées et coupées en dés",
-    "250 ml (1 tasse) de bette à carde, lavée, tiges et feuilles séparées",
-    "250 ml (1 tasse) choux, lavé et râpé",
-    "1 L (4 tasses) de fond brun de boeuf",
-    "1 morceau de croûte de fromage parmesan",
-    "125 ml (1/2 tasse) de tomates en boîte concassées",
-    "4 branches de thym frais",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 19928,
-  "livreId": 146,
-  "titre": "Soupe aux tortillas",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7626.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-aux-tortillas",
-  "ingredients": [
-    "huile végétale",
-    "oignon",
-    "poudre de chili",
-    "bouillon de poulet",
-    "tomate",
-    "croustille",
-    "cheddar",
-    "crème sure",
-    "coriandre",
-    "lime"
   ]
 },
 {
@@ -16771,41 +15649,6 @@
     "500 à 600 g de sucre (selon les goûts)",
     "1 jus de citron",
     "1 gousse de vanille"
-  ]
-},
-{
-  "id": 19939,
-  "livreId": 146,
-  "titre": "Sauté de crevettes asiatique épicé",
-  "page": null,
-  "categorie": "Asiatique, Poisson",
-  "ingredientPrincipal": "Crevette",
-  "image": "IMG_7674.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/saute-de-crevettes/",
-  "ingredients": [
-    "marinade - 375 g de crevettes décortiquées",
-    "marinade - 1½ c. à thé de vin de cuisson Shaoxing",
-    "marinade - 3/4 c. à thé de sucre",
-    "marinade - 1/4 c. à thé de sel",
-    "marinade - 1/4 c. à thé de poudre de chili",
-    "sauce - 175 ml de bouillon de poulet",
-    "sauce - 1/4 tasse (65 ml) de ketchup",
-    "sauce - 1½ c. à table de sambal olek",
-    "sauce - huile de chili (1 c. à table d'huile végétale + 1 c. à table de flocons de piments chili)",
-    "sauce - 2½ c. à thé de sucre",
-    "sauce - 1/2 c. à thé de sel",
-    "sauce - 1 c. à thé de fécule de maïs + 1 c. à table d'eau (à ajouter à la fin de la cuisson)",
-    "1 c. à table de gingembre, haché",
-    "2 gousses d'ail, hachées",
-    "1/2 oignon jaune, en tranches",
-    "20-25 pois mange-tout",
-    "1/2 conserve de bébés maïs, coupés en 2",
-    "1/2 poivron rouge, en juliennes",
-    "garniture - 1 branche d'oignon vert, en rondelles",
-    "garniture - graines de sésame"
   ]
 },
 {
@@ -16871,90 +15714,6 @@
   ]
 },
 {
-  "id": 19946,
-  "livreId": 146,
-  "titre": "Sauce BBQ au bourbon",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Ketchup",
-  "image": "IMG_7706.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "175 ml de ketchup",
-    "50 ml de Bourbon",
-    "1 c. à soupe de Worcestershire sauce",
-    "1 c. à soupe de jus de citron",
-    "1 c. à soupe de vinaigre de cidre",
-    "1 c. à soupe de sucre",
-    "1 c. à soupe de cassonade",
-    "1 c. à soupe de sirop d'érable",
-    "1 c. à thé de moutarde",
-    "1 c. à thé de piment fort moulu",
-    "1 c. à thé de paprika fumé",
-    "1 c. à thé de sel de céleri",
-    "1 c. à thé de poudre d'oignon",
-    "1 c. à thé de poivre noir",
-    "1 c. à thé de poudre d'ail",
-    "1/2 c. à thé de poudre de poulet",
-    "1/2 c. à thé de 5 épices",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de fumée liquide",
-    "1 c. à thé de msg"
-  ]
-},
-{
-  "id": 19947,
-  "livreId": 146,
-  "titre": "Soupe gratinée à l'oignon et aux tomates",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Oignon",
-  "image": "IMG_7717.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4766-soupe-gratinee-a-l-oignon-et-aux-tomates",
-  "ingredients": [
-    "2 litres (8 tasses) d'oignons sucrés émincés (Vidalia, rouge - voir note)",
-    "45 ml (3 c. à soupe) de beurre",
-    "125 ml (1/2 tasse) de porto",
-    "1 litre (4 tasses) de bouillon de boeuf ou de poulet",
-    "1 boîte de 398 ml (14 oz) de tomates cerises ou en dés",
-    "6 tranches de pain baguette, coupées en biais et légèrement grillées",
-    "375 ml (1 1/2 tasse) de fromage gruyère râpé",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 19949,
-  "livreId": 146,
-  "titre": "Soupe aux lentilles et aux poivrons rouges",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Lentilles",
-  "image": "IMG_7721.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5214-soupe-aux-lentilles-et-aux-poivrons-rouges",
-  "ingredients": [
-    "2 poivrons rouges, épépinés et coupés en dés",
-    "1 oignon, haché",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "2,5 ml (1/2 c. à thé) de curcuma moulu",
-    "1 ml (1/4 c. à thé) de cumin moulu",
-    "1 ml (1/4 c. à thé) de coriandre moulue",
-    "1,25 litre (5 tasses) de bouillon de boeuf, de poulet ou de légumes",
-    "190 g (1 tasse) de lentilles rouges, rincées et égouttées",
-    "15 ml (1 c. à soupe) de pâte de tomates",
-    "30 ml (2 c. à soupe) de coriandre fraîche ciselée",
-    "2 oignons verts, hachés"
-  ]
-},
-{
   "id": 19951,
   "livreId": 146,
   "titre": "Soupe tonkinoise",
@@ -17017,24 +15776,6 @@
   ]
 },
 {
-  "id": 19953,
-  "livreId": 146,
-  "titre": "Sauce aux fraises 3 ingrédients",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Fraise",
-  "image": "IMG_7738.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/sauce-aux-fraises-3-ingredients/",
-  "ingredients": [
-    "1 lb (453 g) de fraises, équeutées et coupées",
-    "1/4 de tasse (65 ml) de sucre",
-    "1 cuillère à thé d'extrait de vanille"
-  ]
-},
-{
   "id": 19954,
   "livreId": 146,
   "titre": "Toast à l'avocat et au fromage",
@@ -17055,67 +15796,6 @@
     "1 tasse (250 ml) de tomates cerises coupées en deux",
     "1/4 de tasse (65 ml) de basilic",
     "Un filet de vinaigre balsamique"
-  ]
-},
-{
-  "id": 19955,
-  "livreId": 146,
-  "titre": "Salade grecque classique",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Feta",
-  "image": "IMG_7530.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/vege/salade-grecque-classique/",
-  "ingredients": [
-    "1 concombre anglais",
-    "1 poivron rouge",
-    "1 poivron jaune",
-    "1 petit oignon rouge",
-    "18 à 20 tomates cerises de couleurs variées",
-    "16 olives noires ou Kalamata",
-    "1 contenant de feta de 200 g, coupée en quatre tranches",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "60 ml (1/4 de tasse) d'huile d'olive",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) de zestes de citron",
-    "30 ml (2 c. à soupe) de feuilles d'origan",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19956,
-  "livreId": 146,
-  "titre": "Salade de quinoa aux pommes, pois chiches et pacanes",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Quinoa",
-  "image": "IMG_7535.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/salades-et-vinaigrettes/salade-de-quinoa-aux-pommes-pois-chiches-et-pacanes/",
-  "ingredients": [
-    "250 ml (1 tasse) de quinoa, rincé et égoutté",
-    "Sel et poivre au goût",
-    "80 ml (1/3 de tasse) de sirop d'érable",
-    "125 ml (1/2 tasse) de pacanes en morceaux",
-    "10 ml (2 c. à thé) d'huile d'olive",
-    "200 g (environ 1/2 lb) de halloumi (fromage à griller) coupé en petits cubes",
-    "2 pommes Gala coupées en tranches",
-    "2 branches de céleri coupées en dés",
-    "80 ml (1/3 de tasse) de canneberges séchées",
-    "1 boîte de pois chiches de 540 ml, rincés et égouttés",
-    "2 oignons verts émincés",
-    "375 ml (1 1/2 tasse) de bébés épinards",
-    "80 ml (1/3 de tasse) d'huile d'olive",
-    "30 ml (2 c. à soupe) de vinaigre de cidre",
-    "15 ml (1 c. à soupe) de miel",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "2,5 ml (1/2 c. à thé) de poudre d'ail",
-    "Sel et poivre au goût"
   ]
 },
 {
@@ -17146,33 +15826,6 @@
   ]
 },
 {
-  "id": 19965,
-  "livreId": 146,
-  "titre": "Satay de poulet",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7577.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/589/satay-poulet",
-  "ingredients": [
-    "1 gingembre frais",
-    "2 ail",
-    "60 ml (1/4 tasse) de beurre d'arachide naturel",
-    "60 ml (1/4 tasse) de sauce hoisin",
-    "15 ml (1 c. à soupe) d'eau",
-    "2,5 ml (1/2 c. à thé) de huile de sésame grillé",
-    "450 g (1 lb) d'escalope de poulet",
-    "30 ml (2 c. à soupe) d'arachide naturelle",
-    "60 ml (1/4 tasse) de coriandre fraîche",
-    "1 lime",
-    "15 ml (1 c. à soupe) de graine de sésame grillée",
-    "2,5 ml (1/2 c. à thé) de flocon de piment fort"
-  ]
-},
-{
   "id": 19966,
   "livreId": 146,
   "titre": "Trempette chaude aux artichauts et au crabe",
@@ -17196,53 +15849,6 @@
     "225g (1/2 livre) environ de chair de crabe des neige cuit puis décortiqué",
     "1/2 c. à thé (2.5g) Assaisonnement Old Bay",
     "une baguette de croûtons de pain (frais ou grillés)"
-  ]
-},
-{
-  "id": 19969,
-  "livreId": 146,
-  "titre": "Sauce au vin rouge",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Vin rouge",
-  "image": "IMG_7595.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/5805-sauce-au-vin-rouge",
-  "ingredients": [
-    "1 échalote française, hachée finement",
-    "1 gousse d'ail, hachée",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de beurre",
-    "15 ml (1 c. à soupe) de miel",
-    "125 ml (1/2 tasse) de vin rouge",
-    "250 ml (1 tasse) de demi-glace",
-    "5 ml (1 c. à thé) de grains de poivre mélangés, moulus",
-    "1 ml (1/4 c. à thé) d'anis étoilé, moulu",
-    "sel et poivre"
-  ]
-},
-{
-  "id": 19972,
-  "livreId": 146,
-  "titre": "Sauce romarin-dijon pour agneau",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Romarin",
-  "image": "IMG_7609.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.lcbo.com/lcbo/recette/carrés-d'agneau-rôti-avec-sauce-romarin-dijon/201105022?vmpBin=1&vmpContextPage=pip&vmpContextItem=90472",
-  "ingredients": [
-    "2 carrés d'agneau, bout des côtes dépouillé, surplus de gras supprimé, soit environ 750 g (1½ lb) en tout",
-    "huile de canola",
-    "gros sel et poivre noir concassé",
-    "3 longs brins de romarin frais",
-    "125 mL (1/2 tasse) de vin rouge",
-    "500 mL (2 tasses) de bouillon de bœuf, de préférence à faible teneur en sodium",
-    "30 mL (2 c. à soupe) de moutarde de Dijon"
   ]
 },
 {
@@ -17294,31 +15900,6 @@
     "125 ml (1/2 tasse) de tomates en boîte concassées",
     "4 branches de thym frais",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 19976,
-  "livreId": 146,
-  "titre": "Soupe aux tortillas",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7626.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-aux-tortillas",
-  "ingredients": [
-    "Huile végétale",
-    "Oignon",
-    "Poudre de chili",
-    "Bouillon de poulet",
-    "Tomate",
-    "Croustille",
-    "Cheddar",
-    "Crème sure",
-    "Coriandre",
-    "Lime"
   ]
 },
 {
@@ -17409,41 +15990,6 @@
   ]
 },
 {
-  "id": 19987,
-  "livreId": 146,
-  "titre": "Sauté de crevettes asiatique épicé",
-  "page": null,
-  "categorie": "Asiatique, Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7674.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/saute-de-crevettes/",
-  "ingredients": [
-    "marinade - 375 g de crevettes décortiquées",
-    "marinade - 1½ c. à thé de vin de cuisson Shaoxing",
-    "marinade - 3/4 c. à thé de sucre",
-    "marinade - 1/4 c. à thé de sel",
-    "marinade - 1/4 c. à thé de poudre de chili",
-    "sauce - 175 ml de bouillon de poulet",
-    "sauce - 1/4 tasse (65 ml) de ketchup",
-    "sauce - 1½ c. à table de sambal olek",
-    "sauce - huile de chili (1 c. à table d'huile végétale + 1 c. à table de flocons de piments chili)",
-    "sauce - 2½ c. à thé de sucre",
-    "sauce - 1/2 c. à thé de sel",
-    "sauce - 1 c. à thé de fécule de maïs + 1 c. à table d'eau (à ajouter à la fin de la cuisson)",
-    "garniture - 1 c. à table de gingembre, haché",
-    "garniture - 2 gousses d'ail, hachées",
-    "garniture - 1/2 oignon jaune, en tranches",
-    "garniture - 20-25 pois mange-tout",
-    "garniture - 1/2 conserve de bébés maïs, coupés en 2",
-    "garniture - 1/2 poivron rouge, en juliennes",
-    "garniture - 1 branche d'oignon vert, en rondelles",
-    "garniture - graines de sésame"
-  ]
-},
-{
   "id": 19990,
   "livreId": 146,
   "titre": "Steamed Beef Buns (Baozi)",
@@ -17478,90 +16024,6 @@
     "garniture - 1 c. à soupe de céleri finement haché",
     "garniture - 1 c. à soupe d'eau",
     "garniture - 0,5 tasse d'eau"
-  ]
-},
-{
-  "id": 19994,
-  "livreId": 146,
-  "titre": "Sauce BBQ au bourbon",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Ketchup",
-  "image": "IMG_7705.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "175 ml de ketchup",
-    "50 ml de Bourbon",
-    "1 c. à soupe de sauce Worcestershire",
-    "1 c. à soupe de jus de citron",
-    "1 c. à soupe de vinaigre de cidre",
-    "1 c. à soupe de sucre",
-    "1 c. à soupe de cassonade",
-    "1 c. à soupe de sirop d'érable",
-    "1 c. à thé de moutarde",
-    "1 c. à thé de piment fort moulu",
-    "1 c. à thé de paprika fumé",
-    "1 c. à thé de sel de céleri",
-    "1 c. à thé de poudre d'oignon",
-    "1 c. à thé de poivre noir",
-    "1 c. à thé de poudre d'ail",
-    "1/2 c. à thé de poudre de poulet",
-    "1/2 c. à thé de 5 épices",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de fumée liquide",
-    "1 c. à thé de msg"
-  ]
-},
-{
-  "id": 19995,
-  "livreId": 146,
-  "titre": "Soupe gratinée à l'oignon et aux tomates",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Oignon",
-  "image": "IMG_7717.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4766-soupe-gratinee-a-l-oignon-et-aux-tomates",
-  "ingredients": [
-    "2 litres (8 tasses) d'oignons sucrés émincés (Vidalia, rouge - voir note)",
-    "45 ml (3 c. à soupe) de beurre",
-    "125 ml (1/2 tasse) de porto",
-    "1 litre (4 tasses) de bouillon de bœuf ou de poulet",
-    "1 boîte de 398 ml (14 oz) de tomates cerises ou en dés",
-    "6 tranches de pain baguette, coupées en biais et légèrement grillées",
-    "375 ml (1 1/2 tasse) de fromage gruyère râpé",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 19997,
-  "livreId": 146,
-  "titre": "Soupe aux lentilles et aux poivrons rouges",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Lentilles",
-  "image": "IMG_7721.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5214-soupe-aux-lentilles-et-aux-poivrons-rouges",
-  "ingredients": [
-    "2 poivrons rouges, épépinés et coupés en dés",
-    "1 oignon, haché",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "2,5 ml (1/2 c. à thé) de curcuma moulu",
-    "1 ml (1/4 c. à thé) de cumin moulu",
-    "1 ml (1/4 c. à thé) de coriandre moulue",
-    "1,25 litre (5 tasses) de bouillon de boeuf, de poulet ou de légumes",
-    "190 g (1 tasse) de lentilles rouges, rincées et égouttées",
-    "15 ml (1 c. à soupe) de pâte de tomates",
-    "30 ml (2 c. à soupe) de coriandre fraîche ciselée",
-    "2 oignons verts, hachés"
   ]
 },
 {
@@ -17628,24 +16090,6 @@
   ]
 },
 {
-  "id": 20001,
-  "livreId": 146,
-  "titre": "Sauce aux fraises 3 ingrédients",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7738.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/sauce-aux-fraises-3-ingredients/",
-  "ingredients": [
-    "1 lb (453 g) de fraises, équeutées et coupées",
-    "1/4 de tasse (65 ml) de sucre",
-    "1 cuillère à thé d'extrait de vanille"
-  ]
-},
-{
   "id": 20002,
   "livreId": 146,
   "titre": "Toast à l'avocat et au fromage",
@@ -17666,26 +16110,6 @@
     "1 tasse (250 ml) de tomates cerises coupées en deux",
     "1/4 de tasse (65 ml) de basilic",
     "Un filet de vinaigre balsamique"
-  ]
-},
-{
-  "id": 20008,
-  "livreId": 146,
-  "titre": "Sauce tartare à 5 ingrédients",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Mayonnaise",
-  "image": "app-complete-2/IMG_7774.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/6673-sauce-tartare-a-5-ingredients",
-  "ingredients": [
-    "125 ml (1/2 tasse) de mayonnaise",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "15 ml (1 c. à soupe) de relish",
-    "15 ml (1 c. à soupe) de cornichons sucrés"
   ]
 },
 {
@@ -17792,35 +16216,6 @@
     "légumes - 2 tasses d'épinard haché grossièrement",
     "légumes - 1 1/2 tasse de champignons tranchés finement",
     "légumes - 2 tasses de vermicelle de riz"
-  ]
-},
-{
-  "id": 20022,
-  "livreId": 146,
-  "titre": "Sichuan Spicy Wonton In Chili Oil (红油抄手)",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_7840.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://redhousespice.com/sichuan-spicy-wonton-in-chili-oil/",
-  "ingredients": [
-    "2 oignons verts",
-    "1 gingembre haché",
-    "80 ml d'eau chaude",
-    "200 g de porc haché (ou de viande bovine/poulet/dinde)",
-    "1 œuf moyen",
-    "1/4 c. à thé de sel",
-    "1 pincement de poivre blanc",
-    "40 emballages de wonton prêts",
-    "1 ail haché",
-    "1 c. à soupe légère de sauce soja",
-    "1 c. à table de vinaigre de riz noir",
-    "1/4 c. à thé de poivre sichuan moulu (voir note 1)",
-    "1/4 c. à thé de sucre",
-    "2 c. à table d'huile de chili maison (ou au goût, voir note 2)"
   ]
 },
 {
@@ -18189,25 +16584,6 @@
   ]
 },
 {
-  "id": 20047,
-  "livreId": 146,
-  "titre": "Slush à la pêche et au vin blanc",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Pêche",
-  "image": "app-complete-2/IMG_7971.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/slush-a-la-peche-et-au-vin-blanc",
-  "ingredients": [
-    "1 sac de 600g de pêches surgelées",
-    "500 ml (2 tasses) de vin blanc",
-    "60 ml (1/4 tasse) de miel",
-    "1 pêche (facultatif)"
-  ]
-},
-{
   "id": 20051,
   "livreId": 146,
   "titre": "Spaghetti au homard-lobster du Joe Beef Montréal",
@@ -18265,27 +16641,6 @@
   ]
 },
 {
-  "id": 20058,
-  "livreId": 146,
-  "titre": "Sauce de poisson nuoc mam",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Sauce de poisson",
-  "image": "app-complete-2/IMG_8021.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/sauce-de-poisson-nuoc-mam/",
-  "ingredients": [
-    "200 ml de sauce de poisson (la marque des 3 crabes)",
-    "200 ml de sucre granulé",
-    "1/4 tasse de vinaigre blanc",
-    "600 ml d'eau",
-    "3 gousses d'ail hachées grossièrement",
-    "2 piments thaï coupés en petites rondelles"
-  ]
-},
-{
   "id": 20059,
   "livreId": 146,
   "titre": "Vinaigrette grecque",
@@ -18331,19 +16686,6 @@
     "1/2 cuillère à thé (2,5 ml) d'huile de sésame grillée",
     "Poivre noir fraîchement moulu, au goût"
   ]
-},
-{
-  "id": 20064,
-  "livreId": 146,
-  "titre": "Sauce tomate mexicaine",
-  "page": null,
-  "categorie": "Mexicain",
-  "ingredientPrincipal": "Tomate",
-  "image": null,
-  "favori": false,
-  "note": 2,
-  "statut": "À indexer",
-  "ingredients": []
 },
 {
   "id": 20072,
@@ -18543,39 +16885,6 @@
   ]
 },
 {
-  "id": 20085,
-  "livreId": 146,
-  "titre": "Soupe coco curry",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Poisson",
-  "image": "app-complete-2/IMG_8136.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.salutbonjour.ca/2021/02/01/recette---soupe-coco-curry",
-  "ingredients": [
-    "1 l (4 tasses) de bouillon de légumes, faible en sel",
-    "1 échalote, hachée",
-    "5 ml (1 c. à thé) de pâte de cari rouge",
-    "15 ml (1 c. à soupe) de pâte de tomate",
-    "2 gousses d'ail, hachées",
-    "15 ml (1 c. à table) de gingembre, haché",
-    "1 carotte en julienne",
-    "1 conserve de lait de coco",
-    "1 lime, le jus",
-    "30 ml (2 c. à table) de sauce soja",
-    "30 ml (2 c. à table) d'huile de sésame",
-    "sel et poivre au goût",
-    "garniture - 200 g (7 oz) de poisson blanc, en cubes",
-    "garniture - 250 ml (1 tasse) de champignons shiitake, hachés (le pied retiré)",
-    "garniture - 30 ml (2 c. à table) d'huile végétale",
-    "garniture - 30 ml (2 c. à table) de sauce hoisin",
-    "garniture - 15 ml (1 c. à table) de sauce piquante",
-    "garniture - sel et poivre au goût"
-  ]
-},
-{
   "id": 20088,
   "livreId": 146,
   "titre": "Petits pains ultra moelleux au tangzhong (pour hamburgers)",
@@ -18601,25 +16910,6 @@
     "pain - 1 jaune d'oeuf",
     "pain - 45 g de beurre non salé, mou",
     "dorure (optionnel) - un blanc d'oeuf ou un oeuf entier + lait"
-  ]
-},
-{
-  "id": 20097,
-  "livreId": 146,
-  "titre": "Soufflé glacé aux fraises",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fraise",
-  "image": "app-complete-2/IMG_8185.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://recettes-de-chefs.ca/jerome-ferrer/souffle-glace-aux-fraises/",
-  "ingredients": [
-    "125 ml (1/2 tasse) de crème 35%",
-    "1 1/2 tasse de fraises",
-    "3 blancs d'œufs",
-    "100 g (1/2 tasse) de sucre"
   ]
 },
 {
@@ -18758,29 +17048,6 @@
     "500 ml (2 tasses) de crème 35 %",
     "2 gros œufs",
     "15 ml (1 c. à soupe) de cannelle moulue"
-  ]
-},
-{
-  "id": 20123,
-  "livreId": 146,
-  "titre": "Saucisses Bratwurst",
-  "page": null,
-  "categorie": "Charcuterie",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8302.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettes.qc.ca/recettes/recette/saucisses-bratwurst-228581",
-  "ingredients": [
-    "2 lb échine de porc",
-    "10 pieds boyaux naturels",
-    "1/2 tasse de crème 35 %",
-    "1 cuillère à table de sel",
-    "1 cuillère à thé de graines de coriandre moulues",
-    "1 cuillère à thé de muscade",
-    "1 cuillère à thé de poivre blanc",
-    "2 gousses d'ail"
   ]
 },
 {
@@ -19103,25 +17370,6 @@
     "3 figues fraîches, coupées en 18 tranches",
     "1 morceau de 125 g (4 cm ou 1 1/2 po de diamètre) de foie gras de canard cuit au torchon, maison ou du commerce",
     "500 ml (2 tasses) de mesclun",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20160,
-  "livreId": 146,
-  "titre": "Sauce mayonnaise aux tomates séchées",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Mayonnaise",
-  "image": "app-complete-2/IMG_8457.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5635-sauce-mayonnaise-aux-tomates-sechees",
-  "ingredients": [
-    "60 ml (1/4 tasse) de mayonnaise",
-    "60 ml (1/4 tasse) de crème sure ou de yogourt nature",
-    "30 ml (2 c. à soupe) de pesto aux tomates séchées du commerce",
     "Sel et poivre"
   ]
 },
