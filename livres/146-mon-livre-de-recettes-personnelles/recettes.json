@@ -13578,28 +13578,6 @@
   ]
 },
 {
-  "id": 19502,
-  "livreId": 146,
-  "titre": "Pâté de la mère brûlée",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "680 g de bœuf haché",
-    "macédoine de légumes",
-    "5 ml d'origan",
-    "1 boîte de sauce au boeuf",
-    "1 boîte de soupe aux tomates",
-    "15 ml de moutarde",
-    "pommes de terre"
-  ]
-},
-{
   "id": 19504,
   "livreId": 146,
   "titre": "Tartare de bœuf fumé au parmigiano croustillant et mayo épicée",
@@ -13644,40 +13622,6 @@
     "100 g de 'nduja, ou au goût",
     "200 g de pâtes fileja pour 2",
     "fromage Pecorino Romano râpé pour la garniture"
-  ]
-},
-{
-  "id": 19506,
-  "livreId": 146,
-  "titre": "Pâtes au chorizo et au poulet",
-  "page": null,
-  "categorie": "Poulet, Pâte",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5753.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://goldengracekitchen.com/pasta-with-chorizo-and-chicken/",
-  "ingredients": [
-    "2 c. à soupe d'huile d'olive",
-    "1 1/2 livre de poitrines de poulet",
-    "3 petits liens de chorizo",
-    "2 c. à soupe de paprika fumé sucré",
-    "1 c. à soupe de poudre d'ail",
-    "1 c. à soupe d'assaisonnement à l'ail et aux herbes",
-    "1 c. à soupe de poudre d'oignon",
-    "1 c. à café de thym",
-    "1/2 c. à café de poivre noir",
-    "1 c. à café de sel",
-    "2 tasses d'épinards en dés",
-    "12 oz de fusilli sans gluten",
-    "4 c. à soupe de beurre",
-    "1/2 tasse de bouillon de poulet",
-    "2 c. à soupe de farine sans gluten",
-    "3 tasses de crème épaisse",
-    "6 oz de parmesan râpé",
-    "6 oz de mozzarella",
-    "1/4 tasse d'eau pour pâtes"
   ]
 },
 {
@@ -14425,27 +14369,6 @@
   ]
 },
 {
-  "id": 19547,
-  "livreId": 146,
-  "titre": "Pâtes Alla Gricia",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Pâte",
-  "ingredientPrincipal": "Guanciale",
-  "image": "IMG_5962.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/pasta/pasta-alla-gricia-recipe/",
-  "ingredients": [
-    "8 onces de rigatoni ou de pâtes penne",
-    "4 onces de guanciale ou de pancetta, coupées en petits cubes",
-    "4 onces de fromage Pecorino Romano, finement râpé",
-    "1 1/2 cuillère à café de poivre noir fraîchement concassé",
-    "Une pincée de sel pour l'eau bouillante",
-    "2 cuillères à soupe d'eau réservée pour les pâtes"
-  ]
-},
-{
   "id": 19550,
   "livreId": 146,
   "titre": "Poulet à la française (Chicken Francaise)",
@@ -15036,28 +14959,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19577,
-  "livreId": 146,
-  "titre": "Pâte à pizza avec polish",
-  "categorie": "Pizza",
-  "ingredients": [
-    "polish - 400 ml eau",
-    "polish - 400 g farine 00",
-    "polish - 5 g levure",
-    "polish - 5 g miel",
-    "pâte à pizza - tout le polish",
-    "pâte à pizza - 200 g eau",
-    "pâte à pizza - 440 g farine 00",
-    "pâte à pizza - 20 g sel",
-    "pâte à pizza - 10 g huile d'olive"
-  ],
-  "image": "IMG_6083.png",
-  "source": null,
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19578,
   "livreId": 146,
   "titre": "Salade de pâtes au pesto et caprese (orecchiette)",
@@ -15617,24 +15518,6 @@
   "page": null
 },
 {
-  "id": 19614,
-  "livreId": 146,
-  "titre": "Pâte à tarte facile : croûte feuilletée et beurrée",
-  "ingredients": [
-    "2 2/3 tasses de farine tout usage",
-    "1 pincée de sel",
-    "1/4 tasse de sucre (SEULEMENT si pâte sucrée)",
-    "1/2 cuillère à café de poudre à pâte",
-    "9 onces de beurre TRÈS FROID, coupé en morceaux d'environ 1/2 once",
-    "2 gros œufs froids"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6272.png",
-  "source": "https://chefjeanpierre.com/recipes/flaky-buttery-pie-crust-recipe/",
-  "page": null
-},
-{
   "id": 19615,
   "livreId": 146,
   "titre": "Pita maison",
@@ -15779,37 +15662,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19628,
-  "livreId": 146,
-  "titre": "Pâté au poulet",
-  "categorie": "Chef Jean-Pierre, Quiche/Paté",
-  "ingredients": [
-    "1/2 livre de bacon en tranches",
-    "1 1/2 lb de poitrine de poulet désossée et sans peau, coupée en morceaux",
-    "6 onces de champignons tranchés",
-    "1 c. à soupe de sauge fraîche hachée (1/2 si séchée)",
-    "1 c. à soupe de thym frais haché (1/2 s'il est séché)",
-    "1/2 c. à café de Cayenne",
-    "1 tasse de pois décongelés",
-    "1 1/2 tasse de morceaux de carotte bouillis à 90%",
-    "2 c. à soupe d'ail haché",
-    "1/4 c. à café de muscade moulue",
-    "2 c. à soupe de persil haché",
-    "6 onces de beurre sucré",
-    "3/4 tasse de farine tout usage",
-    "1 gros oignon coupé en petits dés",
-    "6 tasses de bouillon de poulet, ajoutez plus si nécessaire",
-    "1 tasse de crème à fouetter épaisse",
-    "1 feuille de pâte feuilletée",
-    "2 jaunes d'œufs, mélangés à 1 c. à soupe de lait"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/chicken-pot-pie-recipe/",
-  "image": "IMG_6339.png",
-  "note": 1,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19629,
   "livreId": 146,
   "titre": "Soufflé de Thanksgiving",
@@ -15900,28 +15752,6 @@
   ],
   "source": "https://chefjeanpierre.com/recipes/dessert/easy-chocolate-souffle-recipe/",
   "image": "IMG_6353.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19635,
-  "livreId": 146,
-  "titre": "Pâte à pizza sur poolish",
-  "categorie": "Pizza",
-  "ingredients": [
-    "poolish - 400 grammes d'eau",
-    "poolish - 400 grammes de farine",
-    "poolish - 5 grammes de levure",
-    "poolish - 5 grammes de miel",
-    "pâte à pizza - tout le poolish",
-    "pâte à pizza - 200 grammes d'eau (466 gr)",
-    "pâte à pizza - 440 grammes de farine (1666 gr)",
-    "pâte à pizza - 20 grammes de sel (54 gr)",
-    "pâte à pizza - 10 gr huile d'olive"
-  ],
-  "source": "https://youtu.be/b8VQUAx0WFU?si=yukQMYUKIfzIdB8J",
-  "image": "IMG_6361.png",
   "note": 0,
   "page": null,
   "statut": "Indexé"
@@ -16029,29 +15859,6 @@
   "source": "https://chefjeanpierre.com/recipes/eggs-benedict/",
   "image": "IMG_6389.png",
   "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19641,
-  "livreId": 146,
-  "titre": "Patate fondante",
-  "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes",
-  "ingredients": [
-    "6 pommes de terre Yukon Gold",
-    "2 c. à soupe d'huile d'olive à l'ail ou huile d'olive extra vierge",
-    "1 tasse de bouillon de poulet",
-    "4 à 6 brins de thym frais",
-    "6 à 8 gousses d'ail",
-    "2 onces de Brie",
-    "2 onces de fromage de chèvre",
-    "2 onces de fromage à la crème",
-    "1 c. à café d'ail haché très finement",
-    "1 c. à soupe de persil haché"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/fondant-potatoes-recipe/",
-  "image": "IMG_6393.png",
-  "note": 3,
   "page": null,
   "statut": "Indexé"
 },
@@ -16240,24 +16047,6 @@
   "statut": "À indexer"
 },
 {
-  "id": 19652,
-  "livreId": 146,
-  "titre": "Patates grecques",
-  "ingredients": [
-    "4 grosses pommes de terre à chair jaune",
-    "45 ml (3 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) d'ail haché",
-    "30 ml (2 c. à soupe) d'origan haché",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "Sel et poivre du moulin"
-  ],
-  "note": 3,
-  "image": "IMG_6435.png",
-  "source": "https://www.5ingredients15minutes.com/fr/recettes/patates-grecques-faciles-a-faire/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19653,
   "livreId": 146,
   "titre": "Pain blanc",
@@ -16271,32 +16060,6 @@
   "note": 3,
   "image": "IMG_6443.png",
   "source": "https://www.ricardocuisine.com/recettes/6623-pain-blanc",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19654,
-  "livreId": 146,
-  "titre": "Oeufs bénédictine à la pancetta, sauce au fromage",
-  "ingredients": [
-    "12 fines tranches de pancetta douce",
-    "6 oeufs",
-    "15 ml (1 c. à soupe) de vinaigre blanc",
-    "6 tranches de jambon blanc",
-    "6 tranches de tomate",
-    "500 ml (2 tasses) de roquette",
-    "3 muffins anglais maison ou du commerce, coupés en deux et grillés",
-    "Sel et poivre",
-    "sauce - 45 ml (3 c. à soupe) de beurre",
-    "sauce - 45 ml (3 c. à soupe) de farine tout usage non blanchie",
-    "sauce - 250 ml (1 tasse) de bouillon de poulet",
-    "sauce - 60 ml (1/4 tasse) de vin blanc",
-    "sauce - 150 g de fromage brie sans la croûte",
-    "sauce - 2 jaunes d'oeufs"
-  ],
-  "note": 3,
-  "image": "IMG_6447.png",
-  "source": "https://www.ricardocuisine.com/recettes/5049-oeufs-benedictine-a-la-pancetta-sauce-au-fromage",
   "page": null,
   "statut": "Indexé"
 },
@@ -16346,30 +16109,6 @@
   "note": 3,
   "image": "IMG_6460.png",
   "source": "https://chefjeanpierre.com/recipes/crepe-suzette-recipe/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19663,
-  "livreId": 146,
-  "titre": "Pasta alla Norcina : pâtes crémeuses à la saucisse",
-  "ingredients": [
-    "2 c. à soupe d'huile d'olive (le chef a utilisé de l'huile d'olive à l'ail)",
-    "1 livre de saucisse italienne",
-    "1 oignon moyen, finement haché",
-    "4 onces de champignons Baby Bella",
-    "2 c. à café de sauge fraîche, hachée",
-    "1 c. à soupe d'ail, haché",
-    "1 tasse de vin blanc sec",
-    "1 1/2 tasse de crème épaisse",
-    "Sel au goût",
-    "Poivre noir fraîchement moulu",
-    "Fromage parmesan râpé, au goût",
-    "Beurre non salé, quelques cuillères à soupe pour la finition"
-  ],
-  "note": 3,
-  "image": "IMG_6488.png",
-  "source": "https://chefjeanpierre.com/recipes/pasta/pasta-alla-norcina-creamy-pasta-sausage/",
   "page": null,
   "statut": "Indexé"
 },
@@ -17211,115 +16950,6 @@
   "favori": false
 },
 {
-  "id": 19710,
-  "livreId": 146,
-  "titre": "Paupiettes de poulet aux tomates séchées et au parmesan",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredients": [
-    "8 hauts de cuisses de poulet désossés et sans la peau",
-    "45 ml (3 c. à soupe) de pesto de tomates séchées",
-    "60 ml (1/4 tasse) de fromage parmigiano reggiano râpé",
-    "8 fines tranches de pancetta",
-    "4 grandes feuilles de sauge fraîche",
-    "4 petites branches de romarin frais",
-    "Ficelle de boucher",
-    "2 petites aubergines, coupées en tranches d'environ 1/2 cm (1/4 po) d'épaisseur",
-    "2 courgettes, coupées en tranches d'environ 1 cm (1/2 po) d'épaisseur",
-    "8 petits pâtissons, coupés en deux",
-    "Quelques fleurs de courgette (facultatif)",
-    "4 fleurs d'ail, blanchies (facultatif)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6689.png",
-  "source": "https://www.ricardocuisine.com/recettes/5787-paupiettes-de-poulet-aux-tomates-sechees-et-au-parmesan",
-  "favori": false
-},
-{
-  "id": 19711,
-  "livreId": 146,
-  "titre": "Pâtes aux tomates farcies",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredients": [
-    "225 g (1/2 lb) de fettucines",
-    "500 ml (2 tasses) de bouillon de poulet",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de pâte de tomates",
-    "4 tomates rôties farcies à la saucisse, écrasées légèrement à la fourchette (voir recette)",
-    "60 ml (1/4 tasse) de ciboulette fraîche ciselée",
-    "125 ml (1/2 tasse) de fromage parmigiano reggiano râpé",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6698.png",
-  "source": "https://www.ricardocuisine.com/recettes/5556-pates-aux-tomates-farcies",
-  "favori": false
-},
-{
-  "id": 19712,
-  "livreId": 146,
-  "titre": "Pâté au poulet (le meilleur)",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredients": [
-    "85 g (6 c. à soupe) de beurre non salé, ramolli",
-    "40 g (1/4 tasse) de farine tout usage non blanchie",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "125 ml (1/2 tasse) de lait",
-    "1 petit oignon, haché finement",
-    "1 carotte, pelée et coupée en dés",
-    "1 branche de céleri, coupée en dés",
-    "1 boîte de 284 ml (10 oz) de bouillon de poulet concentré, non dilué",
-    "80 g (1/2 tasse) de pomme de terre Russet pelée et coupée en dés",
-    "255 g (1 1/2 tasse) de poulet cuit coupé en dés (1/2 poulet rôti du commerce, environ)",
-    "75 g (1/2 tasse) de petits pois surgelés",
-    "300 g (2 tasses) de farine tout usage non blanchie",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "225 g (1 tasse) de beurre non salé, froid et coupé en cubes",
-    "60 ml (1/4 tasse) d'eau glacée",
-    "15 ml (1 c. à soupe) de vinaigre blanc",
-    "Lait, pour badigeonner"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6703.png",
-  "source": "https://www.ricardocuisine.com/recettes/5548-pate-au-poulet-le-meilleur",
-  "favori": false
-},
-{
-  "id": 19713,
-  "livreId": 146,
-  "titre": "Pâté au boeuf et à la Guinness",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredients": [
-    "100 ml d'huile d'olive + un peu d'huile pour préparer le plat de cuisson",
-    "5 oignons émincés",
-    "4 gousses d'ail, pelées et pressées",
-    "4 branches de thym",
-    "3 feuilles de laurier",
-    "2 c. à soupe de farine tout usage",
-    "1,5 kg de palette de boeuf, parée et coupée en morceaux de 5 cm de longueur",
-    "Flocons de sel et poivre blanc moulu",
-    "1 carotte, coupée en gros morceaux",
-    "1 canette de 440 ml de bière Guinness",
-    "2 l de bouillon de boeuf",
-    "1 oeuf battu",
-    "Sauce tomate, pour le dressage",
-    "200 g de beurre non salé froid en cubes (pâte brisée à la crème sure)",
-    "250 g de farine tout usage (pâte brisée à la crème sure)",
-    "1/2 tasse de crème sure (pâte brisée à la crème sure)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6708.png",
-  "source": "http://www.casatv.ca/a-table/masterchef-australie-saison-4/pate-au-boeuf-et-a-la-guinness",
-  "favori": false
-},
-{
   "id": 19714,
   "livreId": 146,
   "titre": "Oeufs sur nid de patates douces et de saucisses",
@@ -17389,30 +17019,6 @@
   "favori": false
 },
 {
-  "id": 19717,
-  "livreId": 146,
-  "titre": "Moules à la crème et au Pernod",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "250 ml (1 tasse) d'échalotes françaises, hachées (environ 7)",
-    "125 ml (1/2 tasse) de céleri, coupé en dés",
-    "5 ml (1 c. à thé) de graines de fenouil, moulues",
-    "30 ml (2 c. à soupe) de beurre",
-    "125 ml (1/2 tasse) de Pernod",
-    "125 ml (1/2 tasse) de bouillon de poulet",
-    "250 ml (1 tasse) de crème 15% à cuisson",
-    "Sel et poivre",
-    "2 kg (4 lb) de moules, rincées à l'eau froide et parées",
-    "30 ml (2 c. à soupe) de persil frais, ciselé"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6724.png",
-  "source": "https://www.ricardocuisine.com/recettes/2310-moules-a-la-creme-et-au-pernod",
-  "favori": false
-},
-{
   "id": 19718,
   "livreId": 146,
   "titre": "Morue enrubannée de pomme de terre et salade de concombre",
@@ -17458,37 +17064,6 @@
   "note": 0,
   "image": "IMG_6732.png",
   "source": "https://www.ricardocuisine.com/recettes/5182-morue-charbonniere-au-miso",
-  "favori": false
-},
-{
-  "id": 19720,
-  "livreId": 146,
-  "titre": "Pâtés impériaux au porc (egg rolls)",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredients": [
-    "300g de porc haché mi-maigre",
-    "4 tasses de chou vert, coupé finement",
-    "1 1/2 tasse de carotte, râpée",
-    "1 tasse de céleri, coupé en petits dés",
-    "3 champignons shiitake, coupés finement",
-    "2 tasses de fèves germées, coupées en morceaux de 3cm",
-    "1 moyen oignon jaune, coupé en dés",
-    "5 gousses d'ail, hachées finement",
-    "1 c. à table de gingembre, haché finement",
-    "2 c. à table de sauce soya claire (à diviser)",
-    "3 c. à table de sauce d'huîtres",
-    "2 c. à table de sucre",
-    "1/2 c. à thé de poivre noir",
-    "1 paquet de pâtes à egg rolls (24)",
-    "1 blanc d'oeuf (pour sceller les egg rolls)",
-    "Huile pour friture (canola)",
-    "Sauce aux prunes ou sauce aux cerises pour servir"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6694.png",
-  "source": "https://christinapotvin.com/egg-rolls-au-porc/",
   "favori": false
 },
 {
@@ -18213,23 +17788,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19787,
-  "livreId": 146,
-  "titre": "Pâtes fraîches de Christina Blais | Ricardo",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredients": [
-    "4 oeufs",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "625 ml (2 ½ tasses) de farine tout usage non blanchie (325 gr)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_7005.png",
-  "source": "https://www.ricardocuisine.com/recettes/5569-pates-fraiches-de-christina-blais",
-  "favori": false
-},
-{
   "id": 19789,
   "livreId": 146,
   "titre": "Tomates rôties à la saucisse | Ricardo",
@@ -18381,65 +17939,6 @@
     "sauce - 60 ml de crème 35%, pour garnir avec crème et coriandre",
     "sauce - 5 ml de graines de fenugrec (feuilles de préférence)",
     "sauce - 5 à 10 ml de sel"
-  ]
-},
-{
-  "id": 19796,
-  "livreId": 146,
-  "titre": "Parmentier de canard braisé",
-  "page": null,
-  "categorie": "Canard",
-  "ingredientPrincipal": "Canard",
-  "image": "IMG_7045.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3238-parmentier-de-canard-braise",
-  "ingredients": [
-    "braisé - 4 cuisses de canard",
-    "braisé - 2 oignons émincés",
-    "braisé - 2 gousses d'ail, hachées grossièrement",
-    "braisé - 500 ml (2 tasses) de vin blanc",
-    "braisé - 1 carotte pelée",
-    "braisé - 1 feuille de laurier",
-    "braisé - 2 oignons verts, émincés",
-    "braisé - Sel et poivre",
-    "purée - 5 pommes de terre Yukon Gold, pelées et coupées en cubes",
-    "purée - 5 gousses d'ail, pelées",
-    "purée - 30 ml (2 c. à soupe) de beurre",
-    "purée - 125 ml (1/2 tasse) de lait ou de crème 15%, environ",
-    "purée - 56 g (2 oz) de fromage L'Empereur ou autres fromages de type pâte molle à croûte lavée, sans la croûte",
-    "purée - Sel et poivre",
-    "montage - 4 pointes de 28 g (1 oz) de fromage L'Empereur"
-  ]
-},
-{
-  "id": 19797,
-  "livreId": 146,
-  "titre": "Parmentier de poisson",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson",
-  "image": "IMG_7050.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7211-parmentier-de-poisson",
-  "ingredients": [
-    "purée - 4 grosses pommes de terre pelées et coupées en cubes (680 g/4 tasses)",
-    "purée - 40 g (3 c. à soupe) de beurre",
-    "purée - 45 ml (3 c. à soupe) de crème 15% ou de lait",
-    "purée - Sel",
-    "garniture - 675 g (1 1/2 lb) de poisson blanc sans la peau (comme le doré lac ou la morue), coupé en cubes",
-    "garniture - 1 petit poireau, émincé",
-    "garniture - 1 branche de céleri, émincée",
-    "garniture - 1 échalote française, hachée",
-    "garniture - 1 gousse d'ail, hachée finement",
-    "garniture - 55 g (1/4 tasse) de beurre",
-    "garniture - 45 ml (3 c. à soupe) de vin blanc",
-    "garniture - 180 ml (3/4 tasse) de bouillon de poulet ou de légumes",
-    "garniture - 75 ml (1/3 tasse) de crème 15%",
-    "garniture - Poivre"
   ]
 },
 {
@@ -19442,33 +18941,6 @@
   ]
 },
 {
-  "id": 19866,
-  "livreId": 146,
-  "titre": "Pâte de curry rouge",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Piments",
-  "image": "IMG_7353.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pate-de-curry-rouge/",
-  "ingredients": [
-    "24 petits piments chili séchés (garder 1 c. à thé de graines)",
-    "5 piments chili guajillo séchés",
-    "8-10 échalotes françaises (200 g)",
-    "24 gousses d'ail (85 g)",
-    "6 c. à table de citronnelle hachée (60 g) (modifié pour 50 g)",
-    "3-4 tranches de galanga (60 g)",
-    "3 c. à table de tiges de coriandre, hachées",
-    "zestes d'une lime kaffir",
-    "6 feuilles de lime kaffir",
-    "1 c. à table de pâte de crevette",
-    "1 1/2 c. à thé de sel",
-    "1 1/2 c. à thé de poivre blanc"
-  ]
-},
-{
   "id": 19870,
   "livreId": 146,
   "titre": "Strudel aux pommes",
@@ -19920,34 +19392,6 @@
   ]
 },
 {
-  "id": 19906,
-  "livreId": 146,
-  "titre": "Pappardelles au homard",
-  "page": null,
-  "categorie": "Poisson, Pâte",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_7525.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/pappardelles-au-homard",
-  "ingredients": [
-    "sauce - 4 homards 1 à 1¼ lbs (femelles si possible)",
-    "sauce - 2 moyens oignons, pelés et coupés en gros cubes",
-    "sauce - 1 1/2 carotte, pelée et coupée en gros cubes",
-    "sauce - 3 branches de céleri, lavées et coupées en gros cubes",
-    "sauce - quantité suffisante d'huile de canola",
-    "sauce - 3/4 tasse de brandy",
-    "sauce - 4 feuilles de laurier",
-    "sauce - 125 ml (0,5 tasse) de beurre non salé, coupé en dés",
-    "sauce - 190 ml (3/4 tasse) de crème 35%",
-    "sauce - 4 pétoncles style U10",
-    "sauce - 85 ml (1/4 tasse) de copeaux de parmesan",
-    "sauce - 4 feuilles de basilic frais hachées",
-    "sauce - quantité suffisante d'huile d'olive"
-  ]
-},
-{
   "id": 19907,
   "livreId": 146,
   "titre": "Salade grecque classique",
@@ -20314,34 +19758,6 @@
     "30 ml (2 c. à soupe) de beurre froid coupé en dés",
     "85 g (3 oz) de fromage bleu émietté (Ciel de Charlevoix, Bleu Bénédictin, Bleu d'Élizabeth, etc.)",
     "45 ml (3 c. à soupe) de noix de Grenoble, grillées et concassées"
-  ]
-},
-{
-  "id": 19920,
-  "livreId": 146,
-  "titre": "Pâtes au porc braisé et sauce à la moutarde",
-  "page": null,
-  "categorie": "Autocuiseur, Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7590.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/9015-pates-au-porc-braise-et-sauce-a-la-moutarde",
-  "ingredients": [
-    "450 g (1 lb) d'épaule de porc désossée et dégraissée, coupée en petits cubes",
-    "30 ml (2 c. à soupe) de beurre",
-    "1 oignon, haché",
-    "3 gousses d'ail, hachées",
-    "125 ml (1/2 tasse) de vin blanc",
-    "1 boîte de 284 ml (10 oz) de bouillon de boeuf concentré",
-    "45 ml (3 c. à soupe) de moutarde de Dijon",
-    "5 ml (1 c. à thé) de poivre noir concassé",
-    "4 feuilles de laurier",
-    "340 g (¾ lb) de pâtes courtes (pennes, gemellis ou rotinis, au choix)",
-    "140 g (6 tasses) de bébés épinards, hachés grossièrement",
-    "1 courgette, coupée en petits dés",
-    "75 g (3/4 tasse) de fromage cheddar râpé"
   ]
 },
 {
@@ -21431,34 +20847,6 @@
   ]
 },
 {
-  "id": 19968,
-  "livreId": 146,
-  "titre": "Pâtes au porc braisé et sauce à la moutarde",
-  "page": null,
-  "categorie": "Autocuiseur, Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7590.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/9015-pates-au-porc-braise-et-sauce-a-la-moutarde",
-  "ingredients": [
-    "450 g (1 lb) d'épaule de porc désossée et dégraissée, coupée en petits cubes",
-    "30 ml (2 c. à soupe) de beurre",
-    "1 oignon, haché",
-    "3 gousses d'ail, hachées",
-    "125 ml (1/2 tasse) de vin blanc",
-    "1 boîte de 284 ml (10 oz) de bouillon de boeuf concentré",
-    "45 ml (3 c. à soupe) de moutarde de Dijon",
-    "5 ml (1 c. à thé) de poivre noir concassé",
-    "4 feuilles de laurier",
-    "340 g (3/4 lb) de pâtes courtes (pennes, gemellis ou rotinis, au choix)",
-    "140 g (6 tasses) de bébés épinards, hachés grossièrement",
-    "1 courgette, coupée en petits dés",
-    "75 g (3/4 tasse) de fromage cheddar râpé"
-  ]
-},
-{
   "id": 19969,
   "livreId": 146,
   "titre": "Sauce au vin rouge",
@@ -22247,31 +21635,6 @@
   ]
 },
 {
-  "id": 20006,
-  "livreId": 146,
-  "titre": "Pâtes crémeuse aux escargots et aux tomates séchées",
-  "page": null,
-  "categorie": "Pâtes",
-  "ingredientPrincipal": "Escargots",
-  "image": "app-complete-2/IMG_7765.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "http://camillecuisine.blogspot.com/2012/01/pates-cremeuse-aux-escargots-et-aux.html",
-  "ingredients": [
-    "3 c. soupe de beurre",
-    "1/2 petit oignon haché finement",
-    "6 gousses d'ail hachées finement",
-    "10 tomates séchées hachées",
-    "3/4 tasse de bouillon de poulet",
-    "1 1/2 tasse de crème 35%",
-    "2 boîte d'escargots (115 g) égouttés",
-    "1/4 tasse de basilic frais, ciselé",
-    "Sel et poivre au goût",
-    "Pâtes en quantité suffisante"
-  ]
-},
-{
   "id": 20008,
   "livreId": 146,
   "titre": "Sauce tartare à 5 ingrédients",
@@ -22289,34 +21652,6 @@
     "15 ml (1 c. à soupe) de moutarde à l'ancienne",
     "15 ml (1 c. à soupe) de relish",
     "15 ml (1 c. à soupe) de cornichons sucrés"
-  ]
-},
-{
-  "id": 20009,
-  "livreId": 146,
-  "titre": "Pâtés chauds vietnamiens",
-  "page": null,
-  "categorie": "Asiatique, Quiche/Paté",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_7778.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pates-chauds-vietnamiens/",
-  "ingredients": [
-    "2 feuilles de pâte feuilletée (10\" x 10\" ou 25 cm x 25 cm)",
-    "250 g de porc haché, mi-maigre",
-    "1 tasse d'oignons jaunes, coupés en petits dés",
-    "3 c. à table d'échalotes françaises, hachées finement",
-    "2 c. à thé de fécule de maïs",
-    "1½ c. à thé de sauce de poisson",
-    "1 oeuf battu",
-    "1/4 c. à thé de sel",
-    "1¼ c. à thé de poivre noir",
-    "50 g de pâté de foie (campagne) au cognac",
-    "2 c. à thé de sucre",
-    "pour sceller - 1 oeuf",
-    "pour sceller - 1 c. à table d'eau"
   ]
 },
 {
@@ -22581,51 +21916,6 @@
     "2 c. à table de sucre",
     "7 c. à table de jus de lime (entre 4 et 6 limes)",
     "optionnel - nouilles aux œufs, nouilles de riz, riz, coriandre"
-  ]
-},
-{
-  "id": 20027,
-  "livreId": 146,
-  "titre": "Pâtes de curry maison",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Épices",
-  "image": "app-complete-2/IMG_7865.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.regal.fr/produits/epicerie-du-monde/pates-de-curry-maison-16802",
-  "ingredients": [
-    "curry rouge - 3 c. à soupe de graines de coriandre",
-    "curry rouge - 2 c. à soupe de graines de cumin",
-    "curry rouge - 1 c. à café de graines de fenouil",
-    "curry rouge - 1 c. à café de curcuma",
-    "curry rouge - 1 c. à café de paprika",
-    "curry rouge - 5 cm de gingembre",
-    "curry rouge - 1 c. à soupe de concentré de tomate",
-    "curry rouge - 4 c. à soupe de vinaigre de cidre",
-    "curry rouge - sel rose",
-    "curry jaune - 1 c. à soupe de graines de cumin",
-    "curry jaune - 1 c. à soupe de graines de moutarde",
-    "curry jaune - 1 c. à soupe de graines de fenouil",
-    "curry jaune - 1 c. à soupe de graines de coriandre",
-    "curry jaune - 1 c. à soupe de curcuma",
-    "curry jaune - 8 cm de gingembre",
-    "curry jaune - 2 oignons",
-    "curry jaune - 4 gousses d'ail",
-    "curry jaune - 3 feuilles de curry",
-    "curry jaune - 10 cl d'huile de tournesol",
-    "curry jaune - sel",
-    "curry vert - 2 c. à café de graines de coriandre",
-    "curry vert - 2 c. à café de graines de cumin",
-    "curry vert - 1 c. à café de grains de poivre blanc",
-    "curry vert - 5 piments verts doux",
-    "curry vert - 3 tiges de citronnelle",
-    "curry vert - 3 cm de galanga",
-    "curry vert - 2 échalotes",
-    "curry vert - 1 gousse d'ail",
-    "curry vert - 1 bouquet de basilic",
-    "curry vert - 3 racines de coriandre"
   ]
 },
 {
@@ -23087,34 +22377,6 @@
   ]
 },
 {
-  "id": 20050,
-  "livreId": 146,
-  "titre": "Pâte de curry vert thaï",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Piment vert thaï",
-  "image": "app-complete-2/IMG_7983.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://hot-thai-kitchen.com/green-curry-paste/",
-  "ingredients": [
-    "2 c. à thé de graines de coriandre",
-    "1 c. à thé de graines de cumin",
-    "1/2 c. à thé de grains de poivre blanc",
-    "15 piments verts thaï",
-    "1 c. à thé de sel",
-    "15 feuilles de basilic thaï, en juliennes",
-    "3 c. à table de citronnelle, tranchée finement (bas seulement)",
-    "1 c. à table de galanga, haché finement",
-    "2 c. à thé de zeste de lime kaffir",
-    "2 c. à thé de racines de coriandre, hachées finement",
-    "3 c. à table d'échalotes, hachées finement",
-    "2 c. à table d'ail, haché finement",
-    "1 c. à thé de pâte de crevettes fermentée"
-  ]
-},
-{
   "id": 20051,
   "livreId": 146,
   "titre": "Spaghetti au homard-lobster du Joe Beef Montréal",
@@ -23169,31 +22431,6 @@
     "1/2 c. à thé de sel",
     "1/2 c. à thé de cumin moulu",
     "1 c. à thé de paprika (optionnel, pour la couleur)"
-  ]
-},
-{
-  "id": 20055,
-  "livreId": 146,
-  "titre": "Pâte de chili (nam prik pao)",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Piments séchés",
-  "image": "app-complete-2/IMG_8009.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pate-de-chili-nam-prik-pao/",
-  "ingredients": [
-    "15 à 20 petits piments séchés doux, doit avoir 7-8 g de piments",
-    "2 c. à table de crevettes séchées",
-    "10 gousses d'ail, coupées grossièrement",
-    "4 échalotes françaises, coupées grossièrement, en 2-3 morceaux",
-    "3 c. à table de concentré de tamarin",
-    "1/4 c. à thé de sel",
-    "1 c. à table de sauce de poisson",
-    "3 c. à table de sucre de palme, coupé en lamelles",
-    "1/4 c. à thé de pâte de crevette (optionnel)",
-    "1/4 tasse d'huile végétale"
   ]
 },
 {
@@ -23398,25 +22635,6 @@
   "ingredients": []
 },
 {
-  "id": 20065,
-  "livreId": 146,
-  "titre": "Pâte pour rouleaux impériaux",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_8048.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pate-pour-rouleaux-imperiaux/",
-  "ingredients": [
-    "500 g de farine tout-usage",
-    "300 ml d'eau tiède",
-    "1 c. à thé de sel",
-    "Huile végétale"
-  ]
-},
-{
   "id": 20070,
   "livreId": 146,
   "titre": "Rouleaux impériaux",
@@ -23576,31 +22794,6 @@
     "4 grappes de poivre vert frais",
     "3 oignons verts coupés en morceaux de 5-7 cm",
     "1 c. à table de poudre de chili"
-  ]
-},
-{
-  "id": 20078,
-  "livreId": 146,
-  "titre": "Pâte de cari vert maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Coriandre",
-  "image": "app-complete-2/IMG_8104.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/711/pate-cari-vert-maison",
-  "ingredients": [
-    "1 botte de coriandre fraîche",
-    "1 bouquet de basilic thaï frais",
-    "250 ml de gingembre frais",
-    "45 ml de citronnelle",
-    "2 piments oiseau",
-    "4 feuilles de lime kaffir (voir note)",
-    "10 ml de cumin moulu",
-    "10 ml de coriandre moulue",
-    "10 ml de sel",
-    "125 ml d'huile végétale"
   ]
 },
 {
@@ -23765,25 +22958,6 @@
     "pain - 1 jaune d'oeuf",
     "pain - 45 g de beurre non salé, mou",
     "dorure (optionnel) - un blanc d'oeuf ou un oeuf entier + lait"
-  ]
-},
-{
-  "id": 20090,
-  "livreId": 146,
-  "titre": "Pain de Christina Blais",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": null,
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "420 g de farine ou (300 g farine pain + 60 g kamut + 60 g épeautre)",
-    "93 g de levain",
-    "300 g d'eau",
-    "10 g de sel"
   ]
 },
 {
@@ -24105,39 +23279,6 @@
     "Pain - 45 g de beurre non salé mou",
     "Dorure (optionnel) - 1 blanc d'œuf + 1 c. à soupe d'eau + 1 pincée de sel",
     "Dorure (optionnel) - Graines de sésame"
-  ]
-},
-{
-  "id": 20116,
-  "livreId": 146,
-  "titre": "Pavlova aux petits fruits et curd au citron (la meilleure)",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fruits",
-  "image": "app-complete-2/IMG_8274.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8552-pavlova-aux-petits-fruits-et-curd-au-citron-la-meilleure",
-  "ingredients": [
-    "7,5 ml (1 1/2 c. à thé) de fécule de maïs",
-    "7,5 ml (1 1/2 c. à thé) de jus de citron",
-    "3 blancs d'œufs, tempérés",
-    "160 g (3/4 tasse) de sucre",
-    "55 g (1/4 tasse) de sucre",
-    "3 jaunes d'œufs",
-    "1 œuf",
-    "1 citron, le zeste râpé finement",
-    "60 ml (1/4 tasse) de jus de citron",
-    "30 ml (2 c. à soupe) de beurre non salé",
-    "60 ml (1/4 tasse) de fromage mascarpone, tempéré",
-    "15 ml (1 c. à soupe) de sucre",
-    "125 ml (1/2 tasse) de crème 35 %",
-    "2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "150 g (1 tasse) de bleuets",
-    "140 g (1 tasse) de fraises, coupées en tranches",
-    "135 g (1 tasse) de framboises",
-    "Feuilles de menthe ou de mélisse (facultatif)"
   ]
 },
 {
@@ -24482,44 +23623,6 @@
     "1/2 pomme verte, épépinée, coupée en julienne et légèrement citronnée",
     "1/2 branche de céleri, coupée en julienne",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 20146,
-  "livreId": 146,
-  "titre": "Paris-Brest",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pâte à choux",
-  "image": "app-complete-2/IMG_8392.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4613-paris-brest",
-  "ingredients": [
-    "pâte à choux - 125 ml (1/2 tasse) d'eau",
-    "pâte à choux - 125 ml (1/2 tasse) de lait",
-    "pâte à choux - 75 ml (1/3 tasse) de beurre non salé",
-    "pâte à choux - 1 ml (1/4 c. à thé) de sel",
-    "pâte à choux - 250 ml (1 tasse) de farine tout usage non blanchie",
-    "pâte à choux - 4 oeufs",
-    "craquelin - 60 ml (1/4 tasse) d'amandes émincées",
-    "craquelin - 1 oeuf, légèrement battu",
-    "craquelin - 15 ml (1 c. à soupe) d'eau",
-    "craquelin - 125 ml (1/2 tasse) de sucre",
-    "craquelin - 125 ml (1/2 tasse) d'amandes effilées",
-    "craquelin - 30 ml (2 c. à soupe) d'eau",
-    "crème pâtissière - 7,5 ml (1 1/2 c. à thé) de gélatine",
-    "crème pâtissière - 15 ml (1 c. à soupe) d'eau froide",
-    "crème pâtissière - 75 ml (1/3 tasse) de sucre",
-    "crème pâtissière - 30 ml (2 c. à soupe) de fécule de maïs",
-    "crème pâtissière - 30 ml (2 c. à soupe) de farine tout usage non blanchie",
-    "crème pâtissière - 1 oeuf",
-    "crème pâtissière - 1 jaune d'oeuf",
-    "crème pâtissière - 375 ml (1 1/2 tasse) de lait, chaud",
-    "crème pâtissière - 15 ml (1 c. à soupe) d'amaretto (liqueur d'amandes)",
-    "crème pâtissière - 250 ml (1 tasse) de crème 35 %, fouettée",
-    "décoration - 15 ml (1 c. à soupe) de sucre à glacer pour décorer"
   ]
 },
 {
@@ -24933,38 +24036,6 @@
     "5 ml (1 c. à thé) de levure instantanée",
     "5 ml (1 c. à thé) de sel",
     "250 ml (1 tasse) d'eau tiède"
-  ]
-},
-{
-  "id": 20171,
-  "livreId": 146,
-  "titre": "Parmentier au boeuf braisé et au fromage Oka",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8505.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/6611-parmentier-au-boeuf-braise-et-au-fromage-oka",
-  "ingredients": [
-    "1 rôti de palette de boeuf désossé d'environ 1,2 kg (2 1/2 lb)",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 oignon, haché",
-    "2 gousses d'ail, hachées",
-    "250 ml (1 tasse) de vin rouge",
-    "500 ml (2 tasses) de bouillon de poulet",
-    "Sel et poivre",
-    "900 g (2 lb) de pommes de terre pelées, coupées en cubes (environ 5 tasses)",
-    "60 ml (1/4 tasse) de beurre coupé en cubes",
-    "75 ml (1/3 tasse) de lait",
-    "1 gousse d'ail, hachée finement",
-    "200 g (7 oz) de fromage Oka, coupé en tranches",
-    "250 ml (1 tasse) de tomates cerises rouges, coupées en deux",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "5 ml (1 c. à thé) de sirop d'érable",
-    "5 ml (1 c. à thé) d'harissa",
-    "30 ml (2 c. à soupe) de persil plat ciselé"
   ]
 },
 {
