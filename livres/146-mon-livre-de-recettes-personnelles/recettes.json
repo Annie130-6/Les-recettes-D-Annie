@@ -12609,29 +12609,6 @@
   ]
 },
 {
-  "id": 19427,
-  "livreId": 146,
-  "titre": "Ciabatta rustique italienne",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5420.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.kingarthurbaking.com/recipes/rustic-italian-ciabatta-recipe",
-  "ingredients": [
-    "Biga : 170 g d'eau froide",
-    "226 g de farine à pain non blanchie King Arthur",
-    "1/8 c. à café de levure instantanée ou levure sèche active",
-    "Pâte : tout le levain (ci-dessus)",
-    "170 g d'eau tiède",
-    "226 g de farine à pain non blanchie King Arthur",
-    "1 c. à café de levure instantanée ou levure sèche active",
-    "9 g de sel de table"
-  ]
-},
-{
   "id": 19428,
   "livreId": 146,
   "titre": "Puccia Pugliese",
@@ -12677,24 +12654,6 @@
   ]
 },
 {
-  "id": 19430,
-  "livreId": 146,
-  "titre": "Confiture d'oignon rouge",
-  "page": null,
-  "categorie": "Condiment",
-  "ingredientPrincipal": "Oignon rouge",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "ingredients": [
-    "1,1 kg d'oignons rouges",
-    "420 g (2 tasses) de sucre roux",
-    "110 ml (1/2 tasse) de vinaigre balsamique",
-    "3 feuilles de laurier"
-  ]
-},
-{
   "id": 19431,
   "livreId": 146,
   "titre": "Pain naan à l'ail (pain plat ail et beurre)",
@@ -12735,29 +12694,6 @@
     "Origan séché",
     "Huile d'olive extra vierge",
     "2-3 feuilles de basilic frais"
-  ]
-},
-{
-  "id": 19435,
-  "livreId": 146,
-  "titre": "Ceviche de pétoncles",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "IMG_5453.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.soscuisine.com/recette/ceviche-petoncles",
-  "ingredients": [
-    "16 pétoncles, moyens",
-    "1/2 oignons rouges",
-    "12 mini-tomates (cerise, miniature ou raisin)",
-    "1/4 tasse lime/citron vert",
-    "1/2 piments rouges séchés",
-    "1 pincée sel",
-    "poivre au goût",
-    "4 c. à soupe coriandre fraîche"
   ]
 },
 {
@@ -13247,57 +13183,6 @@
     "250ml (1 tasse) de crème 35% m.g.",
     "75ml (1/3 tasse) de sirop de maïs incolore",
     "75ml (1/3 tasse) de beurre non salé, ramolli"
-  ]
-},
-{
-  "id": 19459,
-  "livreId": 146,
-  "titre": "Cassolette de poissons et crevettes",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson et crevettes",
-  "image": "IMG_5564.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/cassolette-poissons-crevettes",
-  "ingredients": [
-    "400 g de filets de poisson blanc (cabillaud, merlu, lieu noir, sole)",
-    "200 g de crevettes décortiquées (fraîches ou surgelées)",
-    "1 poireau moyen (environ 150 g)",
-    "1 carotte moyenne (environ 100 g)",
-    "1 oignon moyen (environ 100 g)",
-    "2 gousses d'ail",
-    "150 ml de vin blanc sec",
-    "200 ml de crème fraîche légère",
-    "2 cuillères à soupe d'huile d'olive (environ 30 ml)",
-    "1 cuillère à soupe de farine (environ 8 g)",
-    "1 cuillère à café de moutarde de Dijon (environ 5 g)",
-    "Sel et poivre au goût",
-    "1 bouquet de persil frais"
-  ]
-},
-{
-  "id": 19460,
-  "livreId": 146,
-  "titre": "Champignons crémeux à l'ail",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Champignons",
-  "image": "IMG_5568.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/champignons-cremeux-ail-parmesan",
-  "ingredients": [
-    "500 g de champignons (de Paris ou autres)",
-    "2 gousses d'ail émincées",
-    "2 cuillères à soupe d'huile d'olive",
-    "30 g de beurre",
-    "200 ml de crème fraîche épaisse",
-    "50 g de parmesan râpé",
-    "Sel et poivre noir moulu",
-    "Persil frais haché pour la garniture"
   ]
 },
 {
@@ -14471,35 +14356,6 @@
   ]
 },
 {
-  "id": 19516,
-  "livreId": 146,
-  "titre": "Coquille St Jacques",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Noel, Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "IMG_5811.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/coquille-st-jacques-recipe/",
-  "ingredients": [
-    "2 tasses de purée de pommes de terre",
-    "4 à 6 c. à soupe de beurre sucré",
-    "3 grandes échalotes hachées très fines",
-    "1/2 livre champignons tranchés",
-    "1 lb pétoncles de mer, environ 3 à 4 par personne selon leur taille",
-    "1/4 tasse de vermouth blanc, facultatif",
-    "1/4 tasse de farine tout usage",
-    "1 1/2 tasse de lait",
-    "1/4 c. à café de poivre de Cayenne",
-    "1 tasse de gruyère râpé ou de fromage suisse de bonne qualité",
-    "2 c. à soupe de Cognac",
-    "1/2 tasse de Panko mélangée à 1/2 tasse de Reggiano",
-    "1 c. à café de paprika",
-    "sel et poivre au goût"
-  ]
-},
-{
   "id": 19517,
   "livreId": 146,
   "titre": "Longe d'agneau Wellington, sauce porto-canneberges",
@@ -14917,32 +14773,6 @@
   ]
 },
 {
-  "id": 19533,
-  "livreId": 146,
-  "titre": "Comment rôtir un poulet rapidement",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Poulet",
-  "ingredientPrincipal": "poulet",
-  "image": "IMG_5895.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/roasted-chicken/",
-  "ingredients": [
-    "1 poulet d'environ 5 livres, tout l'intérieur enlevé",
-    "Huile d'olive à l'ail rôti ou huile d'olive extra vierge",
-    "Sel et poivre au goût",
-    "1 ou 2 gros oignons, coupés en deux puis en fines tranches",
-    "2 tasses de tiges de céleri coupées en biais",
-    "2 tasses de carottes coupées en 1/4 pouce d'épaisseur",
-    "2 à 3 tasses de petites pommes de terre Nouvelle rouges ou blanches ou les deux",
-    "10 gousses d'ail entières",
-    "2 c. à soupe de thym frais et de romarin hachés, s'ils sont séchés utilisez la moitié",
-    "2 tasses de bouillon de poulet",
-    "Sel et poivre au goût, le chef a utilisé son sel d'oignon"
-  ]
-},
-{
   "id": 19534,
   "livreId": 146,
   "titre": "Comment faire du fromage Camembert à la maison avec un résultat incroyable",
@@ -15270,34 +15100,6 @@
     "1 1/2 tasse de bouillon de bœuf",
     "2 cuillères à soupe de beurre sucré à la fin",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19549,
-  "livreId": 146,
-  "titre": "Confiture de bacon à l'oignon",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredientPrincipal": "Bacon",
-  "image": "IMG_5973.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/onyon-bacon-jam/",
-  "ingredients": [
-    "1 livre de bacon épais coupé en morceaux de 1/4 pouce",
-    "2 gros oignons hachés petits",
-    "1 cuillère à café de flocons de piment rouge (ou plus au goût)",
-    "1/2 cuillère à café de sel",
-    "1/2 cuillère à café de poivre noir",
-    "1 cuillère à soupe de thym frais haché (ou 2 cuillères à café sec)",
-    "1/2 tasse de sucre brun",
-    "2 à 4 gousses d'ail hachées",
-    "1 cuillère à café de paprika fumé",
-    "1/4 tasse de sirop d'érable",
-    "1/2 tasse de vinaigre balsamique d'érable (le double si le vinaigre est acide)",
-    "2 onces environ de whisky bourbon aromatisé à l'érable (ou bourbon nature)",
-    "2 cuillères à soupe de persil frais haché"
   ]
 },
 {
@@ -16248,33 +16050,6 @@
   "categorie": "Chef Jean-Pierre, Legumes"
 },
 {
-  "id": 19591,
-  "livreId": 146,
-  "titre": "Côtelettes d'agneau moutarde et herbes, sauce demi-glace",
-  "ingredients": [
-    "12 côtelettes d'agneau Adonis",
-    "80 ml (1/3 de tasse) d'échalotes sèches (françaises) hachées",
-    "125 ml (1/2 tasse) de vin rouge",
-    "1 paquet (300 ml) de sauce demi-glace prête à servir",
-    "5 ml (1 c. à thé) de romarin frais haché",
-    "sel et poivre au goût",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "125 ml (1/2 tasse) de vin blanc",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "30 ml (2 c. à soupe) de moutarde de Dijon",
-    "10 ml (2 c. à thé) d'ail haché",
-    "10 ml (2 c. à thé) de grains de coriandre concassés",
-    "2,5 ml (1/2 c. à thé) de cumin",
-    "2 oignons verts hachés"
-  ],
-  "image": "IMG_6141.png",
-  "source": "https://www.5ingredients15minutes.com/fr/recettes/plats-principaux/boeuf/cotelettes-dagneau-moutarde-et-herbes-sauce-demi-glace/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Agneau"
-},
-{
   "id": 19592,
   "livreId": 146,
   "titre": "Recette sensationnelle de demi-glace : votre guide étape par étape !",
@@ -16297,27 +16072,6 @@
   "page": null,
   "statut": "Indexé",
   "categorie": "Chef Jean-Pierre, Sauce"
-},
-{
-  "id": 19593,
-  "livreId": 146,
-  "titre": "Côtelettes d'agneau et gremolata à la menthe",
-  "ingredients": [
-    "gremolata - 1 gousse d'ail",
-    "gremolata - le zeste râpé finement d'un citron",
-    "gremolata - 10 g (1/4 tasse) de menthe",
-    "gremolata - 30 ml (2 c. à soupe) d'huile d'olive",
-    "marinade - 30 ml d'huile d'olive",
-    "marinade - 5 ml (1 c. à thé) de paprika doux",
-    "marinade - 6 côtelettes d'agneau",
-    "marinade - sel et poivre au goût"
-  ],
-  "image": "IMG_6151.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/6704/cotelettes-agneau-gremolata-menthe",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Agneau"
 },
 {
   "id": 19594,
@@ -16348,25 +16102,6 @@
   "page": null,
   "statut": "Indexé",
   "categorie": "Dejeuner"
-},
-{
-  "id": 19595,
-  "livreId": 146,
-  "titre": "Comment faire des oignons caramélisés",
-  "description": "Je suis ravi de partager l'un de mes ajouts préférés de tous les temps à presque tous les plats - les oignons caramélisés. Ces délices dorés et sucrés ne sont pas seulement un autre ingrédient; ils changent la donne. Que vous assaisonniez un steak, que vous garnissiez du poisson ou que vous le mélangiez simplement à la purée de pommes de terre, les oignons caramélisés apportent une profondeur de saveur qui peut transformer l'ordinaire en extraordinaire.",
-  "ingredients": [
-    "2 cuillères à soupe d'huile d'olive à l'ail ou de beurre clarifié",
-    "2-3 gros oignons, finement tranchés",
-    "1/4 tasse de vinaigre balsamique traditionnel de 18 ans",
-    "2 cuillères à soupe de cassonade",
-    "sel et poivre au goût"
-  ],
-  "image": "IMG_6160.png",
-  "source": "https://chefjeanpierre.com/recipes/side-dishes/making-caramelized-onions/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Legumes, Marinade"
 },
 {
   "id": 19596,
@@ -16475,27 +16210,6 @@
   "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes"
 },
 {
-  "id": 19600,
-  "livreId": 146,
-  "titre": "Comment faire de la sauce beurre blanc - Recette de sauce au beurre",
-  "description": "Bonjour les amis, aujourd'hui, je vais partager avec vous comment faire une sauce au beurre ou un beurre blanc! Une de mes sauces préférées à faire... évidemment, tellement de beurre! Il est préférable de servir cette sauce avec un poisson blanc, bien qu'elle puisse être servie avec ce que vous voulez. Quelle que soit la façon dont vous le servez, il sera délicieux!",
-  "ingredients": [
-    "2 onces de beurre non salé",
-    "1/4 tasse d'échalotes hachées",
-    "1/2 tasse de Chardonnay",
-    "1/4 tasse de jus de citron",
-    "zeste d'un citron",
-    "6 onces de beurre à température ambiante (non salé), coupé en morceaux de 1/2 once",
-    "2 cuillères à soupe d'aneth haché"
-  ],
-  "image": "IMG_6199.png",
-  "source": "https://chefjeanpierre.com/recipes/sauces/beurre-blanc/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Poisson, Sauce"
-},
-{
   "id": 19601,
   "livreId": 146,
   "titre": "Les meilleures galettes de pommes de terre (Hash Browns) que vous ayez jamais goûtées!",
@@ -16518,39 +16232,6 @@
   "page": null,
   "statut": "Indexé",
   "categorie": "Chef Jean-Pierre, Dejeuner, Legumes"
-},
-{
-  "id": 19602,
-  "livreId": 146,
-  "titre": "Carré d'agneau",
-  "description": "Bonjour les amis, aujourd'hui je veux partager avec vous comment cuisiner un carré d'agneau, une recette étonnamment simple à préparer à la maison. Rien n'évoque autant l'aura de la fine cuisine qu'un carré d'agneau magnifiquement cuit, avec son mélange de saveurs robustes et de tendreté délicate. C'est la pièce maîtresse parfaite pour un dîner chic, offrant une expérience culinaire aussi belle visuellement que délicieuse.",
-  "ingredients": [
-    "sauce - 1 cuillère à café d'ail haché",
-    "sauce - 4 cuillères à soupe de vinaigre balsamique Black Mission Fig",
-    "sauce - 2 tasses de vin rouge",
-    "sauce - 1 cuillère à soupe d'estragon haché",
-    "sauce - 1/4 tasse de vin de porto, si vous en avez",
-    "sauce - 2 tasses de bouillon de bœuf",
-    "sauce - 1 cuillère à soupe de fécule de maïs dissoute dans 1 cuillère à soupe d'eau, UNIQUEMENT si nécessaire",
-    "sauce - 3 cuillères à soupe de beurre sucré",
-    "sauce - sel et poivre au goût",
-    "agneau - 1 grille d'agneau avec 8 côtelettes, 1 1/2 à 2 1/2 lb",
-    "agneau - 1 tasse de chapelure fraîche (voir recette)",
-    "agneau - 2 cuillères à soupe de moutarde de Dijon",
-    "agneau - sel et poivre noir fraîchement moulu au goût",
-    "choux de Bruxelles - 1 livre de choux de Bruxelles coupé en 2",
-    "choux de Bruxelles - 2 à 3 cuillères à soupe de beurre clarifié, si vous l'avez, sinon utilisez uniquement l'huile ci-dessous",
-    "choux de Bruxelles - 2 cuillères à soupe d'huile d'olive infusée au beurre",
-    "choux de Bruxelles - 1/4 livre de bacon coupé en dés",
-    "choux de Bruxelles - 1/2 tasse d'oignon rouge coupé en dés",
-    "choux de Bruxelles - 3 cuillères à soupe de vinaigre balsamique Black Mission Fig"
-  ],
-  "image": "IMG_6210.png",
-  "source": "https://chefjeanpierre.com/recipes/how-to-cook-rack-of-lamb/",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Agneau, Legumes, Sauce"
 },
 {
   "id": 19603,
@@ -16960,58 +16641,6 @@
   "page": null
 },
 {
-  "id": 19624,
-  "livreId": 146,
-  "titre": "Chapelure fraîche",
-  "categorie": "Chef Jean-Pierre",
-  "ingredients": [
-    "1 pain blanc, croûte enlevée",
-    "2 c. à soupe de tomates séchées au soleil hachées",
-    "1 c. à soupe de persil frais",
-    "1/2 tasse de parmesan Reggiano fraîchement râpé"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/fresh-breadcrumbs/",
-  "image": "IMG_6312.png",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19625,
-  "livreId": 146,
-  "titre": "Côtes courtes de bœuf",
-  "categorie": "Recette iles turquoise, Boeuf",
-  "ingredients": [
-    "1/4 tasse d'huile d'olive",
-    "4 côtes courtes de bœuf désossées de 8 onces",
-    "1/2 c. à café de sel",
-    "1/2 c. à café de poivre noir",
-    "1/2 c. à café de sel à l'ail",
-    "1/2 c. à café de sel assaisonné",
-    "1 tasse de farine tout usage",
-    "6 gousses d'ail, écrasées",
-    "2 carottes, pelées et coupées en petits dés",
-    "2 tiges de céleri, coupées en petits dés",
-    "1 oignon Vidalia, coupé en petits dés",
-    "1 tasse de vin rouge",
-    "2 tasses de bouillon de poulet",
-    "2 tasses de bouillon de veau ou de bœuf",
-    "2 tasses d'eau",
-    "1 boîte de 14,5 onces de tomates prunes pelées",
-    "2 c. à soupe de sauce Worcestershire",
-    "6 pommes de terre rouges moyennes, coupées en petits dés, avec la peau",
-    "polenta au fromage - 4 1/2 tasses d'eau",
-    "polenta au fromage - 1 tasse de polenta finement moulue",
-    "polenta au fromage - sel",
-    "polenta au fromage - 1/4 tasse de fromage"
-  ],
-  "source": "https://www.foodnetwork.com/recipes/short-ribs-of-beef-recipe-3381673",
-  "image": "IMG_6320.png",
-  "note": 0,
-  "page": null,
-  "statut": "À indexer"
-},
-{
   "id": 19626,
   "livreId": 146,
   "titre": "Côtes courtes de bœuf à l'asiatique",
@@ -17162,36 +16791,6 @@
   ],
   "image": "",
   "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19631,
-  "livreId": 146,
-  "titre": "Cassoulet",
-  "categorie": "Chef Jean-Pierre, Canard",
-  "ingredients": [
-    "20 onces (567 grammes) de haricots blancs",
-    "1 jambon fumé (facultatif)",
-    "6 à 8 gousses d'ail entières",
-    "1 oignon haché",
-    "1 ou 2 branches de céleri, coupées en 2 ou 3 morceaux",
-    "1 ou 2 carottes, coupées en 2 à 3 morceaux",
-    "1 boîte de 28 onces (794 grammes) de tomates hachées",
-    "1 douzaine (environ) de brins de thym frais",
-    "2 feuilles de laurier",
-    "6 à 8 tasses (1420 à 1892 millilitres) de bouillon de poulet",
-    "1 cuillère à soupe (15 millilitres) de graisse de canard, d'huile de cuisson ou de beurre clarifié",
-    "8 onces (227 grammes) de bacon épais, tranché d'environ 1/8 de pouce d'épaisseur (environ 3 millimètres)",
-    "1 oignon coupé en dés",
-    "1 livre (454 grammes) de saucisse",
-    "2 livres (907 grammes) d'épaule de porc maigre coupée en cubes de 1½ pouce (environ 3,8 cm)",
-    "4 confits de cuisse de canard",
-    "2 à 3 tasses (473 à 710 millilitres) de chapelure fraîche"
-  ],
-  "source": "https://chefjeanpierre.com/stew-recipes/cassoulet-recipe/",
-  "image": "IMG_6309.png",
-  "note": 3,
   "page": null,
   "statut": "Indexé"
 },
@@ -17780,26 +17379,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19660,
-  "livreId": 146,
-  "titre": "Casa Grecque :: Marinade pour poulet",
-  "ingredients": [
-    "3 c. à table de mayonnaise",
-    "2 c. à table d'origan",
-    "1 c. à thé de poudre d'oignon",
-    "1/4 tasse d'huile de canola",
-    "1 c. à thé d'ail haché",
-    "1 c. à thé de moutarde de Dijon",
-    "3 c. à table de jus de citron",
-    "1 c. à thé de bouillon en poudre (Bovril) de poulet"
-  ],
-  "note": 3,
-  "image": "IMG_6467.png",
-  "source": "https://www.recettesecretes.com/detail.asp?receipe=401",
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19661,
   "livreId": 146,
   "titre": "Manicotti farci aux 4 fromages",
@@ -17921,32 +17500,6 @@
   "image": "IMG_6499.png",
   "source": "https://christinapotvin.com/riz-frit-a-la-sauce-soya/",
   "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19666,
-  "titre": "Champignons Portobello farcis à la salade de roquette",
-  "ingredients": [
-    "marinade - 4 gros champignons Portobello (enlèvement des branchies)",
-    "marinade - 1/4 tasse de vinaigre balsamique",
-    "marinade - 3/4 tasse d'huile d'olive extra vierge (au basilic)",
-    "marinade - 2 cuillères à soupe de miel",
-    "marinade - 8 branches de thym frais ou herbes de Provence",
-    "marinade - sel et poivre au goût",
-    "farce - 4 onces de fromage de chèvre",
-    "farce - 4 onces de mascarpone ou de fromage à la crème",
-    "farce - 2 onces de tomates séchées au soleil coupées en très petits dés",
-    "farce - 2 cuillères à soupe d'ail haché",
-    "farce - 2 cuillères à soupe de ciboulette hachée",
-    "vinaigrette - 1 pour 3 vinaigre balsamique sicilien et huile d'olive au basilic",
-    "vinaigrette - sel et poivre",
-    "vinaigrette - 1 c. à thé de jus de citron"
-  ],
-  "image": "IMG_6504.png",
-  "source": "https://chefjeanpierre.com/recipes/stuffed-portobello-mushroom-with-arugula-salad/",
-  "note": 3,
   "page": null,
   "statut": "Indexé"
 },
@@ -18088,38 +17641,6 @@
   ],
   "image": "IMG_6537.png",
   "source": "https://youtube.com/watch?v=0y5AzkeAb5M",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19675,
-  "titre": "Comment faire de la mayonnaise",
-  "ingredients": [
-    "3 jaunes d'œufs",
-    "2 cuillères à soupe de moutarde de Dijon",
-    "1/4 c. à thé de sel",
-    "1/4 c. à thé de poivre blanc",
-    "2 tasses d'huile d'olive extra vierge"
-  ],
-  "image": "IMG_6550.png",
-  "source": "https://chefjeanpierre.com/recipes/basic-mayonnaise/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19676,
-  "titre": "Comment faire de l'aïoli à l'ail",
-  "ingredients": [
-    "4 gousses d'ail - pelées",
-    "5 traits de sauce piquante",
-    "1 tasse de mayonnaise"
-  ],
-  "image": "IMG_6554.png",
-  "source": "https://chefjeanpierre.com/recipes/garlic-aioli/",
   "note": 0,
   "page": null,
   "statut": "Indexé"
@@ -18334,44 +17855,6 @@
   "note": 0,
   "image": "IMG_6595.png",
   "source": "https://chefjeanpierre.com/recipes/croissant-bread-pudding-recipe/",
-  "page": null
-},
-{
-  "id": 19687,
-  "livreId": 146,
-  "titre": "Côtelette d'agneau et mascarpone",
-  "categorie": "Chef Jean-Pierre, Agneau, Legumes, Sauce",
-  "ingredients": [
-    "2 cuillères à soupe de beurre clarifié d'huile de cuisson",
-    "2 à 3 côtelettes par personne selon la taille (le chef a utilisé un rack de 2 ½ livres)",
-    "1 ½ tasse de miettes de pain assaisonnées (voir le lien pour la recette complète)",
-    "Mélange de fromage de 4 à 6 onces (voir la recette ci-dessous)",
-    "4 à 6 onces de mascarpone ou de fromage à la crème",
-    "1 cuillère à café de persil haché",
-    "1 cuillère à café de thym frais haché",
-    "1 cuillère à soupe d'ail haché",
-    "1 cuillère à café de tomates séchées au soleil hachées",
-    "Sel et poivre au goût",
-    "1 grande Rutabaga",
-    "4/5 Gousses d'ail entières",
-    "2 à 3 cuillères à soupe de beurre sucré",
-    "1 cuillère à soupe de sirop d'érable",
-    "1 ou 2 traits de sauce piquante",
-    "5 cuillères à soupe de beurre sucré",
-    "1/4 tasse d'échalotes hachées",
-    "1/4 tasse de bleuets secs ou de cerises ou de canneberges",
-    "1 1/2 cuillère à soupe de sauge fraîche hachée",
-    "2 cuillères à soupe de vinaigre balsamique vieilli (si vous avez un vinaigre balsamique vieilli, assurez-vous d'ajouter 1 cuillère à soupe de sucre pour compenser l'acidité)",
-    "1/4 tasse de vin de Porto ou de Marsala ou de Madère (facultatif si vous ne buvez pas de vin, ajoutez du bouillon)",
-    "1 tasse de bouillon de bœuf",
-    "1 trait de Bourbon (facultatif)",
-    "1 bouquet de Broccolini",
-    "1/4 tasse d'oignon rouge haché"
-  ],
-  "statut": "Indexé",
-  "note": 3,
-  "image": "IMG_6610.png",
-  "source": "https://chefjeanpierre.com/lamb-recipes/lamb-chops-topped-with-mascarpone/",
   "page": null
 },
 {
@@ -19652,34 +19135,6 @@
   "favori": false
 },
 {
-  "id": 19745,
-  "livreId": 146,
-  "titre": "Chaussons aux pommes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "4 pommes McIntosh pelées et coupées en cubes (4 unités)",
-    "125 ml (1/2 tasse) de cassonade",
-    "60 ml (1/4 tasse) de sucre",
-    "10 ml (2 c. à thé) de cannelle",
-    "2,5 ml (1/2 c. à thé) de muscade",
-    "1,25 ml (1/4 c. à thé) de sel kasher",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "30 ml (2 c. à soupe) d'eau",
-    "4 abaisses de 200 g de pâte feuilletée",
-    "1 gros oeuf battu (mélange d'oeuf battu)",
-    "15 ml (1 c. à soupe) d'eau",
-    "10 ml (2 c. à thé) de cannelle (sucre à la cannelle)",
-    "1,25 ml (1/4 c. à thé) de muscade (sucre à la cannelle)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6821.png",
-  "source": "https://bonpourtoi.ca/recettes/chaussons-aux-pommes/",
-  "favori": false
-},
-{
   "id": 19746,
   "livreId": 146,
   "titre": "Pétoncles poêlées et champignons crinières de lion braisés au jus de veau avec poireaux fondants, frits et marinés",
@@ -20013,31 +19468,6 @@
   "favori": false
 },
 {
-  "id": 19764,
-  "livreId": 146,
-  "titre": "Cocktail à la pêche et au gingembre",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredients": [
-    "150 ml (2/3 tasse) d'eau",
-    "150 ml (2/3 tasse) de sucre",
-    "15 g (1/2 oz) de gingembre",
-    "2 lime kaffir",
-    "2 pêche",
-    "30 ml (2 c. à soupe) d'eau",
-    "15 ml (1 c. à soupe) de sucre",
-    "30 ml (1 oz) de blanc d'oeuf",
-    "Quelques-uns glaçon",
-    "30 ml (1 oz) de jus de citron",
-    "60 ml (2 oz) de vodka"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6905.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/4809/cocktail-peche-gingembre",
-  "favori": false
-},
-{
   "id": 19765,
   "livreId": 146,
   "titre": "Quiche aux champignons, poireaux, basilic et fromage de chèvre",
@@ -20352,83 +19782,6 @@
     "1 cuil. à soupe de graines d'anis",
     "sel",
     "poivre du moulin"
-  ]
-},
-{
-  "id": 19781,
-  "livreId": 146,
-  "titre": "Carré d'agneau, sauce au vin",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_6980.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.maxi-mag.fr/cuisine/recette/carre-dagneau-sauce-au-vin.html",
-  "ingredients": [
-    "1 carré de 8 côtes d'agneau",
-    "1/2 grenade",
-    "2 échalotes",
-    "40 cl de vin rouge",
-    "25 cl de bouillon de légumes",
-    "1 c. à café de Maïzena",
-    "5 brins de thym",
-    "1 c. à soupe de miel + 1 c. à café",
-    "Huile neutre",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 19782,
-  "livreId": 146,
-  "titre": "Carré d'agneau sauce au porto",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_6984.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/6045/carre-agneau-sauce-porto",
-  "ingredients": [
-    "1 carré d'agneau",
-    "15 ml (1 c. à soupe) de huile végétale",
-    "Au goût sel et poivre",
-    "60 ml (¼ tasse) d'oignon",
-    "1 ail",
-    "15 ml (1 c. à soupe) de huile d'olive",
-    "180 ml (¾ tasse) de porto",
-    "180 ml (¾ tasse) de fond de boeuf"
-  ]
-},
-{
-  "id": 19783,
-  "livreId": 146,
-  "titre": "Carrés d'agneau avec sauce à la moutarde et aux câpres",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_6988.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "carrés d'agneau d'environ 680 g, parés",
-    "Huile d'olive vierge extra",
-    "Sel casher",
-    "Poivre noir fraîchement moulu",
-    "de thym séché, broyé",
-    "35 grammes de câpres, égouttés et émincés",
-    "6 grammes de feuilles de persil plat frais ciselées",
-    "de moutarde de Dijon",
-    "plus 2 cuillérées à thé de brandy (facultatif)",
-    "plus 2 cuillérées à thé d'huile d'olive vierge extra",
-    "d'ail haché",
-    "de vinaigre de vin rouge",
-    "de sel casher",
-    "de poivre noir fraîchement moulu"
   ]
 },
 {
@@ -22600,30 +21953,6 @@
   ]
 },
 {
-  "id": 19873,
-  "livreId": 146,
-  "titre": "Carrés aux pommes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pommes",
-  "image": "IMG_7384.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8030-carres-aux-pommes",
-  "ingredients": [
-    "115 g (1/2 tasse) de beurre demi-sel, ramolli",
-    "105 g (1/2 tasse) de cassonade légèrement tassée",
-    "225 g (1 1/2 tasse) de farine tout usage non blanchie",
-    "50 g (1/2 tasse) de flocons d'avoine à cuisson rapide",
-    "30 ml (2 c. à soupe) de beurre demi-sel, ramolli",
-    "55 g (1/4 tasse) de cassonade légèrement tassée",
-    "30 ml (2 c. à soupe) de fécule de maïs",
-    "1 ml (1/4 c. à thé) de cannelle moulue",
-    "500 g (4 tasses) de pommes Spartan pelées, coupées en deux, épépinées et émincées"
-  ]
-},
-{
   "id": 19874,
   "livreId": 146,
   "titre": "Poisson frit sauce aigre-douce",
@@ -23213,33 +22542,6 @@
     "caramel - 5 ml (1 c. à thé) d'extrait de vanille",
     "caramel - 60 ml (¼ tasse) de rhum",
     "montage - 200 g (7 oz) de chocolat au lait"
-  ]
-},
-{
-  "id": 19896,
-  "livreId": 146,
-  "titre": "Côtelettes d'agneau grillées et pesto de menthe",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_7484.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/cotelettes-dagneau-grillees-et-pesto-de-menthe",
-  "ingredients": [
-    "12 côtelettes d'agneau",
-    "1/2 tasse d'huile végétale",
-    "1 c. à soupe de romarin frais",
-    "1 citron",
-    "1/2 c. à soupe d'ail haché",
-    "1 tasse de menthe",
-    "3/4 tasse de persil plat",
-    "1/4 tasse d'amande nature",
-    "1 c. à thé de jus de citron",
-    "1 c. à thé de sel",
-    "1/2 c. à thé de poivre",
-    "1/3 tasse d'huile d'olive"
   ]
 },
 {
@@ -24289,25 +23591,6 @@
     "500 à 600 g de sucre (selon les goûts)",
     "1 jus de citron",
     "1 gousse de vanille"
-  ]
-},
-{
-  "id": 19936,
-  "livreId": 146,
-  "titre": "Confiture de poires",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Poire",
-  "image": "IMG_7661.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1222/confiture-poires",
-  "ingredients": [
-    "2 poire",
-    "125 ml (½ tasse) de miel",
-    "1 pincée garam masala",
-    "30 ml (2 c. à soupe) de jus de citron"
   ]
 },
 {
@@ -27949,32 +27232,6 @@
   ]
 },
 {
-  "id": 20080,
-  "livreId": 146,
-  "titre": "Cookies chocolat blanc et noix de macadamia",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat blanc",
-  "image": "app-complete-2/IMG_8113.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ellemijotequelquechose.com/cookies-chocolat-blanc-et-noix-de-macadamia/",
-  "ingredients": [
-    "270 g de farine",
-    "1 c. à thé de Maïzena (fécule de maïs)",
-    "1 c. à thé de bicarbonate",
-    "0,5 c. à thé de sel",
-    "170 g de beurre fondu",
-    "140 g de sucre blond ou cassonade (150 g dans la recette originale)",
-    "140 g de sucre (150 g dans la recette originale)",
-    "1 oeuf + 1 jaune d'oeuf, à température ambiante",
-    "2 c. à thé d'extrait de vanille liquide",
-    "200 g de pépites de chocolat blanc",
-    "120 g de noix de macadamia coupées en gros morceaux"
-  ]
-},
-{
   "id": 20081,
   "livreId": 146,
   "titre": "Poulet au cari vert",
@@ -28560,32 +27817,6 @@
   ]
 },
 {
-  "id": 20108,
-  "livreId": 146,
-  "titre": "Chipotles en sauce adobo maison",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Chipotles séchés",
-  "image": "app-complete-2/IMG_8233.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://eatcookandlove.blogspot.com/2016/09/chipotles-en-sauce-adobo-maison.html",
-  "ingredients": [
-    "40 g de chipotles séchés",
-    "2 tasses de tomates coupées en dés (ou 500 ml de tomates en conserve)",
-    "1/2 tasse de vinaigre blanc",
-    "1/2 tasse d'oignon haché",
-    "4 gousses d'ail hachées",
-    "1/4 de tasse de miel",
-    "1 c. à thé de sel",
-    "1 c. à thé de cumin moulu",
-    "1/2 c. à thé de cannelle moulue",
-    "1/4 c. à thé de piment de la Jamaïque",
-    "1/8 c. à thé de clou de girofle moulu"
-  ]
-},
-{
   "id": 20110,
   "livreId": 146,
   "titre": "Petits oignons marinés",
@@ -28635,57 +27866,6 @@
     "Pain - 45 g de beurre non salé mou",
     "Dorure (optionnel) - 1 blanc d'œuf + 1 c. à soupe d'eau + 1 pincée de sel",
     "Dorure (optionnel) - Graines de sésame"
-  ]
-},
-{
-  "id": 20112,
-  "livreId": 146,
-  "titre": "Cornichons sucrés",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Concombre Kirby",
-  "image": "app-complete-2/IMG_8251.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/accompagnements/cornichons-sucres/",
-  "ingredients": [
-    "500 ml (2 tasses) de vinaigre de vin blanc à 5% d'acide acétique",
-    "125 ml (1/2 tasse) d'eau",
-    "750 ml (3 tasses) de sucre",
-    "2,5 ml (1/2 c. à thé) de curcuma",
-    "15 ml (1 c. à soupe) de grains de poivre blanc",
-    "30 ml (2 c. à soupe) de sel",
-    "15 ml (1 c. à soupe) de grains de coriandre",
-    "15 ml (1 c. à soupe) de grains de moutarde",
-    "15 ml (1 c. à soupe) de grains de céleri",
-    "3 clous de girofle",
-    "16 concombres Kirby (concombres à mariner)",
-    "15 oignons perlés (non marinés) épluchés"
-  ]
-},
-{
-  "id": 20113,
-  "livreId": 146,
-  "titre": "Chou-fleur au curcuma",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Chou-fleur",
-  "image": "app-complete-2/IMG_8255.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/accompagnements/chou-fleur-au-curcuma/",
-  "ingredients": [
-    "750 ml (3 tasses) de sucre",
-    "1 litre (4 tasses) de vinaigre de vin blanc",
-    "750 ml (3 tasses) d'eau",
-    "30 ml (2 c. à soupe) de grains de moutarde",
-    "15 ml (1 c. à soupe) de grains de coriandre",
-    "5 ml (1 c. à thé) de sel",
-    "3 feuilles de laurier",
-    "10 ml (2 c. à thé) de curcuma",
-    "2 choux-fleurs coupés en petits bouquets"
   ]
 },
 {
@@ -29130,39 +28310,6 @@
   ]
 },
 {
-  "id": 20139,
-  "livreId": 146,
-  "titre": "Carré d'agneau croûte de parmesan",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "app-complete-2/IMG_8365.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "http://m.tva.ca/emissions/signem/recettes/carre-dagneau-croute-de-parmesan-565201",
-  "ingredients": [
-    "carré d'agneau - 1 carré d'agneau d'environ 8 côtelettes, paré",
-    "carré d'agneau - Sel et poivre du moulin, au goût",
-    "carré d'agneau - 1 filet d'huile d'olive",
-    "carré d'agneau - 2 c. à thé de moutarde de Dijon",
-    "carré d'agneau - 1/3 tasse de chapelure",
-    "carré d'agneau - 1/2 tasse de parmesan fraîchement râpé",
-    "carré d'agneau - 1 citron (zeste)",
-    "carré d'agneau - Quelques brins de romarin frais, hachés",
-    "carré d'agneau - 1 c. à thé d'eau",
-    "poêlée de patates douces - 2 patates douces",
-    "poêlée de patates douces - 2 filets d'huile d'olive",
-    "poêlée de patates douces - 2 tranches de bacon grossièrement émincées",
-    "poêlée de patates douces - 12 amandes mondées entières",
-    "poêlée de patates douces - 1 bonne pincée de graines de cumin écrasées",
-    "poêlée de patates douces - 1 pincée de graines de coriandre écrasées",
-    "poêlée de patates douces - Piment d'Espelette, au goût",
-    "poêlée de patates douces - 2 c. à soupe de moutarde de Dijon",
-    "poêlée de patates douces - Sel et poivre du moulin, au goût"
-  ]
-},
-{
   "id": 20140,
   "livreId": 146,
   "titre": "Spanakopita aux épinards et feta",
@@ -29265,32 +28412,6 @@
   ]
 },
 {
-  "id": 20144,
-  "livreId": 146,
-  "titre": "Carpaccio de betterave au fromage de chèvre",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Betterave",
-  "image": "app-complete-2/IMG_8385.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3793-carpaccio-de-betterave-au-fromage-de-chevre",
-  "ingredients": [
-    "4 grosses betteraves ou 8 moyennes betteraves",
-    "1 jaune d'oeuf",
-    "30 ml (2 c. à soupe) de vinaigre de riz",
-    "15 ml (1 c. à soupe) de moutarde de Dijon",
-    "180 ml (3/4 tasse) d'huile de tournesol ou de canola",
-    "15 ml (1 c. à soupe) d'eau, environ",
-    "Sel et poivre",
-    "375 ml (1 1/2 tasse) de mâche",
-    "60 ml (1/4 tasse) de pistaches non salées concassées ou 60 ml (1/4 tasse) de graines de tournesol",
-    "40 framboises fraîches",
-    "2 paquets de 100 g de fromage de chèvre non affiné à pâte fraîche"
-  ]
-},
-{
   "id": 20145,
   "livreId": 146,
   "titre": "Magrets de canard, sauce aux épices et au whisky",
@@ -29387,36 +28508,6 @@
     "35 g (1/2 tasse) de fromage parmesan frais râpé",
     "15 pâtes à lasagne sans précuisson",
     "1 bouquet de branches d'herbes au choix (romarin, sauge, thym), facultatif"
-  ]
-},
-{
-  "id": 20148,
-  "livreId": 146,
-  "titre": "Coffee cake à la crème sure et aux noix de pécan",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Noix de pécan",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/coffee-cake-a-la-creme-sure-et-aux-noix-de-pecan",
-  "ingredients": [
-    "streusel - 125 ml (1/2 tasse) de cassonade foncée bien tassée",
-    "streusel - 65 ml (1/4 tasse) de farine tout usage",
-    "streusel - 5 ml (1 c. à thé) de cannelle moulue",
-    "streusel - 45 ml (3 c. à soupe) de beurre non salé fondu",
-    "streusel - 190 ml (3/4 tasse) de noix de pécan hachées",
-    "gâteau - 500 ml (2 tasses) de farine tout usage",
-    "gâteau - 15 ml (1 c. à soupe) de poudre à pâte",
-    "gâteau - 5 ml (1 c. à thé) de sel",
-    "gâteau - 3 ml (1/2 c. à thé) de bicarbonate de soude",
-    "gâteau - 1 ml (1/4 c. à thé) de piments de Jamaïque moulu",
-    "gâteau - 125 ml (1/2 tasse) de beurre non salé fondu",
-    "gâteau - 315 ml (1 1/4 tasse) de sucre",
-    "gâteau - 315 ml (1 1/4 tasse) de crème sure",
-    "gâteau - 2 gros oeufs",
-    "gâteau - 10 ml (2 c. à thé) d'essence de vanille"
   ]
 },
 {
@@ -30287,61 +29378,6 @@
   ]
 },
 {
-  "id": 20187,
-  "livreId": 146,
-  "titre": "Côte de boeuf à la provençale",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8571.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5904-cote-de-boeuf-a-la-provencale",
-  "ingredients": [
-    "2 oignons verts, hachés",
-    "2 gousses d'ail, hachées",
-    "30 ml (2 c. à soupe) de pesto",
-    "5 ml (1 c. à thé) de câpres, hachées",
-    "2,5 ml (1/2 c. à thé) de pâte d'anchois (ou 1 filet d'anchois haché)",
-    "2 côtes de boeuf d'environ 3 cm (1 1/4 po) d'épaisseur",
-    "1 citron, coupé en quartiers (facultatif)",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20188,
-  "livreId": 146,
-  "titre": "Coquilles géantes farcies au veau et aux champignons",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Veau",
-  "image": "app-complete-2/IMG_8576.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4161-coquilles-geantes-farcies-au-veau-et-aux-champignons",
-  "ingredients": [
-    "24 coquilles géantes",
-    "750 ml (3 tasses) de sauce tomate maison ou du commerce, chaude",
-    "250 ml (1 tasse) de mozzarella râpée",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "1 sachet de 20 g de cèpes séchés, hachés grossièrement",
-    "225 g (1/2 lb) de champignons blancs, hachés grossièrement",
-    "2 oignons, hachés",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "454 g (1 lb) de veau haché maigre",
-    "30 ml (2 c. à soupe) de tomates séchées dans l'huile, égouttées et hachées",
-    "30 ml (2 c. à soupe) de noix de pin grillées hachées (facultatif)",
-    "2,5 ml (1/2 c. à thé) de flocons de piment fort",
-    "250 ml (1 tasse) de mie de pain frais, coupée en dés",
-    "250 ml (1 tasse) de fromage ricotta",
-    "125 ml (1/2 tasse) de parmigiano reggiano, râpé",
-    "60 ml (1/4 tasse) de persil plat, ciselé",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 20189,
   "livreId": 146,
   "titre": "Coquilles au fromage de chèvre et aux cerises griottes",
@@ -30360,150 +29396,6 @@
     "24 griottes confites (voir recette) ou griottes en pot",
     "24 minifeuilles de bébé roquette",
     "Poivre"
-  ]
-},
-{
-  "id": 20190,
-  "livreId": 146,
-  "titre": "Confiture d'oignons",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Oignon",
-  "image": "app-complete-2/IMG_8584.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/132-confiture-d-oignons",
-  "ingredients": [
-    "4 gros oignons rouges, tranchés finement",
-    "60 ml (1/4 tasse) de beurre",
-    "180 ml (3/4 tasse) de sucre",
-    "60 ml (1/4 tasse) de vinaigre de vin rouge",
-    "375 ml (1 1/2 tasse) de vin rouge",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20191,
-  "livreId": 146,
-  "titre": "Chili en croûte de maïs",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8589.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3844-chili-en-croute-de-mais",
-  "ingredients": [
-    "454 g (1 lb) de boeuf haché maigre",
-    "1 oignon, haché",
-    "1 piment jalapeno, épépiné et haché finement",
-    "45 ml (3 c. à soupe) de poudre de chili",
-    "2,5 ml (1/2 c. à thé) de cumin moulu",
-    "45 ml (3 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de cassonade",
-    "15 ml (1 c. à soupe) de cacao",
-    "2 gousses d'ail, hachées",
-    "250 ml (1 tasse) de café (ou de bière, au goût)",
-    "125 ml (1/2 tasse) de bouillon de poulet",
-    "1 boîte de 540 ml (19 oz) de haricots rouges, rincés et égouttés",
-    "1 boîte de 398 ml (14 oz) de tomates en dés",
-    "120 g (3/4 tasse) de semoule de maïs fine",
-    "75 g (1/2 tasse) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de sucre",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "1 ml (1/4 c. à thé) de sel",
-    "55 g (1/4 tasse) de beurre froid, coupé en dés",
-    "180 ml (3/4 tasse) de lait",
-    "75 g (3/4 tasse) de cheddar orange fort râpé",
-    "1 oeuf",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20192,
-  "livreId": 146,
-  "titre": "Chèvre croustillant aux pêches et aux amandes caramélisées",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage de chèvre",
-  "image": "app-complete-2/IMG_8594.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5231-chevre-croustillant-aux-peches-et-aux-amandes-caramelisees",
-  "ingredients": [
-    "15 ml (1 c. à soupe) de sucre",
-    "5 ml (1 c. à thé) de beurre",
-    "60 ml (1/4 tasse) d'amandes effilées",
-    "30 ml (2 c. à soupe) d'huile végétale",
-    "15 ml (1 c. à soupe) de mirin",
-    "15 ml (1 c. à soupe) de moutarde de Dijon",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "15 ml (1 c. à soupe) de vinaigre de riz",
-    "Sel et poivre",
-    "60 ml (1/4 tasse) de farine tout usage non blanchie",
-    "2 oeufs, légèrement battus",
-    "125 ml (1/2 tasse) de chapelure",
-    "1 bûchette de fromage de chèvre affiné d'environ 200 g coupé en 8 tranches",
-    "60 ml (1/4 tasse) d'huile d'olive",
-    "500 ml (2 tasses) de mini-roquette",
-    "2 pêches mûres mais fermes, tranchées en fines lamelles à la mandoline"
-  ]
-},
-{
-  "id": 20193,
-  "livreId": 146,
-  "titre": "Casserole d'enchiladas",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8598.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3809-casserole-d-enchiladas",
-  "ingredients": [
-    "6 tortillas d'environ 18 cm (7 po) de diamètre",
-    "45 ml (3 c. à soupe) d'huile d'olive",
-    "1 oignon, haché",
-    "454 g (1 lb) de boeuf haché maigre",
-    "30 ml (2 c. à soupe) de poudre de chili",
-    "500 ml (2 tasses) de salsa du commerce",
-    "125 ml (1/2 tasse) de fromage à la crème, ramolli",
-    "250 ml (1 tasse) de guacamole maison ou du commerce",
-    "500 ml (2 tasses) de fromage mozzarella râpé",
-    "Sel et poivre",
-    "Crème sure"
-  ]
-},
-{
-  "id": 20194,
-  "livreId": 146,
-  "titre": "Carpaccio de boeuf",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8602.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/159-carpaccio-de-boeuf",
-  "ingredients": [
-    "150 g (5 oz) de filet de boeuf très frais",
-    "250 ml (1 tasse) de bébé roquette ou de cresson",
-    "60 ml (1/4 tasse) de copeaux de parmigiano reggiano",
-    "Fleur de sel et poivre du moulin",
-    "0,5 ml (1/8 c. à thé) d'ail haché finement",
-    "5 ml (1 c. à thé) de moutarde de Dijon",
-    "1 jaune d'oeuf",
-    "1 pincée de sucre",
-    "5 ml (1 c. à thé) de vinaigre de vin rouge",
-    "30 ml (2 c. à soupe) d'huile végétale",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "2,5 ml (1/2 c. à thé) d'estragon séché",
-    "Sel et poivre"
   ]
 },
 {
