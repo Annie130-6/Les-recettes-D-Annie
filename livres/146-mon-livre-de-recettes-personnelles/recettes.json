@@ -12697,34 +12697,6 @@
   ]
 },
 {
-  "id": 19437,
-  "livreId": 146,
-  "titre": "Hamburger au poulet",
-  "page": null,
-  "categorie": "Poulet, Sandwich",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5462.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "400g de poitrine de poulet coupée en lanières de filet",
-    "1 et 1/4 c. à café de paprika fumé",
-    "1 c. à café de granules d'ail",
-    "Sel, au goût",
-    "Poivre, au goût",
-    "25g de miel qui coule",
-    "1 et 1/2 c. à café de pâte de chipotle",
-    "4 brioches",
-    "4 tranches de fromage mozzarella",
-    "10g de beurre léger",
-    "1 c. à café d'ail haché",
-    "1 c. à café de persil frais haché",
-    "Sauce ranch chipotle: 20g de vinaigrette ranch",
-    "Sauce ranch chipotle: 1/2 c. à café de pâte de chipotle"
-  ]
-},
-{
   "id": 19438,
   "livreId": 146,
   "titre": "Mascarpone maison",
@@ -13036,34 +13008,6 @@
     "1/2 tasse d'huile d'olive ou d'huile végétale",
     "jus de 1 citron",
     "sel au goût"
-  ]
-},
-{
-  "id": 19456,
-  "livreId": 146,
-  "titre": "Harissa maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Piment",
-  "image": "IMG_5547.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.chilipeppermadness.com/chili-pepper-recipes/sauces/homemade-harissa-paste/",
-  "ingredients": [
-    "6 poivrons guajillo séchés (à tige et pépins)",
-    "6 poivrons anchos séchés (à la tige et aux graines)",
-    "3 poivrons pasilla séchés",
-    "6 piments d'arbre séchés",
-    "2 c. à soupe de pâte de tomate (facultatif)",
-    "1 poivron rouge rôti (facultatif)",
-    "1/2 c. à café de graines de carvi",
-    "1/4 c. à café de graines de coriandre",
-    "1/4 c. à café de graines de cumin",
-    "3 c. à soupe d'huile d'olive extra vierge",
-    "1 1/2 c. à café de sel",
-    "6 gousses d'ail",
-    "jus de 1 citron"
   ]
 },
 {
@@ -13482,42 +13426,6 @@
     "sauce rouge - 5 ml de poivre de cayenne",
     "sauce rouge - 60 ml d'eau",
     "sauce rouge - sel au goût"
-  ]
-},
-{
-  "id": 19486,
-  "livreId": 146,
-  "titre": "Gyro d'agneau",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_5671.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.thegoldenbalance.com/recipes/lambgyro",
-  "ingredients": [
-    "900 g d'agneau haché",
-    "1/2 oignon blanc",
-    "1 échalote",
-    "10 gousses d'ail",
-    "mélange d'épices - 15 ml d'origan",
-    "mélange d'épices - 15 ml de sel",
-    "mélange d'épices - 10 ml de paprika fumé",
-    "mélange d'épices - 10 ml de poivre noir",
-    "mélange d'épices - 5 ml de coriandre moulue",
-    "mélange d'épices - 5 ml de cumin",
-    "mélange d'épices - 2,5 ml de cannelle",
-    "sauce blanche - 250 ml de yogourt entier",
-    "sauce blanche - 60 ml de pâte de sésame (tahini)",
-    "sauce blanche - 1/2 citron (jus et zeste)",
-    "sauce blanche - 30 ml de vinaigre",
-    "sauce blanche - sel au goût",
-    "4 à 6 pains pita",
-    "lanières d'agneau cuites",
-    "tranches de tomate",
-    "laitue",
-    "oignon rouge"
   ]
 },
 {
@@ -13954,36 +13862,6 @@
     "mayo épicée - 1/4 tasse de mayonnaise",
     "mayo épicée - 1-2 c. à café de sriracha (ajuster pour l'épice)",
     "mayo épicée - 1 c. à café de jus de citron vert"
-  ]
-},
-{
-  "id": 19509,
-  "livreId": 146,
-  "titre": "Homard Thermidor",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Poisson, Recette iles turquoise",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_5770.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/seafood-recipes/lobster-thermidor/",
-  "ingredients": [
-    "1 homard vivant de 2 1/2 livres",
-    "sauce - 3 onces plus 2 c. à soupe de beurre sucré",
-    "sauce - 4 onces de champignons blancs tranchés",
-    "sauce - environ 1/4 tasse d'échalotes finement hachées",
-    "sauce - 1/4 tasse de farine tout usage",
-    "sauce - 2 c. à soupe d'estragon ou de thym frais haché (ou 1/2 si séché)",
-    "sauce - 2 tasses de lait chaud",
-    "sauce - 1/2 tasse de vin blanc (en option)",
-    "sauce - 2 c. à soupe de moutarde de Dijon à l'ancienne",
-    "sauce - 1 ou 2 traits de poivre de Cayenne",
-    "sauce - 4 onces de gruyère ou de fromage suisse râpé (réserver environ 1 once pour la garniture finale)",
-    "sauce - 1 once de fromage Reggiano râpé",
-    "sauce - 2 c. à soupe de sherry (en option)",
-    "sauce - 2 c. à soupe de Cognac (en option)",
-    "sauce - sel et poivre au goût"
   ]
 },
 {
@@ -15900,25 +15778,6 @@
   "page": null
 },
 {
-  "id": 19606,
-  "livreId": 146,
-  "titre": "Grilled cheese aux tomates et aux oignons caramélisés",
-  "ingredients": [
-    "2 tomates, coupées en tranches minces",
-    "2 oignons, émincés",
-    "75 g (1/3 tasse) de beurre, ramolli",
-    "10 ml (2 c. à thé) de moutarde à l'ancienne",
-    "8 tranches de pain de type carré blanc de 1,5 cm (1/2 po) d'épaisseur",
-    "200 g (2 tasses) de fromage cheddar orange fort râpé",
-    "25 g (1 tasse) de roquette"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6230.png",
-  "source": "https://www.ricardocuisine.com/recettes/8578-grilled-cheese-aux-tomates-et-aux-oignons-caramelises",
-  "page": null
-},
-{
   "id": 19607,
   "livreId": 146,
   "titre": "Poulet à la King crémeux : riche et savoureux",
@@ -17259,30 +17118,6 @@
   "page": null
 },
 {
-  "id": 19685,
-  "livreId": 146,
-  "titre": "Gratin de pommes de terre incroyable",
-  "categorie": "Chef Jean-Pierre, Legumes",
-  "ingredients": [
-    "3 lb de patates douces",
-    "3 lb de pommes de terre au four",
-    "1 grosse gousse d'ail",
-    "1+ tbps de beurre sucré (plus c'est mieux!)",
-    "3 tasses de crème à fouetter épaisse",
-    "1 tasse de fromage suisse fraîchement râpé de grande qualité",
-    "1 tasse de Gouda vieilli fraîchement râpé",
-    "1 tasse de parmesan Reggiano râpé",
-    "6 jaunes d'œufs",
-    "Sel et poivre",
-    "1/4 c. à thé de poivre blanc"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6591.png",
-  "source": "https://chefjeanpierre.com/recipes/how-to-make-potatoes-au-gratin/",
-  "page": null
-},
-{
   "id": 19686,
   "livreId": 146,
   "titre": "Pouding au pain croissant riche et crémeux",
@@ -18225,72 +18060,6 @@
   "favori": false
 },
 {
-  "id": 19728,
-  "livreId": 146,
-  "titre": "Hot-dogs à l'oignon confit et au gruyère",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredients": [
-    "5 à 6 oignons, émincés",
-    "45 ml (3 c. à soupe) de beurre",
-    "Sel et poivre",
-    "6 saucisses Wienerwurst ou boudin blanc",
-    "6 pains à hot-dogs de type européen ou 2 pains baguettes coupés en tronçons de même longueur que les saucisses",
-    "Moutarde de Dijon au goût",
-    "250 ml (1 tasse) de fromage gruyère râpé",
-    "500 ml (1 tasse) de mini-roquette"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6755.png",
-  "source": "https://www.ricardocuisine.com/recettes/4734-hot-dogs-a-l-oignon-confit-et-au-gruyere",
-  "favori": false
-},
-{
-  "id": 19729,
-  "livreId": 146,
-  "titre": "Gigot d'agneau rôti au porto",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredients": [
-    "250 ml (1 tasse) de porto",
-    "125 ml (1/2 tasse) de confiture de cerises",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "3 gousses d'ail, hachées finement",
-    "1 gigot d'agneau d'environ 1,5 kg (3,5 lb) partiellement désossé et ficelé avec une mince couche de gras"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6759.png",
-  "source": "https://www.ricardocuisine.com/recettes/5081-gigot-d--agneau-roti-au-porto-",
-  "favori": false
-},
-{
-  "id": 19730,
-  "livreId": 146,
-  "titre": "Gâteau chiffon au citron avec crème chantilly",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "190 g (1 1/4 tasse) de farine tout usage non blanchie",
-    "7,5 ml (1 1/2 c. à thé) de poudre à pâte",
-    "5 œufs tempérés, séparés",
-    "315 g (1 1/2 tasse) de sucre",
-    "75 ml (1/3 tasse) d'huile végétale",
-    "2 citrons, le zeste râpé finement",
-    "60 ml (1/4 tasse) de jus de citron",
-    "1 ml (1/4 c. à thé) de sel",
-    "375 ml (1 1/2 tasse) de crème 35%",
-    "1 recette de tranches de citrons confits express (voir recette)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6763.png",
-  "source": "https://www.ricardocuisine.com/recettes/7903-gateau-chiffon-au-citron-avec-creme-chantilly",
-  "favori": false
-},
-{
   "id": 19733,
   "livreId": 146,
   "titre": "Quiche lorraine (la meilleure)",
@@ -18636,99 +18405,6 @@
   "favori": false
 },
 {
-  "id": 19758,
-  "livreId": 146,
-  "titre": "Gâteau basque, la vraie recette",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "Pâte - Beurre: 600g",
-    "Pâte - Sucre roux: 600g",
-    "Pâte - Oeuf: 250g",
-    "Pâte - Rhum: 25g",
-    "Pâte - Vanille: 25g",
-    "Pâte - Farine T55: 1000g",
-    "Pâte - Levure chimique: 50g",
-    "Crème pâtissière - Lait entier: 1340g",
-    "Crème pâtissière - Poudre à crème: 107g",
-    "Crème pâtissière - Sucre: 270g",
-    "Crème pâtissière - Jaune d'oeuf: 214g",
-    "Crème pâtissière - Beurre: 65g",
-    "Crème à gâteau basque - Crème pâtissière froide: 2000g",
-    "Crème à gâteau basque - Vanille: 1 gousse",
-    "Crème à gâteau basque - Poudre d'amande: 200g",
-    "Crème à gâteau basque - Rhum: 50g"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6880.png",
-  "source": "https://www.boulangerie-pasapas.com/gateau-basque-la-vraie-recette/",
-  "favori": false
-},
-{
-  "id": 19759,
-  "livreId": 146,
-  "titre": "Glace pistache",
-  "page": null,
-  "categorie": "Creme glacee, Dessert",
-  "ingredients": [
-    "1 litre de lait",
-    "10 jaunes d'oeufs",
-    "150 à 200 g de sucre",
-    "2 cuillères à soupe de pâte de pistache (150 g environ)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6884.png",
-  "source": "https://chefsimon.com/gourmets/chef-simon/recettes/glace-pistache--3",
-  "favori": false
-},
-{
-  "id": 19760,
-  "livreId": 146,
-  "titre": "Glace à la pistache de Marc Haeberlin",
-  "page": null,
-  "categorie": "Creme glacee, Dessert",
-  "ingredients": [
-    "5 jaunes d'oeufs",
-    "110 g de sucre",
-    "37.5 cl de lait",
-    "12.5 cl de crème",
-    "2 cuillères à soupe de pâte de pistache",
-    "1 cuillère à café de kirsch",
-    "120 g de sucre",
-    "60 g de beurre",
-    "15 cl de crème fleurette"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6888.png",
-  "source": "https://www.ptitchef.com/recettes/dessert/glace-a-la-pistache-de-marc-haeberlin-fid-791358",
-  "favori": false
-},
-{
-  "id": 19761,
-  "livreId": 146,
-  "titre": "Gigot d'agneau au citron et à l'origan des montagnes",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredients": [
-    "1 gigot d'agneau du Québec de 1,5 kg (3 à 4 lbs) avec l'os",
-    "6 gousses d'ail sans le germe coupées en 2",
-    "125 ml (1/2 tasse) d'huile d'olive extra vierge",
-    "1 citron pressé",
-    "Sel de mer",
-    "Poivre frais moulu",
-    "30 ml (2 c. à soupe) d'origan des montagnes",
-    "1 bouquet de romarin frais"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6893.png",
-  "source": "https://www.labelleexcuse.com/gigot-dagneau-au-citron-et-lorigan-des-montagnes/",
-  "favori": false
-},
-{
   "id": 19765,
   "livreId": 146,
   "titre": "Quiche aux champignons, poireaux, basilic et fromage de chèvre",
@@ -18756,38 +18432,6 @@
   "note": 0,
   "image": "IMG_6909.png",
   "source": "https://ici.radio-canada.ca/mordu/recettes/7204/quiche-champignons-poireaux-basilic-fromage-chevre",
-  "favori": false
-},
-{
-  "id": 19766,
-  "livreId": 146,
-  "titre": "Haricots blancs en bouillon au thym et au citron",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredients": [
-    "500 ml (2 tasses) de haricot blanc",
-    "60 ml (1/4 tasse) de huile d'olive",
-    "3 échalote française",
-    "6 ail",
-    "30 ml (2 c. à soupe) de levure alimentaire",
-    "6 thym frais",
-    "2 l (8 tasses), et un peu plus au besoin d'eau",
-    "2,5 ml (1/2 c. à thé) ou plus, au goût de sel",
-    "1 citron",
-    "Au goût poivre",
-    "15 ml (1 c. à soupe) de huile d'olive",
-    "2 pain rustique",
-    "15 ml (1 c. à soupe) de levure alimentaire",
-    "1 ail",
-    "15 ml (1 c. à soupe) de persil frais",
-    "Au goût flocon de sel",
-    "Au goût huile d'olive",
-    "Au goût persil frais"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6913.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/7260/haricots-blancs-bouillon-thym-citron",
   "favori": false
 },
 {
@@ -19172,28 +18816,6 @@
   "favori": false
 },
 {
-  "id": 19790,
-  "livreId": 146,
-  "titre": "Gratin dauphinois (le meilleur)",
-  "page": null,
-  "categorie": "Légumes",
-  "ingredientPrincipal": "Pomme de terre",
-  "image": "IMG_7017.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4915-gratin-dauphinois-le-meilleur",
-  "ingredients": [
-    "750 ml (3 tasses) de lait",
-    "250 ml (1 tasse) de crème 35%",
-    "1 oignon, pelé et coupé en deux",
-    "3 gousses d'ail, pelées et coupées en deux",
-    "2 kg (4,4 lb) de pommes de terre blanches, pelées et tranchées à la mandoline à environ 3 mm (1/8 po) d'épaisseur",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "100 g (1 tasse) de fromage Gruyère de Grotte, râpé"
-  ]
-},
-{
   "id": 19791,
   "livreId": 146,
   "titre": "Tacos de porc à la salsa verde",
@@ -19215,25 +18837,6 @@
     "Tomates, coupées en dés",
     "Crème sure",
     "Salsa douce ou piquante"
-  ]
-},
-{
-  "id": 19792,
-  "livreId": 146,
-  "titre": "Granité aux fraises et au vinaigre balsamique",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7025.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2140-granite-aux-fraises-et-au-vinaigre-balsamique",
-  "ingredients": [
-    "125 ml (1/2 tasse) de sucre",
-    "60 ml (1/4 tasse) d'eau",
-    "750 ml (3 tasses) de purée de fraises",
-    "Vinaigre balsamique de qualité"
   ]
 },
 {
@@ -19633,27 +19236,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19822,
-  "titre": "Huevos rancheros",
-  "livreId": 146,
-  "categorie": "Dejeuner",
-  "ingredients": [
-    "4 grandes tortillas de maïs",
-    "2 c. à thé (10 ml) d'huile végétale",
-    "8 œufs",
-    "1 1/4 tasse (315 ml) de salsa",
-    "1 tasse (250 ml) de fèves pinto frites, réchauffées",
-    "1/2 tasse (125 ml) de crème sure faible en matières grasses",
-    "1/3 tasse (75 ml) de Monterey Jack, râpé",
-    "1 c. à table (15 ml) de coriandre fraîche, hachée",
-    "1 petit avocat coupé en dés (facultatif)"
-  ],
-  "source": "https://www.lesoeufs.ca/recettes/huevos-rancheros",
-  "image": "IMG_7157.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
   "id": 19824,
   "titre": "Saumon fumé à froid",
   "livreId": 146,
@@ -19817,32 +19399,6 @@
   ]
 },
 {
-  "id": 19834,
-  "livreId": 146,
-  "titre": "Huîtres frites sur lit de mayonnaise au paprika fumé",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Huîtres",
-  "image": "IMG_7211.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ellequebec.com/style-de-vie/foodie/recette-d-huitres-frites-sur-lit-de-mayonnaise-au-paprika-fume",
-  "ingredients": [
-    "mayonnaise - 60 g (1/4 tasse) de mayonnaise",
-    "mayonnaise - 1 c. à café de paprika fumé",
-    "mayonnaise - le jus de 1 citron",
-    "mayonnaise - sauce piquante, au goût",
-    "huîtres - 500 ml (2 tasses) de babeurre",
-    "huîtres - 24 huîtres fraîches sans la coquille",
-    "huîtres - huile végétale (pour la friture)",
-    "huîtres - 90 g (1 tasse) de flocons d'avoine",
-    "huîtres - 40 g (1/3 tasse) de farine tout usage (ou de farine de maïs)",
-    "huîtres - sel du moulin",
-    "huîtres - 1 citron en quartiers"
-  ]
-},
-{
   "id": 19835,
   "livreId": 146,
   "titre": "Raviolis aux crevettes",
@@ -19871,36 +19427,6 @@
     "sauce - quelques filaments de safran",
     "sauce - 150 ml de crème",
     "sauce - sel, poivre, selon goût"
-  ]
-},
-{
-  "id": 19836,
-  "livreId": 146,
-  "titre": "Gâteau aux noisettes et au gingembre",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Noisettes",
-  "image": "IMG_7220.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/7129/gateau-noisettes-gingembre",
-  "ingredients": [
-    "gâteau - 125 ml (1/2 tasse) de cassonade",
-    "gâteau - 180 ml (3/4 tasse) de sucre à glacer",
-    "gâteau - 125 ml (1/2 tasse) de farine tout usage non blanchie",
-    "gâteau - 180 ml (3/4 tasse) de poudre d'amandes",
-    "gâteau - 2,5 ml (1/2 c. à thé) de sel",
-    "gâteau - 6 blanc d'oeuf",
-    "gâteau - 125 ml (1/2 tasse) de beurre non salé",
-    "gâteau - 60 g (2 oz) de pâte de noisettes",
-    "gâteau - 1, le zeste seulement orange",
-    "gâteau - 10 ml (2 c. à thé) de gingembre",
-    "garniture - 30 ml (2 c. à soupe) de gingembre confit",
-    "garniture - 80 ml (1/3 tasse) de noisette",
-    "yogourt - 250 ml (1 tasse) d'yogourt méditerranéen",
-    "yogourt - 30 ml (2 c. à soupe) de sirop d'érable",
-    "yogourt - 1 pincée cardamome moulue"
   ]
 },
 {
@@ -20655,33 +20181,6 @@
   ]
 },
 {
-  "id": 19869,
-  "livreId": 146,
-  "titre": "Gâteau aux pommes, pacanes et raisins",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pommes",
-  "image": "IMG_7366.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7709-gateau-aux-pommes-pacanes-et-raisins",
-  "ingredients": [
-    "265 g (1 3/4 tasse) de farine tout usage non blanchie",
-    "10 ml (2 c. à thé) de poudre à pâte",
-    "1 ml (1/4 c. à thé) de cannelle moulue",
-    "115 g (1/2 tasse) de beurre non salé, ramolli",
-    "265 g (1 1/4 tasse) de cassonade légèrement tassée",
-    "3 œufs",
-    "150 ml (2/3 tasse) de jus de pomme",
-    "185 g (1 1/2 tasse) de pommes Empire pelées et coupées en dés",
-    "70 g (1/2 tasse) de raisins secs",
-    "50 g (1/2 tasse) de pacanes grillées, concassées",
-    "1 paquet de 250 g de fromage à la crème, ramolli",
-    "105 g (1/2 tasse) de cassonade légèrement tassée"
-  ]
-},
-{
   "id": 19870,
   "livreId": 146,
   "titre": "Strudel aux pommes",
@@ -21011,33 +20510,6 @@
   ]
 },
 {
-  "id": 19886,
-  "livreId": 146,
-  "titre": "Guédilles au homard Jérôme Ferrer",
-  "page": null,
-  "categorie": "Poisson, Sandwich",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_7437.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/3255/guedilles-homard-irresistibles",
-  "ingredients": [
-    "1 homard",
-    "1 filet huile d'olive extra vierge",
-    "1, le jus seulement citron",
-    "Au goût sel et poivre",
-    "65 ml (1/4 tasse) de beurre",
-    "5 ail",
-    "6 pain à hot-dog",
-    "250 ml (1 tasse) de céleri-rave",
-    "85 ml (1/3 tasse) de mayonnaise",
-    "1 tomate",
-    "1 branche céleri",
-    "2 pomme granny smith"
-  ]
-},
-{
   "id": 19890,
   "livreId": 146,
   "titre": "Porc satay en brochettes avec sauce aux arachides",
@@ -21106,98 +20578,6 @@
     "10 ml (2 c. à thé) de paprika",
     "1,25 ml (1/4 de c. à thé) de flocons de piment",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19893,
-  "livreId": 146,
-  "titre": "Huîtres frites",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Huîtres",
-  "image": "IMG_7469.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/4793-huitres-frites",
-  "ingredients": [
-    "250 ml (1 tasse) de farine tout usage non blanchie",
-    "45 ml (3 c. à soupe) de fécule de maïs",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "125 ml (1/2 tasse) de bière blonde",
-    "125 ml (1/2 tasse) d'eau",
-    "36 huîtres fraîches décortiquées et épongées",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie",
-    "Huile de canola pour la friture",
-    "Vinaigre de malt (facultatif)",
-    "Quartiers de citron (facultatif)"
-  ]
-},
-{
-  "id": 19894,
-  "livreId": 146,
-  "titre": "Huîtres d'ici en déclinaison : crues, cuites et en soupe",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Huîtres",
-  "image": "IMG_7475.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.salutbonjour.ca/2021/11/06/huitres-dici-en-declinaison--crues-cuites-et-en-soupe",
-  "ingredients": [
-    "Crues - 24 huîtres cocktails (Trésor du large, French Kiss, Beausoleil, etc)",
-    "Crues - 1 c. à soupe (15ml) d'huile de canola",
-    "Crues - 2 c. à soupe (30ml) d'échalotes françaises finement ciselées",
-    "Crues - 2 c. à soupe (30ml) de brunoise de courge butternut",
-    "Crues - 1 c. à thé (5ml) de miel blond",
-    "Crues - 1/4 tasse (60ml) de vinaigre d'estragon",
-    "Crues - Quelques tours de poivre du moulin, grossier",
-    "Cuites - 12 huîtres au choix (Malpèques, Raspberry point, Lucky lime, etc...)",
-    "Cuites - 1 c. à soupe (15ml) de beurre salé",
-    "Cuites - 1/4 tasse (60ml) de blanc de poireau ciselé finement",
-    "Cuites - 2 tranches de bacon croustillant concassé",
-    "Cuites - 1/4 tasse (60ml) de fromage emmenthal râpé finement",
-    "Soupe - 2 tasses (500ml) de crème 35% à cuisson",
-    "Soupe - 1/2 tasse (125ml) de vin blanc",
-    "Soupe - 1/4 tasse (60ml) de bouillon de poulet",
-    "Soupe - 2 c. à soupe (30ml) de sauce hoisin",
-    "Soupe - 1 c. à soupe (15ml) d'estragon ciselé",
-    "Soupe - 24 huîtres au choix en vrac dans leur eau (ou fraîche que vous ouvrez au préalable)",
-    "Soupe - Quantité suffisante de sel et poivre"
-  ]
-},
-{
-  "id": 19895,
-  "livreId": 146,
-  "titre": "Gros gâteau Ah caramel!",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Gâteau",
-  "image": "IMG_7480.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/2655/gateau-gros-caramel",
-  "ingredients": [
-    "gâteau - 250 ml (1 tasse) de lait",
-    "gâteau - 200 ml (¾ tasse) de sucre",
-    "gâteau - 250 ml (1 tasse) de beurre non salé",
-    "gâteau - 2 oeufs",
-    "gâteau - 450 ml (2 ¾ tasses) de farine",
-    "gâteau - 15 ml (1 c. à soupe) de jus de citron",
-    "gâteau - 15 ml (1 c. à soupe) de bicarbonate de soude",
-    "gâteau - un peu de beurre",
-    "crème au beurre - 1 L (4 tasses) de sucre glace",
-    "crème au beurre - 375 ml (1 ½ tasse) de beurre non salé",
-    "crème au beurre - 1 gousse de vanille",
-    "crème au beurre - 200 ml (¾ tasse) de lait",
-    "caramel - 310 ml (1 ⅔ tasse) de sucre",
-    "caramel - 160 ml (⅓ tasse) de crème 35%",
-    "caramel - 125 ml (½ tasse) de beurre non salé",
-    "caramel - 5 ml (1 c. à thé) d'extrait de vanille",
-    "caramel - 60 ml (¼ tasse) de rhum",
-    "montage - 200 g (7 oz) de chocolat au lait"
   ]
 },
 {
@@ -22166,46 +21546,6 @@
   ]
 },
 {
-  "id": 19934,
-  "livreId": 146,
-  "titre": "Gâteaux de lune (mooncakes) aux noix",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Noix",
-  "image": "IMG_7653.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/mooncakes-aux-noix/",
-  "ingredients": [
-    "pâte - 180g de farine tout usage",
-    "pâte - 45g d'huile végétale",
-    "pâte - 115g de Golden Syrup",
-    "pâte - 1 c. à thé de Lye water",
-    "golden syrup maison - 1lb (454g) de sucre",
-    "golden syrup maison - 1 tasse (250ml) d'eau (+ pour ajustements)",
-    "golden syrup maison - 1½ c. à table de jus de citron",
-    "garniture - 40g de pacane ou noix de grenoble grillées",
-    "garniture - 40g de noix de cajou grillées",
-    "garniture - 40g de graines de citrouille grillées",
-    "garniture - 35g de graines de tournesol grillé",
-    "garniture - 35g de graines de sésame blanche grillées",
-    "garniture - 30g d'amandes grillées",
-    "garniture - 45g de melon d'hiver confit (ou ananas confit)",
-    "garniture - 15g de pelures d'oranges (ou mandarines) confites",
-    "garniture - 30g de gingembre confit",
-    "garniture - 1 saucisse chinoise (40-45g) (optionnelle)",
-    "garniture - 75g de Golden Syrup",
-    "garniture - 60g de sucre",
-    "garniture - 40g d'huile végétale",
-    "garniture - 1½ c. à thé de chinese white spirit (Baijiu)",
-    "garniture - 70g de farine de riz gluant",
-    "garniture - 25-35ml d'eau",
-    "Jaunes d'œuf de cane salés (optionnels)",
-    "Oeuf battu"
-  ]
-},
-{
   "id": 19935,
   "livreId": 146,
   "titre": "Confiture de poires",
@@ -22401,31 +21741,6 @@
     "2 branches de romarin frais",
     "2 boîtes de 398 ml (14 oz) de flageolets rincés et égouttés",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 19945,
-  "livreId": 146,
-  "titre": "Gâteau de riz à la noix de coco",
-  "page": null,
-  "categorie": "Asiatique, Dessert, Top 10 Daniel",
-  "ingredientPrincipal": "Riz gluant",
-  "image": "IMG_7702.png",
-  "favori": true,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/gateau-de-riz-a-la-noix-de-coco/",
-  "ingredients": [
-    "400 g de farine de riz gluant",
-    "3/4 tasse (150 g) de sucre",
-    "3/4 c. à thé de poudre à pâte (levure chimique)",
-    "1 pincée de sel",
-    "400 ml de lait de coco",
-    "1/2 tasse (125 ml) de lait condensé sucré",
-    "60 g d'huile de coco (fondue)",
-    "2 oeufs",
-    "Flocons de noix de coco séchés (pour garniture sur le dessus)",
-    "Huile végétale (pour huiler le moule)"
   ]
 },
 {
@@ -23398,47 +22713,6 @@
   ]
 },
 {
-  "id": 19982,
-  "livreId": 146,
-  "titre": "Gâteaux de lune (mooncakes) aux noix",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Noix",
-  "image": "IMG_7653.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/mooncakes-aux-noix/",
-  "ingredients": [
-    "pâte - 180 g de farine tout usage",
-    "pâte - 45 g d'huile végétale",
-    "pâte - 115 g de Golden Syrup",
-    "pâte - 1 c. à thé de Lye water",
-    "golden syrup maison - 1 lb (454 g) de sucre",
-    "golden syrup maison - 1 tasse (250 ml) d'eau (+ pour ajustements)",
-    "golden syrup maison - 1½ c. à table de jus de citron",
-    "garniture - 40 g de pacane ou noix de grenoble grillées",
-    "garniture - 40 g de noix de cajou grillées",
-    "garniture - 40 g de graines de citrouille grillées",
-    "garniture - 35 g de graines de tournesol grillé",
-    "garniture - 35 g de graines de sésame blanche grillées",
-    "garniture - 30 g d'amandes grillées",
-    "garniture - 45 g de melon d'hiver confit (ou ananas confit)",
-    "garniture - 15 g de pelures d'oranges (ou mandarines) confites",
-    "garniture - 30 g de gingembre confit",
-    "garniture - 1 saucisse chinoise (40-45 g) (optionnelle)",
-    "garniture - 75 g de Golden Syrup",
-    "garniture - 60 g de sucre",
-    "garniture - 40 g d'huile végétale",
-    "garniture - 1½ c. à thé de chinese white spirit (Baijiu)",
-    "garniture - 70 g de farine de riz gluant",
-    "garniture - 25-35 ml d'eau",
-    "jaunes d'œuf de cane salés (optionnels)",
-    "œuf battu, pour dorer",
-    "moule à mooncake de 75 g"
-  ]
-},
-{
   "id": 19983,
   "livreId": 146,
   "titre": "Confiture de poires",
@@ -23628,31 +22902,6 @@
     "65 ml (1/4 tasse) de crème 15%",
     "45 ml (3 c. à soupe) de coriandre fraîche",
     "Sel et poivre, au goût"
-  ]
-},
-{
-  "id": 19993,
-  "livreId": 146,
-  "titre": "Gâteau de riz à la noix de coco",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Farine de riz gluant",
-  "image": "IMG_7700.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/gateau-de-riz-a-la-noix-de-coco/",
-  "ingredients": [
-    "400 g de farine de riz gluant",
-    "3/4 tasse (150 g) de sucre",
-    "3/4 c. à thé de poudre à pâte (levure chimique)",
-    "1 pincée de sel",
-    "400 ml de lait de coco",
-    "1/2 tasse (125 ml) de lait condensé sucré",
-    "60 g d'huile de coco (fondue)",
-    "2 œufs",
-    "Flocons de noix de coco séchés (pour garniture sur le dessus)",
-    "Huile végétale (pour huiler le moule)"
   ]
 },
 {
@@ -24172,36 +23421,6 @@
     "accompagnement - au choix : cresson, laitue romaine, laitue frisée, roquette, etc.",
     "accompagnement - tomates cerises complètes ou coupées en 2",
     "accompagnement - riz jasmin"
-  ]
-},
-{
-  "id": 20016,
-  "livreId": 146,
-  "titre": "Gâteau blanc à la vanille, glaçage au sucre à la crème",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Vanille",
-  "image": "app-complete-2/IMG_7811.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/desserts/gateau-blanc-a-la-vanille-glacage-au-sucre-a-la-creme/",
-  "ingredients": [
-    "gâteau - 500 ml (2 tasses) de farine",
-    "gâteau - 2,5 ml (1/2 c. à thé) de bicarbonate de soude",
-    "gâteau - 2,5 ml (1/2 c. à thé) de poudre à pâte",
-    "gâteau - 2 pincées de sel",
-    "gâteau - 375 ml (1 1/2 tasse) de sucre",
-    "gâteau - 2 oeufs",
-    "gâteau - 5 ml (1 c. à thé) d'extrait de vanille",
-    "gâteau - 80 ml (1/3 de tasse) d'huile de canola",
-    "gâteau - 180 ml (3/4 de tasse) de lait 2%",
-    "glaçage - 60 ml (1/4 de tasse) de beurre",
-    "glaçage - 680 ml (2 3/4 tasses) de sucre à glacer",
-    "glaçage - 60 ml (1/4 de tasse) de crème à cuisson 35%",
-    "glaçage - 5 ml (1 c. à thé) d'extrait de vanille",
-    "glaçage - 1 paquet de sucre à la crème de 200g, coupé en petits cubes",
-    "glaçage - 125 ml (1/2 tasse) de pacanes coupées en morceaux"
   ]
 },
 {
@@ -25112,37 +24331,6 @@
   ]
 },
 {
-  "id": 20057,
-  "livreId": 146,
-  "titre": "Gigot d'agneau au vin rouge et aux herbes",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": null,
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4513-gigot-d--agneau-au-vin-rouge-et-aux-herbes",
-  "ingredients": [
-    "marinade - 250 ml (1 tasse) de vin rouge",
-    "marinade - 15 ml (1 c. à soupe) de vinaigre de vin rouge",
-    "marinade - 15 ml (1 c. à soupe) de whisky",
-    "marinade - 45 ml (3 c. à soupe) d'huile végétale",
-    "marinade - 15 ml (1 c. à soupe) de miel",
-    "marinade - 15 ml (1 c. à soupe) de moutarde de Dijon",
-    "marinade - 2 échalotes françaises, hachées finement",
-    "marinade - 3 gousses d'ail, pelées et écrasées",
-    "marinade - 1 branche de thym frais",
-    "marinade - 3 feuilles de sauge fraîche",
-    "marinade - Sel et poivre",
-    "1 gigot d'agneau désossé de 1 kg (2 lb), non ficelé",
-    "1 branche de romarin frais",
-    "sauce - 1 échalote française, hachée finement",
-    "sauce - 15 ml (1 c. à soupe) de beurre",
-    "sauce - 250 ml (1 tasse) de demi-glace"
-  ]
-},
-{
   "id": 20058,
   "livreId": 146,
   "titre": "Sauce de poisson nuoc mam",
@@ -25376,24 +24564,6 @@
   ]
 },
 {
-  "id": 20068,
-  "livreId": 146,
-  "titre": "Gelée d'érable irrésistible",
-  "page": null,
-  "categorie": "Confiture, Dejeuner",
-  "ingredientPrincipal": "Sirop d'érable",
-  "image": "app-complete-2/IMG_8060.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/dejeuners-et-brunchs/gelee-derable-irresistible/",
-  "ingredients": [
-    "180 ml (3/4 de tasse) d'eau",
-    "1 sachet de gélatine sans saveur de 7 g",
-    "250 ml (1 tasse) de sirop d'érable"
-  ]
-},
-{
   "id": 20070,
   "livreId": 146,
   "titre": "Rouleaux impériaux",
@@ -25467,41 +24637,6 @@
     "1 c. à table de sirop de maïs",
     "1 cube de tofu fermenté + 1 c. à thé du jus de tofu",
     "1 c. à thé de poudre de betterave (optionnel)"
-  ]
-},
-{
-  "id": 20073,
-  "livreId": 146,
-  "titre": "Gua Bao : Petites Brioches à la vapeur",
-  "page": null,
-  "categorie": "Asiatique, Porc, Sandwich, Top 10 Daniel",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8086.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.cookingwithmorgane.com/fr/recette/gua-bao-petites-brioches-a-la-vapeur.html",
-  "ingredients": [
-    "pâte - 250 g de lait tiède",
-    "pâte - 8 g de levure",
-    "pâte - 110 g d'huile de canola",
-    "pâte - 500 g de farine",
-    "pâte - 5 g de sucre",
-    "pâte - 10 g de sel",
-    "pâte - 1 c. à soupe d'huile de sésame",
-    "porc - 500 g de poitrine de porc, coupée en bouchées",
-    "porc - 200 g de pickles de feuilles de moutarde, hachées grossièrement",
-    "porc - 50 g d'échalotes émincées",
-    "porc - 1 gousse d'ail hachée",
-    "porc - 1 c. à thé de gingembre râpé",
-    "porc - 30 g de sucre",
-    "porc - 1 c. à soupe d'alcool de riz Shaoxing",
-    "porc - 1 c. à soupe d'huile de tournesol",
-    "porc - 1 c. à soupe de sauce de soja claire",
-    "porc - 1 c. à thé de sauce de soja foncée",
-    "porc - 15 cl d'eau",
-    "porc - 10 g de coriandre",
-    "porc - 50 g de cacahuètes grillées concassées"
   ]
 },
 {
@@ -25854,27 +24989,6 @@
     "beurre - 125 g de chapelure",
     "beurre - 1 c. à soupe de Tabasco",
     "beurre - sel au goût"
-  ]
-},
-{
-  "id": 20094,
-  "livreId": 146,
-  "titre": "Huîtres gratinées à la crème, au raifort et au citron",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Huîtres",
-  "image": "app-complete-2/IMG_8171.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.troisfoisparjour.com/fr/recettes/entrees/hors-doeuvre-bouchees/huitres-gratinees-a-la-creme-au-raifort-au-citron/",
-  "ingredients": [
-    "huître",
-    "1/3 tasse de crème",
-    "2 c. à thé de raifort",
-    "1/2 zeste de citron",
-    "1 gousse d'ail hachée",
-    "fromage râpé"
   ]
 },
 {
@@ -26609,33 +25723,6 @@
   ]
 },
 {
-  "id": 20143,
-  "livreId": 146,
-  "titre": "Homard et son beurre aux herbes",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Homard",
-  "image": "app-complete-2/IMG_8381.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3039-homard-et-son-beurre-aux-herbes",
-  "ingredients": [
-    "4 homards de même grosseur",
-    "2 échalotes françaises, ciselées",
-    "1 gousse d'ail, hachée finement",
-    "15 ml (1 c. à soupe) de beurre",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "20 ml (4 c. à thé) de jus de citron",
-    "10 ml (2 c. à thé) de sauce nuoc-mâm",
-    "250 ml (1 tasse) de beurre non salé froid, coupé en dés",
-    "20 ml (4 c. à thé) de sauge fraîche, ciselée",
-    "15 ml (1 c. à soupe) de persil plat, ciselé",
-    "10 ml (1 c. à thé) de ciboulette fraîche, ciselée",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 20145,
   "livreId": 146,
   "titre": "Magrets de canard, sauce aux épices et au whisky",
@@ -27218,40 +26305,6 @@
     "24 griottes confites (voir recette) ou griottes en pot",
     "24 minifeuilles de bébé roquette",
     "Poivre"
-  ]
-},
-{
-  "id": 20203,
-  "livreId": 146,
-  "titre": "Gâteau chiffon au citron",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citron",
-  "image": "app-complete-2/IMG_8639.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8309-gateau-chiffon-au-citron",
-  "ingredients": [
-    "gâteau - 105 g (1/2 tasse) de sucre",
-    "gâteau - 3 œufs",
-    "gâteau - 55 g (1/4 tasse) de beurre non salé froid coupé en dés",
-    "gâteau - 190 g (1 1/4 tasse) de farine tout usage non blanchie",
-    "gâteau - 7,5 ml (1 1/2 c. à thé) de poudre à pâte",
-    "gâteau - 5 œufs tempérés séparés",
-    "gâteau - 265 g (1 1/4 tasse) de sucre",
-    "gâteau - 75 ml (1/3 tasse) d'huile végétale",
-    "gâteau - 2 citrons (le zeste râpé finement)",
-    "gâteau - 60 ml (1/4 tasse) de jus de citron",
-    "gâteau - 1 ml (1/4 c. à thé) de sel",
-    "gâteau - colorant alimentaire jaune liquide (facultatif)",
-    "garniture - 2 biscuits Graham concassés",
-    "garniture - 5 petites meringues croquantes",
-    "chantilly chocolat blanc - 115 g (4 oz) de chocolat blanc haché",
-    "chantilly chocolat blanc - 430 ml (1 3/4 tasse) de crème 35%",
-    "chantilly chocolat blanc - 2,5 ml (1/2 c. à thé) de gélatine",
-    "chantilly chocolat blanc - 15 ml (1 c. à soupe) d'eau",
-    "crème au citron - 125 ml (1/2 tasse) de jus de citron"
   ]
 },
 {
