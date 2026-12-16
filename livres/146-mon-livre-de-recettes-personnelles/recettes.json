@@ -12697,25 +12697,6 @@
   ]
 },
 {
-  "id": 19438,
-  "livreId": 146,
-  "titre": "Mascarpone maison",
-  "page": null,
-  "categorie": "Fromage maison",
-  "ingredientPrincipal": "Crème 35%",
-  "image": "IMG_5466.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/4783/mascarpone-maison",
-  "ingredients": [
-    "1L (4 tasses) de crème 35%",
-    "2,5ml (1/2 c. à thé) de sel",
-    "30ml (2 c. à soupe) de vinaigre",
-    "1 citron, le jus seulement"
-  ]
-},
-{
   "id": 19439,
   "livreId": 146,
   "titre": "Poulet shish taouk",
@@ -13935,40 +13916,6 @@
   ]
 },
 {
-  "id": 19517,
-  "livreId": 146,
-  "titre": "Longe d'agneau Wellington, sauce porto-canneberges",
-  "page": null,
-  "categorie": "Agneau, Sauce",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_5816.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/longe-d-agneau-wellington-sauce-porto-canneberge",
-  "ingredients": [
-    "1 longe d'agneau",
-    "10 ml (2/3 c. à soupe) d'huile d'olive",
-    "10 ml (2/3 c. à soupe) de beurre",
-    "1 pâte brisée (pâte à tarte) du commerce",
-    "20 ml (1 1/3 c. à soupe) de moutarde de Dijon",
-    "3 ml (2/3 c. à thé) de thym, haché",
-    "3 ml (2/3 c. à thé) de romarin, haché",
-    "2 ml (1/2 c. à thé) de graines de coriandre, écrasées",
-    "2 ml (1/2 c. à thé) de clous de girofle, écrasé",
-    "2 ml (1/2 c. à thé) de piments d'Espelette",
-    "sel et poivre",
-    "sauce - 15 ml (1 c. à soupe) d'huile d'olive",
-    "sauce - 2 échalotes grises, ciselées",
-    "sauce - 125 ml (1/2 tasse) de porto",
-    "sauce - 30 ml (2 c. à soupe) de moutarde de Dijon",
-    "sauce - 415 ml (1 2/3 tasses) de fond de veau",
-    "sauce - 65 ml (1/2 tasse) de canneberges séchées",
-    "sauce - 65 ml (1/4 tasse) de crème 35%",
-    "sauce - sel et poivre au goût"
-  ]
-},
-{
   "id": 19522,
   "livreId": 146,
   "titre": "Recette facile de poulet frit",
@@ -14499,32 +14446,6 @@
   ]
 },
 {
-  "id": 19548,
-  "livreId": 146,
-  "titre": "Longe d'agneau parfaite",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Agneau, Sauce",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_5967.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/lamb-loin/",
-  "ingredients": [
-    "1 longe d'agneau",
-    "2 onces de beurre",
-    "2 échalotes hachées",
-    "1/4 tasse de myrtilles séchées",
-    "1 cuillère à soupe de sauge hachée",
-    "1/2 tasse de vin de Madère (ou bouillon de bœuf)",
-    "1 cuillère à soupe d'ail haché",
-    "1 cuillère à soupe de confiture de bleuets",
-    "1 1/2 tasse de bouillon de bœuf",
-    "2 cuillères à soupe de beurre sucré à la fin",
-    "Sel et poivre au goût"
-  ]
-},
-{
   "id": 19550,
   "livreId": 146,
   "titre": "Poulet à la française (Chicken Francaise)",
@@ -15008,27 +14929,6 @@
   ],
   "image": "IMG_6041.png",
   "source": "https://chefjeanpierre.com/recipes/dessert/how-to-make-lemon-curd/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19570,
-  "livreId": 146,
-  "titre": "Le meilleur pain au beurre en pâte feuilletée (autant de couches comme celles faites à la machine)",
-  "categorie": "Pas bon",
-  "ingredients": [
-    "280 g de farine à pain",
-    "33g de sucre",
-    "5g de sel",
-    "30 g de beurre fondu non salé",
-    "4g de levure",
-    "15g d'œufs",
-    "145g de lait",
-    "125 g de beurre"
-  ],
-  "image": "IMG_6054.png",
-  "source": "https://youtube.com/watch?v=B_A7OU95Scs",
   "note": 0,
   "page": null,
   "statut": "Indexé"
@@ -15520,30 +15420,6 @@
   "page": null,
   "statut": "Indexé",
   "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes"
-},
-{
-  "id": 19601,
-  "livreId": 146,
-  "titre": "Les meilleures galettes de pommes de terre (Hash Browns) que vous ayez jamais goûtées!",
-  "description": "Cette recette de galettes de pommes de terre est le mélange parfait de croustillant et de crémeux, ce qui en fait un ajout délicieux à tout déjeuner ou brunch. Et bien qu'il existe de nombreuses méthodes différentes pour faire des hash browns, j'aime les préparer avec du fromage. En fait, c'est peut-être la recette la plus fromagère que vous n'aurez jamais goûtée! La clé pour obtenir cet extérieur croustillant parfait est de cuire les pommes de terre dans beaucoup de beurre, en s'assurant qu'elles sont bien dorées et croustillantes. Le secret est de les superposer avec une généreuse quantité de tranches de fromage Provolone et Cheddar.",
-  "ingredients": [
-    "2 très grosses pommes de terre, si vous n'êtes pas sûr d'en utiliser 3",
-    "2 cuillères à soupe de beurre entier",
-    "1 gros oignon coupé en dés",
-    "2 gros œufs",
-    "2 cuillères à soupe d'amidon de maïs",
-    "1 tiret de Cayenne",
-    "1 pincée de sel d'oignon ou de sel ordinaire",
-    "1 cuillère à café de poudre d'ail, PAS de sel d'ail, si vous ne l'avez pas, ne vous inquiétez pas",
-    "1 cuillère à café de poivre noir",
-    "tranches de fromage Provolone et Cheddar (quantité non précisée)"
-  ],
-  "image": "IMG_6203.png",
-  "source": "https://chefjeanpierre.com/recipes/hash-brown-recipe/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Dejeuner, Legumes"
 },
 {
   "id": 19603,
@@ -16470,77 +16346,6 @@
   "note": 3,
   "image": "IMG_6460.png",
   "source": "https://chefjeanpierre.com/recipes/crepe-suzette-recipe/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19659,
-  "livreId": 146,
-  "titre": "Ma sauce à pâtes préférée : fusion de sauce bolognaise et sauce pomodoro",
-  "ingredients": [
-    "Huile d'olive à l'ail extra vierge",
-    "3 tasses d'oignons coupés en dés (345 g)",
-    "2 tasses de carottes en petits dés (240 g)",
-    "4 à 5 branches de céleri coupées en petits dés",
-    "2 1/2 livres de saucisse italienne épicée, enveloppes enlevées (1134 g)",
-    "2 c. à soupe d'ail haché (20 g)",
-    "2 canettes de 28 onces de tomates pelées (794 g chacune, LaValle)",
-    "3 tasses de tomates cerises fraîches, coupées en deux dans le sens de la longueur (450 g)",
-    "2 c. à soupe de thym fraîchement haché (6 g)",
-    "1 boîte de purée de tomates (28 onces / 794 g)",
-    "20 à 30 feuilles de basilic fraîches",
-    "Sel et poivre au goût",
-    "1-2 c. à soupe de fromage parmesan"
-  ],
-  "note": 3,
-  "image": "IMG_6474.png",
-  "source": "https://chefjeanpierre.com/recipes/pasta/pasta-sauce-recipe/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19661,
-  "livreId": 146,
-  "titre": "Manicotti farci aux 4 fromages",
-  "ingredients": [
-    "1 boîte de manicotti ou cannelloni (14 coquilles de pâtes)",
-    "2 c. à soupe de beurre",
-    "1 grande échalote, hachée",
-    "1/4 tasse de tomates séchées au soleil, hachées en très petits dés",
-    "2 tasses de feuilles d'épinards, hachées (si petites feuilles, laissez-les entières)",
-    "1 c. à soupe d'ail, haché",
-    "18 onces de fromage ricotta",
-    "8 onces de fromage mozzarella",
-    "5 onces de fromage de chèvre",
-    "2 onces de fromage parmesan",
-    "Sel et poivre au goût",
-    "10 feuilles de basilic, coupées en fine julienne",
-    "3 tasses de sauce Marinara",
-    "1/2 tasse de mozzarella, râpée",
-    "1/4 tasse de parmesan, râpé"
-  ],
-  "note": 2,
-  "image": "IMG_6479.png",
-  "source": "https://chefjeanpierre.com/recipes/pasta/manicotti-recipe/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19662,
-  "livreId": 146,
-  "titre": "Ma sauce tomate/marinara préférée",
-  "ingredients": [
-    "2 c. à soupe d'huile d'olive extra vierge au basilic ou à l'ail",
-    "1 1/2 à 2 tasses d'oignon (petits dés)",
-    "2 c. à soupe d'ail (haché)",
-    "1 c. à soupe de thym frais (haché)",
-    "15 à 20 feuilles de basilic coupées en une fine chiffonade",
-    "3 à 4 canettes de tomates pelées de 28 onces chacune (ou une boîte #10)",
-    "Purée de tomates de 10 à 14 onces (selon l'épaisseur désirée)"
-  ],
-  "note": 2,
-  "image": "IMG_6483.png",
-  "source": "https://chefjeanpierre.com/recipes/tomato-marinara-sauce/",
   "page": null,
   "statut": "Indexé"
 },
@@ -18408,34 +18213,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19786,
-  "livreId": 146,
-  "titre": "Macaroni chinois (le meilleur)",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredients": [
-    "454 g porc haché mi-maigre",
-    "65 ml huile de canola",
-    "3 c. à table sauce soya claire",
-    "2½ c. à table (compactes) cassonade dorée",
-    "2 c. à thé fécule de maïs",
-    "sauce - 3 c. à table sauce soya claire",
-    "sauce - 2 c. à table (compactes) cassonade dorée",
-    "sauce - 4 c. à thé sauce soya foncée",
-    "sauce - ½ c. à thé huile de sésame",
-    "375 g macaroni non-cuit",
-    "350 g brocoli (en petits bouquets et les tiges en tranches minces (garder séparés))",
-    "125 g oignon jaune (en juliennes)",
-    "2 gousses d'ail (hachées)",
-    "75 g carotte râpée"
-  ],
-  "statut": "Indexé",
-  "note": 5,
-  "image": "IMG_6999.png",
-  "source": "https://christinapotvin.com/macaroni-chinois-le-meilleur/",
-  "favori": false
-},
-{
   "id": 19787,
   "livreId": 146,
   "titre": "Pâtes fraîches de Christina Blais | Ricardo",
@@ -18450,26 +18227,6 @@
   "note": 0,
   "image": "IMG_7005.png",
   "source": "https://www.ricardocuisine.com/recettes/5569-pates-fraiches-de-christina-blais",
-  "favori": false
-},
-{
-  "id": 19788,
-  "livreId": 146,
-  "titre": "Macaronade au porc braisé | Ricardo",
-  "page": null,
-  "categorie": "Pâte, Porc",
-  "ingredients": [
-    "375 g (3/4 lb) de macaronis courts",
-    "½ recette de porc braisé à l'oignon (voir recette)",
-    "125 ml (1/2 tasse) de crème 15% à cuisson ou 35%",
-    "250 ml (1 tasse) de fromage parmigiano reggiano râpé",
-    "250 ml (1 tasse) de fromage mozzarella râpé",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 3,
-  "image": "IMG_7009.png",
-  "source": "https://www.ricardocuisine.com/recettes/5621-macaronade-au-porc-braise",
   "favori": false
 },
 {
@@ -18746,46 +18503,6 @@
     "chocolat gingembre - 90 g crème",
     "carambars - 22 bâtons de carambar mous",
     "carambars - 130 g crème fraîche 30%"
-  ]
-},
-{
-  "id": 19799,
-  "livreId": 146,
-  "titre": "Macarons café-anis",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_7065.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes-de-clairette.overblog.com/2020/12/macarons-cafe-anis.html",
-  "ingredients": [
-    "250 g de chocolat blanc de couverture",
-    "200 g de crème liquide minimum 30% de MG",
-    "3 cuillères à café de café soluble (votre préféré)",
-    "2 étoiles de badiane",
-    "4 g de miel neutre"
-  ]
-},
-{
-  "id": 19805,
-  "livreId": 146,
-  "titre": "Macaron à la crème citron",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citron",
-  "image": null,
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "3 feuilles de gélatine",
-    "5 œufs",
-    "225 g (8 oz) sucre",
-    "7 citrons, jus et zestes",
-    "250 g (9 oz) beurre, coupés en morceaux"
   ]
 },
 {
@@ -19082,32 +18799,6 @@
     "pâte - 7g de lait entier en poudre (facultatif, c'est pour un meilleur goût, mais j'en mets toujours ! D'ailleurs je mets 10g !)",
     "pâte - 5g de levure de boulanger sèche (ou 15g de fraîche)",
     "pâte - 30g de beurre mou"
-  ]
-},
-{
-  "id": 19840,
-  "livreId": 146,
-  "titre": "Macaronis gratinés au fromage (mac and cheese)",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Fromage cheddar",
-  "image": "IMG_7238.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5006-macaronis-gratines-au-fromage-mac-and-cheese",
-  "ingredients": [
-    "340 g (3/4 lb) de macaronis courts (300 gr)",
-    "30 ml (2 c. à soupe) de beurre",
-    "30 ml (2 c. à soupe) de farine tout usage non blanchie",
-    "2,5 ml (1/2 c. à thé) de moutarde sèche",
-    "1 ml (1/4 c. à thé) de poudre d'oignon",
-    "1 ml (1/4 c. à thé) de poudre d'ail",
-    "1 boîte de 354 ml de lait évaporé",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "300 g (3 tasses) de fromage cheddar orange fort râpé",
-    "200 g (2 tasses) de fromage havarti râpé",
-    "110 g (1/2 tasse) de fromage Velveeta coupé en cubes"
   ]
 },
 {
@@ -19683,38 +19374,6 @@
   ]
 },
 {
-  "id": 19862,
-  "livreId": 146,
-  "titre": "Manicotti à la citrouille et à la sauge avec pancetta",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_7335.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.italpasta.com/fr/recettes/manicotti-a-la-citrouille-et-a-la-sauge-avec-pancetta/",
-  "ingredients": [
-    "1 3/4 tasses de purée de citrouille en conserve",
-    "3/4 tasse de fromage ricotta",
-    "1/4 tasse de fromage mascarpone",
-    "1/4 tasse de mozzarella râpé",
-    "1/2 tasse de parmesan fraîchement râpé",
-    "1 jaune d'oeuf",
-    "2 gousses d'ail (émincées)",
-    "1/4 c. à café de sel et de poivre",
-    "2 c. à soupe de beurre",
-    "1/2 tasse d'oignon finement émincé",
-    "1/3 tasse de sauge finement hachée",
-    "3 c. à soupe de farine tout usage",
-    "3 tasses de lait",
-    "pincée de muscade fraîchement moulu",
-    "1 paquet de Manicotti d'Italpasta",
-    "1/3 tasse de parmesan fraîchement râpé",
-    "1/3 tasse de pancetta hachée"
-  ]
-},
-{
   "id": 19864,
   "livreId": 146,
   "titre": "Soupe Khao Soi (Chiang Mai)",
@@ -20258,134 +19917,6 @@
     "1 c. à soupe (c. à table) de sauce poisson",
     "1 c. à thé de sucre de palme",
     "une bonne poignée de basilic thaï"
-  ]
-},
-{
-  "id": 19901,
-  "livreId": 146,
-  "titre": "Marinade lime-coco thaïe",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Marinade",
-  "image": "IMG_7505.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/sauces-et-trempettes/marinade-lime-coco-thaie/",
-  "ingredients": [
-    "180 ml (3/4 de tasse) de lait de coco",
-    "30 ml (2 c. à soupe) de feuilles de coriandre fraîche",
-    "15 ml (1 c. à soupe) de jus de lime frais",
-    "15 ml (1 c. à soupe) de zestes de lime",
-    "15 ml (1 c. à soupe) de pâte de cari rouge",
-    "15 ml (1 c. à soupe) d'huile de sésame (non grillé)",
-    "15 ml (1 c. à soupe) de cassonade",
-    "2 tiges de citronnelle, partie blanche hachée",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19902,
-  "livreId": 146,
-  "titre": "Marinade érable et chipotle",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Marinade",
-  "image": "IMG_7509.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/accompagnements/marinade-erable-et-chipotle/",
-  "ingredients": [
-    "125 ml (1/2 tasse) de sirop d'érable",
-    "30 ml (2 c. à soupe) de vinaigre de cidre",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "30 ml (2 c. à soupe) de chipotle",
-    "15 ml (1 c. à soupe) de sauce soya",
-    "15 ml (1 c. à soupe) d'ail haché",
-    "15 ml (1 c. à soupe) de miel",
-    "3 tiges de thym frais",
-    "1 oignon haché",
-    "1 feuille de laurier",
-    "sel au goût"
-  ]
-},
-{
-  "id": 19903,
-  "livreId": 146,
-  "titre": "Marinade au vin rouge",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Marinade",
-  "image": "IMG_7513.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/sauces-et-trempettes/marinade-au-vin-rouge/",
-  "ingredients": [
-    "180 ml (3/4 de tasse) de vin rouge",
-    "45 ml (3 c. à soupe) de vinaigre balsamique",
-    "30 ml (2 c. à soupe) de cassonade",
-    "15 ml (1 c. à soupe) de sauce HP",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "3 tiges de thym frais hachées",
-    "2 gousses d'ail hachées",
-    "1 oignon haché",
-    "1 tige de romarin frais hachée",
-    "1 feuille de laurier",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19904,
-  "livreId": 146,
-  "titre": "Marinade miel et moutarde pour le poulet",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Marinade",
-  "image": "IMG_7517.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/poulet/marinade-miel-et-moutarde-pour-le-poulet/",
-  "ingredients": [
-    "60 ml (1/4 de tasse) d'échalotes sèches (françaises) hachées",
-    "45 ml (3 c. à soupe) de miel",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "30 ml (2 c. à soupe) de vinaigre de riz",
-    "15 ml (1 c. à soupe) de moutarde à l'ancienne",
-    "15 ml (1 c. à soupe) de moutarde de Dijon",
-    "15 ml (1 c. à soupe) d'ail haché",
-    "15 ml (1 c. à soupe) de thym frais haché",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19905,
-  "livreId": 146,
-  "titre": "Marinade à la grecque",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Marinade",
-  "image": "IMG_7521.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/sauces-et-trempettes/marinade-a-la-grecque/",
-  "ingredients": [
-    "45 ml (3 c. à soupe) de mayonnaise",
-    "45 ml (3 c. à soupe) d'huile d'olive",
-    "30 ml (2 c. à soupe) de jus de citron frais",
-    "15 ml (1 c. à soupe) de moutarde de Dijon",
-    "15 ml (1 c. à soupe) de miel",
-    "15 ml (1 c. à soupe) de poudre d'oignons",
-    "15 ml (1 c. à soupe) de thym frais haché",
-    "15 ml (1 c. à soupe) d'origan frais haché",
-    "15 ml (1 c. à soupe) de menthe fraîche hachée",
-    "15 ml (1 c. à soupe) de grains de coriandre",
-    "15 ml (1 c. à soupe) de zestes de citron",
-    "10 ml (2 c. à thé) de poudre d'ail",
-    "sel et poivre au goût"
   ]
 },
 {
@@ -21099,35 +20630,6 @@
     "1, le zeste seulement citron",
     "3 c. à soupe parmesan",
     "Au goût sel et poivre"
-  ]
-},
-{
-  "id": 19932,
-  "livreId": 146,
-  "titre": "Longe de porc à l'érable farcie pomme-cheddar",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7643.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8851-longe-de-porc-a-l-erable-farcie-pomme-cheddar",
-  "ingredients": [
-    "40 g (3/4 tasse) de pain miche sans la croûte rassis, coupé en cubes",
-    "1 petite pomme Cortland, pelée, épépinée et coupée en dés de 5 mm (1/4 po)",
-    "1 petite échalote française, hachée finement",
-    "15 ml (1 c. à soupe) de beurre",
-    "75 ml (1/3 tasse) de sirop d'érable",
-    "50 g (1/2 tasse) de cheddar fort 2 ans râpé",
-    "1 jaune d'œuf",
-    "5 ml (1 c. à thé) de thym ciselé",
-    "1 longe de porc d'environ 900 g (2 lb) désossé et dégraissé",
-    "9 tranches de bacon Forêt-Noire ou de bacon ordinaire",
-    "30 ml (2 c. à soupe) d'huile végétale",
-    "2 gros oignons espagnols, coupés en demi-rondelles de 1 cm (1/2 po) d'épaisseur",
-    "15 ml (1 c. à soupe) de vinaigre de cidre",
-    "310 ml (1 1/4 tasse) de demi-glace"
   ]
 },
 {
@@ -22245,35 +21747,6 @@
   ]
 },
 {
-  "id": 19980,
-  "livreId": 146,
-  "titre": "Longe de porc à l'érable farcie pomme-cheddar",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7643.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8851-longe-de-porc-a-l-erable-farcie-pomme-cheddar",
-  "ingredients": [
-    "40 g (3/4 tasse) de pain miche sans la croûte rassis, coupé en cubes",
-    "1 petite pomme Cortland, pelée, épépinée et coupée en dés de 5 mm (1/4 po)",
-    "1 petite échalote française, hachée finement",
-    "15 ml (1 c. à soupe) de beurre",
-    "75 ml (1/3 tasse) de sirop d'érable",
-    "50 g (1/2 tasse) de cheddar fort 2 ans râpé",
-    "1 jaune d'œuf",
-    "5 ml (1 c. à thé) de thym ciselé",
-    "1 longe de porc d'environ 900 g (2 lb) désossé et dégraissé",
-    "9 tranches de bacon Forêt-Noire ou de bacon ordinaire",
-    "30 ml (2 c. à soupe) d'huile végétale",
-    "2 gros oignons espagnols, coupés en demi-rondelles de 1 cm (1/2 po) d'épaisseur",
-    "15 ml (1 c. à soupe) de vinaigre de cidre",
-    "310 ml (1 1/4 tasse) de demi-glace"
-  ]
-},
-{
   "id": 19981,
   "livreId": 146,
   "titre": "Sauce Worcestershire maison",
@@ -22774,30 +22247,6 @@
   ]
 },
 {
-  "id": 20005,
-  "livreId": 146,
-  "titre": "Limonade alcoolisée aux fraises et à la tequila",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Fraises",
-  "image": "app-complete-2/IMG_7761.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/limonade-alcoolise-aux-fraises-et-a-la-tequila/",
-  "ingredients": [
-    "4 tasses (1 litre) d'eau",
-    "1 tasse (250 ml) de sucre",
-    "1/2 tasse (125 ml) de menthe fraîche",
-    "1 tasse (250 ml) de jus de lime pressée",
-    "1 tasse (250 ml) de fraises coupées grossièrement",
-    "1 lime coupée en quartier",
-    "4 à 6 onces de Tequila",
-    "Un jet de Gran Marnier",
-    "1 tasse (250 ml) de glace"
-  ]
-},
-{
   "id": 20006,
   "livreId": 146,
   "titre": "Pâtes crémeuse aux escargots et aux tomates séchées",
@@ -22871,27 +22320,6 @@
   ]
 },
 {
-  "id": 20010,
-  "livreId": 146,
-  "titre": "Le meilleur saumon fumé à l'érable",
-  "page": null,
-  "categorie": "Fumoir, Poisson",
-  "ingredientPrincipal": "Saumon",
-  "image": "app-complete-2/IMG_7782.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettesmaison.ca/recettes/saumon-fume-erable/",
-  "ingredients": [
-    "1/2 tasse de sel casher",
-    "2 tasses de cassonade",
-    "2 c. à thé de poivre noir fraîchement moulu",
-    "4 lbs de saumon ou de truite avec peau",
-    "1/4 tasse de sirop d'érable pour badigeonner",
-    "Bois d'érable en quantité suffisante pour fumer de 5 à 6 heures"
-  ]
-},
-{
   "id": 20012,
   "livreId": 146,
   "titre": "Poulet frit sel et poivre",
@@ -22920,28 +22348,6 @@
     "sauté - 3 c. à table d'huile végétale",
     "garniture - 1 branche d'oignon vert coupée en rondelles",
     "garniture - riz blanc"
-  ]
-},
-{
-  "id": 20013,
-  "livreId": 146,
-  "titre": "Maïs soufflé style Cracker Jack à la Dave",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Maïs",
-  "image": "app-complete-2/IMG_7796.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettes.qc.ca/recettes/recette/mais-souffle-style-cracker-jack-a-la-dave-196848",
-  "ingredients": [
-    "1 1/2 tasse maïs à éclater",
-    "1 tasse margarine ou beurre",
-    "2 tasses cassonade",
-    "1/2 tasse sirop de maïs",
-    "1/2 cuillère à thé bicarbonate de soude",
-    "1 cuillère à thé essence de vanille",
-    "1 1/2 tasse arachides non salées"
   ]
 },
 {
@@ -23261,31 +22667,6 @@
     "garniture - arachides rôties",
     "garniture - fèves germées",
     "garniture - ciboulette à l'ail"
-  ]
-},
-{
-  "id": 20029,
-  "livreId": 146,
-  "titre": "Madeleines au beurre noisette, miel et lavande",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Miel",
-  "image": "app-complete-2/IMG_7875.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/madeleines-au-beurre-noisette-miel-et-lavande",
-  "ingredients": [
-    "185 ml (3/4 tasse) de farine tout usage",
-    "125 ml (1/2 tasse) de beurre noisette fondu",
-    "2,5 ml (1/2 c. à thé) de poudre à pâte",
-    "1 pincée de sel",
-    "125 ml (1/2 tasse) de miel tempéré",
-    "5 ml (1 c. à thé) de lavande séchée",
-    "2 oeufs",
-    "pour les moules - 60 ml (4 c. à soupe) de beurre mou",
-    "pour les moules - 60 ml (4 c. à soupe) de sucre blanc",
-    "pour les moules - sucre en poudre pour décorer"
   ]
 },
 {
@@ -23706,27 +23087,6 @@
   ]
 },
 {
-  "id": 20049,
-  "livreId": 146,
-  "titre": "Margarita glacée",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "app-complete-2/IMG_7979.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/margarita-glacee",
-  "ingredients": [
-    "2 oz de jus de citrons verts",
-    "4 oz de tequila",
-    "1 oz de Cointreau",
-    "500 ml de glaçons",
-    "1 pincée de sel fin",
-    "1 citron vert"
-  ]
-},
-{
   "id": 20050,
   "livreId": 146,
   "titre": "Pâte de curry vert thaï",
@@ -23779,26 +23139,6 @@
     "1 gousse d'ail écrasée",
     "3 tranches de bacon pré-cuites coupées en fines lanières",
     "Quelques feuilles de persil en juliennes, pour garnir"
-  ]
-},
-{
-  "id": 20052,
-  "livreId": 146,
-  "titre": "Mayonnaise japonaise maison (type Kewpie)",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Œufs",
-  "image": "app-complete-2/IMG_7997.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cuisinez.telequebec.tv/recettes/5920/mayonnaise-japonaise-maison-type-kewpie",
-  "ingredients": [
-    "385 ml (1 1/3 tasse) d'huile neutre",
-    "5 jaunes d'œufs (à température pièce)",
-    "3 ml (1/2 c. à thé) de sel",
-    "3 ml (1/2 c. à thé) de moutarde de Dijon",
-    "15 ml (1 c. à soupe) de vinaigre de riz"
   ]
 },
 {
@@ -24074,52 +23414,6 @@
     "300 ml d'eau tiède",
     "1 c. à thé de sel",
     "Huile végétale"
-  ]
-},
-{
-  "id": 20066,
-  "livreId": 146,
-  "titre": "Mayonnaise à l'ail (pour banh mi)",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Ail",
-  "image": "app-complete-2/IMG_8052.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/mayonnaise-a-lail-pour-banh-mi/",
-  "ingredients": [
-    "2 jaunes d'oeuf (température pièce)",
-    "1 tasse d'huile (250 ml)",
-    "1-2 gousses d'ail râpée (selon vos goûts)",
-    "1/4 c. à thé de sel",
-    "2 c. à thé de jus de lime",
-    "1 c. à table de lait condensé sucré"
-  ]
-},
-{
-  "id": 20067,
-  "livreId": 146,
-  "titre": "Marinade à la grecque pour poulet",
-  "page": null,
-  "categorie": "Marinade, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8056.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://zeste.ca/recettes/marinade-a-la-grecque-pour-poulet",
-  "ingredients": [
-    "125 ml (1/2 tasse) d'huile",
-    "1/2 oignon, haché finement",
-    "30 ml (2 c. à soupe) de moutarde de Dijon",
-    "1 ml (1/4 c. à thé) d'épices à steak",
-    "2 feuilles de laurier",
-    "15 ml (1 c. à soupe) de base de poulet",
-    "2 gousses d'ail",
-    "15 ml (1 c. à soupe) de sauce soya",
-    "15 ml (1 c. à soupe) de vinaigre",
-    "1 ml (1/4 c. à thé) d'origan"
   ]
 },
 {
@@ -24814,26 +24108,6 @@
   ]
 },
 {
-  "id": 20114,
-  "livreId": 146,
-  "titre": "Magret séché à la cardamome de Jonathan Garnier",
-  "page": null,
-  "categorie": "Charcuterie",
-  "ingredientPrincipal": "Canard",
-  "image": "app-complete-2/IMG_8265.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.casatv.ca/blogue/jonathangarnier/charcuterie-maison",
-  "ingredients": [
-    "1 à 2 kg (2 à 4 lb) de magret de canard, paré",
-    "Gros sel",
-    "7 g (1/4 oz) de graines de cardamome",
-    "1 étoile d'anis étoilé",
-    "7 g (1/4 oz) de poivre de Sichuan"
-  ]
-},
-{
   "id": 20116,
   "livreId": 146,
   "titre": "Pavlova aux petits fruits et curd au citron (la meilleure)",
@@ -24891,26 +24165,6 @@
     "2,5 ml (1/2 c. à thé) d'extrait de vanille",
     "18 biscuits Graham",
     "15 ml (1 c. à soupe) de cacao"
-  ]
-},
-{
-  "id": 20118,
-  "livreId": 146,
-  "titre": "Margarita glacée",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "app-complete-2/IMG_8281.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7015-margarita-glacee",
-  "ingredients": [
-    "250 ml (1 tasse) de glaçons",
-    "60 ml (2 oz) de tequila",
-    "30 ml (1 oz) de liqueur d'orange (Cointreau ou triple-sec)",
-    "60 ml (2 oz) de jus de lime",
-    "45 ml (1 1/2 oz) de sirop de canne (voir note)"
   ]
 },
 {
@@ -25227,33 +24481,6 @@
     "140 g (6 tasses) de bébés épinards frais",
     "1/2 pomme verte, épépinée, coupée en julienne et légèrement citronnée",
     "1/2 branche de céleri, coupée en julienne",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20145,
-  "livreId": 146,
-  "titre": "Magrets de canard, sauce aux épices et au whisky",
-  "page": null,
-  "categorie": "Canard",
-  "ingredientPrincipal": "Canard",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/6354-magrets-de-canard-sauce-aux-epices-et-au-whisky",
-  "ingredients": [
-    "2 échalotes françaises, hachées finement",
-    "60 ml (1/4 tasse) de miel",
-    "60 ml (1/4 tasse) de whisky ou 60 ml (1/4 tasse) de scotch",
-    "500 ml (2 tasses) de bouillon de poulet",
-    "4 à 6 anis étoilés, au goût",
-    "5 ml (1 c. à thé) de poivre concassé",
-    "1 clou de girofle",
-    "Sel",
-    "2 magrets de canard d'environ 454 g (1 lb) chacun ou 4 poitrines",
-    "3 gousses d'ail, pelées",
-    "3 branches de thym frais",
     "Sel et poivre"
   ]
 },
@@ -25658,26 +24885,6 @@
     "150 ml (2/3 tasse) de vieux cheddar, râpé",
     "30 ml (2 c. à soupe) de noix de Grenoble",
     "Ciboulette ciselée, pour la garniture"
-  ]
-},
-{
-  "id": 20166,
-  "livreId": 146,
-  "titre": "Madeleines aux deux citrons",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citron",
-  "image": "app-complete-2/IMG_8483.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/117-madeleines-aux-deux-citrons",
-  "ingredients": [
-    "3 oeufs",
-    "180 ml (3/4 tasse) de sucre",
-    "Le zeste râpé d'un citron et d'une lime",
-    "125 ml (1/2 tasse) de farine à pâtisserie",
-    "125 ml (1/2 tasse) de beurre non salé, fondu et tiédi"
   ]
 },
 {
