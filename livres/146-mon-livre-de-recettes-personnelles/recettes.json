@@ -13855,34 +13855,6 @@
   ]
 },
 {
-  "id": 19475,
-  "livreId": 146,
-  "titre": "12 recettes de bo bun à faire à la maison",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": null,
-  "image": "IMG_5631.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=825736933646389&id=100086302694589",
-  "ingredients": []
-},
-{
-  "id": 19476,
-  "livreId": 146,
-  "titre": "10 recettes originales de nems que vous allez adorer",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": null,
-  "image": "IMG_5634.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=798565003030249&id=100086302694589",
-  "ingredients": []
-},
-{
   "id": 19477,
   "livreId": 146,
   "titre": "5 recettes originales de nouilles incroyablement goûtues",
@@ -13897,20 +13869,6 @@
   "ingredients": []
 },
 {
-  "id": 19478,
-  "livreId": 146,
-  "titre": "7 recettes de pommes de terres croustillantes",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": null,
-  "image": "IMG_5640.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=820113784208704&id=100086302694589",
-  "ingredients": []
-},
-{
   "id": 19479,
   "livreId": 146,
   "titre": "7 façons de préparer du nougat à la maison",
@@ -13922,34 +13880,6 @@
   "note": 0,
   "statut": "À indexer",
   "source": "https://www.facebook.com/story.php?story_fbid=819193714300711&id=100086302694589",
-  "ingredients": []
-},
-{
-  "id": 19480,
-  "livreId": 146,
-  "titre": "10 recettes de salades de pommes de terre parfaites pour la gamelle du midi",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": null,
-  "image": "IMG_5646.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=815921624627920&id=100086302694589",
-  "ingredients": []
-},
-{
-  "id": 19481,
-  "livreId": 146,
-  "titre": "10 recettes originales de côtelettes d'agneau revisitées",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": null,
-  "image": "IMG_5649.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": null,
   "ingredients": []
 },
 {
@@ -17181,30 +17111,6 @@
   "categorie": "Poisson"
 },
 {
-  "id": 19604,
-  "livreId": 146,
-  "titre": "Ailes de poulet Buffalo, sauce au fromage bleu",
-  "ingredients": [
-    "glaze Buffalo - 30 ml (2 c. à soupe) de miel",
-    "glaze Buffalo - 30 ml (2 c. à soupe) de sauce piquante de ton choix (moi j'ai utilisé la \"Damn\" au chipotle du Saguenay)",
-    "glaze Buffalo - le jus d'un quart de lime",
-    "ailes - 1 kilo (un peu plus de 2 lb) d'ailes de poulet",
-    "ailes - 30 ml (2 c. à soupe) de fécule de maïs",
-    "ailes - 15 ml (1 c. à soupe) de paprika fumé",
-    "ailes - 15 ml (1 c. à soupe) de poudre d'ail",
-    "ailes - une bonne pincée de cayenne moulu",
-    "ailes - une bonne pincée de sel",
-    "trempette au fromage bleu - 60 ml (¼ tasse) de crème 15% ou 35%",
-    "trempette au fromage bleu - 60 g de fromage bleu danois",
-    "trempette au fromage bleu - 60 ml (¼ tasse) de mayonnaise maison ou du commerce"
-  ],
-  "statut": "Indexé",
-  "note": 1,
-  "image": "IMG_6220.png",
-  "source": "https://gratuit.ca/recipes/ailes-de-poulet-buffalo-sauce-au-fromage-bleu",
-  "page": null
-},
-{
   "id": 19605,
   "livreId": 146,
   "titre": "Salade d'amour",
@@ -20288,30 +20194,6 @@
   "favori": false
 },
 {
-  "id": 19735,
-  "livreId": 146,
-  "titre": "Aiguillettes de canard à la forestière",
-  "page": null,
-  "categorie": "Canard",
-  "ingredients": [
-    "280 g d'aiguillettes de canard",
-    "225 g de champignons de Paris bruns",
-    "1 oignon",
-    "300 ml de crème 35%",
-    "Estragon au goût",
-    "200 ml de vin blanc sec",
-    "2 c. à café d'huile d'olive",
-    "15 ml de maïzena (fécule de maïs)",
-    "Sel, poivre",
-    "Beurre pour saisir le canard"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6786.png",
-  "source": "https://www.auxdelicesdemanue.com/2018/11/aiguillettes-de-canard-a-la-forestiere.html",
-  "favori": false
-},
-{
   "id": 19736,
   "livreId": 146,
   "titre": "Crevette au curry de Wang",
@@ -22003,31 +21885,6 @@
     "100 g oignons verts (partie vertes) (en rondelles)",
     "2 c. à table sauce soya claire",
     "2 c. à thé vinaigre noir"
-  ]
-},
-{
-  "id": 19802,
-  "livreId": 146,
-  "titre": "Ailes de poulet teriyaki",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7077.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/ailes-de-poulet-teriyaki/",
-  "ingredients": [
-    "908 g ailes de poulet (pilons et ailerons séparés)",
-    "2 oignons verts (en tronçons de 5cm)",
-    "25 g gingembre",
-    "3 gousses d'ail pelées et légèrement écrasées",
-    "85 ml sauce soya japonaise (la marque Kikkoman)",
-    "55 g cassonade dorée",
-    "65 ml saké",
-    "65 ml eau",
-    "Oignons verts (en rondelles)",
-    "Graines de sésame"
   ]
 },
 {
@@ -26198,36 +26055,6 @@
     "7 g coriandre",
     "garniture - arachides grillées non-salées, broyées",
     "accompagnement - chips de crevettes ou de crabe"
-  ]
-},
-{
-  "id": 19958,
-  "livreId": 146,
-  "titre": "Ailes de poulet frit sauce au chili-tamarin",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7544.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.jevtobond.com/recette-thai/manchons-de-poulet-frits/",
-  "ingredients": [
-    "marinade - 16 manchons de poulet",
-    "marinade - 2 c. à soupe (c. à table) de sauce d'huître",
-    "marinade - 1 c. à café (c. à thé) de sauce poisson",
-    "marinade - 15 graines de poivre blanc finement moulu dans un mortier",
-    "sauce - 2 c. à table d'huile végétale",
-    "sauce - 2-3 piments oiseaux",
-    "sauce - 4 gousses d'ail",
-    "sauce - 1 échalote (échalote française)",
-    "sauce - 2 racines de coriandre",
-    "sauce - 4 c. à soupe (c. à table) de sucre de palme",
-    "sauce - 60 ml (1/4 de tasse) d'eau",
-    "sauce - 2 c. à soupe (c. à table) de sauce poisson",
-    "sauce - 60 ml (1/4 de tasse) de jus de tamarin",
-    "friture - 65 grammes (1/2 tasse) de farine de riz",
-    "friture - 1 l d'huile végétale"
   ]
 },
 {
