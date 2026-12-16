@@ -6962,20 +6962,6 @@
   ]
 },
 {
-  "id": 19186,
-  "livreId": 146,
-  "titre": "Mojito coco ananas",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Rhum coco",
-  "image": "IMG_4345.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/reel/1912464202677726",
-  "ingredients": []
-},
-{
   "id": 19187,
   "livreId": 146,
   "titre": "Limonade brésilienne",
@@ -12609,27 +12595,6 @@
   ]
 },
 {
-  "id": 19431,
-  "livreId": 146,
-  "titre": "Pain naan à l'ail (pain plat ail et beurre)",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5434.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "350 g de farine",
-    "250 g de yaourt",
-    "1 cuillère à thé de poudre à pâte",
-    "1 cuillère à thé de sel",
-    "1 cuillère à thé de sucre",
-    "2 gousses d'ail",
-    "30 g de beurre"
-  ]
-},
-{
   "id": 19442,
   "livreId": 146,
   "titre": "Limonade maison",
@@ -12649,53 +12614,6 @@
     "Eau pétillante (quantité non précisée)",
     "Concombre libanais (quantité non précisée)",
     "Menthe fraîche (quantité non précisée)"
-  ]
-},
-{
-  "id": 19443,
-  "livreId": 146,
-  "titre": "Mlle Punch",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Brandy",
-  "image": "IMG_5488.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/mlle-punch",
-  "ingredients": [
-    "Lait 3,25% (quantité non précisée)",
-    "Brandy (quantité non précisée)",
-    "Jus de lime (quantité non précisée)",
-    "Sirop de cerise (quantité non précisée)",
-    "Amer (quantité non précisée)",
-    "Cerise au marasquin (quantité non précisée)"
-  ]
-},
-{
-  "id": 19444,
-  "livreId": 146,
-  "titre": "Panna cotta à la bisque de homard, crevettes au cognac et piment d'Espelette",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "Bisque de homard",
-  "image": "IMG_5493.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/groups/323777617251409/permalink/649733274655840/",
-  "ingredients": [
-    "Panna cotta: 400ml de bisque de homard",
-    "Panna cotta: 200ml de crème liquide",
-    "Panna cotta: 2 feuilles de gélatine",
-    "Panna cotta: 1 pincée de piment d'Espelette",
-    "Panna cotta: sel et poivre au goût",
-    "Crevettes au cognac: 12 crevettes décortiquées",
-    "Crevettes au cognac: 2 c. à soupe de cognac",
-    "Crevettes au cognac: 1 c. à soupe d'huile d'olive",
-    "Crevettes au cognac: 1 pincée de piment d'Espelette",
-    "Crevettes au cognac: sel et poivre au goût",
-    "Garniture: quelques brins de ciboulette pour la décoration"
   ]
 },
 {
@@ -12915,148 +12833,6 @@
   ]
 },
 {
-  "id": 19465,
-  "livreId": 146,
-  "titre": "Pain au levain à l'oignon français",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Levain et oignon",
-  "image": "IMG_5590.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://musclemommasourdough.com/french-onion-sourdough-loaf/",
-  "ingredients": [
-    "100 g de levain actif",
-    "375 g d'eau filtrée",
-    "1 paquet de mélange de soupe à l'oignon (ou environ 50 g fait maison, facultatif)",
-    "450 g de farine à pain non blanchie",
-    "50 g de farine de blé entier",
-    "2 oignons jaunes tranchés finement (julienne)",
-    "Éclaboussure d'huile (pour la caramélisation)",
-    "35 g de fromage Gruyère râpé (25 g dans la pâte / 10 g sur le dessus avant la cuisson)",
-    "35 g de parmesan râpé (25 g dans la pâte / 10 g sur le dessus avant la cuisson)",
-    "Réservez une poignée d'oignons caramélisés et de fromage pour la garniture avant la cuisson"
-  ]
-},
-{
-  "id": 19467,
-  "livreId": 146,
-  "titre": "Panini Bangkok",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5598.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/panini-bangkok/",
-  "ingredients": [
-    "454 g de poitrine de poulet",
-    "200 ml de lait de coco",
-    "1 c. à table de pâte de curry rouge (style Mae Ploy)",
-    "2 c. à thé de beurre d'arachides",
-    "2 c. à thé de poudre de piment coréen (gochugaru)",
-    "2 c. à thé de poudre de bouillon de poulet",
-    "1 c. à thé de sucre",
-    "1 c. à thé de sauce de soya claire",
-    "½ c. à thé de graines de coriandre moulues",
-    "1-2 poivrons rouges (coupés en juliennes)",
-    "Pain tranché de type miche paysanne ou campagnarde",
-    "Beurre",
-    "Fromage Mozzarella",
-    "Laitue Iceberg"
-  ]
-},
-{
-  "id": 19468,
-  "livreId": 146,
-  "titre": "Pain au levain à l'ail rôti",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Ail rôti",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pantrymama.com/roasted-garlic-sourdough-bread-recipe/",
-  "ingredients": [
-    "500 g de farine à pain",
-    "350 g d'eau",
-    "100 g de levain (nourri et pétillant)",
-    "10 g de sel (augmenter ou diminuer selon votre goût)",
-    "2-3 têtes d'ail",
-    "20 g d'huile d'olive",
-    "Romarin frais (facultatif)"
-  ]
-},
-{
-  "id": 19469,
-  "livreId": 146,
-  "titre": "Mini pizza au brie, canneberges et noix grillées, sauce miel épicé",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Brie",
-  "image": "IMG_5604.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recipesbysylvia.com/mini-pizza-with-brie-cranberries-and-toasted/",
-  "ingredients": [
-    "4 mini croûtes à pizza ou pains naan",
-    "2 cuillères à soupe d'huile d'olive",
-    "5 onces de fromage brie, tranché",
-    "1/4 tasse de canneberges séchées",
-    "1/4 tasse de noix de Grenoble grillées, hachées",
-    "2 cuillères à soupe de miel",
-    "1/4 cuillère à café de flocons de piment rouge",
-    "Feuilles de thym frais ou roquette bébé, pour garnir",
-    "Une pincée de sel de mer"
-  ]
-},
-{
-  "id": 19470,
-  "livreId": 146,
-  "titre": "Pain au levain aux tomates séchées et olives Kalamata",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Tomates séchées et olives Kalamata",
-  "image": "IMG_5608.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://musclemommasourdough.com/sun-dried-tomato-and-kalamata-olive-loaf/",
-  "ingredients": [
-    "100 g de levain actif",
-    "360 g d'eau filtrée tiède (80°F)",
-    "500 g de farine à pain non blanchie (King Arthur, sac bleu)",
-    "10 g de sel de mer",
-    "Tomates séchées finement hachées et olives Kalamata (au goût)",
-    "Tout autre ajout désiré"
-  ]
-},
-{
-  "id": 19472,
-  "livreId": 146,
-  "titre": "Pain sandwich au levain moelleux",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Levain",
-  "image": "IMG_5619.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://musclemommasourdough.com/softsourdoughsandwichbread/",
-  "ingredients": [
-    "150 g de levain actif",
-    "325 g d'eau tiède filtrée",
-    "20 g d'huile d'avocat (peut remplacer par huile d'olive ou beurre fondu refroidi)",
-    "25 g de miel",
-    "500 g de farine non blanchie (pain ou tout usage)",
-    "10 g de sel"
-  ]
-},
-{
   "id": 19474,
   "livreId": 146,
   "titre": "Nouilles Thaï au Curry Jaune",
@@ -13265,30 +13041,6 @@
   ]
 },
 {
-  "id": 19492,
-  "livreId": 146,
-  "titre": "Pain au levain sans pétrissage et sans façonnage",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5698.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtube.com/watch?v=unuqs8MxLT4&si=gju2WKp1Y6dh4iTh",
-  "ingredients": [
-    "700 g de farine T65",
-    "200 g de farine de meule T80",
-    "100 g de farine de seigle T130",
-    "20 g de sel",
-    "750 g d'eau",
-    "250 g de levain naturel",
-    "rafraîchissement du levain - 100 g de levain",
-    "rafraîchissement du levain - 100 g de farine T65",
-    "rafraîchissement du levain - 100 g d'eau à 40°C"
-  ]
-},
-{
   "id": 19493,
   "livreId": 146,
   "titre": "Ricotta maison à partir de petit lait",
@@ -13304,29 +13056,6 @@
     "10 litres de petit lait frais",
     "60 ml de vinaigre blanc",
     "sel (8 g ou 2% du poids du fromage)"
-  ]
-},
-{
-  "id": 19494,
-  "livreId": 146,
-  "titre": "Pain naan indien",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5706.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://zeste.ca/recettes/pain-naan-indien",
-  "ingredients": [
-    "180 ml d'eau tiède",
-    "125 ml de yogourt nature (133 g)",
-    "60 ml d'huile d'olive (46,15 g)",
-    "8 g de levure instantanée",
-    "375 g de farine",
-    "7,5 ml de sel",
-    "beurre fondu",
-    "sel de mer"
   ]
 },
 {
@@ -13513,34 +13242,6 @@
     "3 onces de noix finement hachées (85 gr)",
     "3 onces de chocolat au cacao à 90 %, haché en petits morceaux (85 gr)",
     "1/2 tasse de Heath Bar (English Toffee), hachée (110 gr)"
-  ]
-},
-{
-  "id": 19511,
-  "livreId": 146,
-  "titre": "Pain dorée",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Recette iles turquoise, Dejeuner",
-  "ingredientPrincipal": "Pain",
-  "image": "IMG_5780.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/best-french-toast-recipe/",
-  "ingredients": [
-    "4 tranches épaisses du pain que vous préférez, légèrement grillées",
-    "2 œufs",
-    "1/2 tasse de lait entier",
-    "1 pincée de sel",
-    "2 c. à soupe de sucre ou plus si vous l'aimez très sucré",
-    "1/4 c. à café de cannelle moulue",
-    "1/4 c. à café de noix de muscade",
-    "1 c. à soupe de vanille de Tahiti (ou tout type de vanille que vous avez sous la main)",
-    "2 c. à soupe de beurre sucré",
-    "1/4 tasse de sucre",
-    "1/4 tasse de Grand Marnier (ou jus d'orange pour la version enfants)",
-    "sirop d'érable à arroser sur le pain grillé",
-    "sucre en poudre"
   ]
 },
 {
@@ -13896,31 +13597,6 @@
     "2 œufs entiers",
     "2 tasses de chapelure Panko assaisonnée",
     "2 tasses d'huile de cuisson"
-  ]
-},
-{
-  "id": 19544,
-  "livreId": 146,
-  "titre": "Morue sauce au tomate, beurre et citron",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Morue",
-  "image": "IMG_5948.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "4 filets de morue",
-    "Sel et poivre, au goût",
-    "2 cuillères à soupe d'huile d'olive",
-    "2 cuillères à soupe de beurre non salé",
-    "1/2 tasse de tomates cerises coupées à moitié",
-    "2 gousses d'ail hachées",
-    "1/2 tasse de crème lourde",
-    "Jus de 1 citron",
-    "1 cuillère à café de zeste de citron",
-    "1/2 cuillère à café de flocons de poivre rouge (facultatif)",
-    "Persil frais haché pour garniture"
   ]
 },
 {
@@ -14364,57 +14040,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19574,
-  "livreId": 146,
-  "titre": "Pain aux mûres",
-  "categorie": "Dessert, Pain",
-  "ingredients": [
-    "pain - 2 tasses de farine tout usage",
-    "pain - 1 c. à café de poudre à pâte",
-    "pain - 1/2 c. à café de sel",
-    "pain - 1/2 tasse de beurre non salé ramolli",
-    "pain - 1 tasse de sucre granulé",
-    "pain - 2 gros œufs",
-    "pain - 1 c. à café d'extrait de vanille",
-    "pain - 1/2 tasse de lait",
-    "pain - 1 tasse de confiture de mûres (fait maison, graines enlevées)",
-    "garniture - 1 tasse de mûres fraîches",
-    "confiture de mûres maison - 4 tasses de mûres",
-    "confiture de mûres maison - 2 tasses de sucre granulé",
-    "confiture de mûres maison - jus de 1 citron"
-  ],
-  "image": "IMG_6072.png",
-  "source": null,
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19575,
-  "livreId": 146,
-  "titre": "Pain plat au miel et au fromage bleu aux oignons caramélisés",
-  "categorie": "Entrée",
-  "ingredients": [
-    "pain plat - 2 tasses de farine tout usage",
-    "pain plat - 1 c. à thé de sel",
-    "pain plat - 3/4 tasse d'eau chaude",
-    "pain plat - 1/4 de tasse d'huile d'olive",
-    "topping - 2 gros oignons en tranches finement",
-    "topping - 2 c. à soupe de beurre",
-    "topping - 1 c. à soupe d'huile d'olive",
-    "topping - 1 c. à soupe de sucre",
-    "topping - 1/2 tasse de fromage bleu écroulé",
-    "topping - 2 c. à soupe de miel",
-    "topping - romarin frais, haché",
-    "topping - sel et poivre au goût"
-  ],
-  "image": "IMG_6076.png",
-  "source": null,
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19578,
   "livreId": 146,
   "titre": "Salade de pâtes au pesto et caprese (orecchiette)",
@@ -14590,64 +14215,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19590,
-  "livreId": 146,
-  "titre": "Meilleure recette de crème d'épinards",
-  "description": "Aujourd'hui, je ne veux pas partager avec vous comment faire un plat d'accompagnement délicieux et réconfortant d'épinards à la crème. Ce plat classique est fait avec des feuilles d'épinards tendres cuites, combinées à une sauce riche et crémeuse. La sauce est faite à partir d'une combinaison simple de beurre, de farine, de lait et d'assaisonnements, et peut être facilement personnalisée avec vos ingrédients préférés.",
-  "ingredients": [
-    "une livre de feuilles d'épinards fraîches",
-    "4 onces de beurre",
-    "2 onces de farine",
-    "1 tasse d'oignon rouge coupé en dés",
-    "4 tasses de lait entier",
-    "2 cuillères à soupe d'ail finement haché",
-    "1 trait de sauce piquante",
-    "1 cuillère à soupe de jus de citron",
-    "4 onces de cheddar râpé",
-    "4 onces de gruyère ou de fromage suisse râpé",
-    "2 cuillères à soupe de parmesan râpé",
-    "2 cuillères à soupe de persil haché",
-    "zeste d'un citron",
-    "sel et poivre au goût"
-  ],
-  "image": "IMG_6137.png",
-  "source": "https://chefjeanpierre.com/recipes/side-dishes/creamed-spinach/",
-  "note": 2,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Legumes"
-},
-{
-  "id": 19594,
-  "livreId": 146,
-  "titre": "Omelette farcie à la ricotta avec tomates",
-  "description": "Pleine de saveurs italiennes, cette omelette farcie impressionnera à vos déjeuners et brunchs. Elle est si délicieuse que vous voudrez la préparer ensuite pour votre dîner ou souper!",
-  "ingredients": [
-    "salade de tomates - 2 tasses (500 ml) de tomates cerises, coupées en deux",
-    "salade de tomates - 1/3 tasse (75 ml) de tomates séchées (conservées dans l'huile), hachées finement",
-    "salade de tomates - 3 c. à table (45 ml) d'huile d'olive",
-    "salade de tomates - 1 c. à table (15 ml) de vinaigre de vin rouge",
-    "salade de tomates - 2 c. à table (30 ml) de persil frais, haché finement",
-    "salade de tomates - 2 c. à thé (10 ml) de câpres",
-    "salade de tomates - 1 petite gousse d'ail, hachée",
-    "salade de tomates - 1/4 c. à thé (1,25 ml) d'origan séché",
-    "salade de tomates - 1/4 c. à thé (1,25 ml) de sel et poivre",
-    "farce - 1/2 tasse (125 ml) de ricotta",
-    "farce - 1/3 tasse (75 ml) de basilic frais déchiré",
-    "farce - 1/4 tasse (60 ml) de parmesan finement râpé",
-    "omelette - 8 œufs",
-    "omelette - 1/2 c. à thé (2,5 ml) de sel",
-    "omelette - 1/4 c. à thé (1,25 ml) de poivre",
-    "omelette - 1/4 tasse (60 ml) d'huile d'olive, divisée"
-  ],
-  "image": "IMG_6156.png",
-  "source": "https://www.lesoeufs.ca/recettes/omelette-farcie-a-la-ricotta-avec-salade-de-tomates",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Dejeuner"
-},
-{
   "id": 19599,
   "livreId": 146,
   "titre": "Sauté de champignons",
@@ -14775,22 +14342,6 @@
   "page": null
 },
 {
-  "id": 19617,
-  "livreId": 146,
-  "titre": "Pain sans pétrissage le plus facile",
-  "ingredients": [
-    "1 1/4 tasse (300 g) d'eau tiède, soit entre 80°F et 100°F (27°C et 37°C)",
-    "2 cuillères à café (8 g) de sel casher",
-    "1 cuillère à café (3,5 g) de levure séchée",
-    "3 tasses (420 g) de farine tout usage, et un peu plus pour saupoudrer"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6281.png",
-  "source": "https://www.emmafontanella.com/the-easiest-no-knead-bread",
-  "page": null
-},
-{
   "id": 19619,
   "livreId": 146,
   "titre": "La mousse au chocolat parfaite : enseignée par un incroyable chef pâtissier français",
@@ -14808,26 +14359,6 @@
   "note": 0,
   "image": "IMG_6289.png",
   "source": "https://chefjeanpierre.com/recipes/dessert/chocolate-mousse/",
-  "page": null
-},
-{
-  "id": 19620,
-  "livreId": 146,
-  "titre": "Omelette au jambon et fromage",
-  "ingredients": [
-    "1 once de beurre doux non salé, à utiliser au début",
-    "6 œufs",
-    "sel et poivre au goût",
-    "2 onces de beurre doux non salé froid, coupé en petits cubes de 1/4 pouce",
-    "2 cuillères à soupe de persil frais ou herbe préférée, hachée",
-    "2 onces de jambon cuit en tranches, coupé en petits cubes",
-    "1 once de fromage cheddar râpé",
-    "1 once de fromage Parmigiana Reggiano râpé"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6293.png",
-  "source": "https://chefjeanpierre.com/recipes/ham-and-cheese-omelet-recipe/",
   "page": null
 },
 {
@@ -14950,47 +14481,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19638,
-  "livreId": 146,
-  "titre": "Mignonette coriandre et lime pour huîtres",
-  "categorie": "Poisson, Trempette, Vinaigrette",
-  "ingredients": [
-    "1 échalote française, hachée finement",
-    "le zeste et le jus de 1 lime",
-    "2 c. à soupe d'huile d'olive de qualité",
-    "1 c. à soupe de feuilles de coriandre fraîche, hachées",
-    "1/2 c. à thé de miel",
-    "24 huîtres fraîches, pour servir"
-  ],
-  "image": "",
-  "note": 3,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19640,
-  "livreId": 146,
-  "titre": "Œufs Benedict et une sauce hollandaise de 3 minutes",
-  "categorie": "Chef Jean-Pierre, Dejeuner",
-  "ingredients": [
-    "2 œufs par portion",
-    "1 muffin anglais ou pain brioche par personne",
-    "2 tranches de bacon canadien ou votre jambon préféré",
-    "3 jaunes d'œufs",
-    "1 c. à café de jus de citron",
-    "1 c. à café de vin blanc ou d'eau",
-    "4,5 onces de beurre fondu",
-    "sel et poivre au goût",
-    "une pincée de sauce piquante si vous le souhaitez",
-    "1 c. à café de ciboulette hachée (pour la décoration)"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/eggs-benedict/",
-  "image": "IMG_6389.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19643,
   "livreId": 146,
   "titre": "Salade de tomates et d'oignons",
@@ -15095,42 +14585,6 @@
   "source": "https://chefjeanpierre.com/recipes/side-dishes/creamy-coleslaw/",
   "page": null,
   "statut": "À indexer"
-},
-{
-  "id": 19653,
-  "livreId": 146,
-  "titre": "Pain blanc",
-  "ingredients": [
-    "525 g (3 1/2 tasses) de farine tout usage non blanchie",
-    "7,5 ml (1 1/2 c. à thé) de sel",
-    "2,5 ml (1/2 c. à thé) de levure instantanée",
-    "430 ml (1 3/4 tasse) d'eau froide",
-    "50 g (1/3 tasse) de farine de blé entier"
-  ],
-  "note": 3,
-  "image": "IMG_6443.png",
-  "source": "https://www.ricardocuisine.com/recettes/6623-pain-blanc",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19655,
-  "livreId": 146,
-  "titre": "Mousse aux crevettes",
-  "ingredients": [
-    "1 boîte de soupe aux tomates condensée Campbell",
-    "1 paquet de fromage à la crème",
-    "1 sachet de gélatine en poudre",
-    "1/4 de tasse (60 ml) d'oignon vert coupé finement",
-    "1/4 de tasse (60 ml) de céleri coupé finement",
-    "1 tasse (250 ml) de mayonnaise",
-    "1 tasse (250 ml) de crevettes cuites coupées en petits morceaux"
-  ],
-  "note": 3,
-  "image": "IMG_6451.png",
-  "source": "https://chefcuisto.com/recette/mousse-aux-crevettes/",
-  "page": null,
-  "statut": "Indexé"
 },
 {
   "id": 19657,
@@ -15240,35 +14694,6 @@
   ],
   "image": "IMG_6509.png",
   "source": "https://chefjeanpierre.com/recipes/classic-french-onion-soup-recipe/",
-  "note": 2,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19668,
-  "titre": "Mousse aux fraises",
-  "ingredients": [
-    "mousse - 1 livre / 16 onces / 400 g de fraises congelées, entièrement décongelées",
-    "mousse - 1 enveloppe (1 cuillère à soupe + 1 cuillère à café, ou 8 g) de gélatine",
-    "mousse - 1/4 tasse de Limoncello ou de liqueur Grand Marnier",
-    "mousse - 8 onces de fromage à la crème",
-    "mousse - 2 onces / 4 cuillères à soupe / 52 g de sucre",
-    "mousse - 3 onces / 85 g de chocolat blanc",
-    "mousse - 1/4 tasse / 50 g de caillé de citron",
-    "mousse - 1 cuillère à soupe / 14 g d'extrait pur de vanille de Tahiti",
-    "mousse - zeste d'un citron ou d'une orange, râpé avec un zesteur",
-    "mousse - 1 1/2 tasse / 12 onces / 342 g de crème fouettée",
-    "mousse - 8 grandes fraises pour la décoration",
-    "mousse - 8 feuilles de menthe",
-    "sauce fraises - 2 pintes de fraises fraîches, 8 onces chacune",
-    "sauce fraises - 1/4 tasse de sucre (si nécessaire)",
-    "sauce fraises - 1 pincée de sel",
-    "sauce fraises - 1/4 tasse de liqueur Grand Marnier ou liqueur d'orange ou jus d'orange préféré",
-    "sauce fraises - zeste d'une orange"
-  ],
-  "image": "IMG_6515.png",
-  "source": "https://chefjeanpierre.com/recipes/dessert/strawberry-mousse/",
   "note": 2,
   "page": null,
   "statut": "Indexé"
@@ -15735,123 +15160,6 @@
   "note": 0,
   "image": "IMG_6661.png",
   "source": "https://www.ricardocuisine.com/recettes/418-rosaces-de-saumon-sur-fenouil-a-la-creme",
-  "favori": false
-},
-{
-  "id": 19714,
-  "livreId": 146,
-  "titre": "Oeufs sur nid de patates douces et de saucisses",
-  "page": null,
-  "categorie": "Dejeuner",
-  "ingredients": [
-    "375 ml (1 1/2 tasse) de pommes de terre pelées et coupées en cubes (environ 2 pommes de terre)",
-    "500 ml (2 tasses) de patates douces pelées et coupées en cubes (environ 1 patate)",
-    "15 ml (1 c. à soupe) de beurre",
-    "45 ml (3 c. à soupe) de lait, environ",
-    "La chair de 4 saucisses à déjeuner",
-    "15 ml (1 c. à soupe) d'huile végétale",
-    "4 oeufs",
-    "30 ml (2 c. à soupe) de crème 35%",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6712.png",
-  "source": "https://www.ricardocuisine.com/recettes/3053-oeufs-sur-nid-de-patates-douces-et-de-saucisses",
-  "favori": false
-},
-{
-  "id": 19715,
-  "livreId": 146,
-  "titre": "Nouilles au boeuf",
-  "page": null,
-  "categorie": "Pâte, Boeuf",
-  "ingredients": [
-    "225 g (1/2 lb) de nouilles aux oeufs en forme de spirales",
-    "1 oignon, haché finement",
-    "30 ml (2 c. à soupe) de beurre",
-    "450 g (1 lb) de boeuf haché maigre",
-    "1 gousse d'ail, hachée finement",
-    "5 ml (1 c. à thé) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) d'assaisonnement au chili",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "15 ml (1 c. à soupe) de sauce soya",
-    "5 ml (1 c. à thé) de sauce Worcestershire",
-    "200 g (2 tasses) de fromage cheddar orange râpé"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6716.png",
-  "source": "https://www.ricardocuisine.com/recettes/4704-nouilles-au-boeuf",
-  "favori": false
-},
-{
-  "id": 19716,
-  "livreId": 146,
-  "titre": "Noix rôties au poivre et à l'huile de truffe",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredients": [
-    "125 ml (1/2 tasse) de noisettes mondées, rôties",
-    "125 ml (1/2 tasse) d'amandes entières non salées, rôties",
-    "125 ml (1/2 tasse) de pacanes entières, rôties",
-    "5 ml (1 c. à thé) d'huile d'olive",
-    "2,5 à 5 ml (1/2 à 1 c. à thé) d'huile de truffe ou huile de noix (au goût)",
-    "2,5 ml (1/2 c. à thé) de fleur de sel",
-    "1 ml (1/4 c. à thé) de poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6720.png",
-  "source": "https://www.ricardocuisine.com/recettes/6056-noix-roties-au-poivre-et-a-l-huile-de-truffe",
-  "favori": false
-},
-{
-  "id": 19718,
-  "livreId": 146,
-  "titre": "Morue enrubannée de pomme de terre et salade de concombre",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "60 ml (1/4 tasse) de mayonnaise",
-    "15 ml (1 c. à soupe) de vinaigre de malt ou de cidre",
-    "4 concombres libanais, tranchés en fines rondelles",
-    "2 branches de céleri, émincées",
-    "30 g (1 tasse) d'épinards frais, émincés",
-    "30 ml (2 c. à soupe) de basilic frais, ciselé",
-    "Sel et poivre",
-    "Huile de canola, pour la friture",
-    "4 grosses pommes de terre Russet, pelées",
-    "4 pavés de morue d'environ 150 g (5 oz) chacun, sans la peau (voir note)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6728.png",
-  "source": "https://www.ricardocuisine.com/recettes/6969-morue-enrubannee-de-pomme-de-terre-et-salade-de-concombre",
-  "favori": false
-},
-{
-  "id": 19719,
-  "livreId": 146,
-  "titre": "Morue charbonnière au miso",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "15 ml (1 c. à soupe) de miso blanc",
-    "15 ml (1 c. à soupe) de mirin",
-    "15 ml (1 c. à soupe) de vinaigre de riz",
-    "2,5 ml (1/2 c. à thé) de sauce Sriracha",
-    "4 petits pavés de morue charbonnière avec la peau",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "Pousses de moutarde, de basilic thaï ou de radis",
-    "1 oignon vert, coupé en fine julienne",
-    "4 à 6 radis, tranchés finement",
-    "Échalotes ou oignons frits du commerce"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6732.png",
-  "source": "https://www.ricardocuisine.com/recettes/5182-morue-charbonniere-au-miso",
   "favori": false
 },
 {
@@ -16408,35 +15716,6 @@
   ]
 },
 {
-  "id": 19794,
-  "livreId": 146,
-  "titre": "Pain de viande blanc, sauce aux champignons",
-  "page": null,
-  "categorie": "Veau",
-  "ingredientPrincipal": "Veau",
-  "image": "IMG_7034.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5976-pain-de-viande-blanc-sauce-aux-champignons",
-  "ingredients": [
-    "pain de viande - 180 g (2 tasses) de poireau, haché (environ 1 gros)",
-    "pain de viande - 55 g (1/4 tasse) de beurre",
-    "pain de viande - 3 oeufs",
-    "pain de viande - 180 ml (3/4 tasse) de lait",
-    "pain de viande - 200 g (4 tasses) de pain blanc, coupé en cubes",
-    "pain de viande - 675 g (1 1/2 lb) de veau haché",
-    "pain de viande - 75 g (3/4 tasse) de fromage cheddar 2 ans, râpé",
-    "sauce - 225 g (1/2 lb) de champignons, émincés",
-    "sauce - 55 g (1/4 tasse) de beurre",
-    "sauce - 30 ml (2 c. à soupe) de farine tout usage non blanchie",
-    "sauce - 375 ml (1 1/2 tasse) de lait",
-    "sauce - 1 boîte de 284 ml (10 oz) de bouillon de poulet concentré, non dilué",
-    "sauce - 2 gousses d'ail, hachées finement",
-    "sauce - Thym frais (facultatif)"
-  ]
-},
-{
   "id": 19795,
   "livreId": 146,
   "titre": "Poulet au beurre façon restaurant avec naan à l'ail maison",
@@ -16595,35 +15874,6 @@
   "source": "http://recettes-de-chefs.ca/christian-lemelin/sandwich-a-la-creme-glacee-basilic-et-citron/",
   "image": "IMG_7127.png",
   "note": 0,
-  "statut": "Indexé"
-},
-{
-  "id": 19819,
-  "titre": "Nouilles udon au poulet et sauce aux arachides",
-  "livreId": 146,
-  "categorie": "Asiatique, Poulet, Pâte",
-  "ingredients": [
-    "454 g hauts de cuisses de poulet désossés",
-    "800 g nouilles udon précuites et emballées sous-vide",
-    "65 ml huile de canola",
-    "35 g d'oignons verts (parties blanches hachées et parties vertes en rondelles)",
-    "gousses d'ail (hachées)",
-    "1 c. à table gingembre (haché finement)",
-    "2 c. à table sauce aux fèves et piment rouge (Toban Djan)",
-    "2 c. à thé vin de cuisson Shaoxing",
-    "1/2 c. à thé poivre de Sichuan moulu (et plus pour la garniture)",
-    "250 ml bouillon de poulet (marque Knorr)",
-    "2 c. à table beurre d'arachides crémeux",
-    "4 c. à thé sucre",
-    "1 c. à table sauce soya claire",
-    "1 c. à table vinaigre blanc",
-    "1 c. à thé fécule de maïs",
-    "1 c. à table eau",
-    "1 c. à thé huile de sésame"
-  ],
-  "source": "https://christinapotvin.com/nouilles-udon-au-poulet-et-sauce-aux-arachides/",
-  "image": "IMG_7144.png",
-  "note": 2,
   "statut": "Indexé"
 },
 {
@@ -17265,72 +16515,6 @@
   ]
 },
 {
-  "id": 19882,
-  "livreId": 146,
-  "titre": "Oh Henry! maison",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_7421.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/2852/oh-henry-maison",
-  "ingredients": [
-    "125 ml (1/2 tasse) de glucose",
-    "750 ml (3 tasses) de sucre",
-    "400 ml (1 2/3 tasse) de crème 35%",
-    "500 ml (2 tasses) de beurre non salé",
-    "125 ml (1/2 tasse) de beurre d'arachides",
-    "1 L (4 tasses) d'arachide salée",
-    "1 L (4 tasses) de chocolat au lait"
-  ]
-},
-{
-  "id": 19883,
-  "livreId": 146,
-  "titre": "Noix épicées",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Noix",
-  "image": "IMG_7425.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1466/preparer-noix-epicees",
-  "ingredients": [
-    "60 g (1/4 tasse) de beurre",
-    "0.5 g (1/4 c. à thé) de cannelle moulue",
-    "0.5 g (1/4 c. à thé) de muscade moulue",
-    "35 g (1/4 tasse) de sucre à glacer",
-    "340 g (3/4 lb) de pacane"
-  ]
-},
-{
-  "id": 19884,
-  "livreId": 146,
-  "titre": "Mousse aux fraises en verrines",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7429.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/desserts/mousse-aux-fraises-en-verrines/",
-  "ingredients": [
-    "1 sachet de gélatine sans saveur de 7 g",
-    "60 ml (1/4 de tasse) d'eau froide",
-    "60 ml (1/4 de tasse) de miel",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "450 g (1 lb) de fraises coupées en quatre",
-    "375 ml (1 1/2 tasse) de crème à fouetter 35%",
-    "125 ml (1/2 tasse) de sucre à glacer",
-    "12 petites fraises",
-    "12 petites feuilles de menthe"
-  ]
-},
-{
   "id": 19885,
   "livreId": 146,
   "titre": "Pâtes décadentes au homard",
@@ -17679,34 +16863,6 @@
   ]
 },
 {
-  "id": 19919,
-  "livreId": 146,
-  "titre": "Pappardelles au boeuf braisé au porto et au fromage bleu",
-  "page": null,
-  "categorie": "Pâte, Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7586.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5596-pappardelles-au-boeuf-braise-au-porto-et-au-fromage-bleu",
-  "ingredients": [
-    "454 g (1 lb) de palette de boeuf sans os et dégraissée, coupée en dés",
-    "30 ml (2 c. à soupe) de beurre",
-    "1 oignon, haché",
-    "2 gousses d'ail, hachées",
-    "250 ml (1 tasse) de porto",
-    "500 ml (2 tasses) de bouillon de boeuf",
-    "3 dattes séchées, dénoyautées et coupées en dés",
-    "Sel et poivre",
-    "375 g (¾ lb) de pappardelles",
-    "375 ml (1 ½ tasse) de mini-roquette émincée",
-    "30 ml (2 c. à soupe) de beurre froid coupé en dés",
-    "85 g (3 oz) de fromage bleu émietté (Ciel de Charlevoix, Bleu Bénédictin, Bleu d'Élizabeth, etc.)",
-    "45 ml (3 c. à soupe) de noix de Grenoble, grillées et concassées"
-  ]
-},
-{
   "id": 19921,
   "livreId": 146,
   "titre": "Sauce au vin rouge",
@@ -17758,39 +16914,6 @@
   ]
 },
 {
-  "id": 19923,
-  "livreId": 146,
-  "titre": "Pad See Ew",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Pâte",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7604.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pad-see-ew/",
-  "ingredients": [
-    "200g de bœuf (ou protéine au choix) coupé en tranches minces",
-    "1 c. à table de sauce soya claire",
-    "1 c. à thé de sucre",
-    "1/2 c. à thé de bicarbonate de soude",
-    "3 gousses d'ail hachées",
-    "5 branches de brocoli chinois (Gai Lan)",
-    "1 œuf",
-    "1/2 paquet (225g) de nouilles de riz séchées (larges)",
-    "Environ 3 c. à table d'huile végétale pour le sauté",
-    "sauce - 1 c. à table d'eau chaude",
-    "sauce - 1 c. à table de sucre",
-    "sauce - 2 c. à table de sauce d'huîtres (marque Panda)",
-    "sauce - 1½ c. à thé de sauce soya foncée",
-    "sauce - 2 c. à thé de sauce soya claire",
-    "sauce - 2 c. à thé de sauce soya thaïlandaise Golden Mountain",
-    "sauce - 2 c. à thé de sauce soya sucrée",
-    "sauce - 1/2 c. à thé de vinaigre de riz",
-    "sauce - 1/4 c. à thé d'huile de sésame"
-  ]
-},
-{
   "id": 19924,
   "livreId": 146,
   "titre": "Sauce romarin-dijon pour agneau",
@@ -17810,40 +16933,6 @@
     "125 mL (1/2 tasse) de vin rouge",
     "500 mL (2 tasses) de bouillon de bœuf, de préférence à faible teneur en sodium",
     "30 mL (2 c. à soupe) de moutarde de Dijon"
-  ]
-},
-{
-  "id": 19925,
-  "livreId": 146,
-  "titre": "Nouilles Singapour",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7614.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nouilles-singapour/",
-  "ingredients": [
-    "200g de vermicelles de riz (le plus fin possible)",
-    "12 crevettes",
-    "250g de porc char siu coupé petites tranches",
-    "3 oeufs",
-    "1 poivron rouge coupé en petits morceaux de 2 cm",
-    "15-20 pois mange-tout coupés en biseaux",
-    "4 feuilles de chou nappa",
-    "1/2 oignon coupé en tranches",
-    "1/2 oignon haché très finement",
-    "1 échalote française hachée très finement",
-    "3 gousses d'ail hachées très finement",
-    "1 c. à table de poudre de curry",
-    "1/4 c. à thé de curcuma",
-    "1 c. à thé de poudre de chili (optionnel)",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de sucre",
-    "2 c. à table de sauce soya claire",
-    "2 c. à table de shaoxing",
-    "Huile végétale pour le sauté"
   ]
 },
 {
@@ -17948,37 +17037,6 @@
   ]
 },
 {
-  "id": 19931,
-  "livreId": 146,
-  "titre": "Osso buco à la méditerranéenne de Jérôme Ferrer",
-  "page": null,
-  "categorie": "Veau",
-  "ingredientPrincipal": "Veau",
-  "image": "IMG_7638.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1837/osso-buco-mediterraneenne",
-  "ingredients": [
-    "4 à 6 jarret de veau",
-    "Au goût huile d'olive",
-    "2 oignon",
-    "2 carotte",
-    "1 céleri",
-    "2 tasses vin blanc",
-    "1 thym",
-    "1 feuille de laurier",
-    "3 c. à soupe pâte de tomates",
-    "6 tomate",
-    "4 tasses eau",
-    "4 ail",
-    "3 c. à soupe basilic frais",
-    "1, le zeste seulement citron",
-    "3 c. à soupe parmesan",
-    "Au goût sel et poivre"
-  ]
-},
-{
   "id": 19935,
   "livreId": 146,
   "titre": "Confiture de poires",
@@ -17995,31 +17053,6 @@
     "500 à 600 g de sucre (selon les goûts)",
     "1 jus de citron",
     "1 gousse de vanille"
-  ]
-},
-{
-  "id": 19938,
-  "livreId": 146,
-  "titre": "Pain challah",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_7669.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://www.ricardocuisine.com/recettes/9217-pain-challah",
-  "ingredients": [
-    "415 g (2 3/4 tasses) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de sel",
-    "180 ml (3/4 tasse) d'eau tiède",
-    "40 g (3 c. à soupe) de sucre",
-    "5 ml (1 c. à thé) de levure instantanée",
-    "1 oeuf",
-    "1 jaune d'oeuf",
-    "45 ml (3 c. à soupe) d'huile végétale",
-    "1 blanc d'oeuf, battu",
-    "10 ml (2 c. à thé) de graines de sésame"
   ]
 },
 {
@@ -18175,48 +17208,6 @@
     "6 tranches de pain baguette, coupées en biais et légèrement grillées",
     "375 ml (1 1/2 tasse) de fromage gruyère râpé",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 19948,
-  "livreId": 146,
-  "titre": "Nid d'oiseau au poulet",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7713.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nid-doiseau-nid-damour-au-poulet/",
-  "ingredients": [
-    "marinade - 250-300 g de poulet (poitrine ou haut de cuisse)",
-    "marinade - 1/2 c. à thé de sauce soya claire",
-    "marinade - 1 c. à thé de sauce aux huîtres",
-    "marinade - 1/2 c. à thé de vin shaoxing",
-    "marinade - 1/2 c. à thé d'huile végétale",
-    "marinade - 1 gousse d'ail hâchée",
-    "marinade - 1/8 c. à thé de poivre noir",
-    "nid d'oiseau - nouilles pour soupe wonton (aux oeufs)",
-    "nid d'oiseau - huile végétale pour la friture",
-    "sauce principale - 2 1/4 tasse de bouillon de poulet (tiède ou froid)",
-    "sauce principale - 2 c. table fécule de patate",
-    "sauce principale - 1/2 c. à table de sauce d'huîtres",
-    "sauce principale - 1/8 c. à thé de poivre noir",
-    "sauce sauté légumes - 1/4 de tasse de bouillon de poulet",
-    "sauce sauté légumes - 1 c. à table de sauce soya claire",
-    "sauce sauté légumes - 1 c. à table de sauce d'huîtres",
-    "sauce sauté légumes - 1/2 c. à thé de sucre",
-    "sauce sauté légumes - 1 c. à thé de fécule de patate",
-    "légumes - 1/2 tête de brocoli (morceaux de 1-2 pouces)",
-    "légumes - 1/2 poivron rouge (carrés de 1 pouce)",
-    "légumes - 1 carotte moyenne (tranches de 1/4 de pouce coupées en biseau)",
-    "légumes - 1/2 oignon jaune (couper en gros dés)",
-    "légumes - 6-7 champignons blancs (couper en 4 morceaux égaux)",
-    "légumes - 4 bébés bok choy (séparer la feuille de la tige, couper la tige en 3 ou 4)",
-    "légumes - 1/2 conserve de bébé maïs (couper en deux)",
-    "légumes - 1/2 c. à thé d'ail hâché",
-    "garniture - 1/2 c. à thé d'huile de sésame"
   ]
 },
 {
@@ -18559,34 +17550,6 @@
   ]
 },
 {
-  "id": 19967,
-  "livreId": 146,
-  "titre": "Pappardelles au boeuf braisé au porto et au fromage bleu",
-  "page": null,
-  "categorie": "Pâte, Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7586.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5596-pappardelles-au-boeuf-braise-au-porto-et-au-fromage-bleu",
-  "ingredients": [
-    "454 g (1 lb) de palette de boeuf sans os et dégraissée, coupée en dés",
-    "30 ml (2 c. à soupe) de beurre",
-    "1 oignon, haché",
-    "2 gousses d'ail, hachées",
-    "250 ml (1 tasse) de porto",
-    "500 ml (2 tasses) de bouillon de boeuf",
-    "3 dattes séchées, dénoyautées et coupées en dés",
-    "sel et poivre",
-    "375 g (3/4 lb) de pappardelles",
-    "375 ml (1 1/2 tasse) de mini-roquette émincée",
-    "30 ml (2 c. à soupe) de beurre froid coupé en dés",
-    "85 g (3 oz) de fromage bleu émietté (Ciel de Charlevoix, Bleu Bénédictin, Bleu d'Élizabeth, etc.)",
-    "45 ml (3 c. à soupe) de noix de Grenoble, grillées et concassées"
-  ]
-},
-{
   "id": 19969,
   "livreId": 146,
   "titre": "Sauce au vin rouge",
@@ -18638,39 +17601,6 @@
   ]
 },
 {
-  "id": 19971,
-  "livreId": 146,
-  "titre": "Pad See Ew",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Pâte",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7604.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pad-see-ew/",
-  "ingredients": [
-    "200g de bœuf (ou protéine au choix) – coupé en tranches minces",
-    "1 c. à table de sauce soya claire",
-    "1 c. à thé de sucre",
-    "1/2 c. à thé de bicarbonate de soude",
-    "3 gousses d'ail – hachées",
-    "5 branches de brocoli chinois (Gai Lan)",
-    "1 œuf",
-    "1/2 paquet (225g) de nouilles de riz séchées (larges)",
-    "Environ 3 c. à table d'huile végétale pour le sauté",
-    "sauce - 1 c. à table d'eau chaude",
-    "sauce - 1 c. à table de sucre",
-    "sauce - 2 c. à table de sauce d'huîtres (marque Panda)",
-    "sauce - 1 1/2 c. à thé de sauce soya foncée",
-    "sauce - 2 c. à thé de sauce soya claire",
-    "sauce - 2 c. à thé de sauce soya thaïlandaise Golden Mountain",
-    "sauce - 2 c. à thé de sauce soya sucrée",
-    "sauce - 1/2 c. à thé de vinaigre de riz",
-    "sauce - 1/4 c. à thé d'huile de sésame"
-  ]
-},
-{
   "id": 19972,
   "livreId": 146,
   "titre": "Sauce romarin-dijon pour agneau",
@@ -18690,40 +17620,6 @@
     "125 mL (1/2 tasse) de vin rouge",
     "500 mL (2 tasses) de bouillon de bœuf, de préférence à faible teneur en sodium",
     "30 mL (2 c. à soupe) de moutarde de Dijon"
-  ]
-},
-{
-  "id": 19973,
-  "livreId": 146,
-  "titre": "Nouilles Singapour",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Vermicelles de riz",
-  "image": "IMG_7614.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nouilles-singapour/",
-  "ingredients": [
-    "200g de vermicelles de riz (le plus fin possible)",
-    "12 crevettes",
-    "250g de porc char siu – coupé petites tranches",
-    "3 oeufs",
-    "1 poivron rouge – coupé en petits morceaux de 2 cm",
-    "15-20 pois mange-tout – coupés en biseaux",
-    "4 feuilles de chou nappa",
-    "1/2 oignon – coupé en tranches",
-    "1/2 oignon – haché très finement",
-    "1 échalote française – hachée très finement",
-    "3 gousses d'ail – hachées très finement",
-    "1 c. à table de poudre de curry",
-    "1/4 c. à thé de curcuma",
-    "1 c. à thé de poudre de chili (optionnel)",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de sucre",
-    "2 c. à table de sauce soya claire",
-    "2 c. à table de shaoxing",
-    "huile végétale – pour le sauté"
   ]
 },
 {
@@ -18828,37 +17724,6 @@
   ]
 },
 {
-  "id": 19979,
-  "livreId": 146,
-  "titre": "Osso buco à la méditerranéenne de Jérôme Ferrer",
-  "page": null,
-  "categorie": "Veau",
-  "ingredientPrincipal": "Veau",
-  "image": "IMG_7638.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1837/osso-buco-mediterraneenne",
-  "ingredients": [
-    "4 à 6 jarrets de veau",
-    "Au goût huile d'olive",
-    "2 oignons",
-    "2 carottes",
-    "1 céleri",
-    "2 tasses vin blanc",
-    "1 thym",
-    "1 feuille de laurier",
-    "3 c. à soupe pâte de tomates",
-    "6 tomates",
-    "4 tasses eau",
-    "4 gousses d'ail",
-    "3 c. à soupe basilic frais",
-    "1 citron, le zeste seulement",
-    "3 c. à soupe parmesan",
-    "Au goût sel et poivre"
-  ]
-},
-{
   "id": 19981,
   "livreId": 146,
   "titre": "Sauce Worcestershire maison",
@@ -18918,31 +17783,6 @@
     "125 ml (1/2 tasse) de miel",
     "1 pincée garam masala",
     "30 ml (2 c. à soupe) de jus de citron"
-  ]
-},
-{
-  "id": 19986,
-  "livreId": 146,
-  "titre": "Pain challah",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_7669.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/9217-pain-challah",
-  "ingredients": [
-    "415 g (2 3/4 tasses) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de sel",
-    "180 ml (3/4 tasse) d'eau tiède",
-    "40 g (3 c. à soupe) de sucre",
-    "5 ml (1 c. à thé) de levure instantanée",
-    "1 œuf",
-    "1 jaune d'œuf",
-    "45 ml (3 c. à soupe) d'huile végétale",
-    "1 blanc d'œuf, battu",
-    "10 ml (2 c. à thé) de graines de sésame"
   ]
 },
 {
@@ -19076,48 +17916,6 @@
   ]
 },
 {
-  "id": 19996,
-  "livreId": 146,
-  "titre": "Nid d'oiseau au poulet",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7713.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nid-doiseau-nid-damour-au-poulet/",
-  "ingredients": [
-    "marinade - 250-300g de poulet (poitrine ou haut de cuisse)",
-    "marinade - 1/2 c. à thé de sauce soya claire",
-    "marinade - 1 c. à thé de sauce aux huîtres",
-    "marinade - 1/2 c. à thé de vin shaoxing",
-    "marinade - 1/2 c. à thé d'huile végétale",
-    "marinade - 1 gousse d'ail hâchée",
-    "marinade - 1/8 c. à thé de poivre noir",
-    "nid d'oiseau - Nouilles pour soupe wonton (aux oeufs)",
-    "nid d'oiseau - Huile végétale pour la friture",
-    "sauce principale - 2 1/4 de tasse de bouillon de poulet (tiède ou froid)",
-    "sauce principale - 2 c. à table de fécule de patate",
-    "sauce principale - 1/2 c. à table de sauce d'huîtres",
-    "sauce principale - 1/8 c. à thé de poivre noir",
-    "sauce sauté - 1/4 de tasse de bouillon de poulet",
-    "sauce sauté - 1 c. à table de sauce soya claire",
-    "sauce sauté - 1 c. à table de sauce d'huîtres",
-    "sauce sauté - 1/2 c. à thé de sucre",
-    "sauce sauté - 1 c. à thé de fécule de patate",
-    "légumes - 1/2 tête de brocoli (morceaux de 1-2 pouces)",
-    "légumes - 1/2 poivron rouge (carrés de 1 pouce)",
-    "légumes - 1 carotte moyenne (tranches de 1/4 de pouce coupées en biseau)",
-    "légumes - 1/2 oignon jaune (couper en gros dés)",
-    "légumes - 6-7 champignons blancs (couper en 4 morceaux égaux)",
-    "légumes - 4 bébés bok choy (séparer la feuille de la tige, couper la tige en 3 ou 4)",
-    "légumes - 1/2 conserve de bébé maïs (couper en deux)",
-    "légumes - 1/2 c. à thé d'ail hâché",
-    "garniture - 1/2 c. à thé d'huile de sésame"
-  ]
-},
-{
   "id": 19997,
   "livreId": 146,
   "titre": "Soupe aux lentilles et aux poivrons rouges",
@@ -19248,28 +18046,6 @@
   ]
 },
 {
-  "id": 20003,
-  "livreId": 146,
-  "titre": "Pain maison comme à la boulangerie",
-  "page": null,
-  "categorie": "Pains",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_7749.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lapetitebette.com/pain-maison-comme-a-la-boulangerie/",
-  "ingredients": [
-    "pain - 600 gr farine soit 100% farine blanche non blanchie ou combinaison farine blanche + farine intégrale ou épautre, kamut, seigle, etc (ratio suggéré : 500g de farine blanche pour 50g de farine de seigle et 50g de farine de blé intégrale)",
-    "pain - 12 gr de sel",
-    "pain - 400 gr d'eau filtrée (sans chlore)",
-    "pain - 150 gr de levain maison",
-    "levain - 20g de levain chef",
-    "levain - 75g de farine (blanche non blanchie T65 dans mon cas)",
-    "levain - 75g d'eau"
-  ]
-},
-{
   "id": 20008,
   "livreId": 146,
   "titre": "Sauce tartare à 5 ingrédients",
@@ -19396,36 +18172,6 @@
   ]
 },
 {
-  "id": 20021,
-  "livreId": 146,
-  "titre": "Naans farcis à la viande",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_7836.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cuisineenfolie.com/2020/11/11/naans-farcis-a-la-viande/",
-  "ingredients": [
-    "pâte - 20 g de levure fraîche de boulanger",
-    "pâte - 100 ml d'eau tiède",
-    "pâte - 80 g de yaourt grec",
-    "pâte - 1 c. à soupe d'huile",
-    "pâte - 500 g de farine",
-    "pâte - 1 c. à café de sel",
-    "pâte - 1 c. à soupe de sucre",
-    "farce - 1 gousse d'ail",
-    "farce - 1 oignon",
-    "farce - 1 poivron rouge",
-    "farce - 250 g de boeuf haché",
-    "farce - 1/2 c. à café de coriandre en poudre",
-    "farce - 1 c. à soupe de garam massala",
-    "farce - 1 c. à soupe de coriandre fraîche finement ciselée",
-    "farce - sel"
-  ]
-},
-{
   "id": 20022,
   "livreId": 146,
   "titre": "Sichuan Spicy Wonton In Chili Oil (红油抄手)",
@@ -19483,47 +18229,6 @@
     "2 c. à table de sucre",
     "7 c. à table de jus de lime (entre 4 et 6 limes)",
     "optionnel - nouilles aux œufs, nouilles de riz, riz, coriandre"
-  ]
-},
-{
-  "id": 20028,
-  "livreId": 146,
-  "titre": "Pad thaï",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Crevettes",
-  "image": "app-complete-2/IMG_7871.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pad-thai/",
-  "ingredients": [
-    "sauce - 35g de sucre de palme (3 c. à table compactes)",
-    "sauce - 3 c. à table d'eau",
-    "sauce - 4 c. à table de concentré de tamarin",
-    "sauce - 2 c. à table de sauce de poisson",
-    "marinade des crevettes - 25 petites crevettes (ou quantité selon vos préférences)",
-    "marinade des crevettes - 1 petite échalote française hachée",
-    "marinade des crevettes - 1/8 c. à thé de sel",
-    "marinade des crevettes - 1/2 c. à thé de sucre",
-    "pad thaï - 225g de vermicelles de riz medium, à tremper pendant 1 heure dans de l'eau tiède",
-    "pad thaï - 20g de crevettes séchées, hachées finement",
-    "pad thaï - 3 gousses d'ail hachées finement",
-    "pad thaï - 2 échalotes françaises coupées grossièrement",
-    "pad thaï - 100g de tofu pressé, coupé en petits cubes",
-    "pad thaï - 30g de radis sucrés préservés, hachés finement",
-    "pad thaï - poudre de chili (quantité au goût)",
-    "pad thaï - huile végétale",
-    "pad thaï - 12 crevettes (ou quantité selon vos préférences)",
-    "pad thaï - 2 oeufs",
-    "pad thaï - 2 1/2 tasses de fèves germées",
-    "pad thaï - 12 tiges de ciboulettes à l'ail, coupées en morceaux de 2 pouces",
-    "pad thaï - 3 c. à table d'arachides rôties, broyées",
-    "pad thaï - 1 lime",
-    "garniture - poudre de chili",
-    "garniture - arachides rôties",
-    "garniture - fèves germées",
-    "garniture - ciboulette à l'ail"
   ]
 },
 {
@@ -19937,39 +18642,6 @@
   ]
 },
 {
-  "id": 20056,
-  "livreId": 146,
-  "titre": "Nouilles Lo Mein au poulet",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8014.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nouilles-lo-mein-au-poulet/",
-  "ingredients": [
-    "marinade - 3 poitrines de poulet",
-    "marinade - 1 1/2 c. à thé de sucre",
-    "marinade - 1 1/2 c. à thé de sauce soya claire",
-    "marinade - 1/2 c. à thé d'huile de sésame",
-    "sauté - 6 gousses d'ail hachées",
-    "sauté - 40 g de gingembre haché",
-    "sauté - 2 carottes moyennes coupées en juliennes",
-    "sauté - 3-4 bok choy, tronc séparé de la feuille et coupé en morceaux",
-    "sauté - 1 gros oignon jaune (ou 2 petits), coupé en tranches de 1 cm de large",
-    "sauté - 4 branches d'oignons verts coupées en rondelles",
-    "sauté - 600 g de nouilles aux oeufs fraîches (nouilles Shanghai petite, ou linguinis ou spaghettis)",
-    "sauce - 150 ml de bouillon de poulet",
-    "sauce - 6 c. à table (90 ml) de sauce d'huîtres",
-    "sauce - 2 c. à table (30 ml) de sauce soya claire",
-    "sauce - 5 c. à thé (25 ml) de sauce soya foncée",
-    "sauce - 1 1/2 c. à thé de fécule de maïs",
-    "sauce - 1 c. à table de sucre",
-    "sauce - 2 c. à thé d'huile de sésame"
-  ]
-},
-{
   "id": 20058,
   "livreId": 146,
   "titre": "Sauce de poisson nuoc mam",
@@ -20011,33 +18683,6 @@
     "5 ml (1 c. à thé) de poudre d'oignons",
     "60 ml (1/4 de tasse) d'huile d'olive",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 20060,
-  "livreId": 146,
-  "titre": "Minis brochettes de poulet teriyaki",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8029.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/minis-brochettes-de-poulet-teriyaki/",
-  "ingredients": [
-    "marinade - 350 g de hauts de cuisses de poulet désossés",
-    "marinade - 1 1/2 c. à thé (5 g) de gingembre haché finement",
-    "marinade - 3 1/2 c. à table de sauce soya kikkoman",
-    "marinade - 3 c. à table de saké",
-    "marinade - 2 1/2 c. à table de mirin",
-    "marinade - 1 1/2 c. à table de miel",
-    "marinade - 1 c. à table de sucre",
-    "marinade - 2 c. à thé de sauce soya sucrée",
-    "marinade - 1 c. à thé de fécule de maïs",
-    "accompagnement - Riz jasmin",
-    "accompagnement - Oignons verts, coupés en rondelles",
-    "accompagnement - Graines de sésame"
   ]
 },
 {
@@ -20337,28 +18982,6 @@
   ]
 },
 {
-  "id": 20086,
-  "livreId": 146,
-  "titre": "Muffins anglais maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_8140.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ellemijotequelquechose.com/muffins-anglais-maison/",
-  "ingredients": [
-    "1 sachet de levure de boulanger",
-    "160 ml de lait tiède",
-    "1 c. à thé de sucre",
-    "250 g de farine",
-    "40 g de beurre coupé en petits morceaux",
-    "0,5 c. à thé de sel",
-    "un peu de semoule"
-  ]
-},
-{
   "id": 20088,
   "livreId": 146,
   "titre": "Petits pains ultra moelleux au tangzhong (pour hamburgers)",
@@ -20406,53 +19029,6 @@
   ]
 },
 {
-  "id": 20098,
-  "livreId": 146,
-  "titre": "Pain blanc tangzhong pas à pas",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Omis - non fourni",
-  "ingredients": [
-    "Tangzhong - 16 g farine",
-    "Tangzhong - 80 g eau",
-    "230 g farine",
-    "5 g sel",
-    "4 g levure",
-    "25 g sucre",
-    "100 g lait",
-    "20 g œuf",
-    "20 g beurre"
-  ]
-},
-{
-  "id": 20099,
-  "livreId": 146,
-  "titre": "Pain Gumbo",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Bœuf haché",
-  "image": "app-complete-2/IMG_8191.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/petits-pains-fourres-du-temps-des-fetes/",
-  "ingredients": [
-    "2 lb de bœuf haché",
-    "1 oignon haché finement",
-    "1 gousse d'ail émincée",
-    "1 boîte de soupe Poulet et gumbo de Campbell's",
-    "1 cuillère à soupe de moutarde en poudre",
-    "1/2 tasse (125 ml) de sauce chili",
-    "1 cuillère à soupe de sauce Worcestershire",
-    "Des petits pains à salade"
-  ]
-},
-{
   "id": 20100,
   "livreId": 146,
   "titre": "Velouté de carottes aux dattes",
@@ -20479,52 +19055,6 @@
     "15 ml sel",
     "Poivre noir",
     "Crème 35%"
-  ]
-},
-{
-  "id": 20101,
-  "livreId": 146,
-  "titre": "Pains suisses",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Crème pâtissière",
-  "image": "app-complete-2/IMG_8199.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.iletaitunefoislapatisserie.com/2013/05/pains-suisses.html",
-  "ingredients": [
-    "250 g de farine",
-    "5 g de sel",
-    "25 g de sucre",
-    "10 g de levure fraîche",
-    "150 g d'œufs entiers (environ 3 œufs)",
-    "100 g de beurre mou",
-    "350 g de crème pâtissière",
-    "100 g de pépites de chocolat",
-    "Jaune d'œuf ou lait pour la dorure"
-  ]
-},
-{
-  "id": 20106,
-  "livreId": 146,
-  "titre": "Muffins anglais au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Levain",
-  "image": "app-complete-2/IMG_8221.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.byacb4you.com/muffins-anglais-au-levain.html",
-  "ingredients": [
-    "150 ml de lait",
-    "100 g de levain liquide",
-    "1 œuf",
-    "1 c. à café de sel",
-    "375 g de farine T65",
-    "50 g de beurre doux",
-    "Semoule (ou farine) de maïs, pour saupoudrer"
   ]
 },
 {
@@ -20561,35 +19091,6 @@
     "Salsa - Jus de lime au goût",
     "Salsa - 1 c. à soupe de piment jalapeño (facultatif)",
     "Tortillas de maïs, assez pour le nombre de convives"
-  ]
-},
-{
-  "id": 20111,
-  "livreId": 146,
-  "titre": "Pain hamburger maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_8247.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Omis - non fourni",
-  "ingredients": [
-    "Tangzhong - 20 g (2 c. à soupe) de farine tout usage non blanchie",
-    "Tangzhong - 30 g (2 c. à soupe) d'eau",
-    "Tangzhong - 60 g (4 c. à soupe) de lait",
-    "Pain - Tout le tangzhong tiédi",
-    "Pain - 120 g (1/2 tasse) de lait tiède",
-    "Pain - 9 g (1 c. à soupe) de levure instantanée",
-    "Pain - 320 g (2 1/2 tasses) de farine tout usage non blanchie",
-    "Pain - 7 g (1 1/2 c. à thé) de sel de mer fin",
-    "Pain - 15 g (1 c. à soupe) de sucre",
-    "Pain - 1 œuf entier",
-    "Pain - 1 jaune d'œuf",
-    "Pain - 45 g de beurre non salé mou",
-    "Dorure (optionnel) - 1 blanc d'œuf + 1 c. à soupe d'eau + 1 pincée de sel",
-    "Dorure (optionnel) - Graines de sésame"
   ]
 },
 {
@@ -20731,45 +19232,6 @@
     "1/4 cuillère à thé de thym séché",
     "1/2 cuillère à thé de jus de citron frais",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 20126,
-  "livreId": 146,
-  "titre": "Pain Piadina, pain maison à sandwich, facile, rapide et sans levure",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_8314.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://lapetitebette.com/recipe/pain-piadina-sans-levure/",
-  "ingredients": [
-    "250 g (2 tasses) de farine 00 ou farine tout-usage",
-    "45 ml (3 c. à soupe) d'huile d'olive de beurre ou de saindoux",
-    "5 g (1 c. à thé) de sel",
-    "125 ml (1/2 tasse) d'eau"
-  ]
-},
-{
-  "id": 20127,
-  "livreId": 146,
-  "titre": "Pain au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_8318.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/tele/ricardo/site/complements/recette/3916/pain-au-levain-antoine-cote-robitaille-levure",
-  "ingredients": [
-    "500 g de farine à pain ou de farine tout usage",
-    "7 g (1 1/2 c. à thé) de sel",
-    "375 g d'eau reposée",
-    "75 g (1/3 tasse) de levain rafraîchi",
-    "Farine de riz blanc pour saupoudrer"
   ]
 },
 {
@@ -21096,93 +19558,6 @@
     "30 ml (2 c. à soupe) de beurre, fondu",
     "1,5 litre (6 tasses) de mâche",
     "60 ml (1/4 tasse) de copeaux de parmigiano reggiano"
-  ]
-},
-{
-  "id": 20164,
-  "livreId": 146,
-  "titre": "Pad thaï aux crevettes et au citron vert",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "app-complete-2/IMG_8466.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/668-pad-thai-aux-crevettes-et-au-citron-vert",
-  "ingredients": [
-    "225 g (1/2 lb) de nouilles de riz d'environ 1/2 cm (1/4 po) de large",
-    "3 litres (12 tasses) d'eau bouillante salée",
-    "10 ml (2 c. à thé) de cassonade",
-    "30 ml (2 c. à soupe) de sauce de poisson (nuoc-mâm)",
-    "30 ml (2 c. à soupe) de sauce soya",
-    "Le jus de 2 limes",
-    "3 oeufs, légèrement battus",
-    "60 ml (1/4 tasse) d'huile d'arachide",
-    "340 g (3/4 lb) de crevettes décortiquées et déveinées",
-    "2 gousses d'ail, hachées finement",
-    "30 ml (2 c. à soupe) de gingembre frais, pelé et haché finement",
-    "625 ml (2 1/2 tasses) de chou chinois émincé finement",
-    "3 oignons verts, émincés en biseaux",
-    "Tabasco",
-    "125 ml (1/2 tasse) de coriandre fraîche ciselée",
-    "60 ml (1/4 tasse) d'arachides, grillées et concassées",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20165,
-  "livreId": 146,
-  "titre": "Omelette au vieux cheddar et aux pommes, bacon croustillant épicé",
-  "page": null,
-  "categorie": "Dejeuner",
-  "ingredientPrincipal": "Oeufs",
-  "image": "app-complete-2/IMG_8479.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/353-omelette-au-vieux-cheddar-et-aux-pommes-bacon-croustillant-epice",
-  "ingredients": [
-    "6 tranches de bacon",
-    "5 ml (1 c. à thé) de moutarde de Dijon",
-    "10 ml (2 c. à thé) de sirop d'érable",
-    "1 pincée de poivre de Cayenne",
-    "Poivre",
-    "2 pommes Cortland, pelées et le coeur enlevé, coupées en quartiers",
-    "45 ml (3 c. à soupe) de beurre",
-    "6 oeufs, légèrement battus",
-    "Sel et poivre",
-    "150 ml (2/3 tasse) de vieux cheddar, râpé",
-    "30 ml (2 c. à soupe) de noix de Grenoble",
-    "Ciboulette ciselée, pour la garniture"
-  ]
-},
-{
-  "id": 20169,
-  "livreId": 146,
-  "titre": "Morue poêlée au gingembre, courgette et avocat",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Morue",
-  "image": "app-complete-2/IMG_8496.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7697-morue-poelee-au-gingembre-courgette-et-avocat",
-  "ingredients": [
-    "675 g (1 1/2 lb) de filet de morue, coupé en 4 pavés",
-    "4 tranches de gingembre frais",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de beurre",
-    "180 ml (3/4 tasse) de bouillon de poulet",
-    "30 ml (2 c. à soupe) de sauce soya",
-    "15 ml (1 c. à soupe) de jus de lime",
-    "15 ml (1 c. à soupe) de cassonade",
-    "2,5 ml (1/2 c. à thé) de sambal oelek",
-    "1 courgette, coupée en rubans à la mandoline",
-    "1 avocat, coupé en dés et arrosé de jus de lime",
-    "1 oignon vert, émincé",
-    "10 g (1/4 tasse) de feuilles de coriandre"
   ]
 },
 {
