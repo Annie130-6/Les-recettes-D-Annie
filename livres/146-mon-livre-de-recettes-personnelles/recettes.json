@@ -13013,34 +13013,6 @@
   ]
 },
 {
-  "id": 19491,
-  "livreId": 146,
-  "titre": "Rollatini aux aubergines",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Legumes",
-  "ingredientPrincipal": "Aubergine",
-  "image": "IMG_5694.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/vegetables/eggplant-rollatini/",
-  "ingredients": [
-    "1 ou 2 aubergines selon la taille",
-    "30 ml de sel (pour éliminer l'humidité de l'aubergine)",
-    "250 ml d'huile d'olive à l'ail (ou huile d'olive ordinaire)",
-    "450 g de fromage mozzarella ferme",
-    "450 g de fromage ricotta",
-    "1 œuf",
-    "60 ml de tomates séchées, finement hachées",
-    "60 ml de persil, finement haché",
-    "22 ml d'ail, haché",
-    "zeste de 1 citron",
-    "poivre noir fraîchement moulu, au goût",
-    "sauce marinara (pour la superposition et le service)",
-    "parmesan râpé ou parmesan reggiano (pour garniture)"
-  ]
-},
-{
   "id": 19493,
   "livreId": 146,
   "titre": "Ricotta maison à partir de petit lait",
@@ -13473,31 +13445,6 @@
     "2 branches de thym citronné",
     "1 branche de romarin",
     "1 petite botte de persil, grossièrement haché"
-  ]
-},
-{
-  "id": 19532,
-  "livreId": 146,
-  "titre": "Salade de betteraves, mangue et burrata avec pignons de pin rôtis et vinaigrette balsamique",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "betteraves",
-  "image": "IMG_5890.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/share/p/5hRTgWztYG5TZXze/",
-  "ingredients": [
-    "2 betteraves moyennes, rôties et coupées en dés",
-    "1 mangue mûre, coupée en dés",
-    "1 boule de fromage burrata",
-    "1/4 tasse de noix de pin, grillées",
-    "Feuilles de basilic frais, pour la garniture",
-    "Feuilles d'origan fraîches, pour la garniture",
-    "vinaigrette balsamique - 3 c. à soupe de vinaigre balsamique",
-    "vinaigrette balsamique - 2 c. à soupe d'huile d'olive extra-vierge",
-    "vinaigrette balsamique - 1 c. à thé de miel",
-    "vinaigrette balsamique - Sel et poivre, au goût"
   ]
 },
 {
@@ -14239,32 +14186,6 @@
   "categorie": "Chef Jean-Pierre, Recette iles turquoise, Legumes"
 },
 {
-  "id": 19605,
-  "livreId": 146,
-  "titre": "Salade d'amour",
-  "ingredients": [
-    "vinaigrette - 1 gousse d'ail, hachée",
-    "vinaigrette - 2 tranches de gingembre frais",
-    "vinaigrette - 75 ml (1/3 tasse) d'huile d'olive",
-    "vinaigrette - 75 ml (1/3 tasse) de sauce soya réduite en sel",
-    "vinaigrette - 15 ml (1 c. à soupe) de miel",
-    "salade - 300 g (2 tasses) de riz étuvé cuit, froid",
-    "salade - 225 g (½ lb) de fèves germées",
-    "salade - 3 branches de céleri, coupées en dés",
-    "salade - 1 poivron rouge, épépiné et coupé en dés",
-    "salade - 140 g (6 tasses) de bébés épinards frais",
-    "salade - 225 g (½ lb) de champignons blancs, émincés",
-    "salade - 65 g (½ tasse) de noix de cajou, grillées et concassées",
-    "salade - 45 g (1/3 tasse) de raisins secs",
-    "salade - 30 ml (2 c. à soupe) de persil plat ciselé"
-  ],
-  "statut": "Indexé",
-  "note": 3,
-  "image": "IMG_6225.png",
-  "source": "https://www.ricardocuisine.com/recettes/7206-salade-d-amour",
-  "page": null
-},
-{
   "id": 19608,
   "livreId": 146,
   "titre": "Gâteau quatre-quarts au citron et graines de pavot",
@@ -14574,17 +14495,6 @@
   "note": 2,
   "page": null,
   "statut": "Indexé"
-},
-{
-  "id": 19651,
-  "livreId": 146,
-  "titre": "Salade de chou crémeuse parfaite - Chef Jean-Pierre",
-  "ingredients": [],
-  "note": 0,
-  "image": "IMG_6431.png",
-  "source": "https://chefjeanpierre.com/recipes/side-dishes/creamy-coleslaw/",
-  "page": null,
-  "statut": "À indexer"
 },
 {
   "id": 19657,
@@ -15118,51 +15028,6 @@
   "favori": false
 },
 {
-  "id": 19702,
-  "livreId": 146,
-  "titre": "Salade de boeuf à la mangue",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredients": [
-    "4 biftecks de surlonge épais (ou 675 g/1 1/2 lb de bavette de boeuf)",
-    "1 grosse mangue, pelée et coupée en fins quartiers",
-    "75 ml (1/3 tasse) de noix de cajou grillées, concassées grossièrement",
-    "60 ml (1/4 tasse) de coriandre fraîche ciselée",
-    "60 ml (1/4 tasse) de basilic thaï ciselé",
-    "1 lime, le jus seulement",
-    "Huile d'olive, au goût",
-    "1 pincée de flocons de piment fort broyé",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6654.png",
-  "source": "https://www.ricardocuisine.com/recettes/6297-salade-de-boeuf-a-la-mangue",
-  "favori": false
-},
-{
-  "id": 19703,
-  "livreId": 146,
-  "titre": "Rosaces de saumon sur fenouil à la crème",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "1 gros bulbe de fenouil",
-    "30 ml (2 c. à soupe) de beurre",
-    "125 ml (1/2 tasse) de crème 15% champêtre",
-    "1 filet de saumon de 454 g",
-    "4 carrés de papier parchemin de 12,5 cm (5 po)",
-    "Sel et poivre",
-    "Oeufs de lompe noirs, pour décorer",
-    "Ciboulette, pour décorer"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6661.png",
-  "source": "https://www.ricardocuisine.com/recettes/418-rosaces-de-saumon-sur-fenouil-a-la-creme",
-  "favori": false
-},
-{
   "id": 19723,
   "livreId": 146,
   "titre": "Huîtres sur écailles, sauce exotique",
@@ -15337,29 +15202,6 @@
   "favori": false
 },
 {
-  "id": 19742,
-  "livreId": 146,
-  "titre": "Salade de chou",
-  "page": null,
-  "categorie": "Salade",
-  "ingredients": [
-    "125 ml (1/2 tasse) de mayonnaise",
-    "60 ml (1/4 tasse) de crème sure",
-    "30 ml (2 c. à soupe) de jus de cornichons à l'aneth",
-    "15 ml (1 c. à soupe) de sucre",
-    "1,5 litre (6 tasses) de chou vert émincé",
-    "2 oignons verts, émincés",
-    "1 carotte, pelée et râpée",
-    "1 cornichon à l'aneth, râpé",
-    "Sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6810.png",
-  "source": "https://www.ricardocuisine.com/recettes/5505-salade-de-chou",
-  "favori": false
-},
-{
   "id": 19748,
   "livreId": 146,
   "titre": "Soufflé au foie gras",
@@ -15495,33 +15337,6 @@
   "note": 0,
   "image": "IMG_6920.png",
   "source": "https://ici.radio-canada.ca/mordu/recettes/2649/sorbet-fraises",
-  "favori": false
-},
-{
-  "id": 19770,
-  "livreId": 146,
-  "titre": "Risotto au homard, au mascarpone et aux petits pois",
-  "page": null,
-  "categorie": "Poisson, Riz",
-  "ingredients": [
-    "Au goût sel",
-    "1 d'environ 680 g (1 1/2 lb) de homard",
-    "105 ml (7 c. à soupe), divisé de beurre non salé",
-    "45 ml (3 c. à soupe) de huile végétale",
-    "1/2 blanc de poireau",
-    "1 ail",
-    "150 g (3/4 tasse) de riz arborio",
-    "60 ml (1/4 tasse) de vin blanc",
-    "125 ml (1/2 tasse) de petit pois surgelé",
-    "60 ml (1/4 tasse) de mascarpone",
-    "15 ml (1 c. à soupe) de persil",
-    "15 ml (1 c. à soupe) de ciboulette",
-    "Au goût sel et poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6928.png",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/7229/risotto-homard-mascarpone-pois",
   "favori": false
 },
 {
@@ -16672,40 +16487,6 @@
   ]
 },
 {
-  "id": 19909,
-  "livreId": 146,
-  "titre": "Salade à la mangue verte et au boeuf",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Salade",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7540.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/salade-a-la-mangue-verte-et-au-boeuf/",
-  "ingredients": [
-    "175 g boeuf (oeil de ronde)",
-    "2 c. à thé d'huile de canola",
-    "1 c. à thé de sauce de poisson (marque des 3 crabes)",
-    "1 c. à thé de sucre",
-    "1/2 c. à thé de bicarbonate de soude",
-    "1/8 c. à thé de poivre noir",
-    "3 c. à table de sucre",
-    "2 1/2 c. à table de sauce de poisson (marque des 3 crabes)",
-    "2 c. à table d'eau",
-    "1-2 piment thaï",
-    "1 gousse d'ail hachée finement",
-    "2 c. à thé de jus de lime",
-    "500 g mangues vertes (pas mûres)",
-    "80 g poivron rouge",
-    "50 g carotte",
-    "15 g coriandre vietnamienne (Rau Ram)",
-    "7 g coriandre",
-    "arachides grillées non-salées, broyées (garniture)",
-    "chips de crevettes ou de crabe (accompagnement)"
-  ]
-},
-{
   "id": 19910,
   "livreId": 146,
   "titre": "Ailes de poulet frit sauce au chili-tamarin",
@@ -16733,43 +16514,6 @@
     "60 ml (1/4 de tasse) de jus de tamarin",
     "65 grammes (1/2 tasse) de farine de riz",
     "1 l d'huile végétale"
-  ]
-},
-{
-  "id": 19914,
-  "livreId": 146,
-  "titre": "Riz frit chinois",
-  "page": null,
-  "categorie": "Asiatique, Riz",
-  "ingredientPrincipal": "Riz",
-  "image": "IMG_7563.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/riz-frit-chinois/",
-  "ingredients": [
-    "marinade du poulet - 2 poitrines de poulet, coupées en lanières minces",
-    "marinade du poulet - 2 gousses d'ail hachées finement",
-    "marinade du poulet - 1 c. à table gingembre haché finement",
-    "marinade du poulet - 1 c. à table vin de shaoxing",
-    "marinade du poulet - 2 c. à table sauce d'huîtres",
-    "marinade du poulet - 1 c. à thé d'huile de sésame",
-    "sauce pour le riz - 3 c. à table sauce soya claire",
-    "sauce pour le riz - 3 c. à table vin de shaoxing",
-    "sauce pour le riz - 2 c. à thé sucre",
-    "sauce pour le riz - 2 c. à table sauce d'huîtres",
-    "sauce pour le riz - 1 c. à thé d'huile de sésame",
-    "sauce pour le riz - 1/4 c. à thé poivre noir",
-    "sauce pour le riz - sel au goût",
-    "riz frit - 6 tasses de riz cuit (cuit la veille si possible)",
-    "riz frit - 4 oeufs",
-    "riz frit - 2 saucisses chinoises, coupées en petits morceaux",
-    "riz frit - 1 moyenne carotte, coupée en petits dés",
-    "riz frit - 1/2 tasse de pois congelés",
-    "riz frit - 1 petit oignon jaune, coupé en dés",
-    "riz frit - 3 gousses d'ail, hachées grossièrement",
-    "riz frit - 1 branche d'oignon vert (échalote), coupée en rondelles",
-    "riz frit - 2 c. à thé d'huile de sésame"
   ]
 },
 {
@@ -16885,32 +16629,6 @@
     "5 ml (1 c. à thé) de grains de poivre mélangés, moulus",
     "1 ml (1/4 c. à thé) d'anis étoilé, moulu",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 19922,
-  "livreId": 146,
-  "titre": "Rôti de porc froid au gingembre",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7598.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8632-roti-de-porc-froid-au-gingembre",
-  "ingredients": [
-    "1 rôti de 1 kg (2,2 lb) de longe de porc désossé non ficelé",
-    "75 ml (1/3 tasse) d'huile d'olive",
-    "4 échalotes françaises, hachées",
-    "30 ml (2 c. à soupe) de gingembre frais râpé",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "30 ml (2 c. à soupe) de sirop d'érable",
-    "1 ml (1/4 c. à thé) de sel",
-    "30 ml (2 c. à soupe) de ciboulette ciselée",
-    "30 ml (2 c. à soupe) de persil plat ciselé",
-    "125 ml (1/2 tasse) de mayonnaise",
-    "15 ml (1 c. à soupe) de moutarde de Dijon"
   ]
 },
 {
@@ -17401,75 +17119,6 @@
   ]
 },
 {
-  "id": 19957,
-  "livreId": 146,
-  "titre": "Salade à la mangue verte et au boeuf",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Salade",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_7540.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/salade-a-la-mangue-verte-et-au-boeuf/",
-  "ingredients": [
-    "marinade - 175 g boeuf (oeil de ronde)",
-    "marinade - 2 c. à thé huile de canola",
-    "marinade - 1 c. à thé sauce de poisson (marque des 3 crabes)",
-    "marinade - 1 c. à thé sucre",
-    "marinade - 1/2 c. à thé bicarbonate de soude",
-    "marinade - 1/8 c. à thé poivre noir",
-    "vinaigrette - 3 c. à table sucre",
-    "vinaigrette - 2 1/2 c. à table sauce de poisson (marque des 3 crabes)",
-    "vinaigrette - 2 c. à table eau",
-    "vinaigrette - 1-2 piment thaï",
-    "vinaigrette - 1 gousse d'ail (hachée finement)",
-    "vinaigrette - 2 c. à thé jus de lime",
-    "500 g mangues vertes (pas mûres)",
-    "80 g poivron rouge",
-    "50 g carotte",
-    "15 g coriandre vietnamienne (Rau Ram)",
-    "7 g coriandre",
-    "garniture - arachides grillées non-salées, broyées",
-    "accompagnement - chips de crevettes ou de crabe"
-  ]
-},
-{
-  "id": 19962,
-  "livreId": 146,
-  "titre": "Riz frit chinois",
-  "page": null,
-  "categorie": "Asiatique, Riz",
-  "ingredientPrincipal": "Riz",
-  "image": "IMG_7563.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/riz-frit-chinois/",
-  "ingredients": [
-    "marinade - 2 poitrines de poulet – coupées en lanières minces",
-    "marinade - 2 gousses d'ail hachées finement",
-    "marinade - 1 c. à table gingembre haché finement",
-    "marinade - 1 c. à table vin de shaoxing",
-    "marinade - 2 c. à table sauce d'huîtres",
-    "marinade - 1 c. à thé d'huile de sésame",
-    "sauce pour le riz - 3 c. à table sauce soya claire",
-    "sauce pour le riz - 3 c. à table vin de shaoxing",
-    "sauce pour le riz - 2 c. à thé sucre",
-    "6 tasses de riz cuit (cuit la veille si possible)",
-    "4 oeufs",
-    "2 saucisses chinoises – coupées en petits morceaux",
-    "1 moyenne carotte – coupée en petits dés",
-    "1/2 tasse de pois congelés",
-    "1 petit oignon jaune – coupé en dés",
-    "3 gousses d'ail – hachées grossièrement",
-    "1 branche d'oignon vert (échalote) – coupée en rondelles",
-    "2 c. à thé d'huile de sésame",
-    "1/4 c. à thé poivre noir",
-    "sel au goût"
-  ]
-},
-{
   "id": 19963,
   "livreId": 146,
   "titre": "Spare ribs sucrés à l'ail",
@@ -17572,32 +17221,6 @@
     "5 ml (1 c. à thé) de grains de poivre mélangés, moulus",
     "1 ml (1/4 c. à thé) d'anis étoilé, moulu",
     "sel et poivre"
-  ]
-},
-{
-  "id": 19970,
-  "livreId": 146,
-  "titre": "Rôti de porc froid au gingembre",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7599.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8632-roti-de-porc-froid-au-gingembre",
-  "ingredients": [
-    "1 rôti de 1 kg (2,2 lb) de longe de porc désossé non ficelé",
-    "75 ml (1/3 tasse) d'huile d'olive",
-    "4 échalotes françaises, hachées",
-    "30 ml (2 c. à soupe) de gingembre frais râpé",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "30 ml (2 c. à soupe) de sirop d'érable",
-    "1 ml (1/4 c. à thé) de sel",
-    "30 ml (2 c. à soupe) de ciboulette ciselée",
-    "30 ml (2 c. à soupe) de persil plat ciselé",
-    "125 ml (1/2 tasse) de mayonnaise",
-    "15 ml (1 c. à soupe) de moutarde de Dijon"
   ]
 },
 {
@@ -18723,35 +18346,6 @@
   "ingredients": []
 },
 {
-  "id": 20070,
-  "livreId": 146,
-  "titre": "Rouleaux impériaux",
-  "page": null,
-  "categorie": "Asiatique, Porc, Top 10 Daniel",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8076.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/rouleaux-imperiaux/",
-  "ingredients": [
-    "1 paquet de pâtes de rouleaux impériaux (8,5 po) : 20-24 feuilles",
-    "4 tasses de carottes rapées",
-    "120 g de nouilles de verre longkou (3 paquets de 40 g)",
-    "4 tasses de chou éminc é",
-    "300 g de porc haché mi-maigre",
-    "8 gros champignons shiitake séchés, coupés en brunoise",
-    "16 branches de coriandre émincées (sans les feuilles)",
-    "10 gousses d'ail hachées finement",
-    "1/2 c. à thé de poivre blanc",
-    "1/4 c. à thé de poivre noir",
-    "2 c. à table de sauce soya claire",
-    "2 c. à table de sucre",
-    "2 c. à thé de sel",
-    "1 oeuf"
-  ]
-},
-{
   "id": 20072,
   "livreId": 146,
   "titre": "Porc BBQ chinois (char siu)",
@@ -19529,35 +19123,6 @@
     "60 ml (1/4 tasse) de crème sure ou de yogourt nature",
     "30 ml (2 c. à soupe) de pesto aux tomates séchées du commerce",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 20161,
-  "livreId": 146,
-  "titre": "Salade de boeuf, de betteraves et de pommes de terre",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "app-complete-2/IMG_8462.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4788-salade-de-boeuf-de-betteraves-et-de-pommes-de-terre",
-  "ingredients": [
-    "30 ml (2 c. à soupe) de mayonnaise",
-    "30 ml (2 c. à soupe) de vinaigre de vin blanc",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "5 ml (1 c. à thé) de moutarde de Dijon",
-    "5 ml (1 c. à thé) de sirop d'érable",
-    "Sel et poivre",
-    "1 steak de contre-filet de 350 g (3/4 lb)",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "5 ml (1 c. à thé) de poivre noir concassé",
-    "500 ml (2 tasses) de pommes de terre grelots, cuites et coupées en deux",
-    "2 betteraves, cuites, pelées et coupées en tranches de 1 cm (1/2 po) d'épaisseur",
-    "30 ml (2 c. à soupe) de beurre, fondu",
-    "1,5 litre (6 tasses) de mâche",
-    "60 ml (1/4 tasse) de copeaux de parmigiano reggiano"
   ]
 },
 {
