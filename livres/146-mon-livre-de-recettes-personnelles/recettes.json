@@ -13941,29 +13941,6 @@
   ]
 },
 {
-  "id": 19499,
-  "livreId": 146,
-  "titre": "Côtes levées de boeuf barbecue au café",
-  "page": null,
-  "categorie": "Boeuf, Fumoir",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_5727.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.mafourchette.com/recettes/cotes-levees-de-boeuf-barbecue-au-cafe",
-  "ingredients": [
-    "1,6 kg de côtes de dos de boeuf",
-    "85 ml de sel",
-    "65 ml de grains de café torréfiés finement moulus",
-    "45 ml de poivre noir",
-    "30 ml de paprika",
-    "30 ml de poudre de chili",
-    "2 poignées de morceaux de bois pour fumer (chêne, hickory ou mesquite)",
-    "sauce barbecue (maison ou du commerce)"
-  ]
-},
-{
   "id": 19500,
   "livreId": 146,
   "titre": "Sauce à hot chicken maison",
@@ -14429,35 +14406,6 @@
   ]
 },
 {
-  "id": 19521,
-  "livreId": 146,
-  "titre": "Crème de champignons",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Soupe",
-  "ingredientPrincipal": "Champignons",
-  "image": "IMG_5842.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/mushroom-soup/",
-  "ingredients": [
-    "3 c. à soupe de beurre sucré",
-    "3 gros oignons hachés, environ 4 tasses",
-    "1 grand poireau coupé de 1/4\" d'épaisseur, environ 1 tasse, partie blanche et vert clair",
-    "2 grandes échalotes hachées",
-    "14 à 16 onces de baby Portobello et de champignons à boutons réguliers tranchés",
-    "3 c. à soupe de sauge, de thym ou de romarin hachés (si herbes sèches, utilisez SEULEMENT quelques cuillères à café)",
-    "1/2 tasse de persil haché",
-    "2 c. à soupe d'ail haché",
-    "36 onces de bœuf",
-    "60 onces de bouillon de poulet",
-    "1/4 tasse de vin de port",
-    "environ 1/2 tasse de fécule de maïs diluée dans 1/2 tasse d'eau ou tout ce dont vous avez besoin",
-    "1/2 à 1 tasse de crème à fouetter épaisse, en option",
-    "sel de cèpes ou sel régulier"
-  ]
-},
-{
   "id": 19522,
   "livreId": 146,
   "titre": "Recette facile de poulet frit",
@@ -14701,29 +14649,6 @@
   ]
 },
 {
-  "id": 19530,
-  "livreId": 146,
-  "titre": "Croissant Boulangerie pas à pas",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "farine",
-  "image": "IMG_5880.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtu.be/G5ScLaxpjII",
-  "ingredients": [
-    "500 g de farine T45",
-    "10 g de sel",
-    "65 g de sucre",
-    "14 g de levure sèche",
-    "40 g de beurre, température pièce",
-    "130 g d'eau",
-    "100 g de lait",
-    "Beurre de tourage 250 g (250 g de beurre + 25 g de farine)"
-  ]
-},
-{
   "id": 19531,
   "livreId": 146,
   "titre": "Faire la recette parfaite de sauce béarnaise",
@@ -14959,24 +14884,6 @@
     "2 œufs entiers",
     "2 tasses de chapelure Panko assaisonnée",
     "2 tasses d'huile de cuisson"
-  ]
-},
-{
-  "id": 19543,
-  "livreId": 146,
-  "titre": "Croquettes de pommes de terre à la façon McDonald's (mais meilleures)",
-  "page": null,
-  "categorie": "Dejeuner, Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_5944.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.joshuaweissman.com/post/mcdonald-s-hash-browns-but-better",
-  "ingredients": [
-    "2 lb (900 g) de pommes de terre russet, pelées et râpées",
-    "3,5 pintes (3,3 litres) de gras de canard",
-    "Sel au goût"
   ]
 },
 {
@@ -16534,27 +16441,6 @@
   "page": null
 },
 {
-  "id": 19618,
-  "livreId": 146,
-  "titre": "Crème brûlée au chocolat blanc, orange et framboise",
-  "ingredients": [
-    "2 tasses de crème épaisse",
-    "1 cuillère à soupe d'extrait de vanille pure ou 1 gousse de vanille",
-    "2 onces de chocolat blanc",
-    "4 jaunes d'œufs",
-    "1 pincée de sel",
-    "zeste d'une orange",
-    "4 cuillères à soupe de sucre, selon la douceur du chocolat",
-    "12 à 16 framboises",
-    "2 cuillères à soupe de sucre pour caraméliser le dessus"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6285.png",
-  "source": "https://chefjeanpierre.com/recipes/white-chocolate-orange-and-raspberry-creme-brulee/",
-  "page": null
-},
-{
   "id": 19619,
   "livreId": 146,
   "titre": "La mousse au chocolat parfaite : enseignée par un incroyable chef pâtissier français",
@@ -16639,41 +16525,6 @@
   "image": "IMG_6301.png",
   "source": null,
   "page": null
-},
-{
-  "id": 19626,
-  "livreId": 146,
-  "titre": "Côtes courtes de bœuf à l'asiatique",
-  "categorie": "Chef Jean-Pierre, Asiatique, Boeuf",
-  "ingredients": [
-    "6 à 8 côtes de bœuf",
-    "2 tasses de farine tout usage",
-    "1 c. à soupe de poudre d'ail",
-    "1 c. à soupe de poudre d'oignon",
-    "1 c. à soupe de gingembre en poudre",
-    "sel et poivre",
-    "4 c. à soupe de beurre clarifié ou d'huile de cuisson",
-    "2 oignons coupés en gros morceaux",
-    "1 poivron rouge coupé en dés de 1/2 pouce",
-    "2 tasses de carottes coupées en tranches de 1/2 pouce",
-    "2 tasses de céleri coupées en morceaux de 1/2 pouce",
-    "6 à 8 gousses d'ail entières",
-    "2 c. à soupe de Mirin (vin de riz de cuisson sucré)",
-    "2 c. à soupe de vinaigre de riz",
-    "2 c. à soupe de sauce soja",
-    "2 c. à soupe de miel d'acacia",
-    "1/2 tasse d'orange concentrée",
-    "2 c. à café de gingembre rasé",
-    "6 à 8 tasses de bouillon de bœuf (ou assez pour couvrir les côtes)",
-    "2 oranges pour zester",
-    "1 grand Bok Choy ou 6 petits, coupés en morceaux",
-    "6 oignons verts coupés en tranches de 1/2 pouce"
-  ],
-  "source": "https://chefjeanpierre.com/beef-recipes/beef-short-ribs-asian-style/",
-  "image": "IMG_6327.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
 },
 {
   "id": 19627,
@@ -16843,24 +16694,6 @@
   ],
   "source": "https://chefjeanpierre.com/recipes/dessert/easy-chocolate-souffle-recipe/",
   "image": "IMG_6353.png",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19634,
-  "livreId": 146,
-  "titre": "Crème anglaise au chocolat blanc et à la vanille",
-  "categorie": "Chef Jean-Pierre, Dessert",
-  "ingredients": [
-    "2 tasses de crème épaisse",
-    "4 onces de chocolat blanc coupé en petits morceaux",
-    "1 c. à soupe d'extrait de vanille pure",
-    "2 c. à soupe de sucre",
-    "4 gros jaunes d'œufs"
-  ],
-  "source": "https://chefjeanpierre.com/recipes/white-chocolate-vanilla-creme-anglaise/",
-  "image": "IMG_6357.png",
   "note": 0,
   "page": null,
   "statut": "Indexé"
@@ -17334,26 +17167,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19658,
-  "livreId": 146,
-  "titre": "Crêpes fines à déjeuner",
-  "ingredients": [
-    "150 g (1 tasse) de farine tout usage non blanchie",
-    "30 ml (2 c. à soupe) de sucre",
-    "1 pincée de sel",
-    "2 oeufs",
-    "375 ml (1 1/2 tasse) de lait",
-    "2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "15 ml (1 c. à soupe) de beurre non salé, fondu",
-    "Beurre ramolli, pour la cuisson"
-  ],
-  "note": 4,
-  "image": "IMG_6464.png",
-  "source": "https://www.ricardocuisine.com/recettes/5864-crepes-fines-a-dejeuner",
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19659,
   "livreId": 146,
   "titre": "Ma sauce à pâtes préférée : fusion de sauce bolognaise et sauce pomodoro",
@@ -17641,26 +17454,6 @@
   ],
   "image": "IMG_6537.png",
   "source": "https://youtube.com/watch?v=0y5AzkeAb5M",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "livreId": 146,
-  "id": 19677,
-  "titre": "Crêpes maison",
-  "ingredients": [
-    "5,3 oz de farine tout usage (1 1/6 tasses US)",
-    "1,7 oz de sucre granulé (1/4 tasse US)",
-    "1/2 c. à thé de sel",
-    "œuf de 7 oz (environ 4 œufs)",
-    "1,7 oz de beurre non salé (fondu) (environ 4 c. à soupe)",
-    "17,6 oz de lait entier (2 tasses US)",
-    "1 c. à soupe de rhum foncé",
-    "du beurre fondu pour une poêle"
-  ],
-  "image": "IMG_6560.png",
-  "source": "https://pastryliving.com/how-to-make-amazing-crepes-at-home/",
   "note": 0,
   "page": null,
   "statut": "Indexé"
@@ -18909,29 +18702,6 @@
   "note": 0,
   "image": "IMG_6775.png",
   "source": "http://www.ricardocuisine.com/recettes/5058-quiche-lorraine-la-meilleure",
-  "favori": false
-},
-{
-  "id": 19736,
-  "livreId": 146,
-  "titre": "Crevette au curry de Wang",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "4 c. à table de curry rouge",
-    "2 c. à table d'huile",
-    "Sauce soya",
-    "Sucre",
-    "1 boîte de lait de coco",
-    "1 c. à table de sauce de poisson",
-    "1 piment rouge",
-    "4 c. à table de lait Carnation 2%",
-    "Coriandre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": null,
-  "source": null,
   "favori": false
 },
 {
@@ -20239,88 +20009,6 @@
   ]
 },
 {
-  "id": 19800,
-  "livreId": 146,
-  "titre": "Crevettes grillées vietnamiennes",
-  "page": null,
-  "categorie": "Asiatique, Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7069.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/crevettes-grillees-vietnamiennes/",
-  "ingredients": [
-    "32-40 crevettes (tailles 41-50)",
-    "45 g échalotes françaises (hachées très finement)",
-    "4 gousses d'ail (hachées très finement)",
-    "1 c. à table miel",
-    "1 c. à table jus de lime",
-    "2 c. à thé citronnelle (hachée très finement)",
-    "2 c. à thé sauce de poisson (la marque des 3 crabes)",
-    "2 c. à thé sucre",
-    "1 c. à thé huile de canola",
-    "1/2 c. à thé poudre de piment chili",
-    "1/4 c. à thé sel",
-    "1/8 c. à thé poivre blanc",
-    "Riz jasmin",
-    "Sauce de poisson trempette",
-    "Légumes marinés vietnamiens",
-    "Laitue",
-    "Concombre",
-    "Tomate"
-  ]
-},
-{
-  "id": 19801,
-  "livreId": 146,
-  "titre": "Crêpes chinoises aux oignons verts",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_7073.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/crepes-chinoises-aux-oignons-verts/",
-  "ingredients": [
-    "315 g farine tout usage (et plus pour le pétrissage)",
-    "1 1/2 c. à thé sucre",
-    "1 c. à thé sel",
-    "250 ml eau bouillante (refroidit 1 minute)",
-    "2 c. à table farine tout usage",
-    "2 c. à thé poudre de piment chili",
-    "1/4 c. à thé poivre noir",
-    "65 ml huile de canola",
-    "25 g oignons verts (partie blanche) (en rondelles)",
-    "1 c. à thé huile de sésame",
-    "100 g oignons verts (partie vertes) (en rondelles)",
-    "2 c. à table sauce soya claire",
-    "2 c. à thé vinaigre noir"
-  ]
-},
-{
-  "id": 19803,
-  "livreId": 146,
-  "titre": "Crème glacée à la mangue et lime",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Mangue",
-  "image": "IMG_7081.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.recettesdici.com/fr/categorie-de-plat/3/desserts/597/creme-glacee-a-la-mangue-et-lime",
-  "ingredients": [
-    "2 tasses de crème de table 15%",
-    "2 œufs (4 jaune d'œuf)",
-    "3/4 tasse de sucre",
-    "1 1/2 tasse de mangue, coupée en dés",
-    "1 c. à thé de zeste de lime",
-    "2 c. à soupe de jus de lime"
-  ]
-},
-{
   "id": 19804,
   "livreId": 146,
   "titre": "Dessert d'agar-agar au café et à la crème de coco",
@@ -20364,29 +20052,6 @@
   ]
 },
 {
-  "id": 19806,
-  "livreId": 146,
-  "titre": "Crème glacée fraises et lime",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7089.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.noovomoi.ca/cuisiner/recettes/recette.creme-glacee-fraises-et-lime.1.1072500.html",
-  "ingredients": [
-    "1 lb de fraises fraîches, tranchées en fines lamelles",
-    "1 tasse de sucre, divisé",
-    "1 c. à soupe de liqueur de fraise (facultatif)",
-    "1 lime, (jus et zeste)",
-    "2 gros œufs",
-    "1 tasse de crème 35%",
-    "1 tasse de lait entier",
-    "Pincée de sel"
-  ]
-},
-{
   "id": 19807,
   "livreId": 146,
   "titre": "Jambon au miel et aux épices",
@@ -20411,130 +20076,6 @@
     "1 bâton de cannelle",
     "1 litre (4 tasses) de bouillon de poulet sans sel ajouté"
   ]
-},
-{
-  "id": 19808,
-  "livreId": 146,
-  "titre": "Crème glacée forêt-noire",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Cerise",
-  "image": "IMG_7097.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1891/creme-glacee-foret-noire",
-  "ingredients": [
-    "500 ml (2 tasses) de cerise surgelée",
-    "80 ml (1/3 tasse) de cacao",
-    "80 ml (1/3 tasse) de datte medjool dénoyautée",
-    "30 ml (2 c. à soupe) de beurre d'amandes",
-    "30 ml (2 c. à soupe) de sirop d'érable"
-  ]
-},
-{
-  "id": 19809,
-  "livreId": 146,
-  "titre": "Crème glacée facile au thé",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Thé",
-  "image": "IMG_7101.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.troisfoisparjour.com/fr/recettes/creme-glacee-facile-au-the/",
-  "ingredients": [
-    "1 boîte (300 ml) de lait concentré sucré",
-    "2 c. à soupe de fromage à la crème, ramolli",
-    "1 c. à thé d'extrait de vanille (optionnel)",
-    "1 c. à thé de feuilles de thé ou de tisane",
-    "1 1/2 tasse de crème 35%",
-    "4 sachets de thé ou de tisane (ou 4 c. à thé de feuilles de thé ou de tisane)"
-  ]
-},
-{
-  "id": 19810,
-  "livreId": 146,
-  "titre": "Crème glacée aux mûres et au citron",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Mûres",
-  "image": "IMG_7105.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ptitchef.com/recettes/dessert/creme-glacee-aux-mures-et-au-citron-fid-385387",
-  "ingredients": [
-    "500 ml (2 tasses) mûres fraîches ou surgelées non sucrées, décongelées, réduites en purée",
-    "300 ml (1 boîte) lait concentré sucré Eagle Brand® régulier ou faible en gras",
-    "50 ml (1/4 tasse) jus de citron",
-    "5 ml (1 c. à thé) zeste de citron, râpé (facultatif)",
-    "750 ml (3 tasses) crème 10%"
-  ]
-},
-{
-  "id": 19811,
-  "livreId": 146,
-  "titre": "Crème glacée au chocolat",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_7113.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://naitreetgrandir.com/fr/recette-familiale/r/creme-glacee-chocolat/",
-  "ingredients": [
-    "1 tasse lait",
-    "1 tasse crème 35%",
-    "1/4 tasse cacao en poudre (noire)",
-    "4 jaunes d'oeufs",
-    "1/2 tasse sucre"
-  ]
-},
-{
-  "id": 19812,
-  "livreId": 146,
-  "titre": "Crème glacée au Baileys",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Baileys",
-  "image": "IMG_7109.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ecolemezzaluna.ca/recette/creme-glacee-baileys/",
-  "ingredients": [
-    "500 mL de lait 3,25%",
-    "225 mL de crème 35%",
-    "140 g de jaunes d'oeufs (environ 7 jaunes d'oeufs)",
-    "125 g de sucre",
-    "3 g de stabilisateur à crème glacée",
-    "180 g de liqueur de baileys"
-  ]
-},
-{
-  "id": 19813,
-  "titre": "Crème glacée à l'Amarula, pacanes pralinées et caramel",
-  "livreId": 146,
-  "categorie": "Dessert",
-  "ingredients": [
-    "crème glacée - 160 g (3/4 tasse) de sucre",
-    "crème glacée - 15 ml (1 c. à soupe) de fécule de maïs",
-    "crème glacée - 6 jaunes d'œufs",
-    "crème glacée - 375 ml (1 1/2 tasse) de crème 35 %, chaude",
-    "crème glacée - 375 ml (1 1/2 tasse) de lait, chaud",
-    "crème glacée - 90 ml (6 c. à soupe) d'Amarula",
-    "pacanes pralinées - 200 g (2 tasses) de pacanes, légèrement grillées",
-    "pacanes pralinées - 60 ml (1/4 tasse) de sirop d'érable doré",
-    "caramel - 60 ml (1/4 tasse) de dulce de leche du commerce",
-    "caramel - 30 ml (2 c. à soupe) d'Amarula"
-  ],
-  "source": "ricardocuisine.com",
-  "image": "IMG_7117.png",
-  "note": 0,
-  "statut": "Indexé"
 },
 {
   "id": 19814,
@@ -20574,45 +20115,6 @@
   ],
   "source": "http://recettes-de-chefs.ca/christian-lemelin/sandwich-a-la-creme-glacee-basilic-et-citron/",
   "image": "IMG_7127.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
-  "id": 19816,
-  "titre": "Crème glacée vanille et dulce de leche",
-  "livreId": 146,
-  "categorie": "Dessert",
-  "ingredients": [
-    "1 gousse de vanille",
-    "500 ml (2 tasses) de crème à cuisson 35%",
-    "250 ml (1 tasse) de lait 2%",
-    "5 jaunes d'œufs",
-    "125 ml (1/2 tasse) de sucre",
-    "250 ml (1 tasse) de dulce de leche",
-    "80 ml (1/3 de tasse) de pacanes hachées",
-    "fleur de sel au goût"
-  ],
-  "source": "https://www.recettesjecuisine.com/fr/recettes/desserts/creme-glacee-vanille-et-dulce-de-leche/",
-  "image": "IMG_7131.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
-  "id": 19817,
-  "titre": "Crème glacée maison au chocolat noir",
-  "livreId": 146,
-  "categorie": "Dessert",
-  "ingredients": [
-    "2 tasses de lait",
-    "4 cuillères à thé de fécule de maïs",
-    "1 1/2 tasse de crème à 35 %",
-    "2 oz de chocolat noir (70 %), haché",
-    "3/4 tasses de sucre",
-    "1/2 tasse de cacao",
-    "1 cuillère à thé de vanille"
-  ],
-  "source": "https://www.coupdepouce.com/cuisine/desserts/recette/creme-glacee-maison-au-chocolat-noir",
-  "image": "IMG_7135.png",
   "note": 0,
   "statut": "Indexé"
 },
@@ -22313,40 +21815,6 @@
   ]
 },
 {
-  "id": 19889,
-  "livreId": 146,
-  "titre": "Crevettes à la noix de coco",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7450.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/crevettes-a-la-noix-de-coco",
-  "ingredients": [
-    "32 crevettes géantes ou extra-larges",
-    "1 oignon",
-    "1 gros poivron vert",
-    "1 gros poivron orange, jaune ou rouge",
-    "Quelques feuilles de laurier",
-    "45 ml (3 c. à soupe) d'huile d'olive, pour badigeonner",
-    "4 quartiers de lime, pour le service",
-    "Marinade - 6 gousses d'ail, coupées en deux",
-    "Marinade - 1 morceau de gingembre frais de 2,5 cm, pelé et tranché",
-    "Marinade - 1 oignon, coupé en quartiers",
-    "Marinade - 1/2 poivron vert, coupé en dés",
-    "Marinade - 1/2 poivron orange, jaune ou rouge, coupé en dés",
-    "Marinade - 1 piment jalapeño, épépiné (ou non pour un goût plus piquant)",
-    "Marinade - 400 ml (1 1/2 tasses) de lait de coco non sucré",
-    "Marinade - 45 ml (3 c. à soupe) de jus de lime fraîchement pressé",
-    "Marinade - 30 ml (2 c. à soupe) d'huile d'olive extra vierge",
-    "Marinade - 5 ml (1 c. à thé) de gros sel, ou plus au goût",
-    "Marinade - 5 ml (1 c. à thé) de poivre blanc, ou plus au goût",
-    "Marinade - 85 ml (1/3 tasse) de coriandre fraîche ou de persil plat frais, hachés"
-  ]
-},
-{
   "id": 19890,
   "livreId": 146,
   "titre": "Porc satay en brochettes avec sauce aux arachides",
@@ -22415,41 +21883,6 @@
     "10 ml (2 c. à thé) de paprika",
     "1,25 ml (1/4 de c. à thé) de flocons de piment",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19892,
-  "livreId": 146,
-  "titre": "Côtes levées au barbecue (les meilleures) | Ricardo",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7462.png",
-  "favori": false,
-  "note": 5,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4726-cotes-levees-au-barbecue-les-meilleures",
-  "date": "2024-03-15",
-  "ingredients": [
-    "Marinade - 30 ml (2 c. à soupe) de cassonade",
-    "Marinade - 15 ml (1 c. à soupe) de poudre de chili",
-    "Marinade - 10 ml (2 c. à thé) de sel",
-    "Marinade - 5 ml (1 c. à thé) de poivre moulu",
-    "Marinade - 5 ml (1 c. à thé) de moutarde sèche",
-    "Marinade - 5 ml (1 c. à thé) de poudre d'oignon",
-    "Marinade - 2,27 kg (5 lb) de côtes levées de dos de porc",
-    "Sauce BBQ - 5 ml (1 c. à thé) de poudre de chili",
-    "Sauce BBQ - 5 ml (1 c. à thé) de poudre d'oignon",
-    "Sauce BBQ - 2,5 ml (1/2 c. à thé) de poudre d'ail",
-    "Sauce BBQ - 30 ml (2 c. à soupe) de beurre",
-    "Sauce BBQ - 180 ml (3/4 tasse) de ketchup",
-    "Sauce BBQ - 180 ml (3/4 tasse) de gelée de pommes",
-    "Sauce BBQ - 60 ml (1/4 tasse) de vinaigre de cidre",
-    "Sauce BBQ - 30 ml (2 c. à soupe) de mélasse",
-    "Sauce BBQ - 15 ml (1 c. à soupe) de moutarde de Dijon",
-    "Sauce BBQ - 15 ml (1 c. à soupe) de sauce Worcestershire",
-    "Sauce BBQ - Quelques gouttes de Tabasco",
-    "Sauce BBQ - Sel et poivre"
   ]
 },
 {
@@ -25592,32 +25025,6 @@
   ]
 },
 {
-  "id": 20014,
-  "livreId": 146,
-  "titre": "Crémeux au chocolat, aux poires et aux pacanes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "app-complete-2/IMG_7800.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8732-cremeux-au-chocolat-aux-poires-et-aux-pacanes",
-  "ingredients": [
-    "poires - 375 ml (1 1/2 tasse) d'eau",
-    "poires - 315 g (1 1/2 tasse) de sucre",
-    "poires - 15 ml (1 c. à soupe) de jus de citron",
-    "poires - 4 poires mûres mais fermes, pelées, coupées en deux et épépinées",
-    "poires - 60 ml (1/4 tasse) de miel",
-    "crémeux - 140 g (5 oz) de chocolat noir de 54% à 64%, haché",
-    "crémeux - 125 ml (1/2 tasse) de crème 35%",
-    "crémeux - 60 ml (1/4 tasse) de lait",
-    "crémeux - 30 ml (2 c. à soupe) de sucre",
-    "crémeux - 1 oeuf",
-    "garniture - 30 g (1/3 tasse) de pacanes grillées, hachées grossièrement"
-  ]
-},
-{
   "id": 20015,
   "livreId": 146,
   "titre": "Bo Luc Lac (Boeuf secoué)",
@@ -27200,38 +26607,6 @@
   ]
 },
 {
-  "id": 20079,
-  "livreId": 146,
-  "titre": "Croquette de poisson thaï",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson",
-  "image": "app-complete-2/IMG_8109.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "350 g de chair de poisson tendre, bien séchée si décongelée (voir note)",
-    "2-3 c. à soupe de pâte de curry rouge (voir note)",
-    "1 jaune d'oeuf",
-    "1 c. à thé de sucre",
-    "1/2 tasse de haricots longs, hachés",
-    "1/3 tasse de basilic thaï ou basilic sacré, tranché en rubans s'ils sont gros",
-    "5 feuilles de lime kaffir, coupées en julienne",
-    "sauce de poisson, au besoin (goûter le mélange avant l'ajout)",
-    "trempette - 3 gousses d'ail",
-    "trempette - 1 piment épicé (prik chee fah) ou gros piment rouge pas trop épicé",
-    "trempette - piments thaïlandais au goût, facultatif",
-    "trempette - 1/2 tasse de sucre",
-    "trempette - 1/2 c. à thé de sel",
-    "trempette - 1/3 tasse de vinaigre blanc, de canne à sucre ou de riz",
-    "trempette - 3 c. à soupe d'eau",
-    "garniture - tranches de concombre pour servir",
-    "garniture - arachides rôties concassées (facultatif)"
-  ]
-},
-{
   "id": 20081,
   "livreId": 146,
   "titre": "Poulet au cari vert",
@@ -27733,29 +27108,6 @@
     "350 g de crème pâtissière",
     "100 g de pépites de chocolat",
     "Jaune d'œuf ou lait pour la dorure"
-  ]
-},
-{
-  "id": 20102,
-  "livreId": 146,
-  "titre": "Croque-monsieur aux crevettes sur muffins anglais",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevette",
-  "image": "app-complete-2/IMG_8203.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8741-croque-monsieur-aux-crevettes-sur-muffins-anglais",
-  "ingredients": [
-    "30 ml (2 c. à soupe) de beurre",
-    "30 ml (2 c. à soupe) de farine tout usage non blanchie",
-    "250 ml (1 tasse) de lait",
-    "4 muffins anglais, coupés en deux",
-    "340 g (3/4 lb) de crevettes nordiques surgelées, décongelées et bien épongées",
-    "115 g (3/4 tasse) de maïs surgelé, décongelé",
-    "Piment de Cayenne, au goût",
-    "Ciboulette ciselée, au goût"
   ]
 },
 {
@@ -29005,33 +28357,6 @@
   ]
 },
 {
-  "id": 20172,
-  "livreId": 146,
-  "titre": "Croque-monsieur aux asperges",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Asperges",
-  "image": "app-complete-2/IMG_8509.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3022-croque-monsieur-aux-asperges",
-  "ingredients": [
-    "30 ml (2 c. à soupe) de beurre",
-    "30 ml (2 c. à soupe) de farine",
-    "250 ml (1 tasse) de lait",
-    "60 ml (1/4 tasse) de fromage gruyère râpé",
-    "1 pincée de muscade",
-    "675 g (1 1/2 lb) d'asperges, parées",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "4 tranches de prosciutto",
-    "4 grandes tranches de pain de campagne (de même longueur que les asperges)",
-    "Moutarde à l'ancienne au goût",
-    "4 grandes tranches de fromage gruyère",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 20173,
   "livreId": 146,
   "titre": "Gâteau à la cannelle et aux pacanes (Coffee Cake)",
@@ -29255,126 +28580,6 @@
     "4 figues fraîches, tranchées (facultatif)",
     "24 tranches de magret de canard séché, hachées",
     "15 ml (1 c. à soupe) de confiture d'oignons maison ou du commerce"
-  ]
-},
-{
-  "id": 20182,
-  "livreId": 146,
-  "titre": "Croquetas au poulet et à la mozzarella",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8551.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5629--i-croquetas-i-au-poulet-et-a-la-mozzarella",
-  "ingredients": [
-    "500 ml (2 tasses) de pommes de terre blanches pelées et coupées en dés",
-    "750 ml (3 tasses) de fromage mozzarella râpé",
-    "375 ml (1 1/2 tasse) de poulet cuit effiloché",
-    "4 oeufs",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie",
-    "250 ml (1 tasse) de chapelure",
-    "Huile pour la friture",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20183,
-  "livreId": 146,
-  "titre": "Crêpes fines au chocolat",
-  "page": null,
-  "categorie": "Déjeuner",
-  "ingredientPrincipal": "Chocolat",
-  "image": "app-complete-2/IMG_8555.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7417-crepes-fines-au-chocolat",
-  "ingredients": [
-    "115 g (3/4 tasse) de farine tout usage non blanchie",
-    "20 g (3 c. à soupe) de cacao",
-    "30 ml (2 c. à soupe) de sucre",
-    "1 pincée de sel",
-    "2 œufs",
-    "375 ml (1 1/2 tasse) de lait",
-    "15 ml (1 c. à soupe) d'huile de canola",
-    "Beurre ramolli pour la cuisson"
-  ]
-},
-{
-  "id": 20184,
-  "livreId": 146,
-  "titre": "Crème de champignons",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Champignons",
-  "image": "app-complete-2/IMG_8559.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4783-creme-de-champignons",
-  "ingredients": [
-    "675 g (1 1/2 lb) de champignons blancs, tranchés finement",
-    "1 oignon, haché finement",
-    "1 branche de céleri, hachée",
-    "40 g (3 c. à soupe) de beurre",
-    "1,25 litre (5 tasses) de bouillon de poulet",
-    "50 g (1/4 tasse) de riz blanc à grains longs",
-    "1 ml (1/4 c. à thé) de muscade moulue",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "125 ml (1/2 tasse) de crème fraîche",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20185,
-  "livreId": 146,
-  "titre": "Crème d'asperges au parmesan et à l'oeuf poché",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Asperges",
-  "image": "app-complete-2/IMG_8563.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/3375-creme-d-asperges-au-parmesan-et-a-l-oeuf-poche",
-  "ingredients": [
-    "1 oignon, haché",
-    "2 gousses d'ail, hachées",
-    "30 ml (2 c. à soupe) de beurre",
-    "1,25 litre (5 tasses) de bouillon de poulet",
-    "2 pommes de terre moyennes, pelées et coupées en cubes",
-    "675 g (1 1/2 lb) d'asperges, parées et coupées en tronçons (conserver les têtes intactes)",
-    "250 ml (1 tasse) de parmigiano reggiano râpé",
-    "60 ml (1/4 tasse) de crème 35 %",
-    "1 litre (4 tasses) d'eau",
-    "30 ml (2 c. à soupe) de vinaigre blanc",
-    "6 petits oeufs",
-    "6 croûtons de pain baguette, grillés",
-    "Copeaux de parmigiano reggiano",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20186,
-  "livreId": 146,
-  "titre": "Crème brûlée à l'Amarula",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Crème",
-  "image": "app-complete-2/IMG_8567.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5399-creme-brulee-a-l-amarula",
-  "ingredients": [
-    "5 jaunes d'œufs",
-    "75 ml (1/3 tasse) de cassonade",
-    "375 ml (1 1/2 tasse) de crème 35 %, chaude (ou 15 % à cuisson)",
-    "60 ml (1/4 tasse) d'Amarula",
-    "Sucre granulé"
   ]
 },
 {
