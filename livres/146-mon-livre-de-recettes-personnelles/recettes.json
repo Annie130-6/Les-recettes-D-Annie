@@ -15874,35 +15874,6 @@
   ]
 },
 {
-  "id": 19975,
-  "livreId": 146,
-  "titre": "Soupe minestrone",
-  "page": null,
-  "categorie": "Soupe",
-  "ingredientPrincipal": "Haricots rouges",
-  "image": "IMG_7622.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/soupe-minestrone",
-  "ingredients": [
-    "95 ml (3/8 tasse) d'haricots rouges secs",
-    "65 ml (1/4 tasse) d'huile d'olive extra vierge",
-    "5 ml (1 c. à thé) de beurre non salé",
-    "190 ml (3/4 tasse) d'oignons jaunes, pelé et émincé finement",
-    "190 ml (3/4 tasse) de carottes, pelées et coupées en dés",
-    "190 ml (3/4 tasse) de céleri, pelé et coupé en dés",
-    "375 ml (1.5 tasses) de pommes de terre, pelées et coupées en dés",
-    "250 ml (1 tasse) de bette à carde, lavée, tiges et feuilles séparées",
-    "250 ml (1 tasse) de choux, lavé et râpé",
-    "1 L (4 tasses) de fond brun de boeuf",
-    "1 morceau de croûte de fromage parmesan",
-    "125 ml (1/2 tasse) de tomates en boîte concassées",
-    "4 branches de thym frais",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 19977,
   "livreId": 146,
   "titre": "Recette Leberkäse",
@@ -24802,33 +24773,6 @@
     "Faire chauffer un chaudron (ou le wok) avec un peu d'huile et y verser la sauce quand celui-ci est chaud. La sauce s'épaissira très vite. Lorsqu'elle commence à s'épaissir, compter environ 30 secondes en remuant continuellement.",
     "Fermer le feu et ajouter le poulet à la sauce en mélangeant bien tous les morceaux à la sauce.",
     "Pour la garniture, mettre une pincée de graines de sésame grillées et la partie verte émincée de l'oignon vert."
-  ]
-},
-{
-  "id": 21415,
-  "livreId": 146,
-  "titre": "Sauce tomate mexicaine",
-  "page": null,
-  "categorie": "Mexicain, Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": null,
-  "favori": true,
-  "note": 3,
-  "statut": null,
-  "source": null,
-  "ingredients": [
-    "1/2 oignon",
-    "Tomate",
-    "Sel et poivre",
-    "1/2 jalapino",
-    "Ail"
-  ],
-  "preparation": [
-    "Faire revenir à feu fort",
-    "Ajoutez 1 tasse d'eau et laisser composter",
-    "Passer au blender",
-    "Dans un autre casserole, revenir 1/4 oignon coupe en gros morceau, dans l'huile, ajouter la sauce passer au tamis. Laisser mijoter",
-    "Tortissas frite dans le fond d'un bol ajouter la sauce autour ajouter poulet quelque oignon en tranche et un œuf frit dans l'huile. Garnir d'avocat en tranche"
   ]
 },
 {
