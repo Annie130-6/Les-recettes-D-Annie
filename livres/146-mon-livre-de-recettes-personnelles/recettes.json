@@ -12782,24 +12782,6 @@
   ]
 },
 {
-  "id": 19441,
-  "livreId": 146,
-  "titre": "Eau de rhubarbe",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Rhubarbe",
-  "image": "IMG_5480.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/eau-de-rhubarbe",
-  "ingredients": [
-    "Rhubarbe (quantité non précisée)",
-    "Sucre (quantité non précisée)",
-    "Eau (quantité non précisée)"
-  ]
-},
-{
   "id": 19442,
   "livreId": 146,
   "titre": "Limonade maison",
@@ -12989,35 +12971,6 @@
   ]
 },
 {
-  "id": 19449,
-  "livreId": 146,
-  "titre": "Fattouche aux nectarines et à l'halloumi",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Nectarine",
-  "image": "IMG_5513.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/7992/fattouche-nectarines-halloumi",
-  "ingredients": [
-    "Vinaigrette: 60ml (1/4 tasse) de jus de citron",
-    "Vinaigrette: 45ml (3 c. à soupe) d'huile d'olive",
-    "Vinaigrette: 5ml (1 c. à thé) de sumac",
-    "Vinaigrette: 2,5ml (1/2 c. à thé) de sel",
-    "Huile pour friture: quantité suffisante",
-    "1 pain pita",
-    "6 feuilles de laitue boston",
-    "2 tomates",
-    "2 nectarines",
-    "6 radis",
-    "15 feuilles de menthe",
-    "2 oignons verts",
-    "125g (1/4 lb) de fromage halloumi",
-    "sumac au goût"
-  ]
-},
-{
   "id": 19451,
   "livreId": 146,
   "titre": "Kouign-amann",
@@ -13036,28 +12989,6 @@
     "180ml (3/4 tasse) d'eau tiède",
     "170g (3/4 tasse) de beurre salé, tempéré 30 minutes",
     "160g (3/4 tasse) de sucre, et plus pour saupoudrer"
-  ]
-},
-{
-  "id": 19453,
-  "livreId": 146,
-  "titre": "Fish & chip - Pâte à frire Long John Silver's",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson",
-  "image": "IMG_5532.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=1340831897961399&set=a.53870158150772&type=3",
-  "ingredients": [
-    "1 1/2 tasse de soda club (eau gazeuse)",
-    "1/2 c. à café de sel",
-    "1/2 c. à café de bicarbonate de soude",
-    "1/2 c. à café de levure chimique",
-    "1 1/2 à 1 3/4 tasse de farine tout usage",
-    "4 c. à soupe de fécule de maïs (maïzena)",
-    "huile pour friture"
   ]
 },
 {
@@ -13186,29 +13117,6 @@
   ]
 },
 {
-  "id": 19461,
-  "livreId": 146,
-  "titre": "Filets de poulet flambés crème",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5572.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/filets-poulet-flambes-creme",
-  "ingredients": [
-    "4 filets de poulet (environ 600 g)",
-    "30 g de beurre doux",
-    "20 ml d'huile d'olive extra vierge",
-    "100 g d'échalotes, finement émincées",
-    "50 ml de cognac",
-    "200 ml de crème liquide entière",
-    "Sel fin",
-    "Poivre du moulin"
-  ]
-},
-{
   "id": 19462,
   "livreId": 146,
   "titre": "Poulet porto champignons",
@@ -13303,28 +13211,6 @@
     "35 g de fromage Gruyère râpé (25 g dans la pâte / 10 g sur le dessus avant la cuisson)",
     "35 g de parmesan râpé (25 g dans la pâte / 10 g sur le dessus avant la cuisson)",
     "Réservez une poignée d'oignons caramélisés et de fromage pour la garniture avant la cuisson"
-  ]
-},
-{
-  "id": 19466,
-  "livreId": 146,
-  "titre": "Croustade aux pommes et à l'érable",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pommes",
-  "image": "IMG_5594.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.recettes.qc.ca/recettes/recette/croustade-aux-pommes-et-a-l-erable-655",
-  "ingredients": [
-    "6 pommes vertes pelées, en tranches",
-    "2/3 tasse de sirop d'érable",
-    "3/4 tasse de farine",
-    "3/4 tasse de gruau",
-    "1/2 tasse de cassonade",
-    "Sel",
-    "1/2 tasse de beurre"
   ]
 },
 {
@@ -13424,39 +13310,6 @@
   ]
 },
 {
-  "id": 19471,
-  "livreId": 146,
-  "titre": "Dômes de gâteau au fromage de vacances luxueux à la pistache et à la framboise",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fromage à la crème et pistache",
-  "image": "IMG_5615.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "ingredients": [
-    "gâteau - 12 oz de fromage à la crème, ramolli",
-    "gâteau - 1/3 tasse de sucre",
-    "gâteau - 1/2 tasse de pâte de pistache",
-    "gâteau - 1 cuillère à café d'extrait de vanille",
-    "gâteau - 1/2 tasse de crème épaisse",
-    "gâteau - 1 cuillère à soupe de gélatine + 3 cuillères à soupe d'eau tiède",
-    "centre framboise - 1 tasse de framboises",
-    "centre framboise - 2 cuillères à soupe de sucre",
-    "centre framboise - 1 cuillère à café de jus de citron",
-    "centre framboise - 1 cuillère à café de fécule de maïs",
-    "glaçage miroir vert - 1/2 tasse d'eau",
-    "glaçage miroir vert - 1 tasse de sucre",
-    "glaçage miroir vert - 1/2 tasse de lait concentré",
-    "glaçage miroir vert - 1 cuillère à soupe de gélatine + 4 cuillères à soupe d'eau tiède",
-    "glaçage miroir vert - 6 oz de chocolat blanc",
-    "glaçage miroir vert - Colorant alimentaire en gel vert",
-    "garniture - Pistaches écrasées",
-    "garniture - Framboises fraîches",
-    "garniture - Feuille d'or comestible"
-  ]
-},
-{
   "id": 19472,
   "livreId": 146,
   "titre": "Pain sandwich au levain moelleux",
@@ -13475,30 +13328,6 @@
     "25 g de miel",
     "500 g de farine non blanchie (pain ou tout usage)",
     "10 g de sel"
-  ]
-},
-{
-  "id": 19473,
-  "livreId": 146,
-  "titre": "Filet mignon en croûte de foie gras, sauce aux morilles",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Filet mignon et foie gras",
-  "image": "IMG_5623.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=1154232520130232&set=a.508516848035139&type=3",
-  "ingredients": [
-    "1 filet mignon de veau ou de bœuf tendre",
-    "1 pâte feuilletée prête à l'emploi",
-    "100 g de foie gras de canard mi-cuit",
-    "1 jaune d'œuf (pour la dorure)",
-    "200 g de morilles fraîches ou réhydratées",
-    "20 cl de crème épaisse",
-    "1 échalote finement hachée",
-    "Beurre pour cuisson",
-    "Sel & poivre"
   ]
 },
 {
@@ -14649,30 +14478,6 @@
   ]
 },
 {
-  "id": 19531,
-  "livreId": 146,
-  "titre": "Faire la recette parfaite de sauce béarnaise",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredientPrincipal": "beurre clarifié",
-  "image": "IMG_5885.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/sauces/bearnaise-sauce/",
-  "ingredients": [
-    "1 c. à soupe de beurre sucré",
-    "2 échalotes hachées",
-    "1 c. à soupe de persil haché ou de feuilles plates de persil, feuilles seulement",
-    "1 c. à soupe de feuilles d'estragon hachées uniquement",
-    "2 onces de vin blanc (Chardonnay ou Sauvignon Blanc)",
-    "2 onces de vinaigre d'estragon ou de vinaigre balsamique au vin blanc (PAS de vinaigre blanc)",
-    "3 jaunes d'œufs",
-    "2 onces d'eau, température ambiante",
-    "4 onces de beurre clarifié"
-  ]
-},
-{
   "id": 19532,
   "livreId": 146,
   "titre": "Salade de betteraves, mangue et burrata avec pignons de pin rôtis et vinaigrette balsamique",
@@ -14835,30 +14640,6 @@
     "5 onces de fromage cheddar, râpé",
     "Poivre noir au goût",
     "Huile d'olive pour la friture"
-  ]
-},
-{
-  "id": 19540,
-  "livreId": 146,
-  "titre": "Frites de courgettes croustillantes",
-  "page": null,
-  "categorie": "Entrée, Legumes",
-  "ingredientPrincipal": "courgettes",
-  "image": "IMG_5929.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/share/p/tWhZ953FhAcV4v2L/",
-  "ingredients": [
-    "2 courgettes moyennes, coupées en bâtonnets",
-    "1 tasse de chapelure panko",
-    "1/2 tasse de parmesan râpé",
-    "1 c. à café de poudre d'ail",
-    "1 c. à café d'assaisonnement italien",
-    "1/2 c. à café de sel",
-    "1/4 c. à café de poivre noir",
-    "2 gros œufs, battus",
-    "Spray à l'huile d'olive"
   ]
 },
 {
@@ -15566,53 +15347,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19572,
-  "livreId": 146,
-  "titre": "Croûtons parfaits",
-  "categorie": "Salade",
-  "ingredients": [
-    "beurre",
-    "huile",
-    "persil",
-    "ail",
-    "sel-poivre",
-    "pain"
-  ],
-  "image": "IMG_6062.png",
-  "source": "https://youtube.com/shorts/U2bkzUPFy-s",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19573,
-  "livreId": 146,
-  "titre": "Croquettes de saumon, sauce citronnée",
-  "categorie": "Poisson",
-  "ingredients": [
-    "croquettes - 4 pommes de terre moyennes, pelées et coupées en cubes",
-    "croquettes - 450 g (1 lb) de filets de saumon",
-    "croquettes - sel et poivre au goût",
-    "croquettes - 30 ml (2 c. à soupe) de persil haché",
-    "croquettes - 30 ml (2 c. à soupe) de ciboulette hachée",
-    "croquettes - 2 oignons verts hachés",
-    "croquettes - 80 ml (1/3 tasse) de chapelure nature",
-    "croquettes - 30 ml (2 c. à soupe) d'huile d'olive",
-    "sauce citronnée - 45 ml (3 c. à soupe) de beurre",
-    "sauce citronnée - 60 ml (1/4 tasse) d'échalotes sèches hachées",
-    "sauce citronnée - 30 ml (2 c. à soupe) de farine",
-    "sauce citronnée - 310 ml (1 1/4 tasse) de lait",
-    "sauce citronnée - 15 ml (1 c. à soupe) de zestes de citron",
-    "sauce citronnée - 60 ml (1/4 tasse) de persil haché",
-    "sauce citronnée - 80 ml (1/3 tasse) de crème à cuisson 15%"
-  ],
-  "image": "IMG_6068.png",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/plats-principaux/poisson-fruits-de-mer/croquettes-de-saumon-sauce-citronnee/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19574,
   "livreId": 146,
   "titre": "Pain aux mûres",
@@ -15904,29 +15638,6 @@
   "page": null,
   "statut": "Indexé",
   "categorie": "Poulet"
-},
-{
-  "id": 19589,
-  "livreId": 146,
-  "titre": "Filet mignon sauce au poivre",
-  "description": "Le filet mignon est une coupe de viande très tendre et lorsqu'il est enrobé de grains de poivre concassé, cela lui donne une belle petite croûte pleine de saveur. Quand on mord dans le filet, le poivre éclate en bouche et c'est tellement délicieux! Si vous n'avez jamais goûté au filet au poivre, je vous encourage vivement à l'essayer, vous ne serez pas déçu!",
-  "ingredients": [
-    "steak - 2 filets mignons de 8 onces chacun",
-    "steak - 2 cuillères à soupe de poivre noir concassé",
-    "steak - 1 cuillère à soupe de sel (voir note)",
-    "sauce - 2 cuillères à soupe de beurre clarifié",
-    "sauce - 2 cuillères à soupe de Cognac",
-    "sauce - 1 tasse de bouillon de veau ou de bœuf",
-    "sauce - 1/4 tasse de crème à fouetter épaisse",
-    "sauce - 1 cuillère à soupe de grains de poivre vert sans saumure",
-    "sauce - 2 cuillères à soupe au moins de beurre sucré"
-  ],
-  "image": "IMG_6132.png",
-  "source": "https://chefjeanpierre.com/recipes/mains/filet-au-poivre/",
-  "note": 2,
-  "page": null,
-  "statut": "Indexé",
-  "categorie": "Chef Jean-Pierre, Recette iles turquoise, Boeuf, Sauce"
 },
 {
   "id": 19590,
@@ -16262,40 +15973,6 @@
   "favori": true,
   "image": "IMG_6240.png",
   "source": "https://preppykitchen.com/lemon-poppy-seed-pound-cake/",
-  "page": null
-},
-{
-  "id": 19609,
-  "livreId": 146,
-  "titre": "Curry japonais",
-  "ingredients": [
-    "800 g de cubes de bœuf (ou protéine au choix)",
-    "500 g de patates blanches, coupées en morceaux",
-    "400 g de carottes, coupées en morceaux",
-    "400 g d'oignons jaunes, hachés",
-    "1 c. à table de gingembre, haché finement",
-    "2 gousses d'ail, hachées finement",
-    "1/8 c. à thé de bicarbonate de soude dilué dans 2 c. à table d'eau",
-    "50 g de carotte, râpée",
-    "2 c. à thé de pâte de tomate",
-    "2 1/2 c. à table de curry japonais",
-    "4 tasses de bouillon de légumes",
-    "1 tasse d'eau",
-    "1 pomme fuji, hachée ou réduite en purée (125g)",
-    "1/2 c. à thé de Worcestershire",
-    "1 1/2 c. à table de sauce soya Kikkoman",
-    "1 c. à thé de poudre de cacao",
-    "2 1/2 c. à table de sucre",
-    "1/2 c. à thé de sel",
-    "1 anis étoilé",
-    "1 feuille de laurier",
-    "roux - 4 c. à table de farine tout usage",
-    "roux - 2 1/2 c. à table (35g) de beurre"
-  ],
-  "statut": "Indexé",
-  "note": 3,
-  "image": "IMG_6245.png",
-  "source": "https://christinapotvin.com/curry-japonais/",
   "page": null
 },
 {
@@ -17110,29 +16787,6 @@
   "note": 3,
   "image": "IMG_6451.png",
   "source": "https://chefcuisto.com/recette/mousse-aux-crevettes/",
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19656,
-  "livreId": 146,
-  "titre": "Éclairs aux deux chocolats",
-  "ingredients": [
-    "pâte à choux - 125 ml (1/2 tasse) d'eau",
-    "pâte à choux - 60 ml (1/4 tasse) (55 g) de beurre non salé",
-    "pâte à choux - 125 ml (1/2 tasse) (75 g) de farine",
-    "pâte à choux - 2 oeufs",
-    "crème pâtissière - 60 ml (1/4 tasse) (55 g) de sucre",
-    "crème pâtissière - 5 ml (1 c. à thé) d'essence de vanille",
-    "crème pâtissière - 2 oeufs",
-    "crème pâtissière - 30 ml (2 c. à soupe) de farine",
-    "crème pâtissière - 250 ml (1 tasse) de lait, chaud",
-    "crème pâtissière - 120 g (4 oz) de chocolat blanc, haché",
-    "90 g (3 oz) de chocolat mi-sucré, fondu"
-  ],
-  "note": 3,
-  "image": "IMG_6455.png",
-  "source": "https://www.ricardocuisine.com/recettes/261-eclairs-aux-deux-chocolats",
   "page": null,
   "statut": "Indexé"
 },
@@ -18637,49 +18291,6 @@
   "favori": false
 },
 {
-  "id": 19731,
-  "livreId": 146,
-  "titre": "Fish and chips de truite",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredients": [
-    "5 pommes de terre moyennes, pelées et coupées en bâtonnets de 1/2 cm (1/4 po) d'épaisseur",
-    "454 g (1 lb) de panais, pelés et coupés en bâtonnets de 1/2 cm (1/4 po) d'épaisseur",
-    "375 ml (1 1/2 tasse) de farine tout usage non blanchie",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "1 bouteille de 341 ml (12 oz) de bière blonde québécoise, froide",
-    "675 g (1 1/2 lb) de filet de truite sans la peau, coupé en 8 morceaux",
-    "4 gros cornichons, coupés en biseaux de 1 cm (1/2 po)",
-    "Sel et poivre",
-    "Huile de canola pour la friture"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6767.png",
-  "source": "https://www.ricardocuisine.com/recettes/5950--i-fish-and-chips-i-de-truite",
-  "favori": false
-},
-{
-  "id": 19732,
-  "livreId": 146,
-  "titre": "Figues caramélisées, miel et yogourt",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredients": [
-    "4 figues fraîches, coupées en deux",
-    "30 ml (2 c. à soupe) de beurre fondu",
-    "30 ml (2 c. à soupe) de cassonade",
-    "500 ml (2 tasses) de yogourt nature épais (de type méditerranéen, de marque Liberté ou autre)",
-    "60 ml (1/4 tasse) de miel"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6771.png",
-  "source": "https://www.ricardocuisine.com/recettes/2163-figues-caramelisees-miel-et-yogourt",
-  "favori": false
-},
-{
   "id": 19733,
   "livreId": 146,
   "titre": "Quiche lorraine (la meilleure)",
@@ -18879,32 +18490,6 @@
   "favori": false
 },
 {
-  "id": 19744,
-  "livreId": 146,
-  "titre": "Fondue parmesan aux trois fromages",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredients": [
-    "60 ml (1/4 tasse) de beurre (56 gr)",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie (118 ml)",
-    "375 ml (1 1/2 tasse) de lait (355 ml)",
-    "500 ml (2 tasses) de parmigiano reggiano râpé (500 ml)",
-    "500 ml (2 tasses) de fromage gruyère râpé (500 ml)",
-    "125 ml (1/2 tasse) de fromage mascarpone (118 ml)",
-    "1 jaune d'oeuf",
-    "Sel et poivre",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie (118 ml)",
-    "2 oeufs, légèrement battus",
-    "250 ml (1 tasse) de chapelure",
-    "Huile pour friture"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6816.png",
-  "source": "https://www.ricardocuisine.com/recettes/4177-fondue-parmesan-aux-trois-fromages",
-  "favori": false
-},
-{
   "id": 19746,
   "livreId": 146,
   "titre": "Pétoncles poêlées et champignons crinières de lion braisés au jus de veau avec poireaux fondants, frits et marinés",
@@ -18954,48 +18539,6 @@
   "note": 0,
   "image": "IMG_6833.png",
   "source": "https://www.zeste.ca/recettes/souffle-au-foie-gras",
-  "favori": false
-},
-{
-  "id": 19749,
-  "livreId": 146,
-  "titre": "Espuma de foie gras, neige de noisette",
-  "page": null,
-  "categorie": "Canard, Entrée",
-  "ingredients": [
-    "250 g (9 oz) de terrine de foie gras, sans le gras de canard",
-    "250 ml (1 tasse) de lait 2% chaud",
-    "50 g (1.76 oz) d'huile de pépins de raisin",
-    "50 g (1.76 oz) d'huile de noisette ou de pignon de pin",
-    "80 g (2.82 oz) de maltodextrine de tapioca",
-    "65 ml (1/4 tasse) de noisettes ou de pignons de pin, pour la garniture",
-    "250 ml (1 tasse) de chutney de fruits exotiques",
-    "Tartare de foie gras à la pomme Granny Smith (voir recette liée)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6837.png",
-  "source": "https://www.zeste.ca/recettes/espuma-de-foie-gras-neige-de-noisette",
-  "favori": false
-},
-{
-  "id": 19750,
-  "livreId": 146,
-  "titre": "Foie gras au torchon au cidre de glace",
-  "page": null,
-  "categorie": "Canard, Entrée",
-  "ingredients": [
-    "1 lobe de foie gras de grade « A » d'environ 450 g",
-    "Lait, en quantité suffisante",
-    "Eau, en quantité suffisante",
-    "6 g (1 c. à thé) de sel",
-    "2.5 ml (1/2 c. à thé) de 5 épices chinois",
-    "120 ml (4 c. à soupe) de cidre de glace du Québec"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6841.png",
-  "source": "https://www.zeste.ca/recettes/foie-gras-au-torchon-au-cidre-de-glace",
   "favori": false
 },
 {
@@ -19093,37 +18636,6 @@
   "favori": false
 },
 {
-  "id": 19756,
-  "livreId": 146,
-  "titre": "Fondue parmesan maison",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredients": [
-    "1/4 tasse (60 ml) beurre",
-    "1/4 tasse (60 ml) de farine tout usage",
-    "1 c. à thé (5 ml) de moutarde de Dijon",
-    "1/2 c. à thé (2.5 ml) de moutarde à l'ancienne",
-    "3/4 tasse (180 ml) de lait",
-    "1/4 tasse (60 ml) de vin blanc",
-    "1/4 tasse (2 oz) de fromage à la crème",
-    "1 tasse (150 g) de Parmesan frais râpé",
-    "1 tasse (150 g) de fromage Oka fumé avec la croûte (ou autre fromage fumé à pâte semi-ferme), râpé",
-    "1 c. à soupe (15 ml) de ciboulette fraîche hachée finement + un peu pour le service",
-    "1/2 c. à thé (2.5 ml) de paprika fumé",
-    "1 tasse (250 ml) de chapelure régulière",
-    "1/2 tasse (125 ml) de chapelure panko",
-    "1 c. à soupe (15 ml) d'épices italiennes",
-    "3 œufs battus",
-    "1/2 tasse (125 ml) de farine tout usage",
-    "Huile végétale pour la cuisson"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6872.png",
-  "source": "https://lecoupdegrace.ca/recette/fondue-parmesan-maison/",
-  "favori": false
-},
-{
   "id": 19758,
   "livreId": 146,
   "titre": "Gâteau basque, la vraie recette",
@@ -19214,27 +18726,6 @@
   "note": 0,
   "image": "IMG_6893.png",
   "source": "https://www.labelleexcuse.com/gigot-dagneau-au-citron-et-lorigan-des-montagnes/",
-  "favori": false
-},
-{
-  "id": 19762,
-  "livreId": 146,
-  "titre": "Fumoir – Recette de brisket texane fumée bbq",
-  "page": null,
-  "categorie": "Boeuf, Fumoir",
-  "ingredients": [
-    "Poitrine de Boeuf",
-    "Mélange à injecter",
-    "3 tasse de Bouillon de boeuf",
-    "1/2 tasse de sauce Soya",
-    "1/2 tasse Sauce Worcestershire",
-    "Épice à frotter",
-    "Épices à steak sans sel"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6897.png",
-  "source": "https://maitrefumeur.com/recettes/fumoir-brisket-texane-fumee/",
   "favori": false
 },
 {
@@ -19412,22 +18903,6 @@
   "categorie": "Quiche/Paté",
   "source": "https://www.lesoeufs.ca/recettes/quiche-aux-poireaux-au-citron-et-au-fromage-feta",
   "image": "images/app-complete/IMG_6936.png",
-  "note": 0,
-  "statut": "Indexé"
-},
-{
-  "id": 19774,
-  "livreId": 146,
-  "titre": "Ganache café pour macarons, entremets, bûches, roulés",
-  "ingredients": [
-    "200 gramme(s) de pistoles de chocolat blanc zéphyr (cacao barry)",
-    "10 gramme(s) de miel neutre (acacia par exemple)",
-    "100 gramme(s) de crème liquide fleurette à 35% mg",
-    "10 gramme(s) de café moulu ou soluble"
-  ],
-  "categorie": "Dessert",
-  "source": "https://www.guydemarle.com/recettes/ganache-cafe-pour-macarons-ou-autre-patisserie-10770",
-  "image": "images/app-complete/IMG_6945.png",
   "note": 0,
   "statut": "Indexé"
 },
@@ -20009,29 +19484,6 @@
   ]
 },
 {
-  "id": 19804,
-  "livreId": 146,
-  "titre": "Dessert d'agar-agar au café et à la crème de coco",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Agar-agar",
-  "image": "IMG_7085.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/dessert-dagar-agar-au-cafe-et-a-la-creme-de-coco/",
-  "ingredients": [
-    "750 ml eau",
-    "2 1/2 c. à thé agar-agar en poudre",
-    "165 g sucre",
-    "3 c. à table café corsé instantané",
-    "250 ml eau",
-    "400 ml lait de coco",
-    "125 ml lait condensé sucré",
-    "1/4 c. à thé sel"
-  ]
-},
-{
   "id": 19805,
   "livreId": 146,
   "titre": "Macaron à la crème citron",
@@ -20178,29 +19630,6 @@
   ],
   "image": "IMG_7149.png",
   "note": 3,
-  "statut": "Indexé"
-},
-{
-  "id": 19821,
-  "titre": "Crostini au fromage, aux œufs et aux champignons",
-  "livreId": 146,
-  "categorie": "Dejeuner",
-  "ingredients": [
-    "2 c. à table (30 ml) de beurre",
-    "1 c. à table (15 ml) d'huile d'olive",
-    "2 grosses échalotes en tranches",
-    "2 gousses d'ail émincées",
-    "4 tasses (1 L) d'épinards",
-    "1 lb (0,5 kg) de champignons blancs ou de champignons de Paris, tranchés",
-    "2 c. à table (30 ml) de persil frais haché",
-    "sel et poivre, au goût",
-    "4 tranches épaisses de pain campagnard (p. ex., pain croûté, pain italien, pain au levain)",
-    "1/2 tasse (125 ml) de gruyère ou de fromage suisse râpé",
-    "4 œufs"
-  ],
-  "source": "https://www.lesoeufs.ca/recettes/crostini-au-fromage-aux-oeufs-et-aux-champignons",
-  "image": "IMG_7153.png",
-  "note": 1,
   "statut": "Indexé"
 },
 {
@@ -20498,52 +19927,6 @@
     "pâte - 7g de lait entier en poudre (facultatif, c'est pour un meilleur goût, mais j'en mets toujours ! D'ailleurs je mets 10g !)",
     "pâte - 5g de levure de boulanger sèche (ou 15g de fraîche)",
     "pâte - 30g de beurre mou"
-  ]
-},
-{
-  "id": 19838,
-  "livreId": 146,
-  "titre": "Espuma aux baies roses et aneth",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Baies roses",
-  "image": "IMG_7229.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://cuisinenfolie.blogspot.com/2015/12/chiffonnade-de-saumon-fume-gaufres-aux.html",
-  "ingredients": [
-    "20cl de crème liquide entière bien froide",
-    "1 cuillère à café de baies roses",
-    "1 branche d'aneth",
-    "sel et poivre du moulin",
-    "le zeste d'un demi citron vert"
-  ]
-},
-{
-  "id": 19839,
-  "livreId": 146,
-  "titre": "Curry rouge au poulet et courge",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7234.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/curry-rouge-au-poulet-et-courge/",
-  "ingredients": [
-    "1 conserve (400ml) de lait de coco",
-    "1 portion de 200g de pâte de curry rouge maison",
-    "1lb (454g) de hauts de cuisses de poulet désossés",
-    "2 tasses (500ml) de bouillon de poulet",
-    "2 c. à table de sucre",
-    "1 c. à table de sauce de poisson (Squid)",
-    "350g de courge « buttercup »",
-    "1 poivron rouge",
-    "1½ tasse (25-30g) de basilic thaï",
-    "accompagnement - riz jasmin",
-    "accompagnement - limes"
   ]
 },
 {
@@ -21177,31 +20560,6 @@
   ]
 },
 {
-  "id": 19863,
-  "livreId": 146,
-  "titre": "En étapes : chaussons aux pommes maison",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pommes",
-  "image": "IMG_7339.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.5ingredients15minutes.com/fr/recettes/desserts-fr/en-etapes-chaussons-aux-pommes-maison/",
-  "ingredients": [
-    "60 ml (1/4 tasse) de sucre",
-    "30 ml (2 c. à soupe) de farine",
-    "2,5 ml (1/2 c. à thé) de cannelle",
-    "500 ml (2 tasses) de pommes Cortland ou vertes pelées et coupées en dés",
-    "15 ml (1 c. à soupe) de jus de citron",
-    "1 paquet de pâte feuilletée surgelée de 400 g, décongelée",
-    "2 oeufs",
-    "30 ml (2 c. à soupe) d'eau",
-    "125 ml (1/2 tasse) de sucre à glacer tamisé",
-    "30 ml (2 c. à soupe) d'eau"
-  ]
-},
-{
   "id": 19864,
   "livreId": 146,
   "titre": "Soupe Khao Soi (Chiang Mai)",
@@ -21297,63 +20655,6 @@
   ]
 },
 {
-  "id": 19867,
-  "livreId": 146,
-  "titre": "Fumoir – Recette de longe de porc fumée « jambonizer »",
-  "page": null,
-  "categorie": "Fumoir, Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_7358.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://maitrefumeur.com/recettes/fumoir-recette-longe-de-porc-fumee-jambonizer/",
-  "ingredients": [
-    "une longe de porc",
-    "saumure - 175 grammes de gros sel",
-    "1 tasse de cassonade",
-    "2 c. à table d'épices à marinade",
-    "4 gousses d'ail",
-    "1 c. à table de poivre entier",
-    "5 litres d'eau",
-    "30 gr de nitrite",
-    "50 gr d'érythorbate",
-    "marinade sèche - 2 c. à table de moutarde de dijon",
-    "2 c. à table de sirop d'érable",
-    "2 c. à table de poivre concassé",
-    "1 c. à table de vinaigre de cidre",
-    "1 c. à table de poudre d'oignon",
-    "1 c. à table de paprika doux",
-    "2/3 tasse de sirop d'érable",
-    "1/3 tasse de rhum brun",
-    "3 c. à table de moutarde de dijon"
-  ]
-},
-{
-  "id": 19868,
-  "livreId": 146,
-  "titre": "Funnel cakes aux pommes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pommes",
-  "image": "IMG_7362.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7694-funnel-cakes-aux-pommes",
-  "ingredients": [
-    "150 g (1 tasse) de farine tout usage non blanchie",
-    "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
-    "2,5 ml (1/2 c. à thé) de poudre à pâte",
-    "2 œufs",
-    "55 g (1/4 tasse) de sucre",
-    "270 g (1 1/2 tasse) de pommes au choix non pelées, râpées",
-    "30 ml (2 c. à soupe) de sucre à glacer",
-    "2,5 ml (1/2 c. à thé) de cannelle moulue",
-    "huile végétale, pour la friture"
-  ]
-},
-{
   "id": 19869,
   "livreId": 146,
   "titre": "Gâteau aux pommes, pacanes et raisins",
@@ -21425,33 +20726,6 @@
     "2,5 ml (1/2 c. à thé) de cannelle moulue",
     "25 g (3 c. à soupe) de tapioca minute",
     "lait, pour badigeonner"
-  ]
-},
-{
-  "id": 19872,
-  "livreId": 146,
-  "titre": "Curry thaï aux ananas et crevettes",
-  "page": null,
-  "categorie": "Asiatique, Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_7380.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://hot-thai-kitchen.com/pineapple-curry/",
-  "ingredients": [
-    "1 boîte de morceaux d'ananas, emballés dans du jus PAS dans du sirop (ou environ 1¾ tasse d'ananas frais)",
-    "4-5 c. à table de pâte de curry rouge (ou de goût)",
-    "1½ tasse de lait de coco",
-    "½ tasse d'eau ou de bouillon de poulet non salé",
-    "2 c. à soupe de crevettes séchées (facultatif), hachées finement ou moulues en duvet dans un moulin à café",
-    "7-8 feuilles de lime kefir",
-    "1-2 c. à soupe de sauce de poisson",
-    "2-3 c. à café de sucre de palme haché (ou du sucre brun ou blanc)",
-    "Environ 1 c. à soupe de tamarin à cuire",
-    "½ poivron rouge, coupé en julienne",
-    "350g de crevettes de taille moyenne, pelées et déveinées",
-    "Riz au jasmin pour servir"
   ]
 },
 {
@@ -21761,57 +21035,6 @@
     "1 tomate",
     "1 branche céleri",
     "2 pomme granny smith"
-  ]
-},
-{
-  "id": 19887,
-  "livreId": 146,
-  "titre": "Duo de fromages marinés",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage",
-  "image": "IMG_7442.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/entrees-et-bouchees/duo-de-fromages-marines/",
-  "ingredients": [
-    "Bocconcinis - 60 ml (1/4 de tasse) d'huile d'olive",
-    "Bocconcinis - 15 ml (1 c. à soupe) de câpres",
-    "Bocconcinis - 15 ml (1 c. à soupe) de zestes de citron",
-    "Bocconcinis - 15 ml (1 c. à soupe) d'origan frais haché",
-    "Bocconcinis - 30 ml (2 c. à soupe) de persil frais haché",
-    "Bocconcinis - 10 ml (2 c. à thé) d'ail haché",
-    "Bocconcinis - Sel et poivre au goût",
-    "Bocconcinis - 1 contenant de bocconcinis cocktail de 200 g",
-    "Feta - 60 ml (1/4 de tasse) d'huile d'olive",
-    "Feta - 10 ml (2 c. à thé) d'ail haché",
-    "Feta - 2,5 ml (1/2 c. à thé) de flocons de piment",
-    "Feta - 30 ml (2 c. à soupe) de persil frais haché",
-    "Feta - 5 ml (1 c. à thé) de thym frais haché",
-    "Feta - 2,5 ml (1/2 c. à thé) de romarin frais haché",
-    "Feta - Poivre au goût",
-    "Feta - 1 contenant de feta de 200 g, coupée en 42 petits cubes"
-  ]
-},
-{
-  "id": 19888,
-  "livreId": 146,
-  "titre": "Curd fraise",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_7445.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefsimon.com/gourmets/wacha/recettes/curd-fraise",
-  "ingredients": [
-    "600g de fraises",
-    "96g de sucre en poudre",
-    "30g de fécule de maïs",
-    "36g de jus de citron",
-    "42g de beurre demi-sel"
   ]
 },
 {
@@ -22390,31 +21613,6 @@
     "2,5 ml (1/2 c. à thé) d'extrait de vanille",
     "1 oeuf",
     "90 ml (6 c. à soupe) de lait"
-  ]
-},
-{
-  "id": 19913,
-  "livreId": 146,
-  "titre": "Gâteau au manioc",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Manioc",
-  "image": "IMG_7557.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/gateau-au-manioc/",
-  "ingredients": [
-    "3-4 moyens maniocs frais (environ 2.5lbs)",
-    "1/2 tasse de purée de haricots mungo (mung bean)",
-    "3/4 tasse de sucre",
-    "1/4 tasse de fécule de tapioca",
-    "1 canne de lait de coco 400ml",
-    "1/2 c. à thé d'extrait de vanille",
-    "150 ml de lait condensé sucré (+2 tbsp pour garniture)",
-    "4 c. à table beurre fondu",
-    "1/4 c. à thé de sel",
-    "huile pour graisser le moule"
   ]
 },
 {
@@ -23652,31 +22850,6 @@
   ]
 },
 {
-  "id": 19961,
-  "livreId": 146,
-  "titre": "Gâteau au manioc",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Manioc",
-  "image": "IMG_7557.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/gateau-au-manioc/",
-  "ingredients": [
-    "3-4 moyens maniocs frais (environ 2.5lbs)",
-    "1/2 tasse de purée de haricots mungo (mung bean)",
-    "3/4 tasse de sucre",
-    "1/4 tasse de fécule de tapioca",
-    "1 canne de lait de coco 400ml",
-    "1/2 c. à thé d'extrait de vanille",
-    "150ml de lait condensé sucré (+2 tbsp pour garniture)",
-    "4 c. à table beurre fondu",
-    "1/4 c. à thé de sel",
-    "huile pour graisser le moule"
-  ]
-},
-{
   "id": 19962,
   "livreId": 146,
   "titre": "Riz frit chinois",
@@ -24767,27 +23940,6 @@
   ]
 },
 {
-  "id": 20004,
-  "livreId": 146,
-  "titre": "Frappuccino caramel style Starbucks",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Café",
-  "image": "app-complete-2/IMG_7757.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/frappuccino-caramel-style-starbucks/",
-  "ingredients": [
-    "1 tasse (250 ml) de café froid (si vous avez du café Starbucks encore mieux)",
-    "3/4 de tasse (190 ml) de lait",
-    "3 cuillères à thé de sucre",
-    "2 tasses (500 ml) de glaçons",
-    "Un filet de sauce au caramel",
-    "Crème fouettée"
-  ]
-},
-{
   "id": 20005,
   "livreId": 146,
   "titre": "Limonade alcoolisée aux fraises et à la tequila",
@@ -24834,46 +23986,6 @@
     "1/4 tasse de basilic frais, ciselé",
     "Sel et poivre au goût",
     "Pâtes en quantité suffisante"
-  ]
-},
-{
-  "id": 20007,
-  "livreId": 146,
-  "titre": "Curry Tomato Onion Sourdough Bread",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "app-complete-2/IMG_7771.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://zestysouthindiankitchen.com/curry-tomato-onion-sourdough-bread/",
-  "ingredients": [
-    "levain - 75 g de farine à pain",
-    "levain - 20 g de farine de blé entier",
-    "levain - 5 g de farine d'épeautre",
-    "levain - 15 g de levain actif",
-    "levain - 75 g d'eau",
-    "pâte - 275 g de farine à pain",
-    "pâte - 150 g de farine tout usage",
-    "pâte - 25 g de farine de blé entier",
-    "pâte - Levain entier",
-    "pâte - 300 g d'eau",
-    "pâte - 10 g de sel",
-    "pâte - 20 g pâte de tomate",
-    "pâte - 68 g de poivron rouge haché",
-    "pâte - 50 g d'oignon",
-    "pâte - 6 g (3 cuillères à café) de poudre de curry maison",
-    "poudre de curry - 1 cuillère à soupe graines de coriandre",
-    "poudre de curry - 1 cuillère à café curcuma",
-    "poudre de curry - 2 cuillères à café graines de cumin",
-    "poudre de curry - 1/4 cuillère à café graines de moutarde",
-    "poudre de curry - 1/2 cuillère à café poivre",
-    "poudre de curry - 5 gousses de cardamome",
-    "poudre de curry - 1/2 cuillère à café cannelle moulue",
-    "poudre de curry - 4 clous de girofle entiers",
-    "poudre de curry - 1/2 cuillère à café paprika ou poivre de cayenne",
-    "poudre de curry - 1/4 cuillère à café gingembre moulu"
   ]
 },
 {
@@ -25161,48 +24273,6 @@
   ]
 },
 {
-  "id": 20019,
-  "livreId": 146,
-  "titre": "Curry vert au poulet",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_7828.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/curry-vert-au-poulet/",
-  "ingredients": [
-    "curry - 500g de hauts de cuisses de poulet désossés",
-    "curry - 400ml de lait de coco",
-    "curry - 250ml (1 tasse) de bouillon de poulet",
-    "curry - 12 feuilles de lime kaffir",
-    "curry - 6 à 8 aubergines thaïlandaises",
-    "curry - 1/2 poivron rouge en juliennes",
-    "curry - 1/2 conserve de pousses de bambou (lanières)",
-    "curry - 1 c. à table de sucre",
-    "curry - 1 1/2 c. à table de sauce de poisson (Squid)",
-    "pâte de curry - 2 piments longs verts (50g)",
-    "pâte de curry - 4 piments thaï verts, graines enlevées",
-    "pâte de curry - 2 1/2 c. à table de citronnelle hachée",
-    "pâte de curry - 1 c. à table de galanga haché",
-    "pâte de curry - 7 gousses d'ail hachées",
-    "pâte de curry - 2 petites échalotes françaises (45g)",
-    "pâte de curry - 20 à 25 feuilles de basilic thaï",
-    "pâte de curry - 1 c. à table de tiges de coriandre hachées",
-    "pâte de curry - zestes d'une lime",
-    "pâte de curry - 4 feuilles de lime kaffir hachées finement",
-    "pâte de curry - 1 1/2 c. à thé de coriandre moulue",
-    "pâte de curry - 1 c. à thé de cumin",
-    "pâte de curry - 1/2 c. à thé de poivre blanc",
-    "pâte de curry - 1 c. à thé de pâte de crevette",
-    "pâte de curry - 75ml d'eau",
-    "accompagnement - piments forts au goût",
-    "accompagnement - riz jasmin",
-    "accompagnement - feuilles de basilic (optionnelles)"
-  ]
-},
-{
   "id": 20021,
   "livreId": 146,
   "titre": "Naans farcis à la viande",
@@ -25327,44 +24397,6 @@
     "2 c. à table de sucre",
     "7 c. à table de jus de lime (entre 4 et 6 limes)",
     "optionnel - nouilles aux œufs, nouilles de riz, riz, coriandre"
-  ]
-},
-{
-  "id": 20026,
-  "livreId": 146,
-  "titre": "Curry Panang au poulet",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_7860.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/curry-panang-au-poulet/",
-  "ingredients": [
-    "curry panang - 1lb (454g) de hauts de cuisses de poulet",
-    "curry panang - 1 conserve (400ml) de lait de coco",
-    "curry panang - pâte de curry panang (voir note)",
-    "curry panang - 1/2 poivron rouge",
-    "curry panang - 5 feuilles de lime kaffir",
-    "curry panang - 1 c. à table de sauce de poisson",
-    "curry panang - 2 c. à table de sucre",
-    "curry panang - 3 c. à table d'huile végétale",
-    "pâte de curry maison - 2 à 15 piments séchés (jalapeños rouge séché), coupés en 2, graines enlevées",
-    "pâte de curry maison - 1/3 tasse d'échalotes françaises hachées (1 à 2 échalotes)",
-    "pâte de curry maison - 2 c. à table d'ail hachée grossièrement (6-7 gousses)",
-    "pâte de curry maison - 3 c. à table de citronnelle hachée",
-    "pâte de curry maison - 1 1/2 c. à table de galanga haché",
-    "pâte de curry maison - 1 c. à thé de tiges de coriandre hachées",
-    "pâte de curry maison - 3 feuilles de lime kaffir hachées finement",
-    "pâte de curry maison - 1 c. à thé de zestes de lime",
-    "pâte de curry maison - 1 c. à thé de pâte de crevettes",
-    "pâte de curry maison - 1 c. à table d'arachides grillées et non-salées, broyées",
-    "pâte de curry maison - 1 1/2 c. à thé de graines de coriandre moulues",
-    "pâte de curry maison - 1/4 c. à thé de poivre blanc moulu",
-    "pâte de curry maison - 1/2 c. à thé de sel",
-    "pâte de curry maison - 1/2 c. à thé de cumin moulu",
-    "pâte de curry maison - 1 c. à thé de paprika (optionnel, pour la couleur)"
   ]
 },
 {
@@ -26022,29 +25054,6 @@
   ]
 },
 {
-  "id": 20054,
-  "livreId": 146,
-  "titre": "Gâteau au fromage japonais (jiggly cheesecake)",
-  "page": null,
-  "categorie": "Asiatique, Dessert",
-  "ingredientPrincipal": "Fromage à la crème",
-  "image": "app-complete-2/IMG_8005.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/gateau-au-fromage-japonais-jiggly-cheesecake/",
-  "ingredients": [
-    "150 g de fromage à la crème",
-    "50 g de lait 2%",
-    "25 g de beurre non salé",
-    "40 g de farine tout usage",
-    "3 jaunes d'œufs (taille large)",
-    "4 blancs d'œufs (taille large)",
-    "1 c. à thé de vinaigre blanc",
-    "50 g de sucre"
-  ]
-},
-{
   "id": 20055,
   "livreId": 146,
   "titre": "Pâte de chili (nam prik pao)",
@@ -26688,37 +25697,6 @@
   ]
 },
 {
-  "id": 20084,
-  "livreId": 146,
-  "titre": "Dumplings au porc et aux crevettes | Ricardo",
-  "page": null,
-  "categorie": "Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "app-complete-2/IMG_8131.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4053-dumplings-au-porc-et-aux-crevettes",
-  "ingredients": [
-    "125 ml (1/2 tasse) de vinaigre de riz",
-    "125 ml (1/2 tasse) de sucre",
-    "15 ml (1 c. à soupe) de gingembre frais, coupé en julienne fine",
-    "45 ml (3 c. à soupe) de sauce soya",
-    "5 ml (1 c. à thé) d'huile de sésame grillé",
-    "350 g (3/4 lb) de crevettes crues décortiquées et déveinées",
-    "6 gousses d'ail, pelées",
-    "1 oeuf",
-    "350 g (3/4 lb) de porc haché",
-    "2 oignons verts, hachés",
-    "30 ml (2 c. à soupe) de sauce aux huîtres",
-    "15 ml (1 c. à soupe) de sauce au poisson (Nuoc Mam)",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "15 ml (1 c. à soupe) de persil plat ciselé",
-    "5 ml (1 c. à thé) de sambal oelek (ou sauce aux piments forts)",
-    "50 carrés de pâtes à won-ton ou pâtes rondes à sui mai (dim sum)"
-  ]
-},
-{
   "id": 20085,
   "livreId": 146,
   "titre": "Soupe coco curry",
@@ -26799,38 +25777,6 @@
     "pain - 1 jaune d'oeuf",
     "pain - 45 g de beurre non salé, mou",
     "dorure (optionnel) - un blanc d'oeuf ou un oeuf entier + lait"
-  ]
-},
-{
-  "id": 20089,
-  "livreId": 146,
-  "titre": "Croustillants de foie gras aux 5 épices, sauce aux agrumes",
-  "page": null,
-  "categorie": "Entrée, Top 10 Daniel",
-  "ingredientPrincipal": "Foie gras",
-  "image": "app-complete-2/IMG_8153.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.enviedebienmanger.fr/fiche-recette/recette-croustillants-de-foie-gras-aux-5-epices-sauce-aux-agrumes",
-  "ingredients": [
-    "200 g de foies gras crus",
-    "2 cuisses de canard confites",
-    "1/4 de chou vert",
-    "1 c. à café de 5 épices en poudre",
-    "1 c. à soupe de fond blanc de volaille",
-    "25 cl de bouillon de volaille",
-    "1 c. à café de miel",
-    "1 c. à café de vinaigre de riz",
-    "1 orange",
-    "1 citron",
-    "1 clémentine",
-    "1 c. à café de sauce soja",
-    "4 feuilles de bricks",
-    "50 g de beurre gastronomique Président",
-    "1 c. à soupe de farine de blé T45",
-    "mesclun (salade)",
-    "sel"
   ]
 },
 {
@@ -27540,33 +26486,6 @@
   ]
 },
 {
-  "id": 20131,
-  "livreId": 146,
-  "titre": "Cuisses de poulet façon teriyaki",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8333.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/cuisses-de-poulet-facon-teriyaki",
-  "ingredients": [
-    "40 ml (2 1/2 c. à soupe) de sauce soya",
-    "65 ml (1/4 tasse) de sauce hoisin",
-    "30 ml (2 c. à soupe) de cassonade",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "30 ml (2 c. à soupe) de mirin",
-    "1 gousse d'ail hachée finement",
-    "1/2 petit oignon haché finement",
-    "15 ml (1 c. à soupe) de gingembre frais haché finement",
-    "5 ml (1 c. à thé) de poivre noir moulu",
-    "5 ml (1 c. à thé) de coriandre moulue",
-    "1 ml (1/4 c. à thé) de piment de Cayenne",
-    "4 cuisses de poulet"
-  ]
-},
-{
   "id": 20132,
   "livreId": 146,
   "titre": "Souvlaki au poulet",
@@ -27638,30 +26557,6 @@
   ]
 },
 {
-  "id": 20135,
-  "livreId": 146,
-  "titre": "Gâteau à la mousse d'érable",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Sirop d'érable",
-  "image": "app-complete-2/IMG_8345.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://gratuit.ca/recipes/gteau-la-mousse-drable",
-  "ingredients": [
-    "375 ml (1 1/2 tasse) de chapelure de biscuits Graham",
-    "80 ml (1/3 de tasse) de beurre fondu",
-    "45 ml (3 c. à soupe) de sucre d'érable",
-    "1 sachet de gélatine sans saveur de 8 g",
-    "4 jaunes d'œufs",
-    "250 ml (1 tasse) de sirop d'érable",
-    "1 contenant de fromage à la crème de 150 g, ramolli",
-    "500 ml (2 tasses) de crème à fouetter 35 %",
-    "250 ml (1 tasse) de pacanes caramélisées"
-  ]
-},
-{
   "id": 20140,
   "livreId": 146,
   "titre": "Spanakopita aux épinards et feta",
@@ -27688,29 +26583,6 @@
     "8 feuilles de pâte phyllo",
     "90 ml (6 c. à table) de beurre non salé, fondu",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 20141,
-  "livreId": 146,
-  "titre": "Fenouil braisé au thym et au vin blanc",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Fenouil",
-  "image": "app-complete-2/IMG_8373.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/fenouil-braise-au-thym-et-au-vin-blanc",
-  "ingredients": [
-    "1 bulbe de fenouil",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 branche de thym frais",
-    "2 feuilles de laurier",
-    "250 ml (1 tasse) de vin blanc",
-    "250 ml (1 tasse) de bouillon de poulet",
-    "1 gousse d'ail hachée",
-    "Sel et poivre"
   ]
 },
 {
@@ -27860,35 +26732,6 @@
     "35 g (1/2 tasse) de fromage parmesan frais râpé",
     "15 pâtes à lasagne sans précuisson",
     "1 bouquet de branches d'herbes au choix (romarin, sauge, thym), facultatif"
-  ]
-},
-{
-  "id": 20149,
-  "livreId": 146,
-  "titre": "Fromage Riopelle farci aux champignons",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage Riopelle",
-  "image": null,
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "fromage - 1 large pointe d'environ 300 g (3/4 lb) de fromage Riopelle de l'Isle (Isle-aux-Grues) ou tout autre fromage à pâte molle et croûte fleurie",
-    "fromage - 250 g (2 tasses) de champignons de votre choix (Paris, pleurote, shiitake, chanterelle, bolet)",
-    "fromage - 3 c. à soupe de ciboulette émincée",
-    "fromage - 1 c. à soupe de pétales de fleurs",
-    "fromage - 1 c. à soupe de beurre",
-    "salade - 500 ml (2 tasses) de jeune roquette",
-    "salade - 2 c. à soupe de graines de tournesol grillées",
-    "salade - 1 c. à soupe de pétales de fleurs",
-    "salade - 1 c. à soupe de ciboulette émincée",
-    "salade - Tranches de pain crouté",
-    "vinaigrette - 1 c. à soupe de vinaigre de cidre",
-    "vinaigrette - Une pincée de sel",
-    "vinaigrette - Quelques gouttes de sirop d'érable",
-    "vinaigrette - 3 c. à soupe d'huile de tournesol"
   ]
 },
 {
@@ -28357,232 +27200,6 @@
   ]
 },
 {
-  "id": 20173,
-  "livreId": 146,
-  "titre": "Gâteau à la cannelle et aux pacanes (Coffee Cake)",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pacanes",
-  "image": "app-complete-2/IMG_8514.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/6155-gateau-a-la-cannelle-et-aux-pacanes-coffee-cake",
-  "ingredients": [
-    "375 ml (1 1/2 tasse) de pacanes légèrement grillées et hachées finement",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie",
-    "125 ml (1/2 tasse) de sucre",
-    "125 ml (1/2 tasse) de cassonade",
-    "5 ml (1 c. à thé) de cannelle moulue",
-    "125 ml (1/2 tasse) de beurre non salé, ramolli",
-    "625 ml (2 1/2 tasses) de farine tout usage non blanchie",
-    "10 ml (2 c. à thé) de poudre à pâte",
-    "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "180 ml (3/4 tasse) de beurre non salé, ramolli",
-    "500 ml (2 tasses) de cassonade",
-    "5 ml (1 c. à thé) d'extrait de vanille",
-    "3 oeufs",
-    "250 ml (1 tasse) de yogourt nature ou de crème sure",
-    "15 ml (1 c. à soupe) de lait",
-    "5 ml (1 c. à thé) de cacao",
-    "5 ml (1 c. à thé) de cannelle moulue",
-    "125 ml (1/2 tasse) de sucre à glacer",
-    "10 ml (2 c. à thé) de lait"
-  ]
-},
-{
-  "id": 20174,
-  "livreId": 146,
-  "titre": "Filets de truite et réduction de vinaigre balsamique",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Truite",
-  "image": "app-complete-2/IMG_8518.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4293-filets-de-truite-et-reduction-de-vinaigre-balsamique",
-  "ingredients": [
-    "125 ml (1/2 tasse) de vinaigre balsamique",
-    "125 ml (1/2 tasse) de vin blanc",
-    "45 ml (3 c. à soupe) de miel",
-    "4 pavés de truite, sans la peau (environ 175 g chacun)",
-    "Huile d'olive",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20175,
-  "livreId": 146,
-  "titre": "Filets de poulet croustillants",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8522.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5488-filets-de-poulet-croustillants",
-  "ingredients": [
-    "675 g (1 1/2 lb) de poitrines de poulet désossées et sans la peau, coupées en lanières d'environ 1/2 cm (1/4 po) d'épaisseur",
-    "250 ml (1 tasse) de lait de beurre (voir note)",
-    "125 ml (1/2 tasse) de farine tout usage non blanchie",
-    "15 ml (1 c. à soupe) de poudre de chili",
-    "2,5 ml (1/2 c. à thé) de poudre d'ail",
-    "3 oeufs, légèrement battus",
-    "625 ml (2 1/2 tasses) de chapelure de pain panko",
-    "45 ml (3 c. à soupe) d'huile d'olive ou canola",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 20176,
-  "livreId": 146,
-  "titre": "Feuilleté d'escargots au pastis",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Escargots",
-  "image": "app-complete-2/IMG_8526.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2282-feuillete-d-escargots-au-pastis",
-  "ingredients": [
-    "200 g (1/2 lb) de pâte feuilletée du commerce, décongelée et réfrigérée",
-    "1 oeuf, légèrement battu",
-    "180 ml (3/4 tasse) de bouillon de poulet",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "1 boîte d'escargots de 115 g, rincés et égouttés",
-    "1 petit oignon, haché",
-    "1 gousse d'ail, hachée finement",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 petite courgette, coupée en dés",
-    "1 ml (1/4 c. à thé) de graines de fenouil concassées",
-    "60 ml (1/4 tasse) de pastis",
-    "60 ml (1/4 tasse) de crème 35%",
-    "Sel et poivre",
-    "Mâche ou cresson"
-  ]
-},
-{
-  "id": 20177,
-  "livreId": 146,
-  "titre": "Escargots au basilic de Chrystine Brouillet",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Escargots",
-  "image": "app-complete-2/IMG_8530.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4627-escargots-au-basilic-de-chrystine-brouillet",
-  "ingredients": [
-    "90 ml (6 c. à soupe) de beurre demi-sel, ramolli",
-    "1/2 botte de basilic frais, haché",
-    "1 gousse d'ail, hachée",
-    "1 échalote française, émincée",
-    "24 gros escargots, rincés et égouttés (ou 3 à 4 douzaines de petits)",
-    "125 ml (1/2 tasse) de vin blanc",
-    "125 ml (1/2 tasse) de crème 35%",
-    "Noix hachées grillées au goût (facultatif)"
-  ]
-},
-{
-  "id": 20178,
-  "livreId": 146,
-  "titre": "Entrée de ris de veau aux champignons",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Ris de veau",
-  "image": "app-complete-2/IMG_8535.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4008-entree-de-ris-de-veau-aux-champignons",
-  "ingredients": [
-    "200 g (7 oz) de pâte feuilletée",
-    "1 oeuf, légèrement battu",
-    "454 g (1 lb) de ris de veau",
-    "30 ml (2 c. à soupe) de beurre",
-    "15 ml (1 c. à soupe) de farine",
-    "125 ml (1/2 tasse) de porto",
-    "125 ml (1/2 tasse) de bouillon de poulet",
-    "115 g (1/4 lb) de champignons shiitakes, sans la queue et émincés",
-    "115 g (1/4 lb) de champignons pleurotes, émincés",
-    "1 échalote française, ciselée",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "1 gousse d'ail, hachée",
-    "5 ml (1 c. à thé) de gingembre frais haché",
-    "1 tomate italienne, coupée en dés",
-    "Sel et poivre",
-    "250 ml (1 tasse) de mâche ou bébé roquette"
-  ]
-},
-{
-  "id": 20179,
-  "livreId": 146,
-  "titre": "Dattes farcies au fromage bleu",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Dattes",
-  "image": "app-complete-2/IMG_8539.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/841-dattes-farcies-au-fromage-bleu",
-  "ingredients": [
-    "115 g (1/4 lb) de fromage bleu",
-    "60 ml (1/4 tasse) de crème 35 %",
-    "24 grosses dattes entières et dénoyautées, de type Medjool",
-    "12 tranches de prosciutto, coupées en 2 sur la longueur"
-  ]
-},
-{
-  "id": 20180,
-  "livreId": 146,
-  "titre": "Cuisses de poulet aux herbes",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8543.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4058-cuisses-de-poulet-aux-herbes",
-  "ingredients": [
-    "60 ml (1/4 tasse) de beurre, ramolli",
-    "30 ml (2 c. à soupe) de persil plat ciselé",
-    "15 ml (1 c. à soupe) de ciboulette fraîche ciselée",
-    "5 ml (1 c. à thé) de romarin frais ciselé",
-    "5 ml (1 c. à thé) de jus de citron",
-    "1 gousse d'ail, hachée finement",
-    "Poivre",
-    "4 cuisses de poulet avec la peau",
-    "Sel"
-  ]
-},
-{
-  "id": 20181,
-  "livreId": 146,
-  "titre": "Crostini au magret de canard et à la confiture d'oignons",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Magret de canard",
-  "image": "app-complete-2/IMG_8547.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/125-crostini-au-magret-de-canard-et-a-la-confiture-d-oignons",
-  "ingredients": [
-    "12 tranches de pain baguette de 1 cm (1/2 po) d'épaisseur, légèrement grillées",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "4 figues fraîches, tranchées (facultatif)",
-    "24 tranches de magret de canard séché, hachées",
-    "15 ml (1 c. à soupe) de confiture d'oignons maison ou du commerce"
-  ]
-},
-{
   "id": 20189,
   "livreId": 146,
   "titre": "Coquilles au fromage de chèvre et aux cerises griottes",
@@ -28635,64 +27252,6 @@
     "chantilly chocolat blanc - 2,5 ml (1/2 c. à thé) de gélatine",
     "chantilly chocolat blanc - 15 ml (1 c. à soupe) d'eau",
     "crème au citron - 125 ml (1/2 tasse) de jus de citron"
-  ]
-},
-{
-  "id": 20204,
-  "livreId": 146,
-  "titre": "Gâteau aux dattes et à la bière noire",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Dattes",
-  "image": "app-complete-2/IMG_8644.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/6635-gateau-aux-dattes-et-a-la-biere-noire",
-  "ingredients": [
-    "sauce caramel - 250 ml (1 tasse) de cassonade",
-    "sauce caramel - 60 ml (1/4 tasse) de bière noire (Guinness ou bière locale)",
-    "sauce caramel - 60 ml (1/4 tasse) de beurre non salé ou demi-sel",
-    "sauce caramel - 30 ml (2 c. à soupe) de sirop de maïs",
-    "gâteau - 250 ml (1 tasse) de bière noire (Guinness ou bière locale)",
-    "gâteau - 125 ml (1/2 tasse) d'eau",
-    "gâteau - 310 ml (1 1/4 tasse) de dattes Medjool dénoyautées et hachées",
-    "gâteau - 5 ml (1 c. à thé) de bicarbonate de soude",
-    "gâteau - 2,5 ml (1/2 c. à thé) d'extrait de vanille",
-    "gâteau - 375 ml (1 1/2 tasse) de farine tout usage non blanchie",
-    "gâteau - 2,5 ml (1/2 c. à thé) de poudre à pâte",
-    "gâteau - 125 ml (1/2 tasse) de beurre non salé ou demi-sel ramolli",
-    "gâteau - 250 ml (1 tasse) de cassonade",
-    "gâteau - 1 oeuf"
-  ]
-},
-{
-  "id": 20205,
-  "livreId": 146,
-  "titre": "Crostata à la crème pâtissière",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Crème pâtissière",
-  "image": "app-complete-2/IMG_8648.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8174-crostata-a-la-creme-patissiere",
-  "ingredients": [
-    "crème pâtissière - 105 g (1/2 tasse) de sucre",
-    "crème pâtissière - 30 ml (2 c. à soupe) de fécule de maïs",
-    "crème pâtissière - 15 ml (1 c. à soupe) de farine tout usage non blanchie",
-    "crème pâtissière - 2 œufs",
-    "crème pâtissière - 500 ml (2 tasses) de lait",
-    "crème pâtissière - 5 ml (1 c. à thé) d'extrait de vanille",
-    "crème pâtissière - 1/2 citron (le zeste râpé)",
-    "crème pâtissière - 1/2 orange (le zeste râpé)",
-    "crème pâtissière - 30 ml (2 c. à soupe) de raisins secs",
-    "pâte - 265 g (1 3/4 tasse) de farine tout usage non blanchie",
-    "pâte - 130 g (1 tasse) de sucre à glacer, et plus pour le service",
-    "pâte - 1 pincée de sel",
-    "pâte - 170 g (3/4 tasse) de beurre non salé froid coupé en dés",
-    "pâte - 1 œuf"
   ]
 },
 {
