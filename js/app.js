@@ -89,7 +89,7 @@ async function chargerDonnees() {
     // Chaque livre a son propre fichier : si l'un est abîmé, seul ce livre est touché.
 
     // Chaque livre a son fichier principal, et peut avoir des fichiers supplémentaires (recettes-2.json, ...).
-    const FICHIERS_SUPPLEMENTAIRES = ["recettes-2.json"];
+    const FICHIERS_SUPPLEMENTAIRES = ["recettes-2.json", "recettes-3.json", "recettes-4.json", "recettes-5.json"];
 
     const morceaux = await Promise.all(livres.map(async (livre) => {
       if (!livre.dossier) return [];
