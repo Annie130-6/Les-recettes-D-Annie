@@ -1880,8 +1880,517 @@
     "5) Mélanger jusqu'à obtenir une texture lisse et crémeuse.",
     "6) Garnir avec l'huile de cuisson, la ciboulette et les flocons de chili."
   ]
+},
+  {
+  "id": 22400,
+  "livreId": 146,
+  "titre": "Margarita framboise à l'agave",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Tequila",
+  "image": "IMG_3620.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://styledbydaisies.com/raspberry-margarita-recipe-with-agave/",
+  "ingredients": [
+    "60 ml (2 oz) de tequila",
+    "30 ml (1 oz) de liqueur d'orange",
+    "30 ml (1 oz) de jus de lime fraîchement pressé",
+    "5 à 6 framboises",
+    "30 ml (1 oz) d'agave",
+    "Glace"
+  ],
+  "preparation": [
+    "1) Dans un shaker à cocktail, mettre les framboises et le jus de lime.",
+    "2) Écraser le tout jusqu'à ce que les framboises soient en purée.",
+    "3) Ajouter la tequila, la liqueur d'orange et l'agave au shaker avec de la glace et secouer au moins 10 secondes.",
+    "4) Verser tout le contenu du shaker, glace comprise, dans le verre à cocktail.",
+    "5) Couvrir de glace supplémentaire.",
+    "6) Décorer de framboises fraîches.",
+    "7) Bon appétit!"
+  ]
+},
+{
+  "id": 22401,
+  "livreId": 146,
+  "titre": "Pain au levain (français)",
+  "page": null,
+  "categorie": "Pain",
+  "ingredientPrincipal": "Farine",
+  "image": "IMG_3624.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1321945423190759",
+  "ingredients": [
+    "510 g de farine",
+    "350 ml d'eau",
+    "100 g de levain",
+    "12 g de sel"
+  ],
+  "preparation": [
+    "1) Mélanger tous les ingrédients, sauf le sel, dans un bol et pétrir. Laisser reposer à couvert pendant 1 heure.",
+    "2) Ajouter le sel et 2 cuillères à soupe d'eau et bien pétrir. Faire un pliage/soufflage pendant 1 minute, puis couvrir.",
+    "3) Après 40 minutes (lorsque la pâte s'étale), la plier. Après 4 pliages au total, laisser reposer à température ambiante pendant 5 à 6 heures (jusqu'à ce que la pâte ait levé). Le temps de repos peut varier en fonction de la température ambiante; la surveiller attentivement.",
+    "4) Transférer ensuite la pâte sur le plan de travail et la rassembler délicatement sans la dégazer ni trop la manipuler. Laisser reposer 20 minutes, puis la plier pour la transférer dans le panier. L'envelopper dans des linges à vaisselle et la mettre au frigo (ne pas utiliser de sac en plastique, car elle deviendrait humide et collerait au panier).",
+    "5) Après au moins 12 heures, préchauffer le four à 175 °C (thermostat 6) en utilisant une pierre à pizza ou tout autre support de cuisson. S'assurer de placer une plaque vide au bas du four pour qu'elle chauffe également. Faire bouillir de l'eau dans une casserole séparée. Préchauffer le four pendant 40 minutes.",
+    "6) Sortir le pain du frigo, le façonner comme désiré et l'enfourner. Verser immédiatement de l'eau bouillante dans le plat vide en dessous (attention, cette étape est un peu délicate). Après exactement 5 minutes, sortir le pain, faire une incision profonde et le remettre au four. Faire cuire pendant 20 minutes à 250 °C. Baisser ensuite la température du four à 210 °C et poursuivre la cuisson pendant 20 à 25 minutes, jusqu'à ce que le pain soit bien doré.",
+    "7) Il sera très dur à la sortie du four, mais il commencera à ramollir en refroidissant. Laisser reposer 2 à 3 heures avant de le couper. Prendre son temps. Bon appétit!"
+  ]
+},
+{
+  "id": 22402,
+  "livreId": 146,
+  "titre": "Gâteau de voyage au citron et yuzu",
+  "page": null,
+  "categorie": "Dessert",
+  "ingredientPrincipal": "Citron",
+  "image": "IMG_3608.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": null,
+  "ingredients": [
+    "70 g de beurre fondu",
+    "175 g d'œufs",
+    "245 g de sucre",
+    "13 g de zeste de citron",
+    "110 g de crème épaisse",
+    "22 g de jus de yuzu",
+    "185 g de farine",
+    "4 g de levure chimique",
+    "1 g de sel"
+  ],
+  "preparation": [
+    "1) Fouetter les œufs avec le sucre et le zeste de citron.",
+    "2) Ajouter la farine, la levure chimique et le sel préalablement tamisés et mélanger. Incorporer la crème liquide et le jus de yuzu. Ajouter enfin le beurre fondu (qui ne doit pas dépasser 45 °C) et mélanger.",
+    "3) Verser le mélange dans un moule préalablement beurré et fariné ou recouvert de papier sulfurisé et le remplir sans dépasser les 3/4 de la hauteur du moule.",
+    "4) Cuire à 160 °C pendant environ 40 à 50 minutes ou jusqu'à ce qu'un couteau ou un cure-dent en ressorte sec.",
+    "5) Hors du four, couvrir le gâteau avec le sirop à l'aide d'un pinceau."
+  ]
+},
+{
+  "id": 22403,
+  "livreId": 146,
+  "titre": "Beurre de base (maison)",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Beurre",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "2 L de crème à fouetter 35 %",
+    "1 kg de crème fraîche (ou babeurre / crème sure)",
+    "Sel fin, au goût",
+    "Fleur de sel, pour finir"
+  ],
+  "preparation": [
+    "1) Couvrir légèrement le batteur avec une pellicule plastique pour éviter les éclaboussures lorsque la crème se sépare.",
+    "2) Fouetter à vitesse moyenne-élevée jusqu'à ce que la matière grasse se sépare.",
+    "3) Égoutter et presser pour retirer l'excès de liquide.",
+    "4) Rincer deux fois à l'eau glacée, jusqu'à ce que l'eau soit claire (prolonge la durée de conservation).",
+    "5) Passer à la feuille, assaisonner de sel fin et de fleur de sel."
+  ]
+},
+{
+  "id": 22404,
+  "livreId": 146,
+  "titre": "Beurre à l'ail rôti et au piment",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Beurre",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "500 g de beurre salé, ramolli",
+    "Beurre pour rôtir",
+    "25 g de persil",
+    "15 gousses d'ail (rôties)",
+    "5 gousses d'ail (crues)",
+    "5 g de Dijon",
+    "1,25 g de flocons de piment",
+    "2,5 g de sel"
+  ],
+  "preparation": [
+    "1) Rôtir 15 gousses d'ail dans le beurre jusqu'à ce qu'elles soient dorées.",
+    "2) Mixer l'ail rôti, le beurre, l'ail cru, les flocons de piment et la Dijon.",
+    "3) Ajouter le persil et mixer jusqu'à consistance lisse."
+  ]
+},
+{
+  "id": 22405,
+  "livreId": 146,
+  "titre": "Beurre à la Marmite",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Beurre",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "500 g de beurre non salé, à température ambiante",
+    "5 g de flocons de levure grillés",
+    "24 g de Marmite, ramollie dans de l'eau chaude",
+    "4 g de flocons de fleur de sel",
+    "Sel fin, au goût"
+  ],
+  "preparation": [
+    "1) Mélanger le beurre jusqu'à consistance lisse, assaisonner légèrement et ajouter les flocons de levure.",
+    "2) Réchauffer le pot de Marmite dans de l'eau chaude pour la ramollir.",
+    "3) L'incorporer au beurre en laissant des ondulations visibles.",
+    "4) Finir avec les flocons de fleur de sel."
+  ]
+},
+{
+  "id": 22406,
+  "livreId": 146,
+  "titre": "Beurre Buffalo",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Beurre",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "500 g de beurre non salé, ramolli",
+    "200 g de sauce Frank's",
+    "50 g de miel",
+    "30 g de gochujang"
+  ],
+  "preparation": [
+    "1) Réduire d'un tiers la sauce Frank's, le miel et le gochujang.",
+    "2) Mixer dans le beurre jusqu'à consistance lisse."
+  ]
+},
+{
+  "id": 22407,
+  "livreId": 146,
+  "titre": "Beurre noisette au miso et au nori",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Beurre",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "500 g de beurre non salé",
+    "100 g de miso blanc",
+    "1 à 3 feuilles de nori",
+    "Vinaigre de xérès"
+  ],
+  "preparation": [
+    "1) Faire brunir le beurre, puis le refroidir sur de la glace.",
+    "2) Fouetter le miso jusqu'à consistance lisse et ferme.",
+    "3) Mixer le nori en poudre.",
+    "4) Incorporer le tout au beurre et finir avec du vinaigre de xérès."
+  ]
+},
+{
+  "id": 22408,
+  "livreId": 146,
+  "titre": "Beurre aux carapaces de crabe (fruits de mer)",
+  "page": null,
+  "categorie": "Sauce",
+  "ingredientPrincipal": "Crabe",
+  "image": "IMG_3596.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/25769592672634072",
+  "ingredients": [
+    "900 g de carapaces de crabe",
+    "Huile",
+    "500 g de beurre non salé",
+    "130 g d'échalotes",
+    "26 g de gingembre",
+    "26 g d'ail",
+    "14 g de vadouvan",
+    "40 g de purée de tomate",
+    "20 g de paprika fumé",
+    "4 feuilles de cari",
+    "4 g de graines de fenugrec",
+    "4 g de feuilles de fenugrec",
+    "4 g de graines de cumin",
+    "1 bâton de cannelle"
+  ],
+  "preparation": [
+    "1) Écraser les carapaces en morceaux de 2 à 3 cm.",
+    "2) Les faire rôtir dans l'huile jusqu'à la formation d'un fond.",
+    "3) Ajouter le beurre, déglacer et laisser infuser les carapaces.",
+    "4) Ajouter les échalotes et cuire de 5 à 8 minutes.",
+    "5) Ajouter les aromates, les épices et la purée de tomate.",
+    "6) Faire griller jusqu'à ce que ce soit parfumé.",
+    "7) Ajouter les feuilles de cari et cuire de 5 à 6 minutes.",
+    "8) Laisser infuser 35 minutes, puis filtrer.",
+    "9) Pour un beurre solide : refroidir et fouetter.",
+    "10) Pour le service : crevettes grises dorées, citron confit, vinaigre de Chardonnay et persil (FOWL Restaurant)."
+  ]
+},
+{
+  "id": 22409,
+  "livreId": 146,
+  "titre": "Dôme aux petits fruits",
+  "page": null,
+  "categorie": "Dessert",
+  "ingredientPrincipal": "Petits fruits",
+  "image": "IMG_3607.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1895176177752118",
+  "ingredients": [
+    "120 ml (½ tasse) de purée de petits fruits mélangés (bleuets, mûres, framboises), tamisée",
+    "60 ml (¼ tasse) de jus de bleuet",
+    "60 ml (¼ tasse) de jus de raisin blanc",
+    "80 ml (⅓ tasse) de sucre ou de miel",
+    "1 c. à thé de jus de citron",
+    "1 c. à thé de gélatine en poudre ou d'agar-agar",
+    "120 ml (½ tasse) de crème de coco infusée à la lavande ou de crème à la vanille",
+    "Facultatif : scintillant de lavande comestible, lavande culinaire séchée, poussière de baies"
+  ],
+  "preparation": [
+    "Difficulté : 3 étoiles sur 5 (modérée). Temps de cuisson : 1 h 20. Donne 6 à 8 mini dômes.",
+    "1) Chauffer doucement à feu doux la purée de petits fruits, le jus de bleuet, le jus de raisin, le sucre et le jus de citron, jusqu'à ce que le mélange soit tiède et parfumé.",
+    "2) Saupoudrer la gélatine ou l'agar-agar sur le mélange et fouetter jusqu'à ce qu'elle soit complètement dissoute et brillante.",
+    "3) Filtrer pour obtenir une base de petits fruits lisse et de couleur bijou.",
+    "4) Verser une mince couche dans des moules en dôme et réfrigérer brièvement jusqu'à ce qu'elle soit légèrement prise.",
+    "5) Ajouter une cuillérée de crème infusée à la lavande pour créer un cœur floral et doux.",
+    "6) Sceller avec le reste du mélange de gelée de petits fruits.",
+    "7) Réfrigérer au moins 2 heures, jusqu'à ce que ce soit complètement pris et brillant.",
+    "8) Démouler délicatement et terminer avec du scintillant de lavande, de la poussière de baies ou de délicats pétales de lavande.",
+    "Conseils : utiliser la lavande culinaire avec modération pour une note florale équilibrée; refroidir les moules avant de les remplir pour des dômes propres et lisses; ajouter le scintillant lorsque la surface est légèrement collante pour une meilleure adhérence."
+  ]
+},
+  {
+  "id": 22410,
+  "livreId": 146,
+  "titre": "Mix de 10 recettes tortilla originales",
+  "page": null,
+  "categorie": "Sandwich",
+  "ingredientPrincipal": "Tortilla",
+  "image": "IMG_3589.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/story.php?story_fbid=834453489441400&id=100086302694589",
+  "ingredients": [],
+  "preparation": [
+    "10 recettes de tortilla originales et faciles à faire.",
+    "Cliquer sur l'image pour lire la recette."
+  ]
+},
+{
+  "id": 22411,
+  "livreId": 146,
+  "titre": "Bagel burger | Ricardo",
+  "page": null,
+  "categorie": "Sandwich",
+  "ingredientPrincipal": "Bœuf",
+  "image": "IMG_3585.png",
+  "favori": true,
+  "note": 3,
+  "statut": "Indexé",
+  "source": "https://www.ricardocuisine.com/recettes/4959-bagel-burger",
+  "ingredients": [
+    "3 oignons, émincés",
+    "45 ml (3 c. à soupe) de beurre",
+    "454 g (1 lb) de bœuf à fondue",
+    "30 ml (2 c. à soupe) d'huile d'olive",
+    "15 ml (1 c. à soupe) de sauce soya",
+    "15 ml (1 c. à soupe) de sauce Worcestershire",
+    "Fromage à la crème",
+    "4 bagels, coupés en deux et grillés",
+    "Moutarde à l'ancienne"
+  ],
+  "preparation": [
+    "Préparation : 15 minutes. Cuisson : 20 minutes. Total : 35 minutes. Pour 4 portions.",
+    "1) Dans une grande poêle, faire revenir les oignons doucement dans le beurre jusqu'à ce qu'ils caramélisent, soit environ 15 minutes. Saler et poivrer. Réserver.",
+    "2) Dans la même poêle, à feu vif, dorer la viande dans l'huile. Ajouter la sauce soya et la sauce Worcestershire. Rectifier l'assaisonnement.",
+    "3) Tartiner généreusement de fromage à la crème la base des bagels. Couvrir de viande et garnir d'oignons caramélisés. Tartiner le reste des demi-bagels de moutarde à l'ancienne et refermer. Servir avec une salade verte."
+  ]
+},
+{
+  "id": 22412,
+  "livreId": 146,
+  "titre": "Limonade brésilienne",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Citron vert",
+  "image": null,
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1539624984397265",
+  "ingredients": [
+    "5 citrons verts bio (de préférence des brésiliens, la peau est fine)",
+    "1 litre d'eau",
+    "80 g de sucre",
+    "200 g de lait concentré sucré",
+    "Glaçons"
+  ],
+  "preparation": [
+    "1) Couper les citrons en quartiers.",
+    "2) Mixer les quartiers de citron avec 1 litre d'eau.",
+    "3) Passer le mélange au tamis pour filtrer les morceaux et conserver le jus.",
+    "4) Dans un mixeur, mélanger le jus de citron filtré avec des glaçons, le sucre et le lait concentré sucré.",
+    "5) Mixer le tout jusqu'à obtention d'une texture homogène.",
+    "6) Servir la limonade bien fraîche dans un verre avec des glaçons.",
+    "Astuce : il est recommandé d'utiliser un mixeur puissant pour bien mixer la peau des citrons. Si vous n'aimez pas l'amertume, vous pouvez aussi enlever la peau, mais personnellement je trouve que ça apporte un truc en plus! À boire tout de suite."
+  ]
+},
+{
+  "id": 22413,
+  "livreId": 146,
+  "titre": "Yogourt maison",
+  "page": null,
+  "categorie": "Dessert",
+  "ingredientPrincipal": "Lait",
+  "image": null,
+  "favori": true,
+  "note": 3,
+  "statut": "Indexé",
+  "source": null,
+  "ingredients": [
+    "2 000 ml de lait",
+    "161 ml de lait en poudre",
+    "41 ml de yogourt nature ou de culture de yogourt"
+  ],
+  "preparation": [
+    "Chauffer le lait à 85-88 °C (185-190 °F) (5 min 30 au micro-ondes) et laisser refroidir à 43-46 °C (110-114 °F) (45 minutes au frigo). Ajouter le lait en poudre et le yogourt nature. Mettre dans la yaourtière. Mettre au frigo 6 heures avant de manger."
+  ]
+},
+{
+  "id": 22414,
+  "livreId": 146,
+  "titre": "Taco au bœuf",
+  "page": null,
+  "categorie": "Bœuf",
+  "ingredientPrincipal": "Steak de flanc",
+  "image": "IMG_3572.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/2545942495803551",
+  "ingredients": [
+    "Marinade :",
+    "1/3 tasse de vinaigre blanc",
+    "1/2 tasse de sauce soja",
+    "4 gousses d'ail, hachées",
+    "Jus de 2 citrons verts",
+    "1/2 tasse d'huile d'olive",
+    "1 c. à café de sel",
+    "1 c. à café de poivre noir moulu",
+    "1 c. à café de poudre d'ail",
+    "1 c. à café de poudre de chili",
+    "1 c. à café d'origan séché",
+    "1 c. à café de cumin moulu",
+    "1 c. à café de paprika",
+    "3 livres de steak de flanc",
+    "Pour le relish d'oignon :",
+    "1 oignon blanc, haché",
+    "1/2 tasse de coriandre fraîche, hachée",
+    "Jus de 1 citron vert",
+    "Pour la salsa maison :",
+    "2 grosses tomates, coupées en dés",
+    "2 piments jalapeño, coupés en dés",
+    "1 oignon blanc, coupé en quartiers",
+    "4 gousses d'ail, pelées",
+    "4 piments rouges séchés",
+    "Sel et poivre, au goût",
+    "Pour les tacos :",
+    "1 paquet (32 oz) de tortillas de maïs",
+    "2 tasses de fromage Cotija râpé (facultatif)",
+    "2 citrons verts, coupés en quartiers (facultatif)"
+  ],
+  "preparation": [
+    "1) Dans un bol, fouetter ensemble le vinaigre, la sauce soja, l'ail, le jus de citron vert et l'huile d'olive. Ajouter le sel, le poivre, la poudre d'ail, le piment en poudre, l'origan, le cumin et le paprika.",
+    "2) Placer le steak de flanc dans un plat et verser la marinade dessus. Le retourner pour bien l'enrober, couvrir et laisser mariner au réfrigérateur pendant au moins 6 heures ou toute une nuit.",
+    "3) Dans un petit bol, mélanger l'oignon haché, la coriandre et le jus de citron vert. Bien mélanger et réserver au réfrigérateur jusqu'au moment de servir.",
+    "4) Faire griller les piments séchés dans une poêle pendant 1 à 2 minutes, jusqu'à ce qu'ils dégagent leur arôme, puis les faire tremper dans de l'eau chaude pendant 30 minutes.",
+    "5) Préchauffer le four à 230 °C (450 °F). Placer les tomates, l'oignon, les jalapeños et l'ail sur une plaque de cuisson et les faire rôtir pendant environ 20 minutes, jusqu'à ce qu'ils soient légèrement grillés.",
+    "6) Mixer les légumes rôtis avec les piments ramollis jusqu'à obtenir une consistance lisse. Assaisonner de sel et de poivre.",
+    "7) Faire chauffer une poêle à griller ou une poêle à feu moyen-vif avec un filet d'huile. Retirer le steak de la marinade et le faire cuire entier environ 4 à 5 minutes de chaque côté pour une cuisson saignante.",
+    "8) Laisser reposer le steak 5 minutes, puis le trancher finement perpendiculairement aux fibres.",
+    "9) Faire chauffer les tortillas de maïs dans une poêle jusqu'à ce qu'elles soient souples.",
+    "10) Garnir les tacos de carne asada tranchée, de relish d'oignons et de salsa maison. Ajouter du fromage et un filet de jus de citron vert si désiré."
+  ]
+},
+{
+  "id": 22415,
+  "livreId": 146,
+  "titre": "Limonade brésilienne à la fraise",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Citron vert",
+  "image": "IMG_3578.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1285768977091574",
+  "ingredients": [
+    "5 citrons verts BIO",
+    "150 g de fraises",
+    "1 L d'eau de coco",
+    "4 c. à soupe de lait concentré",
+    "5 c. à soupe de sucre",
+    "Glaçons"
+  ],
+  "preparation": [
+    "Servir ultra frais."
+  ]
+},
+  {
+  "id": 22416,
+  "livreId": 146,
+  "titre": "Poulet grillé thaï (Gai Yang)",
+  "page": null,
+  "categorie": "Asiatique, Poulet",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_3567.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.recipetineats.com/thai-grilled-chicken-gai-yang/",
+  "ingredients": [
+    "1 kg de filets de cuisses de poulet (sans peau ni os) (Note 1)",
+    "1 grosse tige de citronnelle (partie blanche seulement, sans les feuilles extérieures, coupée en tranches de 5 mm d'épaisseur) (Note 2 : remplacer par de la pâte de citronnelle en tube)",
+    "4 gousses d'ail (pelées et entières)",
+    "2 1/2 c. à soupe de sauce de poisson",
+    "1 c. à soupe de sauce soya claire (ou toute autre sauce soya ou tamari) (Note 3)",
+    "2 c. à thé de sauce soya foncée (Note 3)",
+    "3 c. à soupe (bien tassées) de cassonade ou de sucre de palme",
+    "2 c. à soupe d'huile (végétale, de canola ou toute autre huile neutre)",
+    "Pour servir :",
+    "Sauce Nam Jim Jaew (sauce thaïlandaise traditionnelle pour la viande, RECOMMANDÉE)",
+    "Sauce chili douce au citron vert",
+    "1 bouteille de sauce chili douce",
+    "Quartiers de lime",
+    "Piment rouge (finement émincé, facultatif)",
+    "Feuilles de coriandre (facultatif)",
+    "Riz à la noix de coco"
+  ],
+  "preparation": [
+    "Préparation : 8 minutes. Cuisson : 12 minutes. Total : 20 minutes. Pour 5 portions.",
+    "1) Mixage : Mettre les ingrédients de la marinade, sauf l'huile, dans un pichet assez grand pour contenir le bol d'un mélangeur plongeant. Mélanger jusqu'à l'obtention d'une purée lisse de citronnelle et d'ail. (Vous n'avez pas de mélangeur à main ? Râper finement la citronnelle et l'ail, puis mélanger.)",
+    "2) Marinade : Verser la marinade dans un saladier. Ajouter l'huile et mélanger. Ajouter le poulet et mélanger pour bien l'enrober. Couvrir et laisser mariner toute la nuit (minimum 3 heures). Si vous n'avez pas le temps de mariner, couper le poulet en fines tranches, ajouter la marinade et le faire cuire comme un sauté.",
+    "3) Préchauffer le barbecue à feu vif ou une poêle antiadhésive à feu vif sur la plaque de cuisson.",
+    "4) Cuisson : Retirer le poulet de la marinade et jeter cette dernière (à moins de le faire cuire au four – voir note 3). Placer le poulet sur le barbecue ou dans la poêle, puis baisser le feu à moyen (une marinade sucrée a tendance à brûler). Faire cuire le poulet jusqu'à ce qu'il soit doré, environ 5 à 6 minutes de chaque côté. (Si ça brûle, retourner immédiatement. Vous pouvez retourner plusieurs fois si nécessaire.)",
+    "5) Laisser reposer 3 minutes. Servir avec un monticule de riz à la noix de coco fumant, des quartiers de lime, des piments frais, de la coriandre et la sauce de votre choix."
+  ]
 }
-
 
 
 
