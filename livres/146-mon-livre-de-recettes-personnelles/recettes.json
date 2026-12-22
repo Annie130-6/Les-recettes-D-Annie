@@ -1259,20 +1259,6 @@
   "ingredients": []
 },
 {
-  "id": 18946,
-  "livreId": 146,
-  "titre": "20 desserts rafraîchissants pour les journées chaudes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Petits fruits",
-  "image": "IMG_3355.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://ici.radio-canada.ca/mordu/inspirations/2714/desserts-collations-canicule-creme-glacee",
-  "ingredients": []
-},
-{
   "id": 18947,
   "livreId": 146,
   "titre": "Trempette parfaite pour l'apéro",
@@ -2552,30 +2538,6 @@
   ]
 },
 {
-  "id": 18998,
-  "livreId": 146,
-  "titre": "Bagel burger | Ricardo",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_3585.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4959-bagel-burger",
-  "ingredients": [
-    "3 oignons, émincés",
-    "45 ml (3 c. à soupe) de beurre",
-    "454 g (1 lb) de boeuf à fondue",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "15 ml (1 c. à soupe) de sauce soya",
-    "15 ml (1 c. à soupe) de sauce Worcestershire",
-    "fromage à la crème",
-    "4 bagels, coupés en deux et grillés",
-    "moutarde à l'ancienne"
-  ]
-},
-{
   "id": 18999,
   "livreId": 146,
   "titre": "Mix de 10 recettes tortilla originales",
@@ -3364,29 +3326,6 @@
   ]
 },
 {
-  "id": 19035,
-  "livreId": 146,
-  "titre": "Bâtonnet de fromage frit",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage",
-  "image": "IMG_3742.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://sofiaafoodie.com/recipe.php?id=76",
-  "ingredients": [
-    "150 g de fromage à la crème",
-    "150 g de mozzarella râpée",
-    "100 g de cheddar râpé",
-    "1/2 piment rouge finement haché",
-    "1/2 poivron vert finement haché",
-    "sel et poivre au goût",
-    "chapelure",
-    "huile végétale ou de canola (pour la friture)"
-  ]
-},
-{
   "id": 19036,
   "livreId": 146,
   "titre": "Choux au fraise et craquelin",
@@ -3589,27 +3528,6 @@
   ]
 },
 {
-  "id": 19044,
-  "livreId": 146,
-  "titre": "Ballotine de poulet épinard et fromage",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3778.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1653923948948496",
-  "ingredients": [
-    "5 filets de cuisse de poulet désossés",
-    "Épices (mélange de sel, paprika fumé, chili, ail, coriandre)",
-    "50 g de beurre froid râpé",
-    "3 c. à soupe de parmesan",
-    "1 c. à soupe de fromage à la crème (Philadelphia)",
-    "75 g d'épinards frais (blanchis 30 sec)"
-  ]
-},
-{
   "id": 19045,
   "livreId": 146,
   "titre": "Poitrine de poulet au parmesan",
@@ -3632,37 +3550,6 @@
     "1/2 c. à thé de sel",
     "1/2 c. à thé de poivre noir",
     "2 c. à soupe d'huile d'olive"
-  ]
-},
-{
-  "id": 19046,
-  "livreId": 146,
-  "titre": "Benes canard et oignons confits",
-  "page": null,
-  "categorie": "Canard",
-  "ingredientPrincipal": "Canard",
-  "image": "IMG_3787.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://bbqquebec.com/benes-canard-et-oignons-confits",
-  "ingredients": [
-    "4 oeufs",
-    "1 c. à soupe de vinaigre blanc",
-    "1 cuisse de canard confit",
-    "1 once de Grand Marnier",
-    "2 muffins anglais coupés en deux",
-    "2 gros oignons jaunes",
-    "2 c. à soupe de sirop d'érable",
-    "2 c. à soupe de vinaigre balsamique",
-    "1 c. à soupe de beurre",
-    "1 c. à soupe d'huile végétale",
-    "1 fromage camembert",
-    "3 jaunes d'oeufs",
-    "1/2 citron ou 1 c. à table",
-    "Pincée de sel",
-    "Sauce ketchup au goût",
-    "1/2 tasse de beurre fondu"
   ]
 },
 {
@@ -4060,24 +3947,6 @@
   ]
 },
 {
-  "id": 19066,
-  "livreId": 146,
-  "titre": "Barre Bounty",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Noix de coco",
-  "image": "IMG_3825.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1634710534344512",
-  "ingredients": [
-    "2 tasses (200 g) de noix de coco râpée",
-    "1 tasse (240 ml) de lait concentré sucré",
-    "1 tasse (200 g) de chocolat au lait fondu"
-  ]
-},
-{
   "id": 19067,
   "livreId": 146,
   "titre": "Doigt de pouet parmesan et ail",
@@ -4158,32 +4027,6 @@
     "2 c. à soupe de lait",
     "1 jaune d'œuf (pour la dorure)",
     "1 c. à soupe de lait (pour la dorure)"
-  ]
-},
-{
-  "id": 19070,
-  "livreId": 146,
-  "titre": "Beigne Krispy Cream",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3842.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1531599301722298",
-  "ingredients": [
-    "500 g de farine",
-    "50 g de sucre",
-    "6 g de sel",
-    "10 g de levure boulangère sèche",
-    "10 g d'arôme de vanille",
-    "2 gros œufs",
-    "3 cuillères à soupe de lait tiède + 260 g à ajouter avec la farine",
-    "50 g de beurre mou en morceaux",
-    "1 bol de sucre glace",
-    "3 à 4 cuillères à soupe d'eau chaude",
-    "1 cuillère à café d'arôme de vanille"
   ]
 },
 {
@@ -4784,20 +4627,6 @@
   "ingredients": []
 },
 {
-  "id": 19097,
-  "livreId": 146,
-  "titre": "5 meilleures sauces à pizza",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": null,
-  "image": "IMG_3955.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://youtube.com/watch?v=OGGvXqwyjgg",
-  "ingredients": []
-},
-{
   "id": 19098,
   "livreId": 146,
   "titre": "Bœuf et tomate orzo",
@@ -4875,27 +4704,6 @@
     "Sel et poivre noir, au goût",
     "Flocons de piment rouge (optionnel)",
     "Persil haché (optionnel)"
-  ]
-},
-{
-  "id": 19101,
-  "livreId": 146,
-  "titre": "Beigne citrouille",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_3973.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://wearerecipes.com/3-ingredient-pumpkin-bites/",
-  "ingredients": [
-    "1 tasse farine d'amande",
-    "3 c. à soupe purée de citrouille",
-    "3 c. à soupe sirop d'érable pur",
-    "1 c. à thé épices à citrouille (optionnel)",
-    "1 c. à soupe sirop d'érable",
-    "2 c. à soupe sucre épicé ou sucre à la cannelle"
   ]
 },
 {
@@ -4983,49 +4791,6 @@
   ]
 },
 {
-  "id": 19106,
-  "livreId": 146,
-  "titre": "Banh Mi Sandwich",
-  "page": null,
-  "categorie": "Asiatique, Sandwich",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_4001.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=I4ycWq9v1SM",
-  "ingredients": [
-    "900 g porc haché",
-    "10 g (1 1/2 c. à thé) sel",
-    "25 g (2 c. à soupe) sucre",
-    "5 g (1-2 c. à thé) poivre noir",
-    "10 g (3 3/4 c. à soupe) amidon de maïs",
-    "60 g (3 c. à soupe) sauce de poisson",
-    "30 g (5-6 gousses) ail, râpé ou haché",
-    "30 g (2 c. à soupe) gingembre, râpé",
-    "60 g (1 grand) échalote, finement hachée",
-    "20 g (1-2 c. à soupe) basilic, haché",
-    "Nuoc Cham (rendement 1 tasse) : 120 g (1/2 tasse) eau",
-    "45 g (2 1/2 c. à soupe) sauce de poisson",
-    "25 g (2 c. à soupe) sucre granulé",
-    "25 g (1 entier) jus de citron vert",
-    "10 g (2-3 gousses) ail, haché",
-    "10 g (2 c. à thé) sambal",
-    "Do Chua/cornichons (rendement 1 litre) : 150 g (1 3/4 tasse) daikon râpé",
-    "150 g (1 3/4 tasse) carotte râpée",
-    "200 g (3/4 tasse) eau",
-    "100 g (1/2 tasse) vinaigre de riz",
-    "100 g (1/2 tasse) vinaigre blanc",
-    "40 g (1/2 tasse) sucre",
-    "4 g (3/4 c. à thé) sel",
-    "1 concombre anglais, partiellement pelé et coupé en fines planches",
-    "1 jalapeno, finement tranché",
-    "Coriandre, hachée grossièrement",
-    "Baguettes ou hoagies achetées en magasin",
-    "Mayo (duke's ou fait maison)"
-  ]
-},
-{
   "id": 19107,
   "livreId": 146,
   "titre": "Croustillant d'effiloché de canard",
@@ -5072,24 +4837,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/story.php?story_fbid=838663589020390&id=100086302694589",
   "ingredients": []
-},
-{
-  "id": 19110,
-  "livreId": 146,
-  "titre": "Barre chocolat et quinoa",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_4022.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1348307733985402",
-  "ingredients": [
-    "1 1/2 tasse chocolat (pépites ou haché)",
-    "1 tasse quinoa soufflé",
-    "1/2 tasse beurre d'arachide (ou autre beurre de noix)"
-  ]
 },
 {
   "id": 19111,
@@ -5560,53 +5307,6 @@
   ]
 },
 {
-  "id": 19130,
-  "livreId": 146,
-  "titre": "Ailes de Poulet Croustillantes BBQ Coréen",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "ailes de poulet",
-  "image": "IMG_4114.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2106656080164881",
-  "ingredients": [
-    "ailes de poulet",
-    "farine tout usage",
-    "fécule de maïs",
-    "sel",
-    "poivre noir",
-    "gochujang (pâte de piment coréenne)",
-    "sauce soja",
-    "miel",
-    "vinaigre de riz",
-    "ail émincé",
-    "gingembre râpé",
-    "graines de sésame (garniture)",
-    "oignons verts (garniture)"
-  ]
-},
-{
-  "id": 19131,
-  "livreId": 146,
-  "titre": "Baguettes express",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "farine",
-  "image": "IMG_4117.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/683008418083651",
-  "ingredients": [
-    "farine T65 Label Rouge",
-    "levure fraîche",
-    "sel fin",
-    "eau à température ambiante"
-  ]
-},
-{
   "id": 19132,
   "livreId": 146,
   "titre": "Pains à Hamburger",
@@ -5695,20 +5395,6 @@
     "agar-agar",
     "huile neutre"
   ]
-},
-{
-  "id": 19136,
-  "livreId": 146,
-  "titre": "8 Recettes de Magret de Canard Savoureuses",
-  "page": null,
-  "categorie": "Canard",
-  "ingredientPrincipal": null,
-  "image": "IMG_4137.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=834528129433936&id=100086302694589",
-  "ingredients": []
 },
 {
   "id": 19137,
@@ -6000,26 +5686,6 @@
   "ingredients": []
 },
 {
-  "id": 19149,
-  "livreId": 146,
-  "titre": "Batbout",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Pain",
-  "image": "IMG_4192.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1927503817860374/?fs=e&mibextid=wwXlfr",
-  "ingredients": [
-    "350 g de semoule extrafine",
-    "160 g de farine",
-    "25 g de levure boulangère fraîche (ou 12 g de levure boulangère sèche)",
-    "1 c. à café de sel",
-    "300 g d'eau (à adapter en fonction de votre farine)"
-  ]
-},
-{
   "id": 19150,
   "livreId": 146,
   "titre": "Salade Bangkok",
@@ -6206,30 +5872,6 @@
     "2 cuillères à soupe de graines de sésame (des graines de sésame dorées peuvent aussi être utilisées pour éviter la première étape de préparation)",
     "2 cuillères à soupe de sumac en poudre",
     "1/2 cuillère à café de sel (ajuster selon si le sumac en contient déjà)"
-  ]
-},
-{
-  "id": 19157,
-  "livreId": 146,
-  "titre": "Assaisonnement italien",
-  "page": null,
-  "categorie": "Mélange d'épices",
-  "ingredientPrincipal": "Épices",
-  "image": "IMG_4223.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2059164868209258",
-  "ingredients": [
-    "2 cuillères à soupe de basilic séché",
-    "2 cuillères à soupe d'origan séché",
-    "2 cuillères à soupe de persil séché",
-    "1 cuillère à soupe de romarin séché",
-    "1 cuillère à soupe de thym séché",
-    "1 cuillère à soupe de marjolaine séchée",
-    "1 cuillère à café d'ail en poudre",
-    "1 cuillère à café de poudre d'oignon",
-    "1/2 cuillère à café de flocons de poivron rouge (facultatif)"
   ]
 },
 {
@@ -6665,30 +6307,6 @@
     "— Revêtement final : 1-2 cuillères à café de sumac",
     "— Revêtement final : 1-2 cuillères à café de za'atar",
     "— Revêtement final : 1-2 cuillères à soupe de mélasse de grenade"
-  ]
-},
-{
-  "id": 19174,
-  "livreId": 146,
-  "titre": "Baguettes traditionnelles au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine à pain",
-  "image": "IMG_4309.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/924383026707157",
-  "ingredients": [
-    "— Levain : 55 g de farine blanche moyenne protéine",
-    "— Levain : 55 g d'eau",
-    "— Levain : 45 g de levain de blé actif à 100% d'hydratation",
-    "— Autolyse : 525 g de farine blanche moyenne protéine",
-    "— Autolyse : 200 g de farine blanche tendre (type Behive)",
-    "— Autolyse : 490 g d'eau",
-    "— Pâte principale : 38 g d'eau (ou plus si besoin)",
-    "— Pâte principale : 15 g de sel fin",
-    "— Pâte principale : 165 g de levain mûr"
   ]
 },
 {
@@ -7370,26 +6988,6 @@
   ]
 },
 {
-  "id": 19207,
-  "livreId": 146,
-  "titre": "Amandes caramélisées au air fryer",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Amandes",
-  "image": "IMG_4437.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1471112988013378",
-  "ingredients": [
-    "1 paquet d'amandes (≈200 g)",
-    "70 ml d'eau",
-    "40 g de sucre de coco",
-    "1 sachet de sucre vanillé",
-    "Vanille bourbon ou cannelle selon le goût"
-  ]
-},
-{
   "id": 19208,
   "livreId": 146,
   "titre": "El Diablo",
@@ -7453,22 +7051,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/reel/1576081336739510",
   "ingredients": []
-},
-{
-  "id": 19212,
-  "livreId": 146,
-  "titre": "Beurre clarifié",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredientPrincipal": "Beurre",
-  "image": "IMG_4455.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtube.com/watch?v=C8ReU5s4i0k&si=2VXVH8QgXw29zgaY",
-  "ingredients": [
-    "900 g de beurre (2 livres)"
-  ]
 },
 {
   "id": 19213,
@@ -7832,50 +7414,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/story.php?story_fbid=799201952966554&id=100086302694589&mibextid=wwXIfr&rdid=ZKROd4Ew07Mru3eB",
   "ingredients": []
-},
-{
-  "id": 19247,
-  "livreId": 146,
-  "titre": "Bavette et échalotes 2 façons",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Bavette",
-  "image": "IMG_4589.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/61580547745724/videos/domburi-tataki-de-bavette-%C3%A9chalotes-deux-fa%C3%A7ons-jaune-d%C5%93uf-marin%C3%A9-un-donburi-%C3%A9l%C3%A9/1039891998263868/?mibextid=wwXIfr&rdid=kGdjW05GPwwFX3ll",
-  "ingredients": [
-    "— Jaunes d'œufs marinés :",
-    "2 à 4 jaunes d'œufs",
-    "Sauce soja (assez pour les immerger)",
-    "1 à 2 c. à soupe de vinaigre de riz",
-    "1 gousse d'ail râpée",
-    "1 c. à café de gingembre frais râpé",
-    "— Bavette marinée :",
-    "250-300 g de bavette",
-    "2 c. à soupe de sauce soja",
-    "1 c. à café de gochujang",
-    "1 gousse d'ail râpée",
-    "1 c. à café de gingembre râpé",
-    "— Échalotes croustillantes (rondelles) :",
-    "1 échalote tranchée en rondelles régulières",
-    "Huile pour friture",
-    "— Échalotes confites :",
-    "1 échalote coupée en sections fines",
-    "1 c. à soupe de sirop d'érable",
-    "1 c. à soupe de sauce soja",
-    "— Riz :",
-    "1 tasse de riz japonais à grains courts (Kagayaki ou riz à sushi)",
-    "Eau selon les indications du riz",
-    "1 gousse d'ail écrasée",
-    "1 morceau de gingembre",
-    "— Assaisonnement du riz après cuisson :",
-    "1 à 2 c. à soupe de vinaigre de riz",
-    "1 c. à café de sucre",
-    "1 pincée de sel",
-    "Graines de sésame noir"
-  ]
 },
 {
   "id": 19248,
@@ -8325,38 +7863,6 @@
     "1/4 tasse (40 g) de noix grillées, hachées",
     "Thym frais (optionnel)",
     "Filet de miel supplémentaire (optionnel)"
-  ]
-},
-{
-  "id": 19266,
-  "livreId": 146,
-  "titre": "Beignets fourrés à la crème pâtissière",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Crème pâtissière",
-  "image": "IMG_4677.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - The Real French Pastry",
-  "ingredients": [
-    "— Pour la pâte (environ 12 beignets) :",
-    "500 g de farine",
-    "20 g de levure fraîche de boulanger",
-    "250 ml de lait tiède",
-    "50 g de sucre",
-    "2 œufs",
-    "80 g de beurre mou",
-    "1 pincée de sel",
-    "Huile pour friture",
-    "— Pour la crème pâtissière :",
-    "500 ml de lait",
-    "100 g de sucre",
-    "4 jaunes d'œufs",
-    "40 g de fécule de maïs (ou farine)",
-    "1 gousse de vanille (ou extrait de vanille)",
-    "— Pour la finition :",
-    "Sucre glace"
   ]
 },
 {
@@ -9443,32 +8949,6 @@
   ]
 },
 {
-  "id": 19311,
-  "livreId": 146,
-  "titre": "Beurre cajun à l'ail",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Beurre",
-  "image": "IMG_4891.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1081005780739893",
-  "ingredients": [
-    "½ tasse de beurre non salé",
-    "4 gousses d'ail, hachées",
-    "1 c. à soupe d'assaisonnement cajun",
-    "½ c. à thé de paprika fumé",
-    "¼ c. à thé de poivre de Cayenne (optionnel, pour plus de piquant)",
-    "½ c. à thé de poudre d'oignon",
-    "¼ c. à thé de poivre noir",
-    "½ c. à thé de sel (ajuster au goût)",
-    "1 c. à thé de sauce Worcestershire",
-    "1 c. à thé de jus de citron",
-    "1 c. à soupe de persil frais, haché"
-  ]
-},
-{
   "id": 19312,
   "livreId": 146,
   "titre": "Sauce à l'arachide thaïlandaise",
@@ -9615,32 +9095,6 @@
     "Sauce trempette citron-ail : 1 c. à thé de moutarde de Dijon",
     "Sauce trempette citron-ail : 1 gousse d'ail, hachée",
     "Sauce trempette citron-ail : sel et poivre, au goût"
-  ]
-},
-{
-  "id": 19318,
-  "livreId": 146,
-  "titre": "Bâtonnets de fromage",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Mozzarella",
-  "image": "IMG_4924.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/903610225709784",
-  "ingredients": [
-    "12 bâtonnets de mozzarella (fromage à effilocher)",
-    "1 tasse de farine tout usage",
-    "2 gros œufs",
-    "1 tasse de chapelure italienne assaisonnée",
-    "½ c. à thé de poudre d'ail",
-    "½ c. à thé de poudre d'oignon",
-    "¼ c. à thé de paprika",
-    "¼ c. à thé de sel",
-    "¼ c. à thé de poivre noir",
-    "Huile végétale pour la friture ou vaporisateur de cuisson pour la cuisson au four",
-    "Sauce marinara, pour tremper"
   ]
 },
 {
@@ -10538,33 +9992,6 @@
   ]
 },
 {
-  "id": 19356,
-  "livreId": 146,
-  "titre": "Bavette marinée au piment chipotle sur pain naan",
-  "page": null,
-  "categorie": "Boeuf, Sandwich",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_5101.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5117-bavette-marinee-au-piment-chipotle-sur-pain-naan",
-  "ingredients": [
-    "Marinade: 60 ml (¼ tasse) d'huile d'olive",
-    "Marinade: 2 piments chipotle en sauce en conserve, écrasés à la fourchette (voir note)",
-    "Marinade: 15 ml (1 c. à soupe) de miel",
-    "Marinade: 15 ml (1 c. à soupe) de jus de lime",
-    "Marinade: le zeste râpé de ½ lime",
-    "Mayonnaise lime et coriandre: 125 ml (½ tasse) de mayonnaise",
-    "Mayonnaise lime et coriandre: 60 ml (¼ tasse) de coriandre fraîche ciselée",
-    "Mayonnaise lime et coriandre: 15 ml (1 c. à soupe) de jus de lime",
-    "Mayonnaise lime et coriandre: le zeste râpé de ½ lime",
-    "Mayonnaise lime et coriandre: sel et poivre",
-    "675 g (1 ½ lb) de bavette de boeuf",
-    "4 pains naans"
-  ]
-},
-{
   "id": 19357,
   "livreId": 146,
   "titre": "Croissants au beurre",
@@ -10852,33 +10279,6 @@
     "Sauce: assaisonnement AP et Lemon Bae",
     "Sauce: ½ tasse de parmesan",
     "Sauce: assaisonnement ail et fines herbes"
-  ]
-},
-{
-  "id": 19368,
-  "livreId": 146,
-  "titre": "Beigne glacé (façon Krispy Kreme, mais meilleur)",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5156.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.joshuaweissman.com/post/krispy-kreme-glazed-donut-but-better",
-  "ingredients": [
-    "Pâte: 1,25 tasse (295 ml) de lait",
-    "Pâte: ¼ tasse (60 ml) d'eau",
-    "Pâte: 2,5 c. à thé (7 g) de levure instantanée",
-    "Pâte: 4,5 tasses (660 g) de farine tout usage",
-    "Pâte: ½ tasse (78 g) de shortening",
-    "Pâte: ⅓ tasse + 1 c. à soupe (91 g) de sucre granulé",
-    "Pâte: 1,5 c. à thé (5 g) de sel de mer fin",
-    "Pâte: 2 œufs",
-    "Glaçage: 2,5 tasses de sucre en poudre (330 g)",
-    "Glaçage: 4 c. à soupe de lait",
-    "Glaçage: 2 c. à soupe de sirop de maïs",
-    "Glaçage: 2 c. à thé d'extrait de vanille"
   ]
 },
 {
@@ -12082,35 +11482,6 @@
   ]
 },
 {
-  "id": 19409,
-  "livreId": 146,
-  "titre": "Acras de crevettes, mayonnaise à la lime",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_5342.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/8886-acras-de-crevettes-mayonnaise-a-la-lime",
-  "ingredients": [
-    "2 oignons verts, coupés en fine julienne",
-    "75 ml (1/3 tasse) de mayonnaise",
-    "1/2 lime, le zeste râpé finement",
-    "10 ml (2 c. à thé) de jus de lime",
-    "115 g (3/4 tasse) de farine tout usage non blanchie",
-    "2,5 ml (1/2 c. à thé) de poudre à pâte",
-    "1 ml (1/4 c. à thé) de sel",
-    "5 ml (1 c. à thé) de paprika doux, et plus pour le service",
-    "0,5 ml (1/8 c. à thé) de piment de Cayenne",
-    "1 oeuf",
-    "90 ml (6 c. à soupe) d'eau",
-    "200 g (7 oz) de crevettes nordiques surgelées, décongelées et hachées",
-    "2 oignons verts, hachés finement",
-    "2 gousses d'ail, hachées finement"
-  ]
-},
-{
   "id": 19410,
   "livreId": 146,
   "titre": "Bouchées de homard à l'avocat",
@@ -12690,20 +12061,6 @@
   "ingredients": []
 },
 {
-  "id": 19479,
-  "livreId": 146,
-  "titre": "7 façons de préparer du nougat à la maison",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": null,
-  "image": "IMG_5643.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=819193714300711&id=100086302694589",
-  "ingredients": []
-},
-{
   "id": 19482,
   "livreId": 146,
   "titre": "5 recettes de pommes de terre sautées maison",
@@ -13065,27 +12422,6 @@
     "10 gouttes de présure dans 1/4 tasse d'eau non chlorée",
     "1/2 c. à thé de sel",
     "Un peu de glace"
-  ]
-},
-{
-  "id": 19525,
-  "livreId": 146,
-  "titre": "Betteraves marinées",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "betteraves",
-  "image": "IMG_5854.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 tasses de vinaigre blanc",
-    "2 tasses de sucre",
-    "2 tasses d'eau",
-    "1 c. à table de sel",
-    "1 c. à thé de tout-épice moulu (allspice)",
-    "2 c. à table de clou de girofle entiers (attachés dans une gaze)",
-    "Betteraves cuites, en quantité pour remplir les pots"
   ]
 },
 {
@@ -13791,43 +13127,6 @@
   "statut": "Indexé"
 },
 {
-  "livreId": 146,
-  "id": 19683,
-  "titre": "Beurre aromatisé (5 beurres composés)",
-  "ingredients": [
-    "ail-persil - 1/2 livre de beurre doux et sucré (non fondu, juste à température ambiante)",
-    "ail-persil - 3 à 4 gousses d'ail frais",
-    "ail-persil - 1 tasse de feuilles de persil",
-    "ail-persil - zeste d'un citron",
-    "ail-persil - 1 pincée de sel et de poivre",
-    "bacon-érable - 1 cuillère à soupe d'huile d'olive extra vierge",
-    "bacon-érable - 1/2 livre de bacon haché",
-    "bacon-érable - 1 cuillère à soupe d'ail haché",
-    "bacon-érable - 1 1/2 cuillères à soupe de sirop d'érable",
-    "bacon-érable - 1 cuillère à soupe de ciboulette hachée",
-    "bacon-érable - 2 cuillères à soupe de persil haché",
-    "bacon-érable - sel et poivre au goût",
-    "réduction vin rouge - 2 cuillères à soupe de beurre",
-    "réduction vin rouge - 1/4 tasse d'échalotes hachées",
-    "réduction vin rouge - 1 bouteille de vin rouge (le chef a utilisé du Cabernet Sauvignon)",
-    "réduction vin rouge - 1 cuillère à soupe d'estragon ou de sauge ou de persil haché",
-    "réduction vin rouge - 2 cuillères à soupe de persil haché",
-    "réduction vin rouge - sel et poivre au goût",
-    "pesto - 2 cuillères à soupe de pesto",
-    "chèvre-figues - 2 onces de fromage de chèvre émietté",
-    "chèvre-figues - 2 onces de tomates séchées au soleil finement hachées",
-    "chèvre-figues - 2 onces de fromage Brie ramolli",
-    "chèvre-figues - 1/4 tasse de figues dorées séchées hachées en petits dés",
-    "chèvre-figues - 1/2 tasse d'oignons caramélisés",
-    "chèvre-figues - 2 cuillères à soupe de feuilles de persil frais hachées"
-  ],
-  "image": "IMG_6602.png",
-  "source": "https://chefjeanpierre.com/recipes/essentials/compound-butter/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19684,
   "livreId": 146,
   "titre": "Clafoutis aux cerises noires (Tarte à la crème)",
@@ -13881,65 +13180,6 @@
   "note": 3,
   "image": "IMG_6616.png",
   "source": "https://chefjeanpierre.com/recipes/bbq-bourbon-short-ribs/",
-  "page": null
-},
-{
-  "id": 19690,
-  "livreId": 146,
-  "titre": "Beurre à l'ail",
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredients": [
-    "225 g de beurre doux et mou, non fondu, à température ambiante",
-    "3 à 4 gousses d'ail frais",
-    "1 tasse de feuilles de persil",
-    "1 pincée de sel et de poivre",
-    "Zeste d'un citron"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6602.png",
-  "source": "https://chefjeanpierre.com/recipes/essentials/compound-butter/",
-  "page": null
-},
-{
-  "id": 19691,
-  "livreId": 146,
-  "titre": "Beurre à l'érable et au bacon",
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredients": [
-    "225 g de beurre doux et mou, non fondu, à température ambiante",
-    "1 cuillère à soupe d'huile d'olive extra vierge",
-    "250 g de bacon haché",
-    "1 cuillère à soupe d'ail haché",
-    "1 cuillère et demie à soupe de sirop d'érable",
-    "1 cuillère à soupe de ciboulette hachée",
-    "1 pincée de sel et de poivre"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6602.png",
-  "source": "https://chefjeanpierre.com/recipes/essentials/compound-butter/",
-  "page": null
-},
-{
-  "id": 19692,
-  "livreId": 146,
-  "titre": "Beurre aux échalotes et à la réduction de vin rouge",
-  "categorie": "Chef Jean-Pierre, Sauce",
-  "ingredients": [
-    "225 g de beurre doux et mou, non fondu, à température ambiante",
-    "2 cuillères à soupe de beurre",
-    "1/4 tasse d'échalotes hachées",
-    "1 bouteille de vin rouge (le chef a utilisé du Cabernet Sauvignon)",
-    "1 cuillère à soupe d'estragon, de sauge ou de persil haché",
-    "1 cuillère à soupe d'ail haché",
-    "2 cuillères à soupe de persil haché",
-    "Sel et poivre au goût"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6602.png",
-  "source": "https://chefjeanpierre.com/recipes/essentials/compound-butter/",
   "page": null
 },
 {
@@ -14416,36 +13656,6 @@
     "8 feuilles de basilic, ciselées fin",
     "125 ml (1/2 tasse) fromage type parmesan, râpé",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19910,
-  "livreId": 146,
-  "titre": "Ailes de poulet frit sauce au chili-tamarin",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7544.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.jevtobond.com/recette-thai/manchons-de-poulet-frits/",
-  "ingredients": [
-    "16 manchons de poulet",
-    "2 c. à soupe (c. à table) de sauce d'huître",
-    "1 c. à café (c. à thé) de sauce poisson",
-    "15 graines de poivre blanc finement moulu dans un mortier",
-    "2 c. à table d'huile végétale",
-    "2-3 piments oiseaux",
-    "4 gousses d'ail",
-    "1 échalote (échalote française)",
-    "2 racines de coriandre",
-    "4 c. à soupe (c. à table) de sucre de palme",
-    "60 ml (1/4 de tasse) d'eau",
-    "2 c. à soupe (c. à table) de sauce poisson",
-    "60 ml (1/4 de tasse) de jus de tamarin",
-    "65 grammes (1/2 tasse) de farine de riz",
-    "1 l d'huile végétale"
   ]
 },
 {
