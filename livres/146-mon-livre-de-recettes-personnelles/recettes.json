@@ -307,47 +307,6 @@
   "ingredients": []
 },
 {
-  "id": 18924,
-  "livreId": 146,
-  "titre": "Ramen au curry crémeux",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Pâte",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": "IMG_3266.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1479483303702695",
-  "ingredients": [
-    "2 c. à soupe d'huile",
-    "6 gousses d'ail, hachées",
-    "2 c. à café de gingembre, haché",
-    "1 c. à soupe de citronnelle",
-    "2 c. à soupe de pâte de curry",
-    "1 c. à soupe de pâte de miso",
-    "1 boîte de lait de coco (400 mL)",
-    "2 tasses de bouillon de poulet",
-    "2 c. à soupe de sauce de poisson",
-    "1 c. à soupe ou plus de sauce piquante (selon le goût)",
-    "1 c. à soupe de sucre",
-    "4 feuilles de kaffir lime",
-    "2 portions de nouilles ramen instantanées",
-    "500 g de boeuf haché",
-    "1 c. à soupe d'huile pour la cuisson",
-    "3 gousses d'ail, hachées",
-    "1/2 échalote, hachée",
-    "2 c. à café de gingembre, haché",
-    "2 c. à café de sauce soja",
-    "1 c. à café de sauce soja foncée",
-    "1 c. à soupe de sauce de poisson",
-    "1 c. à café de sucre",
-    "Oeuf mollet",
-    "Oignons verts tranchés",
-    "Graines de sésame",
-    "Sauce piquante"
-  ]
-},
-{
   "id": 18925,
   "livreId": 146,
   "titre": "Ramen épicé au boeuf",
@@ -404,57 +363,6 @@
   "statut": "Indexé",
   "source": "https://www.facebook.com/reel/2508856376213012",
   "ingredients": []
-},
-{
-  "id": 18927,
-  "livreId": 146,
-  "titre": "Salade de melon d'eau épicée",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Melon d'eau",
-  "image": "IMG_3280.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/7976/salade-melon-eau-epicee",
-  "ingredients": [
-    "1 L (4 tasses) de melon d'eau",
-    "90 g (1/2 tasse) de feta",
-    "7,5 ml (1/2 c. à soupe) d'assaisonnement mexicain tajín",
-    "2 estragon",
-    "1 lime",
-    "125 ml (1/2 tasse) de pistache"
-  ]
-},
-{
-  "id": 18929,
-  "livreId": 146,
-  "titre": "Wonton sauce huile chili",
-  "page": null,
-  "categorie": "Scoolinary, Asiatique",
-  "ingredientPrincipal": "Porc haché",
-  "image": "IMG_3292.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "300 g de porc haché",
-    "30 à 40 emballages de wonton congelés achetés en magasin",
-    "2 oignons verts, émincés",
-    "1 c. à soupe de gingembre, finement haché",
-    "2 c. à soupe de sauce soja",
-    "1 c. à soupe d'huile de sésame",
-    "2 c. à café de vin Shaoxing",
-    "1 oeuf",
-    "1/2 c. à café de poivre blanc",
-    "Pour la sauce (par bol) : 1 c. à soupe d'huile de piment",
-    "1 c. à soupe de sauce soja",
-    "1 gousse d'ail, finement râpée",
-    "1 c. à café de sucre",
-    "1/8 c. à café de poivre de Sichuan moulu",
-    "Finition : oignons verts, huile de piment"
-  ]
 },
 {
   "id": 18930,
@@ -567,55 +475,6 @@
   ]
 },
 {
-  "id": 18936,
-  "livreId": 146,
-  "titre": "Poulet Thaï Citron Coriandre",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3304.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2839741334986189",
-  "ingredients": [
-    "600 g de blanc de poulet coupé en morceaux",
-    "2 gousses d'ail hachées",
-    "2 cm de gingembre frais râpé",
-    "Jus de 2 citrons verts",
-    "Zeste d'1 citron vert",
-    "3 c. à soupe de sauce soja",
-    "1 c. à soupe de miel",
-    "1 c. à soupe d'huile de sésame",
-    "1 bouquet de coriandre fraîche hachée",
-    "2 oignons verts émincés",
-    "1 petit piment rouge (facultatif)",
-    "Sel et poivre"
-  ]
-},
-{
-  "id": 18937,
-  "livreId": 146,
-  "titre": "Salade de petits fruits au basilic, chantilly au yogourt et à la lime",
-  "page": null,
-  "categorie": "Dejeuner, Dessert",
-  "ingredientPrincipal": "Petits fruits",
-  "image": "IMG_3309.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/11260-salade-de-petits-fruits-au-basilic-chantilly-au-yogourt-et-a-la-lime",
-  "ingredients": [
-    "Feuilles de basilic, ciselées, et plus pour le montage",
-    "125 ml (1/2 tasse) de crème 35 % à fouetter",
-    "30 ml (2 c. à soupe) de sucre",
-    "1 lime, le zeste râpé finement",
-    "125 ml (1/2 tasse) de yogourt nature 10 %",
-    "900 g (6 tasses) d'un mélange de petits fruits frais au choix (fraises, mûres, framboises et/ou bleuets)",
-    "1 lime, pour le jus"
-  ]
-},
-{
   "id": 18938,
   "livreId": 146,
   "titre": "Soupe dumpling",
@@ -693,39 +552,6 @@
   ]
 },
 {
-  "id": 18942,
-  "livreId": 146,
-  "titre": "Thai Red Curry Chicken Ramen",
-  "page": null,
-  "categorie": "Asiatique, Poulet, Pâte",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3332.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cookingwithgenius.com/thai-red-curry-chicken-ramen/",
-  "ingredients": [
-    "350 g de haut de cuisse de poulet désossé, tranché",
-    "1 c. à café de poudre de curry",
-    "1 c. à café de poudre d'ail",
-    "1/2 c. à café de glutamate monosodique",
-    "1 c. à café de poudre de poulet",
-    "1/2 c. à café de poivre",
-    "1 c. à soupe d'huile",
-    "2 c. à soupe d'huile",
-    "1 échalote, coupée en dés",
-    "4 gousses d'ail, hachées",
-    "2 c. à soupe de pâte de curry rouge thaï",
-    "1 c. à café de paprika",
-    "2 tasses de crème de coco",
-    "1/2 tasse de bouillon de poulet",
-    "Sel au goût",
-    "Oignons verts",
-    "Huile de piment",
-    "Nouilles ramen congelées"
-  ]
-},
-{
   "id": 18943,
   "livreId": 146,
   "titre": "Nouille Hudon au curry et coconut",
@@ -750,20 +576,6 @@
     "1 c. à soupe de poudre de piment",
     "Sel au goût"
   ]
-},
-{
-  "id": 18945,
-  "livreId": 146,
-  "titre": "Salades pour accompagner les grillades (20 recettes)",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_3351.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://ici.radio-canada.ca/mordu/inspirations/2684/recettes-accompagner-grillades-bbq-salade",
-  "ingredients": []
 },
 {
   "id": 18947,
@@ -871,31 +683,6 @@
     "6 pains pita fins",
     "1 tasse de tomate, épépinée et coupée en dés",
     "Frites"
-  ]
-},
-{
-  "id": 18953,
-  "livreId": 146,
-  "titre": "Ramen sauce arachide",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Nouilles",
-  "image": "IMG_3388.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://iamneverfull.com/creamy-peanut-noodles/",
-  "ingredients": [
-    "Nouilles de 8 oz au choix telles que les spaghettis (ramen, ou nouilles de blé, j'ai utilisé des ramen instantanés)",
-    "1/4 tasse de beurre d'arachide crémeux",
-    "3 c. à soupe de sauce soja légère",
-    "1 c. à soupe de sauce soja foncée",
-    "2 gousses d'ail, émincées",
-    "1 c. à soupe de vinaigre de riz",
-    "2 c. à thé de sucre",
-    "1/4 tasse de crème épaisse",
-    "2 c. à soupe d'eau de nouilles réservées",
-    "Graines de sésame, oignons verts et flocons de piment, pour garnir (facultatif)"
   ]
 },
 {
@@ -1296,77 +1083,6 @@
   ]
 },
 {
-  "id": 18978,
-  "livreId": 146,
-  "titre": "Salade de roquette au balsamique blanc",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Roquette",
-  "image": "IMG_3487.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lecoupdegrace.ca/recette/salade-de-roquette-au-balsamique-blanc/",
-  "ingredients": [
-    "Roquette fraîche",
-    "Concombre anglais",
-    "Échalote française",
-    "Huile d'olive extra-vierge",
-    "Vinaigre balsamique blanc",
-    "Herbes de Provence",
-    "Sel",
-    "Poivre du moulin"
-  ]
-},
-{
-  "id": 18980,
-  "livreId": 146,
-  "titre": "Raclette à la mexicaine",
-  "page": null,
-  "categorie": "Fondue",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_3500.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/raclette-a-la-mexicaine",
-  "ingredients": [
-    "Crevettes crues",
-    "Saucisses chorizos",
-    "Queso fresco",
-    "Fromages variés",
-    "Salsa",
-    "Légumes au choix (pommes de terre, courgettes, champignons, maïs, poivrons, radis)",
-    "Légumes marinés au choix (oignons, piments forts, napales)",
-    "Haricots noirs",
-    "Tortillas",
-    "Croustilles de maïs",
-    "Ail",
-    "Sauce chili",
-    "Sauce sriracha",
-    "Mayonnaise",
-    "Huile d'olive",
-    "Grains de poivre noir",
-    "Mangue",
-    "Yogourt ou crème sure",
-    "Curcuma frais",
-    "Poudre de chili",
-    "Yogourt nature",
-    "Coriandre fraîche",
-    "Jus de lime",
-    "Miel",
-    "Moutarde de Dijon",
-    "Vinaigre de xérès",
-    "Sel",
-    "Poivre",
-    "Chicorée ou laitue frisée",
-    "Échalote française",
-    "Avocat",
-    "Tomates cerises",
-    "Graines de citrouille grillées"
-  ]
-},
-{
   "id": 18985,
   "livreId": 146,
   "titre": "Nouilles ramen maison et kansui",
@@ -1385,39 +1101,6 @@
     "Farine à pain",
     "Fécule de pomme de terre",
     "Bicarbonate de soude"
-  ]
-},
-{
-  "id": 18988,
-  "livreId": 146,
-  "titre": "Tian shui mian (nouilles sichuanaises)",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Nouilles udon",
-  "image": "IMG_3536.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/tian-shui-mian-nouilles-sichuanaises/",
-  "ingredients": [
-    "Eau",
-    "Sauce soya claire",
-    "Cassonade dorée",
-    "Oignon vert",
-    "Gingembre",
-    "Bâton de cannelle",
-    "Étoile d'anis",
-    "Cardamome noire",
-    "Feuille de laurier",
-    "Poivre de Sichuan entier",
-    "Graines de fenouil",
-    "Nouilles udon maison ou précuites",
-    "Tahini",
-    "Beurre d'arachide",
-    "Huile de chili croquante",
-    "Ail",
-    "Arachides non-salées concassées",
-    "Poivre de Sichuan moulu"
   ]
 },
 {
@@ -1443,58 +1126,6 @@
     "Côtes levées de dos cuites",
     "Beurre",
     "Eau"
-  ]
-},
-{
-  "id": 18992,
-  "livreId": 146,
-  "titre": "Ramen au bœuf croustillant épicé",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Pâte",
-  "ingredientPrincipal": "Bœuf haché",
-  "image": "IMG_3552.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.tiktok.com/@jalalsamfit/video/7360044660632472864",
-  "ingredients": [
-    "Bœuf haché maigre",
-    "Beurre léger",
-    "Oignon vert haché",
-    "Ail haché",
-    "Gingembre haché",
-    "Oignon rouge",
-    "Poivron rouge",
-    "Nouilles aux œufs",
-    "Sauce soya claire",
-    "Sauce soya foncée",
-    "Miel",
-    "Sauce chili douce",
-    "Vinaigre de riz",
-    "Pâte de piment et d'ail",
-    "Flocons de piment rouge",
-    "Graines de sésame",
-    "Eau"
-  ]
-},
-{
-  "id": 18993,
-  "livreId": 146,
-  "titre": "Recette de Ramen au Bœuf Sauté et Légumes Savoureux",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Pâte",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_3556.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.tiktok.com/@www.tiktok.ideecuisine35/photo/7603771990050098454",
-  "ingredients": [
-    "Bœuf",
-    "Nouilles ramen",
-    "Légumes",
-    "Oignon vert",
-    "Ail"
   ]
 },
 {
@@ -1646,42 +1277,6 @@
   "ingredients": []
 },
 {
-  "id": 19015,
-  "livreId": 146,
-  "titre": "Sandwich kebab",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_3655.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.thegoldenbalance.com/recipes/kebabsandwich",
-  "ingredients": [
-    "1/2 oignon blanc",
-    "125 ml de coriandre ou de persil finement haché",
-    "1 piment jalapeño épépiné et haché finement",
-    "1 tomate Roma épépinée et finement hachée",
-    "450 g de boeuf ou d'agneau haché (80/20)",
-    "60 ml de feta",
-    "1 c. à l'ail",
-    "1 c. à café de poudre d'oignon",
-    "2 c. café de paprika fumé",
-    "1/2 c. au poivre de Cayenne",
-    "1/2 c. café quatre-épices",
-    "1 c. à café de sel",
-    "250 ml de yogourt entier",
-    "60 ml de pâte de sésame",
-    "1/2 citron (jus et zeste)",
-    "2 c. à soupe de vinaigre",
-    "sel",
-    "3 pitas",
-    "oignons blancs finement hachés",
-    "persil frais haché finement",
-    "croustilles de patates"
-  ]
-},
-{
   "id": 19016,
   "livreId": 146,
   "titre": "Tagliatelles au gochujang épicé et pâtes aux champignons",
@@ -1702,28 +1297,6 @@
     "125 g (4½ oz) de pois chiches dans un bocal",
     "Jus de 1 citron",
     "250 ml (1 tasse) de crème double"
-  ]
-},
-{
-  "id": 19018,
-  "livreId": 146,
-  "titre": "Tomates grillées au fromage bleu",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Tomates",
-  "image": "IMG_3672.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "grosses tomates",
-    "1 c. à t. (5 ml) sucre",
-    "1/2 c. à t. (2 ml) basilic séché",
-    "1/4 c. à t. (1 ml) sel",
-    "1 pincée poivre",
-    "1 tasse (250 ml) miettes de pain frais",
-    "2 c. à s. (30 ml) beurre fondu",
-    "1/4 tasse (60 ml) fromage bleu émietté"
   ]
 },
 {
@@ -1774,62 +1347,6 @@
     "1 oz de jus d'ananas",
     "1 oz de crème de coco",
     "1/2 oz de sirop simple"
-  ]
-},
-{
-  "id": 19029,
-  "livreId": 146,
-  "titre": "Poutine à la viande hachée",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": "IMG_3715.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1602065010862112",
-  "ingredients": [
-    "400 g de frites congelées (McCain avec la pelure)",
-    "200 g de boeuf haché maigre (5 %)",
-    "1 petit oignon haché finement",
-    "2 c. à café d'ail haché",
-    "1/2 c. à café de piment doux en poudre (facultatif)",
-    "1 c. à café de paprika fumé",
-    "sel",
-    "poivre noir",
-    "1 c. à soupe de pâte de tomate",
-    "150 g de passata",
-    "80 à 100 ml d'eau",
-    "25 g de miel",
-    "1/2 à 1 c. à café de flocons de piment",
-    "1 c. à café de sauce piquante (Frank's)",
-    "50 g de cheddar râpé Mexicana",
-    "1 oignon vert émincé",
-    "1 à 2 brins de coriandre fraîche hachée"
-  ]
-},
-{
-  "id": 19030,
-  "livreId": 146,
-  "titre": "Verrines framboise mascarpone meringue",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Framboises",
-  "image": "IMG_3720.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.crackkitchen.com/verrines-framboise-mascarpone-meringue/",
-  "ingredients": [
-    "300 g de framboises (fraîches ou surgelées)",
-    "3 c. à soupe de sucre semoule",
-    "1 c. à soupe de jus de citron jaune",
-    "250 g de mascarpone (bien froid)",
-    "200 ml de crème liquide entière (30% de matière grasse minimum, glacée)",
-    "80 g de sucre fin",
-    "1 c. à café d'extrait de vanille liquide",
-    "10 meringues moyennes (artisanales de préférence)",
-    "quelques framboises fraîches entières pour le décor"
   ]
 },
 {
@@ -1890,30 +1407,6 @@
   ]
 },
 {
-  "id": 19038,
-  "livreId": 146,
-  "titre": "Ragoût de Pommes de Terre",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_3758.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1552190600242047",
-  "ingredients": [
-    "1 kg de pommes de terre à chair ferme",
-    "2 tranches de lard fumé (en gros lardons)",
-    "1 oignon émincé",
-    "1/2 L de bouillon de volaille chaud",
-    "1 cuillère à soupe bombée de farine",
-    "1 branche de thym",
-    "persil frais",
-    "sel (à doser)",
-    "poivre du moulin"
-  ]
-},
-{
   "id": 19043,
   "livreId": 146,
   "titre": "Sauce au poivre",
@@ -1959,31 +1452,6 @@
     "1 c. à thé de romarin séché",
     "1/2 c. à thé de paprika",
     "2 c. à soupe de persil frais haché"
-  ]
-},
-{
-  "id": 19048,
-  "livreId": 146,
-  "titre": "Quiche Lorraine fondante aux lardons",
-  "page": null,
-  "categorie": "Quiche/Paté",
-  "ingredientPrincipal": "Lardons",
-  "image": "IMG_3795.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1710627706975125",
-  "ingredients": [
-    "1 pâte brisée (230 g)",
-    "200 g de lardons fumés",
-    "3 œufs moyens (≈150 g)",
-    "20 cl de crème fraîche épaisse (200 g)",
-    "10 cl de lait entier (100 ml)",
-    "80 g de fromage râpé (emmental ou comté)",
-    "2 g de sel",
-    "1 g de poivre noir",
-    "10 g de beurre (pour la poêle ou le moule)",
-    "1 pincée de muscade (optionnel)"
   ]
 },
 {
@@ -2204,24 +1672,6 @@
   ]
 },
 {
-  "id": 19059,
-  "livreId": 146,
-  "titre": "Sauce au Poivre",
-  "page": null,
-  "categorie": "Fondue, Sauce",
-  "ingredientPrincipal": "Poivre vert",
-  "image": "IMG_3821.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lotfim1.live/sept-recettes-de-sauces-pour-viande/",
-  "ingredients": [
-    "Crème fraîche",
-    "Bouillon de bœuf",
-    "Poivre vert"
-  ]
-},
-{
   "id": 19060,
   "livreId": 146,
   "titre": "Sauce Champignons",
@@ -2328,32 +1778,6 @@
     "Échalotes",
     "Vin blanc",
     "Vinaigre"
-  ]
-},
-{
-  "id": 19068,
-  "livreId": 146,
-  "titre": "Poutine a la nduja",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Frites",
-  "image": "IMG_3833.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/889889160552132",
-  "ingredients": [
-    "600 g de frites surgelées",
-    "500 g de viande hachée de bœuf maigre",
-    "2 c. à soupe de pâte de nduja",
-    "1 oignon, finement émincé",
-    "3 c. à café de purée d'ail (ou 3 gousses)",
-    "1 c. à soupe de purée de tomate",
-    "300 g de passata",
-    "60 g de mozzarella",
-    "2 tranches de fromage américain léger",
-    "Un peu de lait",
-    "Mayonnaise sriracha et persil pour garnir"
   ]
 },
 {
@@ -2508,30 +1932,6 @@
   ]
 },
 {
-  "id": 19084,
-  "livreId": 146,
-  "titre": "Quesadillas au steak et fromage",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_3892.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/quesadillas-au-steak-et-fromage/",
-  "ingredients": [
-    "453 g (1 lb) de surlonge de bœuf coupée en tranches minces",
-    "1 poivron coupé en dés",
-    "1 oignon haché finement",
-    "2 c. à thé de sel assaisonné (divisé)",
-    "1 c. à thé d'épices à steak de Montréal",
-    "1 c. à thé de poivre de cayenne (divisé)",
-    "16 tranches de fromage provolone",
-    "4 tortillas",
-    "huile végétale"
-  ]
-},
-{
   "id": 19087,
   "livreId": 146,
   "titre": "Gâteau en mousseline à la noix de coco",
@@ -2645,33 +2045,6 @@
   "ingredients": []
 },
 {
-  "id": 19100,
-  "livreId": 146,
-  "titre": "Tortellini steak fromage",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Tortellini",
-  "image": "IMG_3969.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/907275898521863",
-  "ingredients": [
-    "500 g tortellini au fromage",
-    "300 g bifteck de boeuf (surlonge ou entrecôte), tranché finement",
-    "1 c. à soupe huile d'olive",
-    "1 petit oignon, tranché finement",
-    "1 poivron vert, tranché finement",
-    "2 gousses d'ail, hachées",
-    "1 tasse crème épaisse",
-    "1 tasse fromage provolone, râpé",
-    "1/2 tasse bouillon de boeuf",
-    "Sel et poivre noir, au goût",
-    "Flocons de piment rouge (optionnel)",
-    "Persil haché (optionnel)"
-  ]
-},
-{
   "id": 19103,
   "livreId": 146,
   "titre": "Cacio e pepe sbagliata",
@@ -2751,31 +2124,6 @@
   "ingredients": []
 },
 {
-  "id": 19111,
-  "livreId": 146,
-  "titre": "Poulet Sriracha Lime",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4028.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1338224348346050",
-  "ingredients": [
-    "4 cuisses de poulet",
-    "1/4 tasse sauce sriracha",
-    "1 c. à soupe miel",
-    "2 c. à soupe jus de lime",
-    "Zeste d'une demi-lime",
-    "1 c. à soupe assaisonnement tout usage",
-    "1 c. à thé paprika",
-    "1/2 c. à thé poivre noir moulu",
-    "1 c. à thé ail, haché",
-    "1 c. à thé huile d'olive"
-  ]
-},
-{
   "id": 19114,
   "livreId": 146,
   "titre": "Sauce Quick Shatta",
@@ -2796,35 +2144,6 @@
     "1/2 c. à thé sel",
     "1/2 c. à thé cumin en poudre",
     "1 c. à soupe vinaigre (optionnel)"
-  ]
-},
-{
-  "id": 19115,
-  "livreId": 146,
-  "titre": "Poulpe grillé au charbon de bois",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poulpe",
-  "image": "IMG_4046.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/story.php?story_fbid=pfbid02am8b93dP94N2QZbajg1Wq3gpLB39HR2JTHUAVC8KP7DTxkzosMYKke8BxxLbEt9Nl&id=100006335263665",
-  "ingredients": [
-    "2 tentacules de poulpe moyens",
-    "1 c. à soupe huile d'olive",
-    "1 c. à thé paprika fumé",
-    "1/2 c. à thé sel de mer",
-    "1/2 c. à thé poivre noir",
-    "1 gousse d'ail, hachée",
-    "2 c. à soupe jus de citron",
-    "1 jaune d'oeuf",
-    "100 ml huile d'olive légère",
-    "1/2 c. à thé moutarde de Dijon",
-    "1/4 c. à thé sel",
-    "Câpres croustillantes",
-    "Microgreens",
-    "Huile de paprika fumée"
   ]
 },
 {
@@ -2891,31 +2210,6 @@
   "ingredients": []
 },
 {
-  "id": 19126,
-  "livreId": 146,
-  "titre": "Salade de Carottes Asiatique",
-  "page": null,
-  "categorie": "Asiatique, Salade",
-  "ingredientPrincipal": "carottes",
-  "image": "IMG_4096.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1408626420722916",
-  "ingredients": [
-    "grandes carottes",
-    "coriandre fraîche ciselée",
-    "cacahuètes grillées",
-    "sauce soja salée",
-    "huile de sésame grillé",
-    "vinaigre de riz",
-    "miel liquide",
-    "gingembre frais râpé",
-    "gousse d'ail pressée",
-    "graines de sésame noir et blanc"
-  ]
-},
-{
   "id": 19127,
   "livreId": 146,
   "titre": "Salade Asiatique de Poulet Croquant",
@@ -2962,59 +2256,6 @@
     "gingembre râpé",
     "eau (pour ajuster la texture, facultatif)",
     "graines de sésame grillées (facultatif)"
-  ]
-},
-{
-  "id": 19134,
-  "livreId": 146,
-  "titre": "Terrine à l'Avocat et au Saumon",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "saumon",
-  "image": "IMG_4130.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.marmiton.org/entrees-noel/chaque-annee-je-fais-cette-terrine-a-l-avocat-et-au-saumon-pour-mon-entree-de-noel-tout-le-monde-l-adore-chez-nous-s4121451.html",
-  "ingredients": [
-    "saumon frais",
-    "tranches de saumon fumé",
-    "avocats",
-    "citrons",
-    "crème fraîche épaisse",
-    "feuilles de gélatine",
-    "sel",
-    "poivre",
-    "court-bouillon"
-  ]
-},
-{
-  "id": 19137,
-  "livreId": 146,
-  "titre": "Raviolis au Poulet, Piquante au Curry Rouge et Lait de Coco",
-  "page": null,
-  "categorie": "Asiatique, Poulet, Pâte",
-  "ingredientPrincipal": "poulet",
-  "image": "IMG_4142.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1899410364277720",
-  "ingredients": [
-    "pâte à ravioles fraîche",
-    "poulet haché",
-    "oignon rouge finement haché",
-    "gousses d'ail finement hachées",
-    "gingembre frais râpé",
-    "ciboulette ciselée",
-    "sauce soja",
-    "huile de sésame",
-    "eau",
-    "lait de coco bio",
-    "pâte de curry rouge thaï",
-    "sauce nuoc-mâm",
-    "jus de citron vert",
-    "cébettes finement hachées"
   ]
 },
 {
@@ -3102,25 +2343,6 @@
   ]
 },
 {
-  "id": 19146,
-  "livreId": 146,
-  "titre": "Sauce ail et poivre pour fondue",
-  "page": null,
-  "categorie": "Fondue, Sauce",
-  "ingredientPrincipal": "Sauce",
-  "image": "IMG_4179.png",
-  "favori": false,
-  "note": 5,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "2 gousses d'ail, hachées",
-    "1/2 tasse de mayonnaise",
-    "1 c. à soupe d'huile d'olive",
-    "1 c. à thé de grains de poivre noir, moulus"
-  ]
-},
-{
   "id": 19148,
   "livreId": 146,
   "titre": "Bouchée apéritive",
@@ -3133,36 +2355,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/reel/907806132040229",
   "ingredients": []
-},
-{
-  "id": 19150,
-  "livreId": 146,
-  "titre": "Salade Bangkok",
-  "page": null,
-  "categorie": "Asiatique, Poulet, Salade",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4176.png",
-  "favori": false,
-  "note": 5,
-  "statut": "Indexé",
-  "source": "https://www.recettesjecuisine.com/fr/recettes/salades-et-vinaigrettes/salade-bangkok/",
-  "ingredients": [
-    "1/4 d'ananas",
-    "1 poivron rouge",
-    "4 mandarines",
-    "15 ml (1 c. à soupe) d'huile d'olive",
-    "3 poitrines de poulet sans peau coupées en petits cubes",
-    "125 ml (1/2 tasse) de sauce chili épicée thaïe",
-    "500 ml (2 tasses) de mélange de laitues printanier",
-    "500 ml (2 tasses) de bébés épinards",
-    "250 ml (1 tasse) de nouilles chow mein frites (de type Farkay)",
-    "2 oignons verts émincés",
-    "Vinaigrette : 60 ml (1/4 de tasse) d'huile de sésame (non grillé)",
-    "Vinaigrette : 45 ml (3 c. à soupe) de sauce chili épicée thaïe",
-    "Vinaigrette : 30 ml (2 c. à soupe) de jus de lime",
-    "Vinaigrette : 15 ml (1 c. à soupe) de gingembre haché",
-    "Vinaigrette : 5 ml (1 c. à thé) d'ail haché"
-  ]
 },
 {
   "id": 19154,
@@ -3218,25 +2410,6 @@
     "Sauce : 2 c. à soupe de coriandre hachée",
     "Sauce : 1 c. à thé de paprika",
     "Sauce : 1 filet d'huile d'olive"
-  ]
-},
-{
-  "id": 19156,
-  "livreId": 146,
-  "titre": "Zaatar libanais maison",
-  "page": null,
-  "categorie": "Mélange d'épices",
-  "ingredientPrincipal": "Épices",
-  "image": "IMG_4219.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.epices.com/blog/zaatar",
-  "ingredients": [
-    "4 cuillères à soupe de thym séché",
-    "2 cuillères à soupe de graines de sésame (des graines de sésame dorées peuvent aussi être utilisées pour éviter la première étape de préparation)",
-    "2 cuillères à soupe de sumac en poudre",
-    "1/2 cuillère à café de sel (ajuster selon si le sumac en contient déjà)"
   ]
 },
 {
@@ -3791,56 +2964,6 @@
   "ingredients": []
 },
 {
-  "id": 19197,
-  "livreId": 146,
-  "titre": "Ragù alla Genovese",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_4394.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://pastagrammar.com/blogs/recipes/ragu-alla-genovese-our-favorite-italian-ragu-recipe",
-  "ingredients": [
-    "120 ml d'huile d'olive extra vierge",
-    "40 g de saindoux",
-    "1,5 kg de bœuf maigre, coupé en morceaux d'environ 10 cm",
-    "½ grosse carotte, coupée en dés",
-    "1 branche de céleri, coupée en dés",
-    "4 feuilles de laurier",
-    "240 ml de vin blanc ou rouge",
-    "3 kg d'oignons, émincés",
-    "15 g de concentré de tomate",
-    "Sel"
-  ]
-},
-{
-  "id": 19202,
-  "livreId": 146,
-  "titre": "Salsa rapide maison",
-  "page": null,
-  "categorie": "Trempette",
-  "ingredientPrincipal": "Tomates",
-  "image": "IMG_4416.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/3336226139882648",
-  "ingredients": [
-    "1 boîte de 14,5 oz de tomates en dés et de piments verts, égouttés",
-    "1 boîte de 28 oz de tomates entières",
-    "½ tasse de coriandre hachée",
-    "⅛ tasse d'oignon rouge haché",
-    "1 gousse d'ail hachée",
-    "½ jalapeño de taille moyenne, coupé en dés, graines enlevées",
-    "¼ c. à c. de cumin moulu",
-    "½ c. à c. de sel",
-    "⅛ c. à c. de sucre blanc",
-    "½ jus de citron vert"
-  ]
-},
-{
   "id": 19210,
   "livreId": 146,
   "titre": "Mi-pizzami-calzone",
@@ -4145,29 +3268,6 @@
   "ingredients": []
 },
 {
-  "id": 19249,
-  "livreId": 146,
-  "titre": "Salade poires rôties et gorgonzola",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Poire",
-  "image": "IMG_4596.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=1440502151327706&set=a.538701581507772&type=3&mibextid=wwXIfr&rdid=Fk8hY1hAU6mNyGxU&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1TQbbNUxF9%2F%3Fmibextid%3DwwXIfr",
-  "ingredients": [
-    "2 poires mûres, fermes mais juteuses",
-    "150 g de fromage Gorgonzola, émietté",
-    "100 g de jeunes pousses ou mélange de salade verte",
-    "50 g de noix ou de noix de pécan, légèrement toastées",
-    "2 c. à soupe d'huile d'olive",
-    "1 c. à soupe de miel",
-    "1 c. à soupe de vinaigre balsamique",
-    "Sel et poivre du moulin"
-  ]
-},
-{
   "id": 19253,
   "livreId": 146,
   "titre": "Sauce Béarnaise - Méthode rapide, facile et infaillible",
@@ -4243,34 +3343,6 @@
   ]
 },
 {
-  "id": 19261,
-  "livreId": 146,
-  "titre": "Salade Thaï au Bœuf",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_4652.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Plats Plus",
-  "ingredients": [
-    "350 g de bœuf (rumsteck ou bavette)",
-    "1 cuillère à soupe d'huile neutre",
-    "2 tasses de salade verte ou laitue romaine",
-    "1 concombre en fines rondelles",
-    "1 petite échalote émincée",
-    "1 tomate coupée en quartiers",
-    "2 cuillères à soupe de coriandre fraîche ciselée",
-    "1 cuillère à soupe de menthe fraîche ciselée",
-    "— Pour la sauce :",
-    "2 cuillères à soupe de jus de citron vert",
-    "1 cuillère à soupe de sauce poisson ou sauce soja",
-    "1 cuillère à café de sucre ou sucre de coco",
-    "1/2 cuillère à café de piment (optionnel)"
-  ]
-},
-{
   "id": 19269,
   "livreId": 146,
   "titre": "Ribs BBQ glacés à l'ananas et gingembre, inspiration hawaïenne",
@@ -4329,48 +3401,6 @@
     "Citron vert",
     "Coriandre",
     "Flocons de piment rouge"
-  ]
-},
-{
-  "id": 19271,
-  "livreId": 146,
-  "titre": "Sauce à l'ail libanaise (Toum)",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Ail",
-  "image": "IMG_4698.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Plats Plus",
-  "ingredients": [
-    "1 tête d'ail (environ 8 gousses), épluchée",
-    "1/2 c. à café de sel",
-    "150 ml d'huile neutre (tournesol ou pépins de raisin)",
-    "1 c. à soupe de jus de citron",
-    "1 c. à soupe d'eau froide"
-  ]
-},
-{
-  "id": 19273,
-  "livreId": 146,
-  "titre": "Sauce à fondue au chili",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Crème fraîche",
-  "image": "IMG_4708.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook",
-  "ingredients": [
-    "200 ml de crème fraîche",
-    "2 cuillères à soupe de mayonnaise",
-    "1 cuillère à soupe de sauce chili douce",
-    "1 cuillère à café de sauce sriracha (ajustable)",
-    "1 petite gousse d'ail râpée",
-    "1 cuillère à café de jus de citron",
-    "Sel et poivre du moulin"
   ]
 },
 {
@@ -4461,33 +3491,6 @@
     "1 c. à soupe de sucre",
     "1 gousse d'ail hachée",
     "3 c. à soupe d'eau"
-  ]
-},
-{
-  "id": 19288,
-  "livreId": 146,
-  "titre": "Salade de poulet sésame et mangue",
-  "page": null,
-  "categorie": "Asiatique, Poulet, Salade",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4772.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 blancs de poulet cuits et émincés",
-    "1 mangue mûre mais ferme, coupée en fines lamelles",
-    "1 carotte râpée",
-    "1 concombre coupé en julienne",
-    "2 oignons verts finement ciselés",
-    "2 c. à soupe de graines de sésame grillées",
-    "1 poignée de coriandre fraîche ciselée",
-    "— Pour la sauce sésame :",
-    "2 c. à soupe de sauce soja",
-    "1 c. à soupe d'huile de sésame grillé",
-    "1 c. à soupe de jus de citron vert",
-    "1 c. à café de miel ou sucre",
-    "1 c. à café de gingembre frais râpé"
   ]
 },
 {
@@ -4610,82 +3613,6 @@
   ]
 },
 {
-  "id": 19300,
-  "livreId": 146,
-  "titre": "Salade de bœuf coréenne au sésame",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Salade",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_4836.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "400 g de bœuf (rumsteck ou bavette), finement tranché",
-    "4 tasses de mélange de jeunes pousses ou salade verte",
-    "1 tasse de carottes râpées",
-    "1 poivron rouge, émincé",
-    "2 oignons verts, émincés",
-    "2 c. à soupe de coriandre fraîche hachée",
-    "2 c. à soupe de sauce soja",
-    "1 c. à soupe d'huile de sésame",
-    "1 c. à soupe de vinaigre de riz",
-    "1 c. à café de miel ou sirop d'érable",
-    "1 c. à café de gingembre frais râpé",
-    "1 gousse d'ail, hachée",
-    "1 c. à café de graines de sésame"
-  ]
-},
-{
-  "id": 19301,
-  "livreId": 146,
-  "titre": "Salade de mangue épicée",
-  "page": null,
-  "categorie": "Salade",
-  "ingredientPrincipal": "Mangue",
-  "image": "IMG_4840.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 mangues mûres, coupées en dés",
-    "1/2 poivron rouge, finement émincé",
-    "1 petit oignon rouge, émincé",
-    "1 piment frais, haché (optionnel)",
-    "2 c. à soupe de jus de citron vert",
-    "1 c. à soupe de sauce soja",
-    "1 c. à café de miel ou sirop d'érable",
-    "2 c. à soupe de coriandre fraîche, hachée"
-  ]
-},
-{
-  "id": 19302,
-  "livreId": 146,
-  "titre": "Salade de poulet chinoise",
-  "page": null,
-  "categorie": "Asiatique, Poulet, Salade",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4845.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "3 tasses de poulet cuit, effiloché",
-    "4 tasses de chou chinois, finement émincé",
-    "1 tasse de chou rouge râpé",
-    "1 tasse de carottes râpées",
-    "3 oignons verts, émincés",
-    "2 c. à soupe de coriandre fraîche, hachée",
-    "2 c. à soupe d'amandes effilées ou de chips de wonton",
-    "vinaigrette - 3 c. à soupe de sauce soja",
-    "vinaigrette - 1 c. à soupe de vinaigre de riz",
-    "vinaigrette - 1 c. à soupe d'huile de sésame",
-    "vinaigrette - 1 c. à soupe de miel ou sirop d'érable",
-    "vinaigrette - 1 c. à café de gingembre frais râpé",
-    "vinaigrette - 1 gousse d'ail, hachée"
-  ]
-},
-{
   "id": 19303,
   "livreId": 146,
   "titre": "Wrap de poulet au beurre de cacahuète",
@@ -4709,83 +3636,6 @@
     "sauce - 1 c. à soupe de jus de citron vert",
     "sauce - 1 c. à café d'huile de sésame",
     "sauce - 1 à 2 c. à soupe d'eau tiède pour détendre la sauce"
-  ]
-},
-{
-  "id": 19304,
-  "livreId": 146,
-  "titre": "Salade de poulet shawarma",
-  "page": null,
-  "categorie": "Poulet, Sandwich",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4849.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 poitrines de poulet, marinées à la shawarma",
-    "4 tasses de laitue mélangée",
-    "1 concombre, tranché",
-    "1 tomate, coupée en dés",
-    "1/4 oignon rouge, émincé",
-    "1/4 tasse de coriandre fraîche, hachée",
-    "sauce - 1/2 tasse de yaourt nature",
-    "sauce - 1 c. à soupe de tahini (purée de sésame)",
-    "sauce - 1 c. à soupe de jus de citron",
-    "sauce - 1 c. à soupe d'huile d'olive",
-    "sauce - 1 gousse d'ail, hachée",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19305,
-  "livreId": 146,
-  "titre": "Salade de bo bun vietnamien",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_4858.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "200 g de vermicelles de riz",
-    "200 g de boeuf émincé ou poulet",
-    "1 carotte, râpée",
-    "1 concombre, coupé en julienne",
-    "50 g de germes de soja",
-    "1 poignée de coriandre fraîche",
-    "1 poignée de menthe fraîche",
-    "2 c. à soupe de cacahuètes concassées",
-    "vinaigrette - 3 c. à soupe de sauce nuoc-mâm (sauce de poisson)",
-    "vinaigrette - 1 c. à soupe de jus de citron vert",
-    "vinaigrette - 1 c. à café de sucre",
-    "vinaigrette - 1 gousse d'ail, émincée",
-    "sel et poivre au goût"
-  ]
-},
-{
-  "id": 19307,
-  "livreId": 146,
-  "titre": "Won ton frit aux fruits de mer",
-  "page": null,
-  "categorie": "Asiatique, Poisson, Pâte",
-  "ingredientPrincipal": "Crevette",
-  "image": "IMG_4865.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "12 feuilles de pâte à won ton",
-    "spray d'huile d'olive ou beurre fondu (pour dorer)",
-    "1/2 tasse de crevettes cuites, hachées",
-    "1/2 tasse de chair de crabe cuite (ou crabe imitation)",
-    "1/2 tasse de mozzarella râpée",
-    "2 c. à soupe de fromage à la crème, ramolli",
-    "1 c. à soupe d'oignons verts, hachés",
-    "1 c. à café d'ail en poudre",
-    "sel et poivre noir, au goût",
-    "garniture - persil haché"
   ]
 },
 {
@@ -4835,34 +3685,6 @@
     "1/4 c. à café de cumin moulu",
     "sel et poivre, au goût",
     "2 à 3 c. à soupe d'eau, pour diluer"
-  ]
-},
-{
-  "id": 19312,
-  "livreId": 146,
-  "titre": "Sauce à l'arachide thaïlandaise",
-  "page": null,
-  "categorie": "Asiatique, Sauce",
-  "ingredientPrincipal": "Beurre d'arachide",
-  "image": "IMG_4899.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/25319218174432890",
-  "ingredients": [
-    "½ tasse de beurre d'arachide crémeux",
-    "2 c. à soupe de sauce soya",
-    "1 c. à soupe de vinaigre de riz ou de jus de lime",
-    "1 c. à soupe de miel ou de cassonade",
-    "1 c. à thé d'huile de sésame",
-    "1 c. à thé de gingembre râpé",
-    "2 gousses d'ail, hachées",
-    "2 à 4 c. à soupe d'eau tiède (pour délayer au besoin)",
-    "½ c. à thé de flocons de piment rouge (optionnel)",
-    "¼ tasse de lait de coco ou d'eau (pour une sauce plus liquide)",
-    "1 c. à soupe de Sriracha ou de pâte de piment (optionnel)",
-    "1 c. à soupe d'arachides hachées (optionnel, pour garnir)",
-    "1 c. à soupe de coriandre fraîche hachée (optionnel)"
   ]
 },
 {
@@ -5104,27 +3926,6 @@
     "1 litre de crème à fouetter (35%)",
     "1/2 tasse de poudre de lait malté",
     "6 c. à soupe de jus de citron"
-  ]
-},
-{
-  "id": 19339,
-  "livreId": 146,
-  "titre": "Sauce à l'ail (Toum)",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Ail",
-  "image": "IMG_5023.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/10390-sauce-a-l-ail-toum",
-  "ingredients": [
-    "3 gousses d'ail, coupées en quatre (environ 15 g)",
-    "2 blancs d'œufs",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "375 ml (1 1/2 tasse) d'huile végétale",
-    "45 ml (3 c. à soupe) d'eau"
   ]
 },
 {
@@ -5370,55 +4171,6 @@
   ]
 },
 {
-  "id": 19364,
-  "livreId": 146,
-  "titre": "Ravioli au homard",
-  "page": null,
-  "categorie": "Poisson, Pâte",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_5136.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://preppykitchen.com/lobster-ravioli/",
-  "ingredients": [
-    "Pâte: 2 tasses de farine tout usage (240 g)",
-    "Pâte: 3 gros œufs",
-    "Pâte: 1 c. à soupe d'huile d'olive",
-    "Pâte: ½ c. à thé de sel",
-    "Garniture: 12 onces de chair de homard cuite, hachée (2 tasses hachées/342 g)",
-    "Garniture: 3 gousses d'ail émincées (1 c. à soupe/9 g)",
-    "Garniture: 1 tasse de fromage ricotta au lait entier (250 g)",
-    "Garniture: 2 c. à thé de zeste de citron",
-    "Garniture: ¾ c. à thé de sel",
-    "Garniture: ¼ c. à thé de poivre noir moulu",
-    "1 livre de pâte à pâtes maison (450 g)",
-    "Sauce: 1 c. à soupe de beurre non salé",
-    "Sauce: 1 échalote, finement tranchée (35 g)",
-    "Sauce: ¾ tasse de vin blanc sec (180 ml)",
-    "Sauce: ½ tasse de crème 35% à fouetter (120 ml)",
-    "Sauce: 1 c. à thé de sauge fraîche ou de thym, finement hachée"
-  ]
-},
-{
-  "id": 19366,
-  "livreId": 146,
-  "titre": "Tortillas de maïs maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Maïs",
-  "image": "IMG_5145.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.billyparisi.com/homemade-corn-tortilla-recipe/",
-  "ingredients": [
-    "3 tasses de masa harina",
-    "1 c. à thé de sel marin",
-    "2⅔ tasses d'eau tiède"
-  ]
-},
-{
   "id": 19369,
   "livreId": 146,
   "titre": "Beigne au cidre de pomme",
@@ -5473,48 +4225,6 @@
     "sel, au goût",
     "olives, au goût",
     "aneth frais, au goût"
-  ]
-},
-{
-  "id": 19373,
-  "livreId": 146,
-  "titre": "Tiramisu aux cèpes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Cèpe",
-  "image": "IMG_5179.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/9168/tiramisu-cepes-champignons",
-  "ingredients": [
-    "Mousse: 150 g (⅓ lb) de mascarpone",
-    "Mousse: 125 ml (½ tasse) de crème 35%",
-    "Mousse: 6 jaunes d'œuf",
-    "Mousse: 75 g (⅓ tasse) de sucre",
-    "Mousse: 45 g (3 c. à soupe) d'amaretto",
-    "Génoise: 250 ml (1 tasse) de lait 3,25%",
-    "Génoise: 250 ml (1 tasse) de crème 35%",
-    "Génoise: 450 g (1 lb) de chocolat noir",
-    "Génoise: 500 ml (2 tasses) de café espresso",
-    "Génoise: 30 g (2 c. à soupe) de cèpe séché",
-    "Crumble: 75 g (5 c. à soupe) de poudre de noisettes",
-    "Crumble: 75 g (5 c. à soupe) de farine tout usage",
-    "Crumble: 100 g (½ tasse) de beurre",
-    "Crumble: 100 g (½ tasse) de sucre",
-    "Crumble: 50 g (4 c. à soupe) de poudre de cèpe",
-    "Crumble: 25 g (2 c. à soupe) de cacao",
-    "Génoise (pâte): 25 g (2 c. à soupe) de grain de café espresso moulu",
-    "Génoise (pâte): 3 g (½ c. à thé) de sel",
-    "Génoise (pâte): 4 œufs",
-    "Génoise (pâte): 225 g (½ lb) de sucre",
-    "Génoise (pâte): 225 g (½ lb) de farine",
-    "Génoise (pâte): 5 g (1 c. à thé) de poudre à pâte",
-    "Génoise (pâte): 250 ml (1 tasse) de lait 3,25%",
-    "Génoise (pâte): 75 g (5 c. à soupe) de beurre",
-    "1 truffe noire",
-    "cacao, au goût",
-    "fleur comestible, au goût"
   ]
 },
 {
@@ -5588,47 +4298,6 @@
     "Mayonnaise maison: 25 g ou 1,5 c. à soupe de vinaigre blanc",
     "Mayonnaise maison: 5 g ou 1 c. à thé de sel",
     "Mayonnaise maison: 325 g ou 1,5 tasse d'huile neutre"
-  ]
-},
-{
-  "id": 19376,
-  "livreId": 146,
-  "titre": "Tiramisu aux cèpes",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Mascarpone",
-  "image": "IMG_5179.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/9168/tiramisu-cepes-champignons",
-  "ingredients": [
-    "Mousse au mascarpone: 150 g (⅓ lb) de mascarpone",
-    "Mousse au mascarpone: 125 ml (½ tasse) de crème 35%",
-    "Mousse au mascarpone: 6 jaunes d'oeuf",
-    "Mousse au mascarpone: 75 g (⅓ tasse) de sucre",
-    "Mousse au mascarpone: 45 g (3 c. à soupe) d'amaretto",
-    "Génoise: 250 ml (1 tasse) de lait 3,25%",
-    "Crémeux au chocolat: 250 ml (1 tasse) de crème 35%",
-    "Crémeux au chocolat: 450 g (1 lb) de chocolat noir",
-    "Sirop: 500 ml (2 tasses) de café espresso",
-    "Crumble aux cèpes: 30 g (2 c. à soupe) de cèpe séché",
-    "Crumble aux cèpes: 75 g (5 c. à soupe) de poudre de noisettes",
-    "Crumble aux cèpes: 75 g (5 c. à soupe) de farine tout usage",
-    "Crumble aux cèpes: 100 g (½ tasse) de beurre",
-    "Crumble aux cèpes: 100 g (½ tasse) de sucre",
-    "Crumble aux cèpes: 50 g (4 c. à soupe) de poudre de cèpe",
-    "Crumble aux cèpes: 25 g (2 c. à soupe) de cacao",
-    "Crumble aux cèpes: 25 g (2 c. à soupe) de grain de café espresso moulu",
-    "Crumble aux cèpes: 3 g (½ c. à thé) de sel",
-    "Génoise: 4 oeufs",
-    "Génoise: 225 g (½ lb) de sucre",
-    "Génoise: 225 g (½ lb) de farine",
-    "Génoise: 5 g (1 c. à thé) de poudre à pâte",
-    "Génoise: 75 g (5 c. à soupe) de beurre",
-    "Décoration: 1 truffe noire",
-    "Décoration: poudre de cacao, au goût",
-    "Décoration: fleur comestible, au goût"
   ]
 },
 {
@@ -5875,30 +4544,6 @@
   "ingredients": []
 },
 {
-  "id": 19384,
-  "livreId": 146,
-  "titre": "Tilapia sauce aux poivrons rôtis",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Tilapia",
-  "image": "IMG_5227.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/story.php?story_fbid=pfbid02EirqbBXStMyf9V13a9CYquUnRBr56UQf6HFx8iUwzL57TnojbKxRfCwegaCZAbM7l&id=61555755746328",
-  "ingredients": [
-    "4 filets de tilapia",
-    "2 poivrons rouges, rôtis et pelés",
-    "1 petit oignon, finement haché",
-    "¼ de tasse de parmesan râpé",
-    "1 cuillère à soupe d'huile d'olive",
-    "1 cuillère à café de paprika fumé",
-    "½ cuillère à café de flocons de poivron rouge (facultatif pour des épices supplémentaires)",
-    "sel et poivre au goût",
-    "persil ou thym frais pour la garniture"
-  ]
-},
-{
   "id": 19386,
   "livreId": 146,
   "titre": "Tartelettes aux champignons, échalotes et chèvre aux herbes",
@@ -6113,73 +4758,6 @@
   ]
 },
 {
-  "id": 19399,
-  "livreId": 146,
-  "titre": "Raviolis fromage, tomates et basilic",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Ravioli",
-  "image": "IMG_5296.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/raviolis-fromage-tomates-et-basilic",
-  "ingredients": [
-    "Pâtes - 750 ml (3 tasses) de semoule (super fine)",
-    "Pâtes - 4 oeufs",
-    "Pâtes - 30 ml (2 c. à soupe) d'huile d'olive",
-    "Pâtes - 15 ml (1 c. à soupe) d'eau au besoin",
-    "Farce aux trois fromages - 175 g de fromage ricotta",
-    "Farce aux trois fromages - 75 g de fromage gorgonzola",
-    "Farce aux trois fromages - 60 ml (1/4 tasse) de parmesan râpé",
-    "Farce aux trois fromages - 1 jaune d'oeuf (petit)",
-    "Farce aux trois fromages - 15 ml (1 c. à soupe) de persil italien, haché",
-    "Farce aux trois fromages - 1 pincée de muscade, fraîchement moulue",
-    "Farce aux trois fromages - Sel et poivre moulu, au goût",
-    "Eau de tomate - 6 tomates moyennes mûres, coupées en dés",
-    "Eau de tomate - 6 tomates moyennes mûres, mondées, épépinées en pétales",
-    "Eau de tomate - Sel et poivre",
-    "Eau de tomate - Sucre",
-    "Eau de tomate - Huile d'olive",
-    "Huile de basilic - 250 ml (1 tasse) de feuilles de basilic, tassées",
-    "Huile de basilic - 60 ml (1/4 tasse) d'huile d'olive",
-    "Huile de basilic - 60 ml (1/4 tasse) d'huile végétale",
-    "Huile de basilic - 1 pincée de sel",
-    "Assemblage - Tomates confites en pétales, coupées en dés ou en lanière",
-    "Assemblage - Huile d'olive extra vierge pour la finition",
-    "Assemblage - Feuilles de basilic ou du micro basilic"
-  ]
-},
-{
-  "id": 19402,
-  "livreId": 146,
-  "titre": "Ravioli à la courge musquée sauce au beurre et à la sauge",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Courge musquée",
-  "image": "IMG_5314.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/ravioli-a-la-courge-musquee-sauce-au-beurre-et-a-la-sauge",
-  "ingredients": [
-    "Pâtes - 3 tasses (750 ml) de farine de semoule",
-    "Pâtes - 4 gros oeufs",
-    "Pâtes - 2 c. à soupe (15 ml) d'huile d'olive",
-    "Pâtes - 2 c. à soupe (15 ml) d'eau",
-    "Farce - 2 1/2 lbs de courges musquées (pelée et coupée en cubes)",
-    "Farce - 4 gousses d'ail",
-    "Farce - 2 c. à soupe (15 ml) d'huile d'olive",
-    "Farce - 1 tasse (250 ml) de ricotta",
-    "Farce - 1 tasse (250 ml) de parmesan",
-    "Farce - Sel et poivre en quantité suffisante",
-    "Sauce - 3-4 c. à soupe (45-60 ml) de beurre",
-    "Sauce - 6-7 unités de sauge fraîche",
-    "Sauce - Parmesan fraîchement râpé en quantité suffisante",
-    "Sauce - Biscuits Amaretti écrasés, pour garnir"
-  ]
-},
-{
   "id": 19404,
   "livreId": 146,
   "titre": "Tartine de figues caramélisées et ricotta",
@@ -6204,34 +4782,6 @@
     "80 ml (1/3 tasse) de noisettes rôties, concassées",
     "Sel et poivre frais moulu",
     "Sel de Maldon"
-  ]
-},
-{
-  "id": 19411,
-  "livreId": 146,
-  "titre": "Raviolis de homard, pâtes fraîches et beurre blanc citronné",
-  "page": null,
-  "categorie": "Poisson, Pâte",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_5351.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "http://makinette.canalblog.com/archives/2015/12/05/33028026.html",
-  "ingredients": [
-    "Ravioli - 250 ml (1 tasse) de chair de homard hachée finement",
-    "Ravioli - 125 ml (1/2 tasse) de fromage mascarpone",
-    "Ravioli - 2,5 ml (1 c. à thé) de zeste de citron râpé",
-    "Ravioli - Sel et poivre",
-    "Pâte fraîche - 475 g de farine tout-usage",
-    "Pâte fraîche - 5 œufs",
-    "Pâte fraîche - 1 c. à table d'huile d'olive de très bonne qualité",
-    "Pâte fraîche - 5 ml de sel fin",
-    "Beurre blanc citronné - 3 à 4 échalotes grises hachées finement",
-    "Beurre blanc citronné - 2 tasses de vin blanc",
-    "Beurre blanc citronné - 3 c. à soupe de jus de citron",
-    "Beurre blanc citronné - 1/2 tasse de crème 35%",
-    "Beurre blanc citronné - 250 g de beurre froid, en morceaux"
   ]
 },
 {
@@ -6358,37 +4908,6 @@
   ]
 },
 {
-  "id": 19457,
-  "livreId": 146,
-  "titre": "Recette de frottement sec d'aile de poulet",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5552.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.chilipeppermadness.com/recipes/chicken-wings-dry-rub/",
-  "ingredients": [
-    "1 c. à soupe de paprika fumé",
-    "2 c. à café de poudre de piment ancho",
-    "1 c. à café de poivre de Cayenne",
-    "1 c. à café de poudre de chipotle",
-    "1 c. à café de poudre d'ail",
-    "1 c. à café de poudre d'oignon",
-    "1 c. à café de cassonade",
-    "1/2 c. à café de cumin moulu",
-    "1/2 c. à café d'origan séché",
-    "1/2 c. à café de poivre noir",
-    "1/2 c. à café de sel",
-    "1/4 c. à café de moutarde moulue",
-    "1/4 c. à café de cannelle",
-    "1/2 c. à café de levure chimique",
-    "4-5 livres d'ailes de poulet",
-    "1 c. à soupe d'huile (comme l'huile d'olive ou l'huile d'avocat)"
-  ]
-},
-{
   "id": 19477,
   "livreId": 146,
   "titre": "5 recettes originales de nouilles incroyablement goûtues",
@@ -6415,68 +4934,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/story.php?story_fbid=812295721657177&id=100086302694589",
   "ingredients": []
-},
-{
-  "id": 19484,
-  "livreId": 146,
-  "titre": "Tournedos Rossini au foie gras et sauce au porto",
-  "page": null,
-  "categorie": "Boeuf, Canard",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_5659.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=8026921292284203&set=a.1090975251979231&type=3",
-  "ingredients": [
-    "2 tournedos de bœuf (150 g chacun)",
-    "80 ml de porto rouge",
-    "2 tranches de foie gras cru (environ 40 g chacune)",
-    "30 g de beurre",
-    "1 échalote finement hachée",
-    "100 ml de fond de veau",
-    "50 ml de crème liquide entière",
-    "Quelques brins de thym frais",
-    "Sel fin",
-    "Poivre noir du moulin"
-  ]
-},
-{
-  "id": 19485,
-  "livreId": 146,
-  "titre": "Sandwich kebab",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_5665.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/100063589920303/videos/811429498326108/",
-  "ingredients": [
-    "900 g de bœuf haché",
-    "1/2 oignon râpé",
-    "60 ml de yogourt",
-    "5 ml d'ail en poudre",
-    "5 ml de paprika",
-    "5 ml de poudre de chili",
-    "5 ml de poivre noir",
-    "Sel au goût",
-    "4 tomates italiennes, coupées en quartiers",
-    "Jalapeños",
-    "4 grands pains pita",
-    "sauce tahini - 125 ml de tahini",
-    "sauce tahini - 1 citron (jus)",
-    "sauce tahini - 1 gousse d'ail râpée",
-    "sauce tahini - 60 ml de yogourt",
-    "sauce tahini - eau et sel au goût pour éclaircir",
-    "sauce rouge - 60 ml d'huile",
-    "sauce rouge - 60 ml de pâte de tomate",
-    "sauce rouge - 30 ml de ketchup",
-    "sauce rouge - 5 ml de poivre de cayenne",
-    "sauce rouge - 60 ml d'eau",
-    "sauce rouge - sel au goût"
-  ]
 },
 {
   "id": 19493,
@@ -6521,30 +4978,6 @@
     "200 g de fromage gruyère râpé",
     "12 tranches de pain baguette d'environ 1 cm d'épaisseur, grillées",
     "1 petite gousse d'ail, coupée en 2"
-  ]
-},
-{
-  "id": 19500,
-  "livreId": 146,
-  "titre": "Sauce à hot chicken maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Bouillon de boeuf",
-  "image": "IMG_5731.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.mafourchette.com/recettes/une-sauce-a-hot-chicken-maison-c-est-tellement-meilleur",
-  "ingredients": [
-    "75 ml de beurre",
-    "140 g d'oignon, haché finement",
-    "1 gousse d'ail, émincée",
-    "75 ml de farine tout-usage",
-    "5 ml de moutarde moulue",
-    "30 ml de sauce HP",
-    "625 ml de bouillon de boeuf",
-    "7,5 ml de ketchup",
-    "sel et poivre, au goût"
   ]
 },
 {
@@ -6597,41 +5030,6 @@
     "3 onces de noix finement hachées (85 gr)",
     "3 onces de chocolat au cacao à 90 %, haché en petits morceaux (85 gr)",
     "1/2 tasse de Heath Bar (English Toffee), hachée (110 gr)"
-  ]
-},
-{
-  "id": 19522,
-  "livreId": 146,
-  "titre": "Recette facile de poulet frit",
-  "page": null,
-  "categorie": "Chef Jean-Pierre, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5830.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/chicken-recipes/fried-chicken/",
-  "ingredients": [
-    "marinade - 3 à 4 cuisses de poulet et 3 à 4 pilons de poulet (os et peau)",
-    "marinade - 1 c. à soupe d'ail finement haché (15 gr)",
-    "marinade - 1 c. à soupe de gingembre frais finement râpé (15 gr)",
-    "marinade - 1 c. à café de sel (5 gr)",
-    "marinade - 1/2 c. à café de poivre noir (1 gr)",
-    "marinade - 1/2 c. à café de poudre de curry (1 gr)",
-    "marinade - 3 tasses de babeurre",
-    "marinade - 1 c. à soupe de sauce piquante (facultatif)",
-    "panure - 2 1/2 tasses de farine tout usage (310 gr)",
-    "panure - 1/2 tasse de fécule de maïs (65 gr)",
-    "panure - 1/4 tasse de semoule de maïs fine (facultatif, pour plus de croquant) (30 gr)",
-    "panure - 1 c. à café de poudre d'ail (3 gr)",
-    "panure - 1 c. à café de poudre de gingembre (3 gr)",
-    "panure - 2 c. à café de paprika (5 gr)",
-    "panure - 2 c. à café de poudre de curry (5 gr)",
-    "panure - 1/4 c. à café de poivre de Cayenne (0,5 gr)",
-    "panure - 1 c. à café d'assaisonnement créole (facultatif) (3 gr)",
-    "panure - 2 1/2 c. à café de sel (7 gr)",
-    "panure - 1/4 c. à café de poivre noir (0,5 gr)",
-    "panure - 4 tasses d'huile végétale ou de canola"
   ]
 },
 {
@@ -6982,29 +5380,6 @@
   "statut": "Indexé"
 },
 {
-  "id": 19579,
-  "livreId": 146,
-  "titre": "Salade de pâtes tapenade (penne)",
-  "categorie": "Chef Jean-Pierre, Salade",
-  "ingredients": [
-    "2 gousses d'ail, hachées",
-    "20 g (1/4 tasse) de petites câpres",
-    "15 g (1/4 tasse) de feuilles de persil",
-    "120 ml (1/2 tasse) d'ail ou d'huile d'olive nature",
-    "60 ml (1/4 tasse) de sauce Marinara ou votre sauce tomate préférée",
-    "340 g (12 onces) de pâtes penne cuites et refroidies",
-    "45 g (1/4 tasse) de tomates séchées au soleil dans l'huile, hachées",
-    "120 ml (1/2 tasse) de sauce tomate",
-    "15 g (1/4 tasse) de persil haché",
-    "90 g (3/4 de tasse) d'olives Kalamata dénoyautées, coupées en deux dans le sens de la longueur"
-  ],
-  "image": "IMG_6089.png",
-  "source": "https://chefjeanpierre.com/salad-recipes/3-best-pasta-salad-recipes/",
-  "note": 0,
-  "page": null,
-  "statut": "Indexé"
-},
-{
   "id": 19581,
   "livreId": 146,
   "titre": "Comment faire du fromage en grains maison? Poutine! Squick Squick ou Squish Squish?",
@@ -7146,36 +5521,6 @@
     "Sauce au cognac"
   ],
   "note": 2,
-  "page": null,
-  "statut": "Indexé"
-},
-{
-  "id": 19657,
-  "livreId": 146,
-  "titre": "Recette de crêpes Suzette",
-  "ingredients": [
-    "crêpe - 30 ml (2 c. à soupe) de beurre sucré",
-    "crêpe - 2 gros œufs",
-    "crêpe - 1 tasse de farine tout usage",
-    "crêpe - 1 tasse de lait",
-    "crêpe - 1 c. à soupe de vanille pure supplémentaire",
-    "sauce - 1/4 tasse de sucre",
-    "sauce - 2 c. à soupe de beurre sucré fondu",
-    "sauce - 1 très petite pincée de sel",
-    "sauce - 2 grandes oranges",
-    "sauce - 1 citron (pour le zeste)",
-    "sauce - 1/2 tasse de jus d'orange",
-    "sauce - 2 c. à soupe de jus de citron",
-    "sauce - 3 c. à soupe de sucre",
-    "sauce - 3 c. à soupe de beurre sucré, non mesuré",
-    "sauce - Grand Marnier ou liqueur d'orange",
-    "sauce - Limoncello",
-    "4 crêpes",
-    "Crème glacée à la vanille"
-  ],
-  "note": 3,
-  "image": "IMG_6460.png",
-  "source": "https://chefjeanpierre.com/recipes/crepe-suzette-recipe/",
   "page": null,
   "statut": "Indexé"
 },
@@ -7362,34 +5707,6 @@
   "image": "IMG_6616.png",
   "source": "https://chefjeanpierre.com/recipes/bbq-bourbon-short-ribs/",
   "page": null
-},
-{
-  "id": 19701,
-  "livreId": 146,
-  "titre": "Samoussas asiatiques",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredients": [
-    "1 lb (454g) hauts de cuisses de poulet hachés",
-    "1 lb (454g) patates douces",
-    "1 1/2 c. à table de coriandre (tiges coupées en morceau de 2 mm)",
-    "1 gros oignon jaune (ou 2 petits), coupés en dés",
-    "1 1/2 c. à table de sauce soya claire",
-    "1 c. à thé de poivre blanc",
-    "1 c. à table de sauce de poisson",
-    "1 c. à table de poudre de curry de votre choix",
-    "1 c. à thé de sauce Sriracha",
-    "1/2 c. à thé de sel",
-    "1 c. à table de sucre",
-    "1 c. à table de fécule de maïs",
-    "Feuilles de rouleaux impériaux (10 pouces coupés en 4)",
-    "1 oeuf (pour sceller la pâte à la fin)"
-  ],
-  "statut": "Indexé",
-  "note": 0,
-  "image": "IMG_6650.png",
-  "source": "https://christinapotvin.com/samoussas-asiatiques/",
-  "favori": false
 },
 {
   "id": 19723,
@@ -7731,33 +6048,6 @@
     "8 feuilles de basilic, ciselées fin",
     "125 ml (1/2 tasse) fromage type parmesan, râpé",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19917,
-  "livreId": 146,
-  "titre": "Satay de poulet",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7577.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/589/satay-poulet",
-  "ingredients": [
-    "1 gingembre frais",
-    "2 ail",
-    "60 ml (¼ tasse) de beurre d'arachide naturel",
-    "60 ml (¼ tasse) de sauce hoisin",
-    "15 ml (1 c. à soupe) d'eau",
-    "2.5 ml (½ c. à thé) d'huile de sésame grillé",
-    "450 g (1 lb) d'escalope de poulet",
-    "30 ml (2 c. à soupe) d'arachide naturelle",
-    "60 ml (¼ tasse) de coriandre fraîche",
-    "1 lime",
-    "15 ml (1 c. à soupe) de graine de sésame grillée",
-    "2.5 ml (½ c. à thé) de flocon de piment fort"
   ]
 },
 {
@@ -8587,27 +6877,6 @@
     "1 verre de vin blanc",
     "Sel et poivre au goût",
     "2 abaisses de pâte à tarte de 12 po"
-  ]
-},
-{
-  "id": 20124,
-  "livreId": 146,
-  "titre": "Samoussas merguez",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Merguez",
-  "image": "app-complete-2/IMG_8306.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.yumelise.fr/samoussas-merguez/",
-  "ingredients": [
-    "8 feuilles de brick",
-    "200 grammes de merguez (soit 3 merguez Garcia)",
-    "3 portions de fromage Vache qui rit",
-    "70 grammes d'emmental râpé",
-    "1 œuf",
-    "1 blanc d'œuf (pour coller les bricks)"
   ]
 },
 {
