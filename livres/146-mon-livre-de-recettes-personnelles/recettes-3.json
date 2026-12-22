@@ -246,7 +246,7 @@
     "Calories : 557 par portion; protéines : 37,2 g (les calories incluent les garnitures de la recette)."
   ]
 },
-  {
+{
   "id": 22353,
   "livreId": 146,
   "titre": "Doigts de poulet à l'ail et au parmesan",
@@ -317,7 +317,7 @@
     "4) Tremper chaque barre dans le chocolat au lait fondu et laisser prendre."
   ]
 },
-  {
+{
   "id": 22355,
   "livreId": 146,
   "titre": "Sauce au poivre",
@@ -600,7 +600,7 @@
     "Accords mets et sauces : les viandes rouges comme le bœuf s'accordent particulièrement bien avec des sauces corsées et riches : sauce au poivre, sauce bordelaise, sauce aux champignons ou sauce à l'échalote. Les viandes blanches comme le poulet, la dinde ou le veau préfèrent des sauces plus délicates : sauce moutarde et miel, sauce aux champignons ou sauce à la crème. Le porc, polyvalent, s'accommode aussi bien de sauces sucrées-salées comme la moutarde et miel que de sauces plus riches comme la béarnaise."
   ]
 },
-  {
+{
   "id": 22362,
   "livreId": 146,
   "titre": "Morue sauce crémeuse herbes et citron",
@@ -793,7 +793,7 @@
     "Idéale pour une bavette ou une entrecôte !"
   ]
 },
-  {
+{
   "id": 22368,
   "livreId": 146,
   "titre": "Flétan, sauce crème au vin blanc",
@@ -956,7 +956,7 @@
     "7) Astuce : pour une sauce encore plus brillante et nappante, terminer avec un dernier tour de moulin à poivre et, si vous en avez, une pincée de persil plat ciselé pour la fraîcheur visuelle."
   ]
 },
-  {
+{
   "id": 22373,
   "livreId": 146,
   "titre": "Choux à la fraise et craquelin",
@@ -1186,7 +1186,7 @@
     "6) Savourer !"
   ]
 },
-  {
+{
   "id": 22379,
   "livreId": 146,
   "titre": "Verrines framboise mascarpone meringue",
@@ -1410,7 +1410,7 @@
     "4) Saupoudrer de flocons de noix de coco sur le cocktail et garnir d'une rondelle de lime. Savourer !"
   ]
 },
-  {
+{
   "id": 22386,
   "livreId": 146,
   "titre": "Chou-fleur rôti caramélisé d'Hélène",
@@ -1641,7 +1641,7 @@
   ],
   "preparation": []
 },
-  {
+{
   "id": 22393,
   "livreId": 146,
   "titre": "Sandwich kebab",
@@ -1848,7 +1848,7 @@
     "7) Façonner les pains. Recouvrir la pâte. Laisser reposer 50 minutes. Badigeonner d'œuf. Cuire au four préchauffé à 190 °C de 13 à 15 minutes, selon le four."
   ]
 },
-  {
+{
   "id": 22399,
   "livreId": 146,
   "titre": "Trempette à l'ail confite",
@@ -1881,7 +1881,7 @@
     "6) Garnir avec l'huile de cuisson, la ciboulette et les flocons de chili."
   ]
 },
-  {
+{
   "id": 22400,
   "livreId": 146,
   "titre": "Margarita framboise à l'agave",
@@ -2174,7 +2174,7 @@
     "Conseils : utiliser la lavande culinaire avec modération pour une note florale équilibrée; refroidir les moules avant de les remplir pour des dômes propres et lisses; ajouter le scintillant lorsque la surface est légèrement collante pour une meilleure adhérence."
   ]
 },
-  {
+{
   "id": 22410,
   "livreId": 146,
   "titre": "Mix de 10 recettes tortilla originales",
@@ -2352,7 +2352,7 @@
     "Servir ultra frais."
   ]
 },
-  {
+{
   "id": 22416,
   "livreId": 146,
   "titre": "Poulet grillé thaï (Gai Yang)",
@@ -2391,7 +2391,7 @@
     "5) Laisser reposer 3 minutes. Servir avec un monticule de riz à la noix de coco fumant, des quartiers de lime, des piments frais, de la coriandre et la sauce de votre choix."
   ]
 },
-  {
+{
   "id": 22417,
   "livreId": 146,
   "titre": "Recette de Ramen au Bœuf Sauté et Légumes Savoureux",
@@ -2628,7 +2628,7 @@
     "4) Ce plat peut se manger chaud, tiède ou froid."
   ]
 },
-  {
+{
   "id": 22423,
   "livreId": 146,
   "titre": "Nouilles udon maison",
@@ -2804,7 +2804,7 @@
     "Depuis 2014, les homards de la Gaspésie et d'Anticosti ont une attache bleue fixée à une de leurs pinces. En saisissant le code alphanumérique apparaissant sur le médaillon, le consommateur peut retracer l'origine exacte de son homard, découvrir la zone de pêche, la méthode de pêche utilisée et même le nom du capitaine du bateau! Rendez-vous sur le site www.monhomard.ca."
   ]
 },
-  {
+{
   "id": 22428,
   "livreId": 146,
   "titre": "Poulet Frit Coréen Air fryer",
@@ -3007,7 +3007,7 @@
     "Publication Facebook de monsieur keto (Cowboy butter)."
   ]
 },
-  {
+{
   "id": 22433,
   "livreId": 146,
   "titre": "Polish 2 pizza",
@@ -3505,27 +3505,7 @@
     "6) Servez et parsemez de cacahuètes concassées juste avant de déguster."
   ]
 },
-  {
-  "id": 22447,
-  "livreId": 146,
-  "titre": "Cocktails pour étancher votre soif d'été",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Pêche",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
-  "ingredients": [],
-  "preparation": [
-    "Inspiration",
-    "20 desserts rafraîchissants pour les journées chaudes",
-    "Plusieurs journées aux températures tropicales se profilent à l'horizon? Voici des desserts pour les jours où la chaleur et l'humidité prennent toute la place.",
-    "Recette de pêche Melba - Maude Chauvin"
-  ]
-  },
-  {
+{
   "id": 22448,
   "livreId": 146,
   "titre": "Ssamjang (sauce trempette pour BBQ coréen)",
@@ -3743,7 +3723,7 @@
     "6) Sortir les dumplings de l'eau à l'aide d'une passoire araignée. Bien les égoutter et les mettre dans un bol ou une assiette creuse. Verser la sauce sur les dumplings, mélanger et servir!"
   ]
 },
-  {
+{
   "id": 22454,
   "livreId": 146,
   "titre": "Shawarma au bœuf",
@@ -3895,7 +3875,7 @@
     "3) Répartissez les pistaches sur la salade et servez."
   ]
 },
-  {
+{
   "id": 22458,
   "livreId": 146,
   "titre": "Pain à la citrouille de Sandra",
@@ -3964,7 +3944,7 @@
     "Annotations manuscrites : « 24 » inscrit en bleu au-dessus de « 16 tasses de concombres » ; « ×2 » rayé."
   ]
 },
-  {
+{
   "id": 22460,
   "livreId": 146,
   "titre": "Ramen au curry crémeux",
@@ -4171,7 +4151,7 @@
     "7) Ajouter le mélange sloppy joe aux petits pains du bas, puis garnir avec les concombres et le petit pain supérieur. Servir."
   ]
 },
-  {
+{
   "id": 22465,
   "livreId": 146,
   "titre": "Nouilles Dan Dan (Sichuan)",
@@ -4220,7 +4200,7 @@
     "12) Mélanger le tout avant de manger : la vraie magie opère quand on mélange tout. Remuez bien pour que la sauce enrobe uniformément chaque brin, et prenez cette première bouchée : elle doit être épicée, avoir un goût de noix, picoter et être riche en umami, tout à la fois."
   ]
 },
-  {
+{
   "id": 22466,
   "livreId": 146,
   "titre": "Sauce ananas, oignon, tomates et piment de árbol",
@@ -4349,28 +4329,779 @@
     "Astuce : Pour une sauce plus relevée, ajouter un piment de árbol grillé. Variante : Incorporer une cuillère à café de vinaigre blanc pour une touche acidulée. Conservation : Se conserve 5 jours au réfrigérateur dans un bocal fermé."
   ]
 },
-  {"id": 22470, "livreId": 146, "titre": "Margarita framboise coco (crémeuse, tropicale et parfaite pour l'été)", "page": null, "categorie": "Boisson", "ingredientPrincipal": "Tequila", "image": "IMG_3205.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://styledbydaisies.com/raspberry-coconut-margarita-recipe-creamy-tropical-perfect-for-summer/", "ingredients": ["6 cl de tequila", "3 cl de jus de lime frais", "3 cl de liqueur d'orange", "3 cl de sirop de framboise", "2 cl de crème de coco", "3 framboises fraîches", "1 rondelle de lime", "Flocons de noix de coco"], "preparation": ["1) Dans un shaker, ajouter la tequila, la liqueur d'orange, le jus de lime, le sirop de framboise et la crème de coco.", "2) Remplir le shaker de glace et secouer pendant au moins 15 secondes.", "3) Verser le contenu du shaker dans un verre à cocktail. Garnir d'une rondelle de lime, de framboises et de copeaux de noix de coco.", "4) À votre santé !"]},
-{"id": 22471, "livreId": 146, "titre": "Œuf frit et caviar", "page": null, "categorie": "Entrée", "ingredientPrincipal": "Jaune d'œuf", "image": "IMG_3201.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/3322481297901687", "ingredients": ["6 jaunes d'œufs", "3 tasses de chapelure", "1 c. à thé de sel", "1/2 c. à thé de poivre", "1/2 c. à thé de paprika", "4 tasses d'huile végétale", "6 c. à thé de crème fraîche", "Caviar (@caviarrusse)"], "preparation": ["Votre entrée luxueuse par excellence !", "1) Mettre la chapelure, le sel, le poivre et le paprika dans un bol et bien mélanger.", "2) Étaler la moitié du mélange de chapelure sur une plaque de cuisson de 12 x 8 po.", "3) Avec le dos d'une cuillère, faire 6 creux dans la chapelure.", "4) Déposer délicatement chaque jaune sur la chapelure, puis couvrir avec le reste du mélange de chapelure.", "5) Placer au congélateur jusqu'à ce que le tout soit congelé solide.", "6) Verser l'huile dans une casserole de 3 pintes et chauffer à feu moyen-vif.", "7) Lorsque l'huile atteint une température de friture de 350 °F, y plonger les jaunes. Sans thermomètre, placer un cure-dent en bois dans l'huile : lorsque des bulles se forment, il est temps de commencer à frire. Cuire de 1 à 2 minutes, jusqu'à ce qu'ils soient dorés pâles. Retirer et réserver.", "8) Dresser dans l'assiette et garnir de crème fraîche et du caviar de votre choix."]},
-{"id": 22472, "livreId": 146, "titre": "Popovers au gruyère TCI", "page": null, "categorie": "Pain", "ingredientPrincipal": "Gruyère", "image": "IMG_3176.png", "favori": false, "note": 0, "statut": "Indexé", "source": null, "ingredients": ["4 tasses de lait tiède", "8 œufs", "4 tasses de farine", "1 1/2 c. à soupe de sel", "2 1/4 tasses de gruyère râpé"], "preparation": ["1) Placer le moule au four à 350 °F (450 °F pendant 20 minutes, puis 30 minutes à 350 °F).", "2) Tiédir le lait et réserver.", "3) Fouetter les œufs jusqu'à ce qu'ils soient mousseux, puis incorporer le lait en fouettant.", "4) Tamiser la farine avec le sel et l'ajouter au mélange de lait jusqu'à ce que la pâte soit lisse.", "5) Retirer le moule du four et le vaporiser. Remplir le moule aux 3/4 avec le mélange et ajouter 2 c. à soupe de gruyère sur le dessus.", "6) Cuire au four pendant 50 minutes, en retournant le moule après 15 minutes de cuisson."]},
-{"id": 22473, "livreId": 146, "titre": "Trempette pizza burrata", "page": null, "categorie": "Trempette", "ingredientPrincipal": "Burrata", "image": "IMG_3185.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.cookinginmygenes.com/easy-pizza-inspired-olive-oil-dip-with-burrata-cheese/", "ingredients": ["1/2 tasse d'huile d'olive extra vierge", "1 petite gousse d'ail, râpée ou pressée", "1/3 tasse de tomates séchées au soleil, en dés (utiliser des tomates séchées conservées dans l'huile; égoutter l'huile avant de les couper)", "1 c. à thé d'origan séché", "3/4 c. à thé de thym séché", "1/4 c. à thé de flocons de piment", "1/4 c. à thé de sel", "1/4 tasse de parmesan fraîchement râpé", "2 c. à soupe de basilic frais haché, bien tassé", "2 c. à soupe de persil frais haché", "1 boule de burrata fraîche (environ 125 à 150 grammes)", "Origan frais et/ou feuilles de basilic frais, pour garnir", "2 c. à thé de vinaigre balsamique", "Pour servir : pain frais de votre choix (la ciabatta ou la focaccia fonctionnent très bien)"], "preparation": ["Préparation : 10 minutes. Total : 10 minutes. Pour 4 portions.", "Préparez cette trempette à l'huile d'olive et à la burrata en 10 minutes ! Aux saveurs inspirées de la pizza, cette entrée à la burrata est difficile à résister.", "1) Dans un bol peu profond, mettre l'huile d'olive, l'ail pressé, les tomates séchées en dés, l'origan séché, le thym séché, les flocons de piment, le sel, le parmesan râpé, le basilic haché et le persil haché, puis remuer pour combiner.", "2) Déposer la boule de burrata au centre du bol, dans le mélange d'huile d'olive. À l'aide d'une cuillère, arroser le dessus de la burrata avec le mélange d'huile d'olive.", "3) Pour servir, arroser de vinaigre balsamique le dessus de la boule de burrata OU déchirer la burrata pour en révéler le centre, puis arroser de vinaigre balsamique. Garnir d'origan frais et/ou de feuilles de basilic frais et servir avec le pain de votre choix.", "4) Astuce : réchauffer le pain dans un four à 350 °F pendant 5 à 10 minutes avant de le servir avec l'entrée, si désiré."]},
-{"id": 22474, "livreId": 146, "titre": "Croquettes de poulet", "page": null, "categorie": "Poulet", "ingredientPrincipal": "Poulet", "image": "IMG_3179.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/2178530632973997", "ingredients": ["700 g de poitrines ou de cuisses de poulet désossées, coupées en petits cubes", "Sel, au goût", "1 c. à soupe de poudre d'ail", "1 c. à thé de paprika", "1 c. à thé de poivre blanc", "2 c. à soupe de ketchup", "1 c. à soupe de pâte de moutarde", "1/4 tasse de farine tout usage", "1/4 tasse de fécule de maïs", "Eau, au besoin", "Pour l'enrobage :", "1/2 tasse de farine tout usage", "1/4 tasse de fécule de maïs", "Huile, pour la friture"], "preparation": ["Attention : croquettes de poulet extrêmement addictives !", "1) Mariner : dans un bol, mélanger le poulet avec le sel, la poudre d'ail, le paprika, le poivre blanc, le ketchup et la pâte de moutarde. Ajouter la farine, la fécule de maïs et un peu d'eau pour enrober le poulet uniformément. Laisser mariner 30 minutes (ou plus longtemps pour plus de saveur).", "2) Enrober : dans un autre bol, mélanger la farine et la fécule de maïs. Rouler les morceaux de poulet marinés dans le mélange sec jusqu'à ce qu'ils soient bien enrobés.", "3) Frire : chauffer l'huile à feu moyen. Frire les morceaux de poulet par lots jusqu'à ce qu'ils soient dorés et croustillants (environ 4 à 5 minutes).", "4) Servir : égoutter sur du papier absorbant et servir chaud avec du ketchup ou votre trempette préférée."]},
-{"id": 22475, "livreId": 146, "titre": "Popovers", "page": null, "categorie": "Pain", "ingredientPrincipal": "Œufs", "image": "IMG_3176.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://preppykitchen.com/popovers/", "ingredients": ["4 gros œufs (à température ambiante)", "1 1/2 tasse de lait entier (360 ml)", "3/4 c. à thé de sel", "1 1/2 tasse de farine tout usage (180 g)", "3 c. à soupe de beurre non salé (fondu)"], "preparation": ["Préparation : 5 minutes. Cuisson : 20 minutes. Total : 25 minutes. Pour 6 portions.", "Légers, moelleux et merveilleusement croustillants à l'extérieur, ces popovers maison conviennent à tous les repas. Il ne faut que cinq ingrédients simples pour réaliser ces délicieux petits pains aux œufs.", "1) Placer une grille de four au niveau le plus bas du four et préchauffer le four à 450 °F. (S'assurer que l'autre grille est retirée ou en haut du four, car les popovers vont lever considérablement pendant la cuisson.) Vaporiser un moule à 6 cavités d'un aérosol de cuisson.", "2) Dans un mélangeur, mélanger les œufs, le lait et le sel à vitesse moyenne-élevée jusqu'à ce qu'ils soient bien mélangés, environ 15 secondes. Ajouter la farine. Mélanger à vitesse moyenne-élevée jusqu'à consistance lisse, environ 15 secondes. Ajouter le beurre fondu et mélanger à vitesse moyenne-élevée jusqu'à ce que le mélange soit mousseux, environ 15 secondes.", "3) Verser immédiatement la pâte dans le moule préparé, en remplissant chaque cavité. Placer sur une plaque à pâtisserie bordée pour attraper les gouttes dans le four.", "4) Cuire au four sur la grille la plus basse pendant 20 minutes. Sans ouvrir le four, réduire la température à 350 °F et poursuivre la cuisson jusqu'à ce qu'ils soient dorés, environ 18 à 20 minutes de plus. Immédiatement après leur sortie du four, percer doucement chaque popover au centre avec un couteau d'office et les retirer du moule. Servir chaud."]},
-  {"id": 22476, "livreId": 146, "titre": "Soupe rapide au curry de noix de coco et dumplings", "page": null, "categorie": "Asiatique, Soupe", "ingredientPrincipal": "Dumplings", "image": "IMG_3174.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://alrightwithme.com/quick-coconut-curry-soup-with-dumplings-13345/", "ingredients": ["1 c. à thé de sauce soya", "1 sac de dumplings végétaliens surgelés (12 à 15 pièces)", "1 c. à thé de sel", "1 c. à thé de sucre", "1 c. à soupe d'huile d'avocat", "3 tasses de bouillon de légumes", "4 oignons verts", "1 c. à soupe d'ail haché", "1 tasse de lait de coco (riche en gras pour plus de saveur)", "1/2 tasse de champignons cremini hachés", "1 tasse d'oignon en dés", "1 c. à soupe de pâte de curry rouge thaï (marque Thai Kitchen)", "2 à 3 c. à thé d'huile de piment", "1 c. à soupe de coriandre fraîche hachée", "1 c. à soupe de parties vertes d'oignons verts tranchées", "1 c. à soupe d'ail croustillant"], "preparation": ["Préparation : 10 minutes. Cuisson : 20 minutes. Total : 30 minutes. Pour 4 portions.", "1) Chauffer l'huile d'avocat dans une casserole à fond épais à feu moyen-doux. Lorsqu'elle est chaude, ajouter l'oignon en dés, les parties blanches des oignons verts (finement hachées) et l'ail haché. Saupoudrer de sel. Cuire en remuant de temps en temps jusqu'à ce que les oignons ramollissent et commencent à caraméliser. Prendre son temps ici ajoute une belle douceur à la base.", "2) Ajouter les champignons cremini hachés dans la casserole avec les aromates ramollis. Faire sauter jusqu'à ce que les champignons soient tendres et que l'humidité libérée soit presque évaporée.", "3) Incorporer la pâte de curry rouge thaï, le sucre et la sauce soya. Faire sauter environ une minute pour griller la pâte et dissoudre les assaisonnements. Verser le bouillon de légumes et porter le mélange à frémissement.", "4) Verser le lait de coco et bien remuer jusqu'à ce qu'il soit complètement incorporé. Ramener la soupe à un doux frémissement. Pour un goût plus riche, utiliser toujours du lait de coco riche en gras.", "5) Ajouter le sac de dumplings surgelés directement dans la soupe qui frémit. Cuire à feu moyen-doux environ 7 minutes, jusqu'à ce que les dumplings soient décongelés et bien chauds.", "6) Verser la soupe chaude et les dumplings dans des bols. Garnir chaque portion d'huile de piment, de parties vertes d'oignons verts tranchées, de coriandre fraîche hachée et d'une pincée d'ail croustillant pour plus de saveur et de texture."]},
-{"id": 22477, "livreId": 146, "titre": "Poulet cordon bleu (sauce crémeuse à l'ail)", "page": null, "categorie": "Poulet", "ingredientPrincipal": "Poulet", "image": "IMG_3161.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/1558445972044536", "ingredients": ["2 à 4 poitrines de poulet, coupées en papillon", "Jambon tranché", "Fromage tranché", "Fromage coupé en bâtonnets (facultatif)", "1 c. à thé de poudre d'ail", "1 c. à thé de poudre d'oignon", "1 c. à thé de paprika", "1 c. à thé de sel", "1/2 c. à thé de poivre noir moulu", "Huile de cuisson", "Panure :", "1 tasse de farine tout usage", "1 à 2 œufs battus", "2 tasses de chapelure panko (assaisonner avec le mélange d'épices)", "Sauce crémeuse à l'ail :", "2 c. à soupe de beurre", "2 c. à soupe de farine tout usage", "1 tasse de lait", "1 tasse de crème tout usage", "1/4 tasse de parmesan", "2 gousses d'ail, râpées ou hachées finement", "1 c. à thé de persil séché", "Sel, au goût"], "preparation": ["Rouleaux de poulet :", "1) Dans un petit bol, mélanger les épices.", "2) Couper les poitrines de poulet en papillon, puis assaisonner avec le mélange d'épices. Placer entre deux feuilles de pellicule plastique, puis aplatir avec un maillet jusqu'à ce que le poulet soit plat et uniforme.", "3) Déposer une tranche de jambon et une tranche de fromage au centre. Rouler fermement en repliant les côtés pour sceller. Bien serrer avec la pellicule plastique. Réfrigérer au moins 30 minutes pour que le rouleau garde sa forme.", "4) Préparer le poste de panure. Placer la farine, les œufs et la chapelure dans des bols séparés, puis assaisonner la chapelure avec le mélange d'épices.", "5) Passer chaque rouleau de poulet dans la farine. Tremper dans les œufs battus, puis enrober de chapelure en pressant doucement pour qu'elle adhère.", "6) Faire frire les rouleaux de poulet à feu doux à moyen d'abord, environ 6 minutes par côté, jusqu'à ce qu'ils soient dorés pâles. Cela assure que l'intérieur soit bien cuit. Augmenter ensuite à feu moyen-vif et poursuivre la cuisson jusqu'à ce qu'ils soient bien dorés.", "7) Laisser refroidir environ 10 minutes et laisser l'excès d'huile s'égoutter sur une grille.", "Sauce crémeuse à l'ail :", "1) Dans une casserole, faire fondre le beurre. Ajouter la farine et fouetter en remuant constamment pendant 1 à 2 minutes, jusqu'à ce que la farine soit dissoute.", "2) Verser lentement le lait en remuant constamment, jusqu'à ce qu'il n'y ait plus de grumeaux. Ajouter la crème tout usage et porter à frémissement en continuant de remuer.", "3) Ajouter l'ail râpé, le parmesan, le persil séché, le sel et le poivre au goût. Poursuivre la cuisson de 2 à 3 minutes à feu doux, jusqu'à ce que la sauce épaississe. Servir avec le poulet cordon bleu tranché."]},
-{"id": 22478, "livreId": 146, "titre": "Feuilles de brick maison", "page": null, "categorie": "Pain", "ingredientPrincipal": "Farine", "image": "IMG_3149.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/2402149503539474", "ingredients": ["400 g de farine", "200 g d'eau", "1 pincée de sel"], "preparation": ["Les feuilles de brick du commerce sont souvent chères et contiennent bien plus d'ingrédients que nécessaire. En réalité, la vraie recette traditionnelle ne demande que 2 ingrédients simples que tout le monde a déjà dans sa cuisine.", "Conservation : Empiler les feuilles, les couvrir d'un torchon ou d'un film alimentaire et les conserver 2 à 3 jours au réfrigérateur.", "On peut aussi les congeler à plat avec du papier de cuisson entre chaque feuille pour les garder plusieurs semaines."]},
-{"id": 22479, "livreId": 146, "titre": "Tacos de poulet épicé au fromage", "page": null, "categorie": "Mexicain, Poulet, Sandwich", "ingredientPrincipal": "Poulet", "image": "IMG_3131.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://domcooks.com/recettes/tacos-de-poulet-epice-au-fromage", "ingredients": ["6 hauts de cuisse de poulet (environ 600 g) désossés et sans peau", "2 c. à soupe d'huile d'olive", "1 c. à soupe de jus de lime", "Zeste d'une lime", "1 c. à thé de poudre d'ail", "1 c. à soupe de paprika fumé", "1 c. à thé de cumin moulu", "1 c. à thé d'origan séché", "1 c. à thé de poudre de chili (à ajuster, au goût)", "1/3 c. à thé d'épices Tajín Habanero ou environ 1,5 ml de piment de Cayenne", "1/2 c. à thé de sel", "Poivre du moulin, au goût", "1 tasse de fromage Cotija", "8 petites tortillas de maïs", "6 tomates cerises, coupées en 4", "1/2 oignon rouge haché finement", "Zeste et jus d'une lime", "Sel et poivre, au goût", "1 avocat Hass", "3/4 tasse de crème sûre 14 % ou de yogourt grec 0 ou 2 %", "Zeste et jus d'une lime", "Quelques feuilles de coriandre fraîche, environ 3 c. à soupe", "3 c. à soupe d'eau (ou plus si besoin)", "Une pincée de sel, au goût", "Poivre du moulin, au goût"], "preparation": ["Préparation : 30 minutes. Cuisson : 1 h. Total : 1 h 30. Pour 4 portions.", "Voici ma version du taco con pollo e queso, traditionnellement préparé au Mexique. Ils pourraient également être réalisés sans fromage, mais j'aime l'idée du fromage fondu directement sur la poêle.", "1) Préchauffer le four à 200 °C (400 °F). Dans un bol, mélanger l'huile d'olive, le jus de lime, l'ail et les épices. Ajouter les hauts de cuisse de poulet et bien les enrober de marinade.", "2) Empiler les morceaux de poulet dans un moule à pain en métal (9 x 3 po), couvrir de papier aluminium et enfourner 30 minutes.", "3) Pendant ce temps, assembler le pico de gallo en ajoutant tous les ingrédients dans un bol. Réserver.", "4) Pour la crema d'avocat, ajouter tous les ingrédients dans un mélangeur (style Nutribullet) et mixer jusqu'à l'obtention d'une texture lisse et homogène. Ajouter un peu d'eau, au besoin, mais on veut une sauce assez épaisse. Réserver.", "5) De retour au poulet : retirer le papier aluminium, régler le four à « broil » et remettre au four sur la grille du haut environ 4 à 5 minutes. Sortir du four et laisser reposer 5 minutes, puis couper en lanières ou en cubes. Remettre dans le moule avec les jus de cuisson. Réserver.", "6) Chauffer une grande poêle antiadhésive à feu moyen-élevé et réchauffer les tortillas environ 1 minute de chaque côté. Réserver dans un linge à vaisselle propre.", "7) Dans la même poêle, déposer quelques morceaux de fromage Cotija en formant une circonférence un peu plus petite que les tortillas. Laisser rôtir et ajouter un peu de poulet par-dessus. Couvrir environ une minute, jusqu'à ce que le fromage soit fondu et bien coloré. Placer la tortilla sur le poulet et le fromage et retourner à l'aide d'une spatule directement sur l'assiette.", "8) Garnir avec le pico de gallo, la crema d'avocat, de la coriandre fraîche et du jus de lime. Tellement bon !"]},
-{"id": 22480, "livreId": 146, "titre": "Pâte au poulet stroganoff", "page": null, "categorie": "Poulet, Pâte", "ingredientPrincipal": "Poulet", "image": "IMG_3159.jpeg", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/1196389689232049", "ingredients": ["1 lb de poitrines ou de cuisses de poulet, tranchées en lanières ou en cubes", "2 c. à soupe de beurre", "1 c. à soupe d'huile d'olive", "1 petit oignon, en dés", "8 oz de champignons, tranchés", "3 gousses d'ail, hachées", "1 c. à thé de poudre d'ail", "1 c. à thé de poudre d'oignon", "1 c. à thé de paprika", "1 c. à thé de sel", "1/2 c. à thé de poivre", "2 c. à soupe de farine", "1 1/2 tasse de bouillon de poulet", "1 tasse de crème sûre", "1 c. à soupe de sauce Worcestershire", "8 oz de nouilles aux œufs (cuites séparément)"], "preparation": ["Préparation : 10 minutes. Cuisson : 15 à 20 minutes. Total : 25 à 30 minutes. Pour 4 à 6 portions. Calories : environ 480 par portion.", "1) Chauffer le beurre et l'huile d'olive dans une grande poêle à feu moyen. Ajouter le poulet et assaisonner de poudre d'ail, de poudre d'oignon, de paprika, de sel et de poivre. Cuire jusqu'à ce qu'il soit doré.", "2) Ajouter l'oignon et les champignons et cuire de 4 à 5 minutes, jusqu'à ce qu'ils soient ramollis et dorés.", "3) Incorporer l'ail haché et cuire 1 minute.", "4) Saupoudrer la farine sur le mélange et remuer pour enrober.", "5) Verser le bouillon de poulet et la sauce Worcestershire en remuant jusqu'à ce que le mélange épaississe légèrement.", "6) Réduire le feu et incorporer la crème sûre jusqu'à ce que la sauce soit lisse et crémeuse.", "7) Laisser mijoter de 2 à 3 minutes pour faire épaissir.", "8) Servir sur des nouilles aux œufs chaudes et garnir de persil ou de poivre."]},
-{"id": 22481, "livreId": 146, "titre": "Salades pour accompagner les grillades (20 recettes)", "page": null, "categorie": "Legumes", "ingredientPrincipal": "Salades", "image": "IMG_3351.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://ici.radio-canada.ca/mordu/inspirations/2684/recettes-accompagner-grillades-bbq-salade", "ingredients": [], "preparation": ["20 recettes de salades pour accompagner les grillades.", "Cliquer sur l'image pour lire les recettes."]},
-  {"id": 22482, "livreId": 146, "titre": "Lasagne de raviolis chinois", "page": null, "categorie": "Asiatique, Pâte", "ingredientPrincipal": "Porc", "image": "IMG_3370.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/1316257307383178", "ingredients": ["Couches :", "12 à 15 pâtes à dumplings ou à wontons", "2 c. à soupe d'eau pour les ramequins", "Garniture :", "300 g de porc haché", "1 oignon vert, haché", "1 gousse d'ail, hachée", "1 c. à thé de gingembre frais, haché", "1 c. à soupe de fécule de maïs", "1 c. à soupe de sauce soya", "1/2 c. à soupe de sauce soya foncée", "1 c. à soupe de sauce aux huîtres", "1 c. à thé d'huile de sésame", "1 c. à thé de mirin (ou de vin Shaoxing)", "Sel et poivre, au goût", "2 c. à soupe d'eau froide", "Huile de piment, oignons verts tranchés et graines de sésame, pour garnir"], "preparation": ["Elle était tentée depuis longtemps par cette lasagne de raviolis vue partout, et elle a été étonnée du résultat : les couches, les saveurs, le réconfort !", "1) Mélanger le porc haché avec tous les ingrédients de la garniture jusqu'à ce que le tout soit bien combiné.", "2) Déposer une cuillérée de garniture au fond d'un ramequin. Placer une pâte à wonton sur la garniture. Continuer à alterner garniture et pâtes, en pressant doucement, jusqu'à ce que le ramequin soit presque plein. Verser 2 c. à soupe d'eau dans chaque ramequin avant la dernière couche. Couvrir le dessus d'une pâte à wonton pour sceller la garniture et l'eau à l'intérieur (3 couches de garniture et 3 pâtes par ramequin).", "3) Placer les ramequins dans une grande casserole d'eau dont le niveau arrive à mi-hauteur des ramequins. Couvrir et cuire à la vapeur 20 minutes, jusqu'à ce que le porc soit bien cuit et que les pâtes soient tendres.", "4) Retirer délicatement les ramequins de la casserole.", "Arroser d'huile de piment et parsemer d'oignons verts tranchés et de graines de sésame. Servir chaud, directement dans le ramequin. Bon appétit !"]},
-{"id": 22483, "livreId": 146, "titre": "Shawarma croustillant au bœuf", "page": null, "categorie": "Boeuf, Sandwich", "ingredientPrincipal": "Boeuf", "image": "IMG_3376.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/1700641211081821", "ingredients": ["Pour le bœuf :", "2 lb de bœuf (faux-filet), tranché mince", "Sel, au goût", "1 c. à thé de poivre noir", "1/2 c. à thé de poudre de piment rouge", "1 c. à soupe de paprika fumé en poudre", "1 c. à soupe de poudre d'ail", "1 c. à thé de cumin moulu", "1 c. à thé de poudre d'oignon", "1/2 c. à thé de coriandre moulue", "1 c. à soupe de jus de citron", "1 oignon jaune, tranché finement", "1 c. à soupe d'ail frais haché", "1 c. à soupe de mélasse de grenade", "2 c. à soupe d'huile (pour la marinade), plus un peu pour la cuisson du bœuf", "Pour le glaçage shawarma :", "1/2 tasse d'huile", "1 c. à soupe de pâte de poivron rouge ou de pâte de tomate", "1 c. à soupe de sumac", "Une pincée de sel", "2 c. à soupe de mélasse de grenade", "Pour l'oignon au sumac :", "1 oignon rouge, tranché finement", "Un trait de jus de citron", "1 c. à thé de sumac", "1 c. à soupe de persil frais haché", "Sel, au goût", "1 c. à soupe d'huile", "Pour la sauce à l'ail :", "1/2 tasse de mayonnaise", "3 c. à soupe de crème sûre", "1 c. à soupe de poudre d'ail", "Sel, au goût", "1/2 c. à thé de poivre noir", "1 c. à soupe de jus de citron", "Un peu d'eau pour allonger la sauce", "Pour assembler :", "6 pitas minces", "1 tasse de tomate, épépinée et coupée en dés", "Frites"], "preparation": ["1) Mariner le bœuf : dans un bol, mélanger le bœuf avec les oignons tranchés, le sel, le poivre noir, la poudre de piment rouge, le paprika fumé, la poudre d'ail, le cumin, la coriandre et la poudre d'oignon. Ajouter le jus de citron, la mélasse de grenade, l'ail haché et l'huile. Bien mélanger jusqu'à ce que le tout soit enrobé. Couvrir et laisser mariner au moins 2 heures ou toute la nuit.", "2) Préparer le glaçage : mélanger l'huile, la pâte de poivron rouge, le sumac, le sel et la mélasse de grenade dans un petit bol. Réserver.", "3) Préparer les oignons au sumac : mélanger l'oignon tranché, le jus de citron, le sumac, le persil, le sel et l'huile. Réserver.", "4) Préparer la sauce à l'ail : dans un bol, combiner la mayonnaise, la crème sûre, le jus de citron, le sel, le poivre noir, la poudre d'ail et un trait d'eau. Mélanger jusqu'à consistance lisse.", "5) Chauffer de l'huile dans une poêle à feu moyen-vif. Cuire le bœuf mariné par lots pendant 8 à 10 minutes, jusqu'à ce qu'il soit bien doré, légèrement caramélisé et cuit à cœur.", "6) Assembler : étendre la sauce à l'ail sur la pita, puis ajouter le bœuf, les oignons au sumac, les frites et les tomates en dés. Rouler serré, griller 1 à 2 minutes de chaque côté, puis badigeonner du glaçage shawarma et cuire jusqu'à ce que ce soit doré et croustillant.", "Servir chaud avec un supplément de sauce à l'ail et des frites."]},
-{"id": 22484, "livreId": 146, "titre": "Pâtes crémeuses citron et ail", "page": null, "categorie": "Pâte", "ingredientPrincipal": "Spaghetti", "image": "IMG_3378.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/reel/1728322821521746", "ingredients": ["1 c. à soupe d'huile", "2 c. à soupe de beurre", "1/2 tasse d'oignon jaune", "1 c. à soupe d'ail frais haché", "1 1/2 c. à soupe de farine tout usage", "3/4 tasse de bouillon de poulet", "1 1/2 tasse de crème à fouetter 35 % non sucrée, à température ambiante", "Sel, au goût", "1/2 c. à thé de poivre noir", "1 c. à thé de poudre d'ail", "1 c. à thé d'assaisonnement italien", "1 c. à thé de persil", "3/4 tasse de parmesan fraîchement râpé", "1 c. à soupe de zeste de citron", "2 c. à thé de jus de citron", "1 c. à thé de flocons de piment rouge", "1 tasse d'eau de cuisson des pâtes réservée (on n'aura peut-être pas besoin de toute la tasse)", "9 oz de spaghetti"], "preparation": ["1) Porter une casserole d'eau salée à ébullition. Cuire les spaghettis al dente selon les indications du paquet. Avant d'égoutter, réserver 1 tasse d'eau de cuisson.", "2) Chauffer l'huile et le beurre dans une grande poêle à feu moyen. Une fois le beurre fondu, ajouter l'oignon en dés et faire revenir de 4 à 5 minutes, jusqu'à ce qu'il soit tendre et translucide.", "3) Incorporer l'ail haché et cuire de 30 à 60 secondes, jusqu'à ce qu'il soit parfumé.", "4) Saupoudrer la farine et fouetter sans arrêt environ 1 minute pour cuire le goût de farine crue. Verser graduellement le bouillon de poulet en fouettant jusqu'à ce que le mélange soit lisse. Laisser mijoter de 2 à 3 minutes, jusqu'à ce qu'il épaississe légèrement.", "5) Réduire à feu doux et incorporer lentement la crème. Ajouter la poudre d'ail, l'assaisonnement italien, le poivre noir, les flocons de piment rouge et le sel, au goût. Laisser mijoter de 3 à 5 minutes en remuant de temps en temps.", "6) Ajouter le parmesan fraîchement râpé. Incorporer le zeste de citron, puis ajouter le jus de citron en dernier.", "7) Ajouter les spaghettis cuits dans la poêle et mélanger jusqu'à ce que chaque brin soit enrobé de sauce crémeuse.", "8) Ajouter graduellement l'eau de cuisson réservée, quelques cuillérées à la fois, en mélangeant sans arrêt, jusqu'à ce que la sauce soit soyeuse et enrobe parfaitement les pâtes. On n'aura peut-être pas besoin de toute l'eau.", "9) Goûter et rectifier l'assaisonnement avec du sel, du poivre, du parmesan ou du jus de citron, au besoin.", "10) Garnir de persil frais haché, de parmesan râpé supplémentaire, de zeste de citron et de poivre noir fraîchement concassé. Servir immédiatement, bien chaud."]},
-  {"id": 22485, "livreId": 146, "titre": "Salade thaï au bœuf", "page": null, "categorie": "Asiatique, Boeuf, Salade", "ingredientPrincipal": "Boeuf", "image": "IMG_4652.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://www.facebook.com/share/1DDwBzX5jA/", "ingredients": ["350 g de bœuf (rumsteck ou bavette)", "1 c. à soupe d'huile neutre", "2 tasses de salade verte ou de laitue romaine", "1 concombre en fines rondelles", "1 petite échalote émincée", "1 tomate coupée en quartiers", "2 c. à soupe de coriandre fraîche ciselée", "1 c. à soupe de menthe fraîche ciselée", "Pour la sauce :", "2 c. à soupe de jus de citron vert", "1 c. à soupe de sauce poisson ou de sauce soya", "1 c. à thé de sucre ou de sucre de coco", "1/2 c. à thé de piment (facultatif)"], "preparation": ["Une salade fraîche, parfumée et pleine de caractère ! Le bœuf tendre se marie parfaitement avec les herbes fraîches, le citron vert et la touche légèrement épicée typique de la cuisine thaïlandaise. Un vrai voyage gustatif.", "Total : 18 minutes. Environ 280 kcal par portion.", "1) Cuire le bœuf (6 à 8 min) : faire chauffer l'huile dans une poêle bien chaude. Saisir le bœuf de 3 à 4 minutes de chaque côté selon la cuisson désirée. Laisser reposer 3 minutes, puis trancher finement.", "2) Préparer la sauce (3 min) : dans un bol, mélanger le jus de citron vert, la sauce poisson (ou soya), le sucre et le piment.", "3) Assembler la salade (4 min) : dans un grand saladier, disposer la salade verte, le concombre, la tomate et l'échalote. Ajouter le bœuf tranché.", "4) Finaliser et servir (3 min) : verser la sauce, ajouter la coriandre et la menthe. Mélanger délicatement et servir aussitôt."]},
-{"id": 22486, "livreId": 146, "titre": "Coupelles de laitue aux crevettes grillées et sauce crémeuse", "page": null, "categorie": "Asiatique, Poisson, Salade, Recette iles turquoise", "ingredientPrincipal": "Crevettes", "image": "IMG_4685.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://recettes.newsgeet.com/coupelles-de-laitue-aux-crevettes-grillees-et-sauce-cremeuse/", "ingredients": ["Pour les coupelles :", "300 g de crevettes décortiquées", "8 à 10 feuilles de laitue croquante (sucrine ou iceberg)", "1 petit piment vert ou jalapeño, en fines rondelles", "4 radis coupés en fines rondelles", "2 oignons verts émincés", "Un petit bouquet de persil frais", "20 g de beurre", "Sel et poivre, au goût", "Pour la sauce crémeuse :", "80 g de crème fraîche ou de yaourt grec", "1 c. à soupe de jus de citron frais", "1 petite gousse d'ail râpée", "1 c. à thé de ciboulette ou d'autres herbes fraîches hachées", "1 c. à thé de moutarde douce", "Sel et poivre"], "preparation": ["Coupelles de laitue aux crevettes grillées avec sauce crémeuse citronnée, radis croquants et herbes fraîches. Une entrée fraîche et savoureuse. Pour 4 personnes.", "1) Griller les crevettes : dans une poêle bien chaude, faire fondre le beurre. Ajouter les crevettes, saler et poivrer. Laisser cuire de 2 à 3 minutes de chaque côté, jusqu'à ce qu'elles soient dorées et légèrement croustillantes. Retirer du feu et réserver.", "2) Préparer la sauce crémeuse : dans un bol, mélanger la crème (ou le yaourt), le jus de citron, l'ail râpé, la moutarde, les herbes, le sel et le poivre. Fouetter pour obtenir une texture lisse et homogène. Mettre au frais jusqu'au montage.", "3) Former les coupelles de laitue : choisir les feuilles les plus fermes et creuses de la laitue. Les disposer sur un grand plat ou des assiettes individuelles.", "4) Garnir de légumes croquants : dans chaque feuille, ajouter quelques rondelles de radis et de piment. Parsemer d'un peu d'oignon vert pour une touche fraîche.", "5) Ajouter les crevettes : déposer 2 à 3 crevettes grillées au centre de chaque coupelle.", "6) Napper de sauce : verser un filet généreux de sauce crémeuse sur chaque portion.", "7) Terminer avec les herbes : décorer avec quelques feuilles de persil et un peu de ciboulette pour une belle finition.", "Astuce de chef : préparer la sauce à l'avance, elle prendra plus de corps au frais et développera davantage ses arômes."]},
-{"id": 22487, "livreId": 146, "titre": "Ganache", "page": null, "categorie": "Dessert", "ingredientPrincipal": "Chocolat", "image": "IMG_5560.png", "favori": true, "note": 3, "statut": "Indexé", "source": "https://www.ricardocuisine.com/recettes/4543-ganache", "ingredients": ["400 g (14 oz) de chocolat mi-amer, haché", "250 ml (1 tasse) de crème 35 % m.g.", "75 ml (1/3 tasse) de sirop de maïs incolore", "75 ml (1/3 tasse) de beurre non salé, ramolli"], "preparation": ["Préparation : 10 minutes. Cuisson : 3 minutes. Total : 13 minutes. Pour 750 ml (3 tasses) / 1 gâteau à 2 étages.", "1) Placer le chocolat dans un bol. Réserver.", "2) Dans une casserole, porter à ébullition la crème et le sirop de maïs. Retirer du feu et verser sur le chocolat. Laisser fondre 1 minute sans remuer.", "3) À l'aide d'un fouet, mélanger jusqu'à ce que la ganache soit lisse. Incorporer le beurre. Couvrir et réfrigérer 1 heure ou jusqu'à ce que la ganache soit froide mais tartinable. Au besoin, réchauffer légèrement au micro-ondes."]},
-{"id": 22488, "livreId": 146, "titre": "Recette de frottement sec d'aile de poulet", "page": null, "categorie": "Poulet", "ingredientPrincipal": "Poulet", "image": "IMG_5552.png", "favori": true, "note": 0, "statut": "Indexé", "source": "https://www.chilipeppermadness.com/recipes/chicken-wings-dry-rub/", "ingredients": ["1 c. à soupe de paprika fumé", "2 c. à thé de poudre de piment ancho", "1 c. à thé de poivre de Cayenne", "1 c. à thé de poudre de chipotle", "1 c. à thé de poudre d'ail", "1 c. à thé de poudre d'oignon", "1 c. à thé de cassonade", "1/2 c. à thé de cumin moulu", "1/2 c. à thé d'origan séché", "1/2 c. à thé de poivre noir", "1/2 c. à thé de sel", "1/4 c. à thé de moutarde moulue", "1/4 c. à thé de cannelle", "1/2 c. à thé de levure chimique", "4 à 5 livres d'ailes de poulet", "1 c. à soupe d'huile (comme l'huile d'olive ou l'huile d'avocat)"], "preparation": ["Préparation : 5 minutes. Cuisson : 5 minutes. Total : 10 minutes. Pour 4 portions.", "Mon frottement sec personnel pour ailes de poulet utilise 13 épices différentes pour former un mélange harmonieux de saveurs vives et audacieuses qui amènera vos ailes à un tout autre niveau.", "1) Combiner tous les ingrédients secs dans un petit bol. Bien mélanger et conserver jusqu'à ce qu'il soit prêt à être utilisé.", "2) Lorsqu'on est prêt à cuire les ailes de poulet, les sécher avec des serviettes en papier. Les faire sécher aussi que possible pour des ailes plus croustillantes.", "3) Jeter les ailes avec de l'huile dans un grand bol, puis enduire généreusement les ailes avec le frottement sec avec une couverture égale. Couvrir et réfrigérer.", "4) Reposer les ailes pendant au moins 30 minutes, ou toute la nuit pour un développement de saveur plus maximal.", "5) Cuire au four à 250 °F (120 °C) sur une plaque à pâtisserie pendant 30 minutes, retourner et cuire au four à 425 °F (220 °C) pendant 30 minutes supplémentaires.", "6) Frire à l'air à 250 °F (120 °C) pendant 15 minutes, puis retourner et faire frire à l'air à 400 °F (200 °C) encore 15 à 20 minutes, en secouant de temps en temps.", "7) Faire griller à feu moyen pendant 20 à 25 minutes, en retournant toutes les 5 minutes."]},
-{"id": 22489, "livreId": 146, "titre": "Recette facile de poulet frit", "page": null, "categorie": "Chef Jean-Pierre, Poulet", "ingredientPrincipal": "Poulet", "image": "IMG_5830.png", "favori": false, "note": 0, "statut": "Indexé", "source": "https://chefjeanpierre.com/chicken-recipes/fried-chicken/", "ingredients": ["Marinade :", "3 à 4 cuisses de poulet et 3 à 4 pilons de poulet (os et peau)", "1 c. à soupe d'ail finement haché (15 g)", "1 c. à soupe de gingembre frais finement râpé (15 g)", "1 c. à thé de sel (5 g)", "1/2 c. à thé de poivre noir (1 g)", "1/2 c. à thé de poudre de curry (1 g)", "3 tasses de babeurre", "1 c. à soupe de sauce piquante (facultatif)", "Panure :", "2 1/2 tasses de farine tout usage (310 g)", "1/2 tasse de fécule de maïs (65 g)", "1/4 tasse de semoule de maïs fine (facultatif, pour plus de croquant) (30 g)", "1 c. à thé de poudre d'ail (3 g)", "1 c. à thé de poudre de gingembre (3 g)", "2 c. à thé de paprika (5 g)", "2 c. à thé de poudre de curry (5 g)", "1/4 c. à thé de poivre de Cayenne (0,5 g)", "1 c. à thé d'assaisonnement créole (facultatif) (3 g)", "2 1/2 c. à thé de sel (7 g)", "1/4 c. à thé de poivre noir (0,5 g)", "4 tasses d'huile végétale ou de canola"], "preparation": ["Pour 4 portions.", "Ce poulet frit croustillant, juteux et plein de saveur fait l'unanimité ! Mariné à la perfection et enrobé d'un mélange d'épices, chaque bouchée apporte un croquant incomparable. Servez-le comme plat principal ou comme vedette de tout rassemblement, et vous découvrirez bientôt pourquoi c'est un classique adoré.", "1) Combiner l'ail, le gingembre, le sel, le poivre, la poudre de curry, le babeurre et la sauce piquante dans un bol assez grand pour ajouter les morceaux de poulet.", "2) Couvrir et laisser mariner au réfrigérateur pendant 2 à 4 heures. Après la marinade, retirer le poulet du réfrigérateur et égoutter l'excès de babeurre.", "3) Mélanger la farine, la fécule de maïs, la farine de maïs, la poudre d'ail, la poudre de gingembre, le paprika, la poudre de curry, le poivre de Cayenne, l'assaisonnement créole, le sel et le poivre.", "4) Draguer le poulet dans le mélange de revêtement, en appuyant fermement pour assurer un revêtement complet. Tremper doublement en remettant brièvement le poulet enrobé dans le babeurre, puis redans le mélange de farine pour une croûte extra croustillante.", "5) Faire frire le poulet en petites quantités pendant environ 15 à 20 minutes, en le retournant de temps en temps jusqu'à ce qu'il soit doré et qu'une température interne de 165-180 °F (74-82 °C) soit atteinte.", "6) Laisser le poulet frit reposer sur une grille pour égoutter l'excès d'huile avant de servir. Profitez du délice croustillant et juteux !", "Outils essentiels pour le succès du poulet frit :", "Poêle en fonte ou poêle à frire robuste : cela distribue la chaleur de manière uniforme et la retient bien, créant un environnement idéal pour une friture constante.", "Grille et plaque de cuisson : placer le poulet frit sur une grille au-dessus d'une plaque de cuisson l'aide à rester croustillant pendant qu'il refroidit.", "Thermomètre de cuisine : ne pas se fier aux conjectures ! Garder un œil sur l'huile, en visant une constante de 320 °F pour devenir croustillante à l'extérieur, juteuse à l'intérieur.", "Thermomètre à viande : essentiel pour s'assurer que le poulet est bien cuit sans perdre d'humidité ni brûler.", "Pinces : l'utilisation de pinces pour manipuler le poulet empêche les éclaboussures d'huile et permet un retournement facile.", "Grands bols à mélanger : parfait pour faire mariner le poulet et le draguer dans de la farine ou de la pâte.", "Erreurs courantes à éviter :", "Sauter la marinade : la marinade n'est pas seulement pour la saveur ; c'est pour la texture ! Faire mariner le poulet dans du babeurre (ou faire soi-même du babeurre avec du lait et du jus de citron) rend le poulet incroyablement tendre et juteux.", "Mauvaise température de l'huile : si l'huile est trop chaude, l'extérieur cuit trop rapidement tandis que l'intérieur reste cru. Pas assez chaude, on se retrouve avec du poulet gras. Viser environ 320 °F.", "Surpeupler la poêle : faire frire le poulet par lots pour que chaque morceau reste croustillant. Trop de poulet à la fois refroidit l'huile, laissant un désordre détrempé.", "Sauter la fécule de maïs dans le mélange de farine : la fécule de maïs est le secret du poulet frit extra croustillant ! Elle aide l'enrobage de farine à coller au poulet et ajoute ce croquant parfait que nous aimons tous."]},
-
-  {
+{
+  "id": 22470,
+  "livreId": 146,
+  "titre": "Margarita framboise coco (crémeuse, tropicale et parfaite pour l'été)",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Tequila",
+  "image": "IMG_3205.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://styledbydaisies.com/raspberry-coconut-margarita-recipe-creamy-tropical-perfect-for-summer/",
+  "ingredients": [
+    "6 cl de tequila",
+    "3 cl de jus de lime frais",
+    "3 cl de liqueur d'orange",
+    "3 cl de sirop de framboise",
+    "2 cl de crème de coco",
+    "3 framboises fraîches",
+    "1 rondelle de lime",
+    "Flocons de noix de coco"
+  ],
+  "preparation": [
+    "1) Dans un shaker, ajouter la tequila, la liqueur d'orange, le jus de lime, le sirop de framboise et la crème de coco.",
+    "2) Remplir le shaker de glace et secouer pendant au moins 15 secondes.",
+    "3) Verser le contenu du shaker dans un verre à cocktail. Garnir d'une rondelle de lime, de framboises et de copeaux de noix de coco.",
+    "4) À votre santé !"
+  ]
+},
+{
+  "id": 22471,
+  "livreId": 146,
+  "titre": "Œuf frit et caviar",
+  "page": null,
+  "categorie": "Entrée",
+  "ingredientPrincipal": "Jaune d'œuf",
+  "image": "IMG_3201.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/3322481297901687",
+  "ingredients": [
+    "6 jaunes d'œufs",
+    "3 tasses de chapelure",
+    "1 c. à thé de sel",
+    "1/2 c. à thé de poivre",
+    "1/2 c. à thé de paprika",
+    "4 tasses d'huile végétale",
+    "6 c. à thé de crème fraîche",
+    "Caviar (@caviarrusse)"
+  ],
+  "preparation": [
+    "Votre entrée luxueuse par excellence !",
+    "1) Mettre la chapelure, le sel, le poivre et le paprika dans un bol et bien mélanger.",
+    "2) Étaler la moitié du mélange de chapelure sur une plaque de cuisson de 12 x 8 po.",
+    "3) Avec le dos d'une cuillère, faire 6 creux dans la chapelure.",
+    "4) Déposer délicatement chaque jaune sur la chapelure, puis couvrir avec le reste du mélange de chapelure.",
+    "5) Placer au congélateur jusqu'à ce que le tout soit congelé solide.",
+    "6) Verser l'huile dans une casserole de 3 pintes et chauffer à feu moyen-vif.",
+    "7) Lorsque l'huile atteint une température de friture de 350 °F, y plonger les jaunes. Sans thermomètre, placer un cure-dent en bois dans l'huile : lorsque des bulles se forment, il est temps de commencer à frire. Cuire de 1 à 2 minutes, jusqu'à ce qu'ils soient dorés pâles. Retirer et réserver.",
+    "8) Dresser dans l'assiette et garnir de crème fraîche et du caviar de votre choix."
+  ]
+},
+{
+  "id": 22472,
+  "livreId": 146,
+  "titre": "Popovers au gruyère TCI",
+  "page": null,
+  "categorie": "Pain",
+  "ingredientPrincipal": "Gruyère",
+  "image": "IMG_3176.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": null,
+  "ingredients": [
+    "4 tasses de lait tiède",
+    "8 œufs",
+    "4 tasses de farine",
+    "1 1/2 c. à soupe de sel",
+    "2 1/4 tasses de gruyère râpé"
+  ],
+  "preparation": [
+    "1) Placer le moule au four à 350 °F (450 °F pendant 20 minutes, puis 30 minutes à 350 °F).",
+    "2) Tiédir le lait et réserver.",
+    "3) Fouetter les œufs jusqu'à ce qu'ils soient mousseux, puis incorporer le lait en fouettant.",
+    "4) Tamiser la farine avec le sel et l'ajouter au mélange de lait jusqu'à ce que la pâte soit lisse.",
+    "5) Retirer le moule du four et le vaporiser. Remplir le moule aux 3/4 avec le mélange et ajouter 2 c. à soupe de gruyère sur le dessus.",
+    "6) Cuire au four pendant 50 minutes, en retournant le moule après 15 minutes de cuisson."
+  ]
+},
+{
+  "id": 22473,
+  "livreId": 146,
+  "titre": "Trempette pizza burrata",
+  "page": null,
+  "categorie": "Trempette",
+  "ingredientPrincipal": "Burrata",
+  "image": "IMG_3185.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.cookinginmygenes.com/easy-pizza-inspired-olive-oil-dip-with-burrata-cheese/",
+  "ingredients": [
+    "1/2 tasse d'huile d'olive extra vierge",
+    "1 petite gousse d'ail, râpée ou pressée",
+    "1/3 tasse de tomates séchées au soleil, en dés (utiliser des tomates séchées conservées dans l'huile; égoutter l'huile avant de les couper)",
+    "1 c. à thé d'origan séché",
+    "3/4 c. à thé de thym séché",
+    "1/4 c. à thé de flocons de piment",
+    "1/4 c. à thé de sel",
+    "1/4 tasse de parmesan fraîchement râpé",
+    "2 c. à soupe de basilic frais haché, bien tassé",
+    "2 c. à soupe de persil frais haché",
+    "1 boule de burrata fraîche (environ 125 à 150 grammes)",
+    "Origan frais et/ou feuilles de basilic frais, pour garnir",
+    "2 c. à thé de vinaigre balsamique",
+    "Pour servir : pain frais de votre choix (la ciabatta ou la focaccia fonctionnent très bien)"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Total : 10 minutes. Pour 4 portions.",
+    "Préparez cette trempette à l'huile d'olive et à la burrata en 10 minutes ! Aux saveurs inspirées de la pizza, cette entrée à la burrata est difficile à résister.",
+    "1) Dans un bol peu profond, mettre l'huile d'olive, l'ail pressé, les tomates séchées en dés, l'origan séché, le thym séché, les flocons de piment, le sel, le parmesan râpé, le basilic haché et le persil haché, puis remuer pour combiner.",
+    "2) Déposer la boule de burrata au centre du bol, dans le mélange d'huile d'olive. À l'aide d'une cuillère, arroser le dessus de la burrata avec le mélange d'huile d'olive.",
+    "3) Pour servir, arroser de vinaigre balsamique le dessus de la boule de burrata OU déchirer la burrata pour en révéler le centre, puis arroser de vinaigre balsamique. Garnir d'origan frais et/ou de feuilles de basilic frais et servir avec le pain de votre choix.",
+    "4) Astuce : réchauffer le pain dans un four à 350 °F pendant 5 à 10 minutes avant de le servir avec l'entrée, si désiré."
+  ]
+},
+{
+  "id": 22474,
+  "livreId": 146,
+  "titre": "Croquettes de poulet",
+  "page": null,
+  "categorie": "Poulet",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_3179.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/2178530632973997",
+  "ingredients": [
+    "700 g de poitrines ou de cuisses de poulet désossées, coupées en petits cubes",
+    "Sel, au goût",
+    "1 c. à soupe de poudre d'ail",
+    "1 c. à thé de paprika",
+    "1 c. à thé de poivre blanc",
+    "2 c. à soupe de ketchup",
+    "1 c. à soupe de pâte de moutarde",
+    "1/4 tasse de farine tout usage",
+    "1/4 tasse de fécule de maïs",
+    "Eau, au besoin",
+    "Pour l'enrobage :",
+    "1/2 tasse de farine tout usage",
+    "1/4 tasse de fécule de maïs",
+    "Huile, pour la friture"
+  ],
+  "preparation": [
+    "Attention : croquettes de poulet extrêmement addictives !",
+    "1) Mariner : dans un bol, mélanger le poulet avec le sel, la poudre d'ail, le paprika, le poivre blanc, le ketchup et la pâte de moutarde. Ajouter la farine, la fécule de maïs et un peu d'eau pour enrober le poulet uniformément. Laisser mariner 30 minutes (ou plus longtemps pour plus de saveur).",
+    "2) Enrober : dans un autre bol, mélanger la farine et la fécule de maïs. Rouler les morceaux de poulet marinés dans le mélange sec jusqu'à ce qu'ils soient bien enrobés.",
+    "3) Frire : chauffer l'huile à feu moyen. Frire les morceaux de poulet par lots jusqu'à ce qu'ils soient dorés et croustillants (environ 4 à 5 minutes).",
+    "4) Servir : égoutter sur du papier absorbant et servir chaud avec du ketchup ou votre trempette préférée."
+  ]
+},
+{
+  "id": 22475,
+  "livreId": 146,
+  "titre": "Popovers",
+  "page": null,
+  "categorie": "Pain",
+  "ingredientPrincipal": "Œufs",
+  "image": "IMG_3176.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://preppykitchen.com/popovers/",
+  "ingredients": [
+    "4 gros œufs (à température ambiante)",
+    "1 1/2 tasse de lait entier (360 ml)",
+    "3/4 c. à thé de sel",
+    "1 1/2 tasse de farine tout usage (180 g)",
+    "3 c. à soupe de beurre non salé (fondu)"
+  ],
+  "preparation": [
+    "Préparation : 5 minutes. Cuisson : 20 minutes. Total : 25 minutes. Pour 6 portions.",
+    "Légers, moelleux et merveilleusement croustillants à l'extérieur, ces popovers maison conviennent à tous les repas. Il ne faut que cinq ingrédients simples pour réaliser ces délicieux petits pains aux œufs.",
+    "1) Placer une grille de four au niveau le plus bas du four et préchauffer le four à 450 °F. (S'assurer que l'autre grille est retirée ou en haut du four, car les popovers vont lever considérablement pendant la cuisson.) Vaporiser un moule à 6 cavités d'un aérosol de cuisson.",
+    "2) Dans un mélangeur, mélanger les œufs, le lait et le sel à vitesse moyenne-élevée jusqu'à ce qu'ils soient bien mélangés, environ 15 secondes. Ajouter la farine. Mélanger à vitesse moyenne-élevée jusqu'à consistance lisse, environ 15 secondes. Ajouter le beurre fondu et mélanger à vitesse moyenne-élevée jusqu'à ce que le mélange soit mousseux, environ 15 secondes.",
+    "3) Verser immédiatement la pâte dans le moule préparé, en remplissant chaque cavité. Placer sur une plaque à pâtisserie bordée pour attraper les gouttes dans le four.",
+    "4) Cuire au four sur la grille la plus basse pendant 20 minutes. Sans ouvrir le four, réduire la température à 350 °F et poursuivre la cuisson jusqu'à ce qu'ils soient dorés, environ 18 à 20 minutes de plus. Immédiatement après leur sortie du four, percer doucement chaque popover au centre avec un couteau d'office et les retirer du moule. Servir chaud."
+  ]
+},
+{
+  "id": 22476,
+  "livreId": 146,
+  "titre": "Soupe rapide au curry de noix de coco et dumplings",
+  "page": null,
+  "categorie": "Asiatique, Soupe",
+  "ingredientPrincipal": "Dumplings",
+  "image": "IMG_3174.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://alrightwithme.com/quick-coconut-curry-soup-with-dumplings-13345/",
+  "ingredients": [
+    "1 c. à thé de sauce soya",
+    "1 sac de dumplings végétaliens surgelés (12 à 15 pièces)",
+    "1 c. à thé de sel",
+    "1 c. à thé de sucre",
+    "1 c. à soupe d'huile d'avocat",
+    "3 tasses de bouillon de légumes",
+    "4 oignons verts",
+    "1 c. à soupe d'ail haché",
+    "1 tasse de lait de coco (riche en gras pour plus de saveur)",
+    "1/2 tasse de champignons cremini hachés",
+    "1 tasse d'oignon en dés",
+    "1 c. à soupe de pâte de curry rouge thaï (marque Thai Kitchen)",
+    "2 à 3 c. à thé d'huile de piment",
+    "1 c. à soupe de coriandre fraîche hachée",
+    "1 c. à soupe de parties vertes d'oignons verts tranchées",
+    "1 c. à soupe d'ail croustillant"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Cuisson : 20 minutes. Total : 30 minutes. Pour 4 portions.",
+    "1) Chauffer l'huile d'avocat dans une casserole à fond épais à feu moyen-doux. Lorsqu'elle est chaude, ajouter l'oignon en dés, les parties blanches des oignons verts (finement hachées) et l'ail haché. Saupoudrer de sel. Cuire en remuant de temps en temps jusqu'à ce que les oignons ramollissent et commencent à caraméliser. Prendre son temps ici ajoute une belle douceur à la base.",
+    "2) Ajouter les champignons cremini hachés dans la casserole avec les aromates ramollis. Faire sauter jusqu'à ce que les champignons soient tendres et que l'humidité libérée soit presque évaporée.",
+    "3) Incorporer la pâte de curry rouge thaï, le sucre et la sauce soya. Faire sauter environ une minute pour griller la pâte et dissoudre les assaisonnements. Verser le bouillon de légumes et porter le mélange à frémissement.",
+    "4) Verser le lait de coco et bien remuer jusqu'à ce qu'il soit complètement incorporé. Ramener la soupe à un doux frémissement. Pour un goût plus riche, utiliser toujours du lait de coco riche en gras.",
+    "5) Ajouter le sac de dumplings surgelés directement dans la soupe qui frémit. Cuire à feu moyen-doux environ 7 minutes, jusqu'à ce que les dumplings soient décongelés et bien chauds.",
+    "6) Verser la soupe chaude et les dumplings dans des bols. Garnir chaque portion d'huile de piment, de parties vertes d'oignons verts tranchées, de coriandre fraîche hachée et d'une pincée d'ail croustillant pour plus de saveur et de texture."
+  ]
+},
+{
+  "id": 22477,
+  "livreId": 146,
+  "titre": "Poulet cordon bleu (sauce crémeuse à l'ail)",
+  "page": null,
+  "categorie": "Poulet",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_3161.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1558445972044536",
+  "ingredients": [
+    "2 à 4 poitrines de poulet, coupées en papillon",
+    "Jambon tranché",
+    "Fromage tranché",
+    "Fromage coupé en bâtonnets (facultatif)",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé de paprika",
+    "1 c. à thé de sel",
+    "1/2 c. à thé de poivre noir moulu",
+    "Huile de cuisson",
+    "Panure :",
+    "1 tasse de farine tout usage",
+    "1 à 2 œufs battus",
+    "2 tasses de chapelure panko (assaisonner avec le mélange d'épices)",
+    "Sauce crémeuse à l'ail :",
+    "2 c. à soupe de beurre",
+    "2 c. à soupe de farine tout usage",
+    "1 tasse de lait",
+    "1 tasse de crème tout usage",
+    "1/4 tasse de parmesan",
+    "2 gousses d'ail, râpées ou hachées finement",
+    "1 c. à thé de persil séché",
+    "Sel, au goût"
+  ],
+  "preparation": [
+    "Rouleaux de poulet :",
+    "1) Dans un petit bol, mélanger les épices.",
+    "2) Couper les poitrines de poulet en papillon, puis assaisonner avec le mélange d'épices. Placer entre deux feuilles de pellicule plastique, puis aplatir avec un maillet jusqu'à ce que le poulet soit plat et uniforme.",
+    "3) Déposer une tranche de jambon et une tranche de fromage au centre. Rouler fermement en repliant les côtés pour sceller. Bien serrer avec la pellicule plastique. Réfrigérer au moins 30 minutes pour que le rouleau garde sa forme.",
+    "4) Préparer le poste de panure. Placer la farine, les œufs et la chapelure dans des bols séparés, puis assaisonner la chapelure avec le mélange d'épices.",
+    "5) Passer chaque rouleau de poulet dans la farine. Tremper dans les œufs battus, puis enrober de chapelure en pressant doucement pour qu'elle adhère.",
+    "6) Faire frire les rouleaux de poulet à feu doux à moyen d'abord, environ 6 minutes par côté, jusqu'à ce qu'ils soient dorés pâles. Cela assure que l'intérieur soit bien cuit. Augmenter ensuite à feu moyen-vif et poursuivre la cuisson jusqu'à ce qu'ils soient bien dorés.",
+    "7) Laisser refroidir environ 10 minutes et laisser l'excès d'huile s'égoutter sur une grille.",
+    "Sauce crémeuse à l'ail :",
+    "1) Dans une casserole, faire fondre le beurre. Ajouter la farine et fouetter en remuant constamment pendant 1 à 2 minutes, jusqu'à ce que la farine soit dissoute.",
+    "2) Verser lentement le lait en remuant constamment, jusqu'à ce qu'il n'y ait plus de grumeaux. Ajouter la crème tout usage et porter à frémissement en continuant de remuer.",
+    "3) Ajouter l'ail râpé, le parmesan, le persil séché, le sel et le poivre au goût. Poursuivre la cuisson de 2 à 3 minutes à feu doux, jusqu'à ce que la sauce épaississe. Servir avec le poulet cordon bleu tranché."
+  ]
+},
+{
+  "id": 22478,
+  "livreId": 146,
+  "titre": "Feuilles de brick maison",
+  "page": null,
+  "categorie": "Pain",
+  "ingredientPrincipal": "Farine",
+  "image": "IMG_3149.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/2402149503539474",
+  "ingredients": [
+    "400 g de farine",
+    "200 g d'eau",
+    "1 pincée de sel"
+  ],
+  "preparation": [
+    "Les feuilles de brick du commerce sont souvent chères et contiennent bien plus d'ingrédients que nécessaire. En réalité, la vraie recette traditionnelle ne demande que 2 ingrédients simples que tout le monde a déjà dans sa cuisine.",
+    "Conservation : Empiler les feuilles, les couvrir d'un torchon ou d'un film alimentaire et les conserver 2 à 3 jours au réfrigérateur.",
+    "On peut aussi les congeler à plat avec du papier de cuisson entre chaque feuille pour les garder plusieurs semaines."
+  ]
+},
+{
+  "id": 22479,
+  "livreId": 146,
+  "titre": "Tacos de poulet épicé au fromage",
+  "page": null,
+  "categorie": "Mexicain, Poulet, Sandwich",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_3131.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://domcooks.com/recettes/tacos-de-poulet-epice-au-fromage",
+  "ingredients": [
+    "6 hauts de cuisse de poulet (environ 600 g) désossés et sans peau",
+    "2 c. à soupe d'huile d'olive",
+    "1 c. à soupe de jus de lime",
+    "Zeste d'une lime",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à soupe de paprika fumé",
+    "1 c. à thé de cumin moulu",
+    "1 c. à thé d'origan séché",
+    "1 c. à thé de poudre de chili (à ajuster, au goût)",
+    "1/3 c. à thé d'épices Tajín Habanero ou environ 1,5 ml de piment de Cayenne",
+    "1/2 c. à thé de sel",
+    "Poivre du moulin, au goût",
+    "1 tasse de fromage Cotija",
+    "8 petites tortillas de maïs",
+    "6 tomates cerises, coupées en 4",
+    "1/2 oignon rouge haché finement",
+    "Zeste et jus d'une lime",
+    "Sel et poivre, au goût",
+    "1 avocat Hass",
+    "3/4 tasse de crème sûre 14 % ou de yogourt grec 0 ou 2 %",
+    "Zeste et jus d'une lime",
+    "Quelques feuilles de coriandre fraîche, environ 3 c. à soupe",
+    "3 c. à soupe d'eau (ou plus si besoin)",
+    "Une pincée de sel, au goût",
+    "Poivre du moulin, au goût"
+  ],
+  "preparation": [
+    "Préparation : 30 minutes. Cuisson : 1 h. Total : 1 h 30. Pour 4 portions.",
+    "Voici ma version du taco con pollo e queso, traditionnellement préparé au Mexique. Ils pourraient également être réalisés sans fromage, mais j'aime l'idée du fromage fondu directement sur la poêle.",
+    "1) Préchauffer le four à 200 °C (400 °F). Dans un bol, mélanger l'huile d'olive, le jus de lime, l'ail et les épices. Ajouter les hauts de cuisse de poulet et bien les enrober de marinade.",
+    "2) Empiler les morceaux de poulet dans un moule à pain en métal (9 x 3 po), couvrir de papier aluminium et enfourner 30 minutes.",
+    "3) Pendant ce temps, assembler le pico de gallo en ajoutant tous les ingrédients dans un bol. Réserver.",
+    "4) Pour la crema d'avocat, ajouter tous les ingrédients dans un mélangeur (style Nutribullet) et mixer jusqu'à l'obtention d'une texture lisse et homogène. Ajouter un peu d'eau, au besoin, mais on veut une sauce assez épaisse. Réserver.",
+    "5) De retour au poulet : retirer le papier aluminium, régler le four à « broil » et remettre au four sur la grille du haut environ 4 à 5 minutes. Sortir du four et laisser reposer 5 minutes, puis couper en lanières ou en cubes. Remettre dans le moule avec les jus de cuisson. Réserver.",
+    "6) Chauffer une grande poêle antiadhésive à feu moyen-élevé et réchauffer les tortillas environ 1 minute de chaque côté. Réserver dans un linge à vaisselle propre.",
+    "7) Dans la même poêle, déposer quelques morceaux de fromage Cotija en formant une circonférence un peu plus petite que les tortillas. Laisser rôtir et ajouter un peu de poulet par-dessus. Couvrir environ une minute, jusqu'à ce que le fromage soit fondu et bien coloré. Placer la tortilla sur le poulet et le fromage et retourner à l'aide d'une spatule directement sur l'assiette.",
+    "8) Garnir avec le pico de gallo, la crema d'avocat, de la coriandre fraîche et du jus de lime. Tellement bon !"
+  ]
+},
+{
+  "id": 22480,
+  "livreId": 146,
+  "titre": "Pâte au poulet stroganoff",
+  "page": null,
+  "categorie": "Poulet, Pâte",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_3159.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1196389689232049",
+  "ingredients": [
+    "1 lb de poitrines ou de cuisses de poulet, tranchées en lanières ou en cubes",
+    "2 c. à soupe de beurre",
+    "1 c. à soupe d'huile d'olive",
+    "1 petit oignon, en dés",
+    "8 oz de champignons, tranchés",
+    "3 gousses d'ail, hachées",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé de paprika",
+    "1 c. à thé de sel",
+    "1/2 c. à thé de poivre",
+    "2 c. à soupe de farine",
+    "1 1/2 tasse de bouillon de poulet",
+    "1 tasse de crème sûre",
+    "1 c. à soupe de sauce Worcestershire",
+    "8 oz de nouilles aux œufs (cuites séparément)"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Cuisson : 15 à 20 minutes. Total : 25 à 30 minutes. Pour 4 à 6 portions. Calories : environ 480 par portion.",
+    "1) Chauffer le beurre et l'huile d'olive dans une grande poêle à feu moyen. Ajouter le poulet et assaisonner de poudre d'ail, de poudre d'oignon, de paprika, de sel et de poivre. Cuire jusqu'à ce qu'il soit doré.",
+    "2) Ajouter l'oignon et les champignons et cuire de 4 à 5 minutes, jusqu'à ce qu'ils soient ramollis et dorés.",
+    "3) Incorporer l'ail haché et cuire 1 minute.",
+    "4) Saupoudrer la farine sur le mélange et remuer pour enrober.",
+    "5) Verser le bouillon de poulet et la sauce Worcestershire en remuant jusqu'à ce que le mélange épaississe légèrement.",
+    "6) Réduire le feu et incorporer la crème sûre jusqu'à ce que la sauce soit lisse et crémeuse.",
+    "7) Laisser mijoter de 2 à 3 minutes pour faire épaissir.",
+    "8) Servir sur des nouilles aux œufs chaudes et garnir de persil ou de poivre."
+  ]
+},
+{
+  "id": 22481,
+  "livreId": 146,
+  "titre": "Salades pour accompagner les grillades (20 recettes)",
+  "page": null,
+  "categorie": "Legumes",
+  "ingredientPrincipal": "Salades",
+  "image": "IMG_3351.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2684/recettes-accompagner-grillades-bbq-salade",
+  "ingredients": [],
+  "preparation": [
+    "20 recettes de salades pour accompagner les grillades.",
+    "Cliquer sur l'image pour lire les recettes."
+  ]
+},
+{
+  "id": 22482,
+  "livreId": 146,
+  "titre": "Lasagne de raviolis chinois",
+  "page": null,
+  "categorie": "Asiatique, Pâte",
+  "ingredientPrincipal": "Porc",
+  "image": "IMG_3370.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1316257307383178",
+  "ingredients": [
+    "Couches :",
+    "12 à 15 pâtes à dumplings ou à wontons",
+    "2 c. à soupe d'eau pour les ramequins",
+    "Garniture :",
+    "300 g de porc haché",
+    "1 oignon vert, haché",
+    "1 gousse d'ail, hachée",
+    "1 c. à thé de gingembre frais, haché",
+    "1 c. à soupe de fécule de maïs",
+    "1 c. à soupe de sauce soya",
+    "1/2 c. à soupe de sauce soya foncée",
+    "1 c. à soupe de sauce aux huîtres",
+    "1 c. à thé d'huile de sésame",
+    "1 c. à thé de mirin (ou de vin Shaoxing)",
+    "Sel et poivre, au goût",
+    "2 c. à soupe d'eau froide",
+    "Huile de piment, oignons verts tranchés et graines de sésame, pour garnir"
+  ],
+  "preparation": [
+    "Elle était tentée depuis longtemps par cette lasagne de raviolis vue partout, et elle a été étonnée du résultat : les couches, les saveurs, le réconfort !",
+    "1) Mélanger le porc haché avec tous les ingrédients de la garniture jusqu'à ce que le tout soit bien combiné.",
+    "2) Déposer une cuillérée de garniture au fond d'un ramequin. Placer une pâte à wonton sur la garniture. Continuer à alterner garniture et pâtes, en pressant doucement, jusqu'à ce que le ramequin soit presque plein. Verser 2 c. à soupe d'eau dans chaque ramequin avant la dernière couche. Couvrir le dessus d'une pâte à wonton pour sceller la garniture et l'eau à l'intérieur (3 couches de garniture et 3 pâtes par ramequin).",
+    "3) Placer les ramequins dans une grande casserole d'eau dont le niveau arrive à mi-hauteur des ramequins. Couvrir et cuire à la vapeur 20 minutes, jusqu'à ce que le porc soit bien cuit et que les pâtes soient tendres.",
+    "4) Retirer délicatement les ramequins de la casserole.",
+    "Arroser d'huile de piment et parsemer d'oignons verts tranchés et de graines de sésame. Servir chaud, directement dans le ramequin. Bon appétit !"
+  ]
+},
+{
+  "id": 22483,
+  "livreId": 146,
+  "titre": "Shawarma croustillant au bœuf",
+  "page": null,
+  "categorie": "Boeuf, Sandwich",
+  "ingredientPrincipal": "Boeuf",
+  "image": "IMG_3376.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1700641211081821",
+  "ingredients": [
+    "Pour le bœuf :",
+    "2 lb de bœuf (faux-filet), tranché mince",
+    "Sel, au goût",
+    "1 c. à thé de poivre noir",
+    "1/2 c. à thé de poudre de piment rouge",
+    "1 c. à soupe de paprika fumé en poudre",
+    "1 c. à soupe de poudre d'ail",
+    "1 c. à thé de cumin moulu",
+    "1 c. à thé de poudre d'oignon",
+    "1/2 c. à thé de coriandre moulue",
+    "1 c. à soupe de jus de citron",
+    "1 oignon jaune, tranché finement",
+    "1 c. à soupe d'ail frais haché",
+    "1 c. à soupe de mélasse de grenade",
+    "2 c. à soupe d'huile (pour la marinade), plus un peu pour la cuisson du bœuf",
+    "Pour le glaçage shawarma :",
+    "1/2 tasse d'huile",
+    "1 c. à soupe de pâte de poivron rouge ou de pâte de tomate",
+    "1 c. à soupe de sumac",
+    "Une pincée de sel",
+    "2 c. à soupe de mélasse de grenade",
+    "Pour l'oignon au sumac :",
+    "1 oignon rouge, tranché finement",
+    "Un trait de jus de citron",
+    "1 c. à thé de sumac",
+    "1 c. à soupe de persil frais haché",
+    "Sel, au goût",
+    "1 c. à soupe d'huile",
+    "Pour la sauce à l'ail :",
+    "1/2 tasse de mayonnaise",
+    "3 c. à soupe de crème sûre",
+    "1 c. à soupe de poudre d'ail",
+    "Sel, au goût",
+    "1/2 c. à thé de poivre noir",
+    "1 c. à soupe de jus de citron",
+    "Un peu d'eau pour allonger la sauce",
+    "Pour assembler :",
+    "6 pitas minces",
+    "1 tasse de tomate, épépinée et coupée en dés",
+    "Frites"
+  ],
+  "preparation": [
+    "1) Mariner le bœuf : dans un bol, mélanger le bœuf avec les oignons tranchés, le sel, le poivre noir, la poudre de piment rouge, le paprika fumé, la poudre d'ail, le cumin, la coriandre et la poudre d'oignon. Ajouter le jus de citron, la mélasse de grenade, l'ail haché et l'huile. Bien mélanger jusqu'à ce que le tout soit enrobé. Couvrir et laisser mariner au moins 2 heures ou toute la nuit.",
+    "2) Préparer le glaçage : mélanger l'huile, la pâte de poivron rouge, le sumac, le sel et la mélasse de grenade dans un petit bol. Réserver.",
+    "3) Préparer les oignons au sumac : mélanger l'oignon tranché, le jus de citron, le sumac, le persil, le sel et l'huile. Réserver.",
+    "4) Préparer la sauce à l'ail : dans un bol, combiner la mayonnaise, la crème sûre, le jus de citron, le sel, le poivre noir, la poudre d'ail et un trait d'eau. Mélanger jusqu'à consistance lisse.",
+    "5) Chauffer de l'huile dans une poêle à feu moyen-vif. Cuire le bœuf mariné par lots pendant 8 à 10 minutes, jusqu'à ce qu'il soit bien doré, légèrement caramélisé et cuit à cœur.",
+    "6) Assembler : étendre la sauce à l'ail sur la pita, puis ajouter le bœuf, les oignons au sumac, les frites et les tomates en dés. Rouler serré, griller 1 à 2 minutes de chaque côté, puis badigeonner du glaçage shawarma et cuire jusqu'à ce que ce soit doré et croustillant.",
+    "Servir chaud avec un supplément de sauce à l'ail et des frites."
+  ]
+},
+{
+  "id": 22484,
+  "livreId": 146,
+  "titre": "Pâtes crémeuses citron et ail",
+  "page": null,
+  "categorie": "Pâte",
+  "ingredientPrincipal": "Spaghetti",
+  "image": "IMG_3378.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1728322821521746",
+  "ingredients": [
+    "1 c. à soupe d'huile",
+    "2 c. à soupe de beurre",
+    "1/2 tasse d'oignon jaune",
+    "1 c. à soupe d'ail frais haché",
+    "1 1/2 c. à soupe de farine tout usage",
+    "3/4 tasse de bouillon de poulet",
+    "1 1/2 tasse de crème à fouetter 35 % non sucrée, à température ambiante",
+    "Sel, au goût",
+    "1/2 c. à thé de poivre noir",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé d'assaisonnement italien",
+    "1 c. à thé de persil",
+    "3/4 tasse de parmesan fraîchement râpé",
+    "1 c. à soupe de zeste de citron",
+    "2 c. à thé de jus de citron",
+    "1 c. à thé de flocons de piment rouge",
+    "1 tasse d'eau de cuisson des pâtes réservée (on n'aura peut-être pas besoin de toute la tasse)",
+    "9 oz de spaghetti"
+  ],
+  "preparation": [
+    "1) Porter une casserole d'eau salée à ébullition. Cuire les spaghettis al dente selon les indications du paquet. Avant d'égoutter, réserver 1 tasse d'eau de cuisson.",
+    "2) Chauffer l'huile et le beurre dans une grande poêle à feu moyen. Une fois le beurre fondu, ajouter l'oignon en dés et faire revenir de 4 à 5 minutes, jusqu'à ce qu'il soit tendre et translucide.",
+    "3) Incorporer l'ail haché et cuire de 30 à 60 secondes, jusqu'à ce qu'il soit parfumé.",
+    "4) Saupoudrer la farine et fouetter sans arrêt environ 1 minute pour cuire le goût de farine crue. Verser graduellement le bouillon de poulet en fouettant jusqu'à ce que le mélange soit lisse. Laisser mijoter de 2 à 3 minutes, jusqu'à ce qu'il épaississe légèrement.",
+    "5) Réduire à feu doux et incorporer lentement la crème. Ajouter la poudre d'ail, l'assaisonnement italien, le poivre noir, les flocons de piment rouge et le sel, au goût. Laisser mijoter de 3 à 5 minutes en remuant de temps en temps.",
+    "6) Ajouter le parmesan fraîchement râpé. Incorporer le zeste de citron, puis ajouter le jus de citron en dernier.",
+    "7) Ajouter les spaghettis cuits dans la poêle et mélanger jusqu'à ce que chaque brin soit enrobé de sauce crémeuse.",
+    "8) Ajouter graduellement l'eau de cuisson réservée, quelques cuillérées à la fois, en mélangeant sans arrêt, jusqu'à ce que la sauce soit soyeuse et enrobe parfaitement les pâtes. On n'aura peut-être pas besoin de toute l'eau.",
+    "9) Goûter et rectifier l'assaisonnement avec du sel, du poivre, du parmesan ou du jus de citron, au besoin.",
+    "10) Garnir de persil frais haché, de parmesan râpé supplémentaire, de zeste de citron et de poivre noir fraîchement concassé. Servir immédiatement, bien chaud."
+  ]
+},
+{
+  "id": 22485,
+  "livreId": 146,
+  "titre": "Salade thaï au bœuf",
+  "page": null,
+  "categorie": "Asiatique, Boeuf, Salade",
+  "ingredientPrincipal": "Boeuf",
+  "image": "IMG_4652.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/share/1DDwBzX5jA/",
+  "ingredients": [
+    "350 g de bœuf (rumsteck ou bavette)",
+    "1 c. à soupe d'huile neutre",
+    "2 tasses de salade verte ou de laitue romaine",
+    "1 concombre en fines rondelles",
+    "1 petite échalote émincée",
+    "1 tomate coupée en quartiers",
+    "2 c. à soupe de coriandre fraîche ciselée",
+    "1 c. à soupe de menthe fraîche ciselée",
+    "Pour la sauce :",
+    "2 c. à soupe de jus de citron vert",
+    "1 c. à soupe de sauce poisson ou de sauce soya",
+    "1 c. à thé de sucre ou de sucre de coco",
+    "1/2 c. à thé de piment (facultatif)"
+  ],
+  "preparation": [
+    "Une salade fraîche, parfumée et pleine de caractère ! Le bœuf tendre se marie parfaitement avec les herbes fraîches, le citron vert et la touche légèrement épicée typique de la cuisine thaïlandaise. Un vrai voyage gustatif.",
+    "Total : 18 minutes. Environ 280 kcal par portion.",
+    "1) Cuire le bœuf (6 à 8 min) : faire chauffer l'huile dans une poêle bien chaude. Saisir le bœuf de 3 à 4 minutes de chaque côté selon la cuisson désirée. Laisser reposer 3 minutes, puis trancher finement.",
+    "2) Préparer la sauce (3 min) : dans un bol, mélanger le jus de citron vert, la sauce poisson (ou soya), le sucre et le piment.",
+    "3) Assembler la salade (4 min) : dans un grand saladier, disposer la salade verte, le concombre, la tomate et l'échalote. Ajouter le bœuf tranché.",
+    "4) Finaliser et servir (3 min) : verser la sauce, ajouter la coriandre et la menthe. Mélanger délicatement et servir aussitôt."
+  ]
+},
+{
+  "id": 22486,
+  "livreId": 146,
+  "titre": "Coupelles de laitue aux crevettes grillées et sauce crémeuse",
+  "page": null,
+  "categorie": "Asiatique, Poisson, Salade, Recette iles turquoise",
+  "ingredientPrincipal": "Crevettes",
+  "image": "IMG_4685.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://recettes.newsgeet.com/coupelles-de-laitue-aux-crevettes-grillees-et-sauce-cremeuse/",
+  "ingredients": [
+    "Pour les coupelles :",
+    "300 g de crevettes décortiquées",
+    "8 à 10 feuilles de laitue croquante (sucrine ou iceberg)",
+    "1 petit piment vert ou jalapeño, en fines rondelles",
+    "4 radis coupés en fines rondelles",
+    "2 oignons verts émincés",
+    "Un petit bouquet de persil frais",
+    "20 g de beurre",
+    "Sel et poivre, au goût",
+    "Pour la sauce crémeuse :",
+    "80 g de crème fraîche ou de yaourt grec",
+    "1 c. à soupe de jus de citron frais",
+    "1 petite gousse d'ail râpée",
+    "1 c. à thé de ciboulette ou d'autres herbes fraîches hachées",
+    "1 c. à thé de moutarde douce",
+    "Sel et poivre"
+  ],
+  "preparation": [
+    "Coupelles de laitue aux crevettes grillées avec sauce crémeuse citronnée, radis croquants et herbes fraîches. Une entrée fraîche et savoureuse. Pour 4 personnes.",
+    "1) Griller les crevettes : dans une poêle bien chaude, faire fondre le beurre. Ajouter les crevettes, saler et poivrer. Laisser cuire de 2 à 3 minutes de chaque côté, jusqu'à ce qu'elles soient dorées et légèrement croustillantes. Retirer du feu et réserver.",
+    "2) Préparer la sauce crémeuse : dans un bol, mélanger la crème (ou le yaourt), le jus de citron, l'ail râpé, la moutarde, les herbes, le sel et le poivre. Fouetter pour obtenir une texture lisse et homogène. Mettre au frais jusqu'au montage.",
+    "3) Former les coupelles de laitue : choisir les feuilles les plus fermes et creuses de la laitue. Les disposer sur un grand plat ou des assiettes individuelles.",
+    "4) Garnir de légumes croquants : dans chaque feuille, ajouter quelques rondelles de radis et de piment. Parsemer d'un peu d'oignon vert pour une touche fraîche.",
+    "5) Ajouter les crevettes : déposer 2 à 3 crevettes grillées au centre de chaque coupelle.",
+    "6) Napper de sauce : verser un filet généreux de sauce crémeuse sur chaque portion.",
+    "7) Terminer avec les herbes : décorer avec quelques feuilles de persil et un peu de ciboulette pour une belle finition.",
+    "Astuce de chef : préparer la sauce à l'avance, elle prendra plus de corps au frais et développera davantage ses arômes."
+  ]
+},
+{
+  "id": 22487,
+  "livreId": 146,
+  "titre": "Ganache",
+  "page": null,
+  "categorie": "Dessert",
+  "ingredientPrincipal": "Chocolat",
+  "image": "IMG_5560.png",
+  "favori": true,
+  "note": 3,
+  "statut": "Indexé",
+  "source": "https://www.ricardocuisine.com/recettes/4543-ganache",
+  "ingredients": [
+    "400 g (14 oz) de chocolat mi-amer, haché",
+    "250 ml (1 tasse) de crème 35 % m.g.",
+    "75 ml (1/3 tasse) de sirop de maïs incolore",
+    "75 ml (1/3 tasse) de beurre non salé, ramolli"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Cuisson : 3 minutes. Total : 13 minutes. Pour 750 ml (3 tasses) / 1 gâteau à 2 étages.",
+    "1) Placer le chocolat dans un bol. Réserver.",
+    "2) Dans une casserole, porter à ébullition la crème et le sirop de maïs. Retirer du feu et verser sur le chocolat. Laisser fondre 1 minute sans remuer.",
+    "3) À l'aide d'un fouet, mélanger jusqu'à ce que la ganache soit lisse. Incorporer le beurre. Couvrir et réfrigérer 1 heure ou jusqu'à ce que la ganache soit froide mais tartinable. Au besoin, réchauffer légèrement au micro-ondes."
+  ]
+},
+{
+  "id": 22488,
+  "livreId": 146,
+  "titre": "Recette de frottement sec d'aile de poulet",
+  "page": null,
+  "categorie": "Poulet",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_5552.png",
+  "favori": true,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.chilipeppermadness.com/recipes/chicken-wings-dry-rub/",
+  "ingredients": [
+    "1 c. à soupe de paprika fumé",
+    "2 c. à thé de poudre de piment ancho",
+    "1 c. à thé de poivre de Cayenne",
+    "1 c. à thé de poudre de chipotle",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé de cassonade",
+    "1/2 c. à thé de cumin moulu",
+    "1/2 c. à thé d'origan séché",
+    "1/2 c. à thé de poivre noir",
+    "1/2 c. à thé de sel",
+    "1/4 c. à thé de moutarde moulue",
+    "1/4 c. à thé de cannelle",
+    "1/2 c. à thé de levure chimique",
+    "4 à 5 livres d'ailes de poulet",
+    "1 c. à soupe d'huile (comme l'huile d'olive ou l'huile d'avocat)"
+  ],
+  "preparation": [
+    "Préparation : 5 minutes. Cuisson : 5 minutes. Total : 10 minutes. Pour 4 portions.",
+    "Mon frottement sec personnel pour ailes de poulet utilise 13 épices différentes pour former un mélange harmonieux de saveurs vives et audacieuses qui amènera vos ailes à un tout autre niveau.",
+    "1) Combiner tous les ingrédients secs dans un petit bol. Bien mélanger et conserver jusqu'à ce qu'il soit prêt à être utilisé.",
+    "2) Lorsqu'on est prêt à cuire les ailes de poulet, les sécher avec des serviettes en papier. Les faire sécher aussi que possible pour des ailes plus croustillantes.",
+    "3) Jeter les ailes avec de l'huile dans un grand bol, puis enduire généreusement les ailes avec le frottement sec avec une couverture égale. Couvrir et réfrigérer.",
+    "4) Reposer les ailes pendant au moins 30 minutes, ou toute la nuit pour un développement de saveur plus maximal.",
+    "5) Cuire au four à 250 °F (120 °C) sur une plaque à pâtisserie pendant 30 minutes, retourner et cuire au four à 425 °F (220 °C) pendant 30 minutes supplémentaires.",
+    "6) Frire à l'air à 250 °F (120 °C) pendant 15 minutes, puis retourner et faire frire à l'air à 400 °F (200 °C) encore 15 à 20 minutes, en secouant de temps en temps.",
+    "7) Faire griller à feu moyen pendant 20 à 25 minutes, en retournant toutes les 5 minutes."
+  ]
+},
+{
+  "id": 22489,
+  "livreId": 146,
+  "titre": "Recette facile de poulet frit",
+  "page": null,
+  "categorie": "Chef Jean-Pierre, Poulet",
+  "ingredientPrincipal": "Poulet",
+  "image": "IMG_5830.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://chefjeanpierre.com/chicken-recipes/fried-chicken/",
+  "ingredients": [
+    "Marinade :",
+    "3 à 4 cuisses de poulet et 3 à 4 pilons de poulet (os et peau)",
+    "1 c. à soupe d'ail finement haché (15 g)",
+    "1 c. à soupe de gingembre frais finement râpé (15 g)",
+    "1 c. à thé de sel (5 g)",
+    "1/2 c. à thé de poivre noir (1 g)",
+    "1/2 c. à thé de poudre de curry (1 g)",
+    "3 tasses de babeurre",
+    "1 c. à soupe de sauce piquante (facultatif)",
+    "Panure :",
+    "2 1/2 tasses de farine tout usage (310 g)",
+    "1/2 tasse de fécule de maïs (65 g)",
+    "1/4 tasse de semoule de maïs fine (facultatif, pour plus de croquant) (30 g)",
+    "1 c. à thé de poudre d'ail (3 g)",
+    "1 c. à thé de poudre de gingembre (3 g)",
+    "2 c. à thé de paprika (5 g)",
+    "2 c. à thé de poudre de curry (5 g)",
+    "1/4 c. à thé de poivre de Cayenne (0,5 g)",
+    "1 c. à thé d'assaisonnement créole (facultatif) (3 g)",
+    "2 1/2 c. à thé de sel (7 g)",
+    "1/4 c. à thé de poivre noir (0,5 g)",
+    "4 tasses d'huile végétale ou de canola"
+  ],
+  "preparation": [
+    "Pour 4 portions.",
+    "Ce poulet frit croustillant, juteux et plein de saveur fait l'unanimité ! Mariné à la perfection et enrobé d'un mélange d'épices, chaque bouchée apporte un croquant incomparable. Servez-le comme plat principal ou comme vedette de tout rassemblement, et vous découvrirez bientôt pourquoi c'est un classique adoré.",
+    "1) Combiner l'ail, le gingembre, le sel, le poivre, la poudre de curry, le babeurre et la sauce piquante dans un bol assez grand pour ajouter les morceaux de poulet.",
+    "2) Couvrir et laisser mariner au réfrigérateur pendant 2 à 4 heures. Après la marinade, retirer le poulet du réfrigérateur et égoutter l'excès de babeurre.",
+    "3) Mélanger la farine, la fécule de maïs, la farine de maïs, la poudre d'ail, la poudre de gingembre, le paprika, la poudre de curry, le poivre de Cayenne, l'assaisonnement créole, le sel et le poivre.",
+    "4) Draguer le poulet dans le mélange de revêtement, en appuyant fermement pour assurer un revêtement complet. Tremper doublement en remettant brièvement le poulet enrobé dans le babeurre, puis redans le mélange de farine pour une croûte extra croustillante.",
+    "5) Faire frire le poulet en petites quantités pendant environ 15 à 20 minutes, en le retournant de temps en temps jusqu'à ce qu'il soit doré et qu'une température interne de 165-180 °F (74-82 °C) soit atteinte.",
+    "6) Laisser le poulet frit reposer sur une grille pour égoutter l'excès d'huile avant de servir. Profitez du délice croustillant et juteux !",
+    "Outils essentiels pour le succès du poulet frit :",
+    "Poêle en fonte ou poêle à frire robuste : cela distribue la chaleur de manière uniforme et la retient bien, créant un environnement idéal pour une friture constante.",
+    "Grille et plaque de cuisson : placer le poulet frit sur une grille au-dessus d'une plaque de cuisson l'aide à rester croustillant pendant qu'il refroidit.",
+    "Thermomètre de cuisine : ne pas se fier aux conjectures ! Garder un œil sur l'huile, en visant une constante de 320 °F pour devenir croustillante à l'extérieur, juteuse à l'intérieur.",
+    "Thermomètre à viande : essentiel pour s'assurer que le poulet est bien cuit sans perdre d'humidité ni brûler.",
+    "Pinces : l'utilisation de pinces pour manipuler le poulet empêche les éclaboussures d'huile et permet un retournement facile.",
+    "Grands bols à mélanger : parfait pour faire mariner le poulet et le draguer dans de la farine ou de la pâte.",
+    "Erreurs courantes à éviter :",
+    "Sauter la marinade : la marinade n'est pas seulement pour la saveur ; c'est pour la texture ! Faire mariner le poulet dans du babeurre (ou faire soi-même du babeurre avec du lait et du jus de citron) rend le poulet incroyablement tendre et juteux.",
+    "Mauvaise température de l'huile : si l'huile est trop chaude, l'extérieur cuit trop rapidement tandis que l'intérieur reste cru. Pas assez chaude, on se retrouve avec du poulet gras. Viser environ 320 °F.",
+    "Surpeupler la poêle : faire frire le poulet par lots pour que chaque morceau reste croustillant. Trop de poulet à la fois refroidit l'huile, laissant un désordre détrempé.",
+    "Sauter la fécule de maïs dans le mélange de farine : la fécule de maïs est le secret du poulet frit extra croustillant ! Elle aide l'enrobage de farine à coller au poulet et ajoute ce croquant parfait que nous aimons tous."
+  ]
+},
+{
   "id": 22491,
   "livreId": 146,
   "titre": "Sauce trempette thaïe – Nam Jim Jaew",
@@ -4591,7 +5322,7 @@
     "8) Laisser le gâteau refroidir dans le moule pendant 10 minutes avant de le retirer sur une grille pour le refroidir complètement."
   ]
 },
-  {
+{
   "id": 22498,
   "livreId": 146,
   "titre": "Gâteau quatre-quarts au citron et graines de pavot",
@@ -4702,7 +5433,7 @@
     "5) Montage : mettre les oignons sur les muffins anglais, puis le camembert, le canard, l'œuf, et finalement, napper de sauce hollandaise."
   ]
 },
-  {
+{
   "id": 22501,
   "livreId": 146,
   "titre": "Gigot d'agneau mariné aux herbes",
@@ -4994,7 +5725,7 @@
   ],
   "preparation": []
 },
-  {
+{
   "id": 22513,
   "livreId": 146,
   "titre": "Sauce à la framboise",
@@ -5110,7 +5841,7 @@
   ],
   "preparation": []
 },
-  {
+{
   "id": 22518,
   "livreId": 146,
   "titre": "Mac & cheese gastronomique au crabe et à la truffe",
@@ -5158,7 +5889,7 @@
     "5) Juste avant de servir : déposer le crabe poêlé au centre et ajouter une petite pincée de poussière de truffe. Pas de sel de truffe supplémentaire, sauf s'il en manque."
   ]
 },
-  {
+{
   "id": 22519,
   "livreId": 146,
   "titre": "Cocktails pour étancher votre soif d'été | Mordu",
@@ -5187,7 +5918,7 @@
     "Recette de pêche Melba - Maude Chauvin"
   ]
 },
-  {
+{
   "id": 22520,
   "livreId": 146,
   "titre": "Samoussas asiatiques",
@@ -5298,41 +6029,4 @@
     "7) Avec une petite cuillère ou une spatule coudée, étendez une généreuse couche de crémage sur un biscuit. Mettez délicatement un deuxième biscuit sur le crémage. Répéter l'opération avec le reste des ingrédients."
   ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-
-  
 ]
