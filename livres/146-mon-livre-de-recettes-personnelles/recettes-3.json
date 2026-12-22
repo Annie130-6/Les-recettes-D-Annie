@@ -6389,7 +6389,369 @@
     "Préparer la veille et conserver entre 0 et 4 °C jusqu'au service.",
     "À déguster : entre les plis d'un msemen encore chaud, au creux d'une pomme rôtie dès la sortie du four ou en fine couche sur une brioche légèrement toastée."
   ]
-}
+},
+
+  
+{
+  "id": 22535,
+  "livreId": 146,
+  "titre": "Hot Flat White",
+  "categorie": "Boisson",
+  "ingredientPrincipal": "liqueur de café",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/White.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Barista - Liqueur de café",
+  "ingredients": [
+    "3 oz (90 ml) de liqueur de café Barista",
+    "8,5 oz (250 ml ou 1 tasse) de lait 3,25 %",
+    "Sucre granulé",
+    "Cacao en poudre"
+  ],
+  "preparation": [
+    "Verser la liqueur de café Barista dans une tasse.",
+    "Faire chauffer et mousser le lait jusqu'à l'obtention d'une mousse épaisse.",
+    "Verser le lait chaud délicatement dans la tasse en retenant la mousse à l'aide d'une cuillère.",
+    "Ajouter la mousse sur le dessus avec la cuillère et saupoudrer de sucre et/ou de cacao."
+  ]
+},
+{
+  "id": 22536,
+  "livreId": 146,
+  "titre": "Café glacé Barista",
+  "categorie": "Boisson",
+  "ingredientPrincipal": "liqueur de café",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Cafe-glace.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Barista - Liqueur de café",
+  "ingredients": [
+    "2 oz (60 ml) de liqueur de café Barista",
+    "4,25 oz (125 ml ou 1/2 tasse) de café froid",
+    "Lait",
+    "Glaçons"
+  ],
+  "preparation": [
+    "Verser la liqueur de café Barista dans un pot Mason rempli de glaçons.",
+    "Ajouter le café et bien mélanger à l'aide d'une cuillère.",
+    "Allonger de lait, si désiré."
+  ]
+},
+{
+  "id": 22537,
+  "livreId": 146,
+  "titre": "Black Russian",
+  "categorie": "Boisson",
+  "ingredientPrincipal": "liqueur de café",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Russe.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Barista - Liqueur de café",
+  "ingredients": [
+    "1 oz (30 ml) de liqueur de café Barista",
+    "2 oz (60 ml) de vodka",
+    "Glaçons"
+  ],
+  "preparation": [
+    "Déposer les glaçons dans un verre old-fashioned.",
+    "Ajouter la liqueur de café Barista et la vodka, puis remuer."
+  ]
+},
+{
+  "id": 22538,
+  "livreId": 146,
+  "titre": "White Russian",
+  "categorie": "Boisson",
+  "ingredientPrincipal": "liqueur de café",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Russe.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Barista - Liqueur de café",
+  "ingredients": [
+    "1 oz (30 ml) de liqueur de café Barista",
+    "1 oz (30 ml) de vodka",
+    "1 oz (30 ml) de lait ou de crème",
+    "Glaçons"
+  ],
+  "preparation": [
+    "Déposer les glaçons dans un verre old-fashioned.",
+    "Ajouter la liqueur de café Barista, la vodka et le lait ou la crème, puis remuer."
+  ]
+},
+{
+  "id": 22539,
+  "livreId": 146,
+  "titre": "Latté à la citrouille Barista",
+  "categorie": "Boisson",
+  "ingredientPrincipal": "liqueur de café",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Barista - Liqueur de café, Facebook",
+  "ingredients": [
+    "1 c. à soupe de purée de citrouille",
+    "2 oz de liqueur de café Barista",
+    "1 pincée d'épices à tarte à la citrouille (ou cannelle, gingembre, muscade et piment de la Jamaïque)",
+    "1/2 tasse de lait chaud moussé",
+    "1 pincée d'épices à tarte à la citrouille pour la garniture"
+  ],
+  "preparation": [
+    "Dans une tasse, fouetter la purée de citrouille avec la liqueur de café Barista et une pincée d'épices à tarte à la citrouille jusqu'à consistance homogène.",
+    "Ajouter le lait chaud moussé, en retenant la mousse avec une cuillère.",
+    "Fouetter à nouveau et déposer la mousse de lait sur le dessus. Ajouter une pincée d'épices sur la mousse."
+  ]
+},
+{
+  "id": 22540,
+  "livreId": 146,
+  "titre": "Mélange d'épices cajun",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "2 c. à soupe de paprika",
+    "1 c. à soupe de poudre d'ail",
+    "1 c. à soupe de poudre d'oignon",
+    "2 c. à thé de poivre noir moulu",
+    "2 c. à thé de poivre blanc moulu",
+    "1 c. à soupe d'origan",
+    "1 c. à soupe de piment de Cayenne",
+    "2 c. à thé de cumin",
+    "1 c. à soupe de thym séché",
+    "2 c. à soupe de sel"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22541,
+  "livreId": 146,
+  "titre": "Mélange d'épices pour fajitas",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "1 c. à soupe de poudre de chili",
+    "3 c. à thé d'origan",
+    "2 c. à thé de paprika",
+    "2 c. à thé de poudre d'oignon",
+    "2 c. à thé de poudre d'ail",
+    "2 c. à thé de piment de Cayenne",
+    "2 c. à thé de cumin moulu",
+    "2 c. à thé d'édulcorant",
+    "1 c. à thé de sel"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22542,
+  "livreId": 146,
+  "titre": "Mélange d'épices pour tacos",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "1 c. à soupe de poudre de chili",
+    "2 c. à thé de cumin moulu",
+    "1 c. à thé de paprika fumé",
+    "1 c. à thé de sel de mer",
+    "1 c. à thé de poivre noir moulu",
+    "3/4 c. à thé de poudre d'ail",
+    "1/2 c. à thé de flocons de piment rouge",
+    "1/2 c. à thé de poudre d'oignon",
+    "1/2 c. à thé d'origan"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22543,
+  "livreId": 146,
+  "titre": "Mélange d'épices chipotle",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "1 c. à soupe de poudre de chipotle",
+    "1 c. à soupe de chipotle concassé",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé d'origan",
+    "1 c. à thé de coriandre",
+    "1 c. à soupe de paprika fumé",
+    "1 c. à thé de cumin",
+    "1 c. à thé de sel de mer"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22544,
+  "livreId": 146,
+  "titre": "Mélange d'épices italiennes",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "2 c. à soupe de basilic séché",
+    "2 c. à soupe d'origan séché",
+    "1 c. à soupe de romarin séché",
+    "1 c. à soupe de thym séché",
+    "1 c. à soupe de sauge",
+    "2 c. à soupe de persil séché",
+    "1 c. à thé de poudre d'ail"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les herbes et les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22545,
+  "livreId": 146,
+  "titre": "Mélange d'épices pour chili",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "2 c. à soupe de poudre de chili",
+    "1 c. à soupe de cumin moulu",
+    "2 c. à thé de piment de Cayenne",
+    "2 c. à thé de poudre d'ail",
+    "2 c. à thé de poudre d'oignon",
+    "2 1/2 c. à thé de sel",
+    "2 c. à thé de poivre noir",
+    "1 c. à thé d'origan"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22546,
+  "livreId": 146,
+  "titre": "Mélange d'épices Old Bay",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "2 c. à soupe de sel de céleri",
+    "1 c. à soupe de piment de Cayenne",
+    "2 c. à thé de feuilles de laurier moulues",
+    "2 c. à thé de paprika",
+    "1 c. à thé de poivre noir",
+    "1 c. à thé de moutarde moulue",
+    "1 c. à thé de gingembre moulu",
+    "1/2 c. à thé de poivre blanc",
+    "1/2 c. à thé de clous de girofle moulus",
+    "1/2 c. à thé de muscade moulue",
+    "1/2 c. à thé de cardamome moulue",
+    "1/2 c. à thé de coriandre moulue"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22547,
+  "livreId": 146,
+  "titre": "Mélange d'épices à noircir (Blackened Seasoning)",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "3 c. à soupe de paprika fumé",
+    "3/4 c. à thé de piment de Cayenne",
+    "1 c. à thé de sel",
+    "1 c. à thé d'origan",
+    "1 c. à thé de thym séché",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poivre noir"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+{
+  "id": 22548,
+  "livreId": 146,
+  "titre": "Mélange d'épices pour poissons et fruits de mer",
+  "categorie": "Épices maison",
+  "ingredientPrincipal": "épices",
+  "image": null,
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Kristin's Kitchen",
+  "ingredients": [
+    "1/4 tasse de sel",
+    "1 c. à soupe de sumac",
+    "1 c. à soupe de graines de coriandre",
+    "1 c. à thé de graines de moutarde",
+    "2 c. à soupe de paprika",
+    "1 c. à soupe de thym",
+    "1 c. à soupe de poivre noir",
+    "2 c. à soupe de poudre d'oignon",
+    "1 c. à soupe de poudre d'ail",
+    "1 c. à thé de fécule de maïs"
+  ],
+  "preparation": [
+    "Mélanger tous les ingrédients jusqu'à ce que les épices soient uniformément réparties.",
+    "Transférer dans un contenant hermétique et conserver dans un endroit frais et sec."
+  ]
+},
+
+  
   
 
 ]
