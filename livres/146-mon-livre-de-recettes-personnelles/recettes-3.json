@@ -6752,6 +6752,250 @@
 },
 
   
+{
+  "id": 22549,
+  "livreId": 146,
+  "titre": "Sauce Général Tao",
+  "categorie": "Sauce, Asiatique",
+  "ingredientPrincipal": "sauce soya",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Sauces.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "2 c. à thé d'huile végétale",
+    "2 c. à thé d'ail frais haché",
+    "1/2 c. à thé de flocons de piment rouge",
+    "3/4 tasse de bouillon de poulet",
+    "2 c. à soupe de sauce hoisin",
+    "1 c. à soupe de cassonade",
+    "1/4 tasse de sauce soya",
+    "1 c. à soupe de fécule de maïs"
+  ],
+  "preparation": [
+    "Chauffer l'huile végétale dans une petite casserole à feu moyen.",
+    "Ajouter l'ail et les flocons de piment rouge. Faire revenir environ 30 secondes.",
+    "Dans un bol, mélanger le bouillon de poulet froid, la sauce hoisin, la cassonade, la sauce soya et la fécule de maïs.",
+    "Verser le mélange dans la casserole et porter à légère ébullition en remuant constamment.",
+    "Laisser mijoter jusqu'à ce que la sauce épaississe.",
+    "Utiliser pour enrober du poulet croustillant ou accompagner un sauté asiatique."
+  ]
+},
+{
+  "id": 22550,
+  "livreId": 146,
+  "titre": "Sauce à l'orange pour poulet",
+  "categorie": "Sauce, Asiatique",
+  "ingredientPrincipal": "orange",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Sauces.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "1 tasse de jus d'orange",
+    "1/3 tasse de cassonade",
+    "2 c. à soupe de vinaigre de riz",
+    "1/4 tasse de sauce soya",
+    "1 c. à soupe de gingembre frais haché",
+    "2 gousses d'ail finement hachées",
+    "1 c. à thé de flocons de piment rouge",
+    "Le zeste de 1 orange",
+    "1 c. à soupe de fécule de maïs"
+  ],
+  "preparation": [
+    "Réserver une petite quantité de jus d'orange froid pour délayer la fécule de maïs.",
+    "Dans une casserole, mélanger le reste du jus d'orange, la cassonade, le vinaigre de riz, la sauce soya, le gingembre, l'ail, les flocons de piment rouge et le zeste d'orange.",
+    "Porter à ébullition, puis laisser mijoter quelques minutes.",
+    "Délayer la fécule de maïs dans le jus d'orange réservé et incorporer à la sauce.",
+    "Remuer jusqu'à ce que la sauce épaississe et devienne brillante.",
+    "Verser sur du poulet croustillant et mélanger délicatement pour bien l'enrober."
+  ]
+},
+{
+  "id": 22551,
+  "livreId": 146,
+  "titre": "Sauce pour sauté asiatique",
+  "categorie": "Sauce, Asiatique",
+  "ingredientPrincipal": "sauce soya",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Sauces.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "1/4 tasse de sauce soya",
+    "1/4 tasse de bouillon de poulet",
+    "1 c. à soupe de vin de Shaoxing",
+    "1 c. à thé de sucre",
+    "1 c. à thé d'huile de sésame",
+    "1 c. à soupe d'ail haché",
+    "1 c. à soupe de gingembre haché",
+    "2 c. à soupe de fécule de maïs",
+    "1/4 tasse d'eau"
+  ],
+  "preparation": [
+    "Dans un bol, mélanger la sauce soya, le bouillon de poulet, le vin de Shaoxing, le sucre, l'huile de sésame, l'ail et le gingembre.",
+    "Délayer la fécule de maïs dans l'eau froide.",
+    "Incorporer la fécule délayée au mélange de sauce.",
+    "Remuer de nouveau avant utilisation, car la fécule peut se déposer au fond du bol.",
+    "Verser la sauce sur les légumes et la viande en fin de cuisson.",
+    "Poursuivre la cuisson en remuant jusqu'à ce que la sauce épaississe et enrobe les ingrédients."
+  ]
+},
+{
+  "id": 22552,
+  "livreId": 146,
+  "titre": "Sauce aigre-douce",
+  "categorie": "Sauce, Asiatique",
+  "ingredientPrincipal": "ananas",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Sauces.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "1 tasse de jus d'ananas en conserve",
+    "3/4 tasse de cassonade pâle",
+    "1/3 tasse de vinaigre de riz",
+    "3 c. à soupe de ketchup",
+    "2 c. à soupe de sauce soya",
+    "1/4 c. à thé de poudre d'ail",
+    "1 1/2 c. à soupe de fécule de maïs",
+    "2 c. à soupe d'eau"
+  ],
+  "preparation": [
+    "Dans une casserole, mélanger le jus d'ananas, la cassonade, le vinaigre de riz, le ketchup, la sauce soya et la poudre d'ail.",
+    "Porter à légère ébullition en remuant pour dissoudre la cassonade.",
+    "Délayer la fécule de maïs dans les 2 c. à soupe d'eau froide.",
+    "Verser progressivement dans la casserole en remuant constamment.",
+    "Laisser mijoter jusqu'à ce que la sauce épaississe.",
+    "Servir chaude avec du poulet, du porc, des crevettes ou des rouleaux impériaux."
+  ]
+},
+{
+  "id": 22553,
+  "livreId": 146,
+  "titre": "Trempette Buffalo pour légumes",
+  "categorie": "Trempette",
+  "ingredientPrincipal": "fromage à la crème",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Trempettes.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "8 oz (227 g) de fromage à la crème ramolli",
+    "1/2 tasse de crème sure",
+    "1/2 tasse de sauce piquante Buffalo",
+    "1/2 tasse de fromage cheddar râpé",
+    "1/2 c. à thé de poudre d'ail",
+    "1/2 c. à thé de poudre d'oignon",
+    "1/4 c. à thé de paprika fumé",
+    "1/4 tasse de fromage bleu émietté",
+    "2 c. à soupe d'oignons verts hachés"
+  ],
+  "preparation": [
+    "Dans un bol, fouetter le fromage à la crème ramolli avec la crème sure jusqu'à consistance lisse.",
+    "Ajouter la sauce Buffalo, la poudre d'ail, la poudre d'oignon et le paprika fumé. Bien mélanger.",
+    "Incorporer le cheddar râpé, le fromage bleu émietté et les oignons verts.",
+    "Couvrir et réfrigérer au moins 1 heure pour permettre aux saveurs de se développer.",
+    "Servir avec des crudités, des craquelins ou des croustilles."
+  ]
+},
+{
+  "id": 22554,
+  "livreId": 146,
+  "titre": "Trempette ranch pour légumes",
+  "categorie": "Trempette",
+  "ingredientPrincipal": "crème sure",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Trempettes.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "1 tasse de crème sure",
+    "1/2 tasse de babeurre",
+    "1/2 tasse de mayonnaise",
+    "1 c. à thé d'aneth séché",
+    "1 c. à thé de persil séché",
+    "1 c. à thé de poudre d'ail",
+    "Sel et poivre, au goût",
+    "1/2 c. à thé de sauce Worcestershire",
+    "1 c. à soupe de jus de citron frais"
+  ],
+  "preparation": [
+    "Dans un bol, fouetter la crème sure, le babeurre et la mayonnaise jusqu'à consistance homogène.",
+    "Ajouter l'aneth, le persil, la poudre d'ail, la sauce Worcestershire et le jus de citron.",
+    "Saler et poivrer au goût.",
+    "Bien mélanger, couvrir et réfrigérer au moins 1 heure avant de servir.",
+    "Servir avec des crudités."
+  ]
+},
+{
+  "id": 22555,
+  "livreId": 146,
+  "titre": "Trempette ranch à l'avocat",
+  "categorie": "Trempette",
+  "ingredientPrincipal": "avocat",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Trempettes.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "2 avocats mûrs, écrasés",
+    "1/2 tasse de crème sure",
+    "1/4 tasse de vinaigrette ranch",
+    "1 c. à soupe de jus de lime frais",
+    "1/4 c. à thé de poudre d'ail",
+    "Sel et poivre, au goût",
+    "2 c. à soupe de coriandre fraîche, facultatif"
+  ],
+  "preparation": [
+    "Écraser la chair des avocats dans un bol.",
+    "Ajouter la crème sure, la vinaigrette ranch, le jus de lime et la poudre d'ail.",
+    "Mélanger jusqu'à l'obtention d'une texture crémeuse.",
+    "Saler et poivrer au goût, puis incorporer la coriandre fraîche hachée, si désiré.",
+    "Couvrir d'une pellicule plastique directement au contact de la trempette et réfrigérer jusqu'au moment de servir.",
+    "Servir avec des crudités ou des croustilles de tortilla."
+  ]
+},
+{
+  "id": 22556,
+  "livreId": 146,
+  "titre": "Trempette à l'aneth pour légumes",
+  "categorie": "Trempette",
+  "ingredientPrincipal": "aneth",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Trempettes.jpeg",
+  "favori": false,
+  "note": null,
+  "statut": null,
+  "source": "Lori's Recipe Journal",
+  "ingredients": [
+    "1 tasse de crème sure",
+    "1 tasse de mayonnaise",
+    "2 c. à soupe d'aneth frais haché",
+    "1 c. à thé de poudre d'ail",
+    "1 c. à thé de poudre d'oignon",
+    "1 c. à thé de persil séché",
+    "1/2 c. à thé de sel",
+    "1/4 c. à thé de poivre noir",
+    "1 c. à soupe de jus de citron"
+  ],
+  "preparation": [
+    "Dans un bol, mélanger la crème sure et la mayonnaise jusqu'à consistance lisse.",
+    "Ajouter l'aneth frais, la poudre d'ail, la poudre d'oignon, le persil séché, le sel, le poivre et le jus de citron.",
+    "Bien mélanger pour répartir uniformément les aromates.",
+    "Couvrir et réfrigérer au moins 1 heure avant de servir.",
+    "Servir avec des légumes frais, des craquelins ou des croustilles."
+  ]
+},
+
+
+  
   
 
 ]
