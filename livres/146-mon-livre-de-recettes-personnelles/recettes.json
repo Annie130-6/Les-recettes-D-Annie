@@ -1,47 +1,5 @@
 [
 {
-  "id": 18896,
-  "livreId": 146,
-  "titre": "Dumplings sichuanais au porc avec sauce",
-  "page": null,
-  "categorie": "Asiatique, Sauce, Pâte",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_3145.jpeg",
-  "favori": true,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/dumplings-sichuanais-au-porc/",
-  "ingredients": [
-    "Porc haché mi-maigre",
-    "Oeuf",
-    "Oignons verts",
-    "Ail",
-    "Gingembre",
-    "Vin de cuisson Shaoxing",
-    "Poivre de Sichuan rouge moulu",
-    "Huile de sésame",
-    "Sucre",
-    "Sel",
-    "Poivre blanc moulu",
-    "Enveloppes à dumplings",
-    "Sauce soya claire",
-    "Eau",
-    "Huile de chili avec morceaux de piment",
-    "Anis étoilé moulu",
-    "Cannelle moulue",
-    "Vinaigre noir",
-    "Cassonade dorée"
-  ],
-  "preparation": [
-    "Dans un grand bol, mettre tous les ingrédients de la farce à dumplings (sauf les enveloppes). Bien mélanger pour répartir le tout, mais ne pas trop brasser, la farce sera trop compacte. Laisser reposer 30 minutes au réfrigérateur.",
-    "Pendant ce temps, préparer la sauce en mettant tous les ingrédients (sauf le vinaigre noir) dans une casserole. Chauffer à feu fort, et dès que ça bout, baisser à feu moyen. Laisser mijoter sans couvercle pendant 5 minutes. Retirer ensuite du feu et ajouter le vinaigre noir. Bien mélanger, puis garder de côté.",
-    "Remplir une grande casserole d'eau et chauffer à feu fort en prévision de la cuisson des dumplings.",
-    "Assembler les dumplings en mettant une petite quantité de farce au centre (environ 2 à 3 c. à thé). Frotter un peu d'eau sur les contours du dumpling et replier en deux. Bien presser la bordure, et répéter pour les dumplings restants.",
-    "Plonger les dumplings dans l'eau bouillante (en 2-3 fois pour éviter de surcharger la casserole). Lorsque les dumplings commencent à flotter, compter 5 minutes pour les cuire complètement.",
-    "Sortir les dumplings de l'eau à l'aide d'une passoire araignée. Bien les égoutter et les mettre dans un bol ou une assiette creuse. Verser la sauce sur les dumplings, mélanger et servir!"
-  ]
-},
-{
   "id": 18897,
   "livreId": 146,
   "titre": "Caviar de basilic",
@@ -88,24 +46,6 @@
     "Avocat hass",
     "Crème sure ou yogourt grec",
     "Coriandre fraîche"
-  ]
-},
-{
-  "id": 18899,
-  "livreId": 146,
-  "titre": "Feuilles de brick maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3149.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2402149503539474",
-  "ingredients": [
-    "Farine",
-    "Eau",
-    "Sel"
   ]
 },
 {
@@ -275,32 +215,6 @@
     "Sel",
     "Farine tout usage",
     "Beurre non salé (fondu)"
-  ]
-},
-{
-  "id": 18907,
-  "livreId": 146,
-  "titre": "Croquettes de poulet",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3179.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2178530632973997",
-  "ingredients": [
-    "Poulet désossé (poitrine ou cuisse), en petits cubes",
-    "Sel",
-    "Poudre d'ail",
-    "Paprika",
-    "Poivre blanc",
-    "Ketchup",
-    "Pâte de moutarde",
-    "Farine tout usage",
-    "Fécule de maïs",
-    "Eau",
-    "Huile (pour la friture)"
   ]
 },
 {
@@ -838,32 +752,6 @@
     "1 pincée de poivre de Cayenne",
     "3 tasses de crème simple (15 %)",
     "3 c. à table de jus de citron"
-  ]
-},
-{
-  "id": 18932,
-  "livreId": 146,
-  "titre": "Concombres marinés",
-  "page": null,
-  "categorie": "Marinade",
-  "ingredientPrincipal": "Concombre",
-  "image": "",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "16 tasses de concombres",
-    "6 oignons moyens",
-    "2 piments verts",
-    "2 piments rouges",
-    "2 tasses de gros sel",
-    "Laisser reposer environ 1 heure et demie, ensuite faire bouillir 10 minutes environ :",
-    "6 tasses de vinaigre",
-    "7 tasses de sucre",
-    "2 c. à thé de graines de curcuma",
-    "2 c. à thé de graines de céleri",
-    "4 c. à table de graines de moutarde"
   ]
 },
 {
@@ -2335,30 +2223,6 @@
   "ingredients": []
 },
 {
-  "id": 19000,
-  "livreId": 146,
-  "titre": "Dôme aux petits fruits",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Petits fruits",
-  "image": "IMG_3607.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/189176177752118",
-  "ingredients": [
-    "1/2 tasse de purée de petits fruits mélangés, filtrée (bleuet, mûre, framboise)",
-    "1/4 tasse de jus de bleuet",
-    "1/4 tasse de jus de raisin blanc",
-    "1/3 tasse de sucre ou de miel",
-    "1 cuillère à café de jus de citron",
-    "1 cuillère à café de gélatine en poudre ou d'agar-agar",
-    "1/2 tasse de crème de coco infusée à la lavande ou crème à la vanille",
-    "poudre scintillante de lavande comestible (facultatif)",
-    "poudre de lavande culinaire séchée (facultatif)"
-  ]
-},
-{
   "id": 19001,
   "livreId": 146,
   "titre": "Yogourt maison",
@@ -2914,26 +2778,6 @@
   ]
 },
 {
-  "id": 19031,
-  "livreId": 146,
-  "titre": "Fraise et bulle",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Fraises",
-  "image": "IMG_3724.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/bubbles-and-berries-taos-best-drink/",
-  "ingredients": [
-    "5 à 6 fraises",
-    "1/4 tasse d'eau",
-    "1,5 oz de vodka Titos",
-    "1 oz de liqueur de sureau",
-    "4 à 6 oz de vin mousseux rosé Domaine Chandon (ou tout autre vin mousseux rosé)"
-  ]
-},
-{
   "id": 19032,
   "livreId": 146,
   "titre": "Sous marin au fromage grillé (cheesesteak)",
@@ -3070,28 +2914,6 @@
   ]
 },
 {
-  "id": 19039,
-  "livreId": 146,
-  "titre": "Galettes de Pommes de terre au fromage",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_3754.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1672798420753003",
-  "ingredients": [
-    "2 jaunes d'œufs",
-    "sel et poivre au goût",
-    "huile pour la cuisson",
-    "2 grosses pommes de terre cuites et réduites en purée",
-    "1/2 tasse de fromage râpé (mozzarella ou autre)",
-    "3 cuillères à soupe de chapelure",
-    "2 cuillères à soupe de persil frais haché"
-  ]
-},
-{
   "id": 19040,
   "livreId": 146,
   "titre": "Panini au boeuf teriyaki",
@@ -3140,31 +2962,6 @@
     "Huile d'olive extra vierge",
     "Sel, poivre et origan au goût",
     "Jambon cuit, salami, champignons (au choix)"
-  ]
-},
-{
-  "id": 19042,
-  "livreId": 146,
-  "titre": "Flétan, sauce crème au vin blanc",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Flétan",
-  "image": "IMG_3770.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/11176-fletan-sauce-creme-au-vin-blanc",
-  "ingredients": [
-    "125 ml de vin blanc sec",
-    "30 ml de jus de citron",
-    "2 échalotes françaises hachées finement",
-    "180 ml de crème 15% à cuisson (ou 35%)",
-    "115 g de beurre non salé froid coupé en dés",
-    "45 ml de ciboulette ciselée",
-    "45 ml d'œufs de saumon (facultatif)",
-    "4 pavés de flétan sans la peau (environ 170 g chacun)",
-    "30 ml d'huile d'olive",
-    "30 ml de beurre non salé"
   ]
 },
 {
@@ -3610,39 +3407,6 @@
   ]
 },
 {
-  "id": 19067,
-  "livreId": 146,
-  "titre": "Doigt de pouet parmesan et ail",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3829.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://essenparadies.com/garlic-parmesan-chicken-tenders/",
-  "ingredients": [
-    "450 g (1 lb) de filets de poulet sans peau ni os",
-    "1 c. à café de sel",
-    "1/2 c. à café de poivre noir",
-    "1 c. à café de poudre d'ail",
-    "1 c. à café de poudre d'oignon",
-    "1 c. à café de paprika",
-    "1 tasse (125 g) de farine tout usage",
-    "1 c. à café de sel",
-    "1/2 c. à café de poudre d'ail",
-    "1 gros œuf",
-    "1 tasse (60 g) de chapelure panko nature",
-    "1/2 tasse (50 g) de parmesan râpé",
-    "3 c. à soupe de persil frais haché",
-    "Huile végétale (pour la friture)",
-    "1/4 tasse (50 g) de beurre non salé",
-    "1 c. à soupe d'ail (haché)",
-    "1/2 c. à café de sel",
-    "1 c. à soupe de persil frais haché"
-  ]
-},
-{
   "id": 19068,
   "livreId": 146,
   "titre": "Poutine a la nduja",
@@ -4069,25 +3833,6 @@
   ]
 },
 {
-  "id": 19088,
-  "livreId": 146,
-  "titre": "Feuilles de brick maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3910.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/26304950705795242",
-  "ingredients": [
-    "5 verres de farine tamisée (environ 500 g)",
-    "5 verres d'eau froide (environ 1,25 L)",
-    "1 c. à café de sel",
-    "un peu d'huile neutre pour badigeonner les feuilles"
-  ]
-},
-{
   "id": 19089,
   "livreId": 146,
   "titre": "Ciabatta",
@@ -4262,20 +4007,6 @@
   ]
 },
 {
-  "id": 19102,
-  "livreId": 146,
-  "titre": "Crème glacée pour Ninja Creami",
-  "page": null,
-  "categorie": "Crème glacée",
-  "ingredientPrincipal": "Crème glacée",
-  "image": "IMG_3977.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.youtube.com/watch?v=M2-pn0bzGWE",
-  "ingredients": []
-},
-{
   "id": 19103,
   "livreId": 146,
   "titre": "Cacio e pepe sbagliata",
@@ -4321,31 +4052,6 @@
   ]
 },
 {
-  "id": 19105,
-  "livreId": 146,
-  "titre": "Feuille de riz soufflé, tartare de saumon et avocat",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Saumon",
-  "image": "IMG_3990.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/3115968021941348",
-  "ingredients": [
-    "2 feuilles de riz",
-    "Un peu d'eau",
-    "1 pavé de saumon, coupé en petits dés",
-    "1 c. à soupe huile de sésame",
-    "1 c. à soupe sauce huître",
-    "1 c. à soupe Nuoc-mâm",
-    "1/2 avocat, coupé finement",
-    "Le jus d'un demi-citron",
-    "1 pincée de sel",
-    "1 c. à soupe huile d'olive"
-  ]
-},
-{
   "id": 19107,
   "livreId": 146,
   "titre": "Croustillant d'effiloché de canard",
@@ -4377,20 +4083,6 @@
   "note": 0,
   "statut": "À indexer",
   "source": "https://ici.radio-canada.ca/mordu/recettes/2655/gateau-gros-caramel",
-  "ingredients": []
-},
-{
-  "id": 19109,
-  "livreId": 146,
-  "titre": "Filets de poulet",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4019.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=838663589020390&id=100086302694589",
   "ingredients": []
 },
 {
@@ -4639,35 +4331,6 @@
   ]
 },
 {
-  "id": 19123,
-  "livreId": 146,
-  "titre": "Ficelle Picarde : Une Crêpe Savoureuse à la Picarde",
-  "page": null,
-  "categorie": "Quiche/Paté",
-  "ingredientPrincipal": "jambon",
-  "image": "IMG_7579.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/ficelle-picarde-une-crepe-savoureuse-a-la-picarde/",
-  "ingredients": [
-    "farine",
-    "œufs",
-    "lait",
-    "sel",
-    "beurre",
-    "champignons de Paris frais",
-    "tranches de jambon blanc",
-    "échalote",
-    "crème fraîche épaisse",
-    "poivre",
-    "muscade",
-    "crème fraîche",
-    "gruyère râpé",
-    "persil (facultatif)"
-  ]
-},
-{
   "id": 19124,
   "livreId": 146,
   "titre": "Souris d'agneau au miel et aux herbes",
@@ -4754,33 +4417,6 @@
     "vinaigre de riz",
     "miel",
     "gingembre frais râpé"
-  ]
-},
-{
-  "id": 19129,
-  "livreId": 146,
-  "titre": "Filet Mignon sauce au poivre et champignon",
-  "page": null,
-  "categorie": "Boeuf, Sauce",
-  "ingredientPrincipal": "filet mignon",
-  "image": "IMG_4109.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/754311997679913",
-  "ingredients": [
-    "filets mignons de bœuf",
-    "sel",
-    "poivre noir fraîchement moulu",
-    "huile de cuisson à haute température",
-    "champignons frais tranchés",
-    "beurre non salé",
-    "échalotes finement hachées",
-    "concentré de tomate",
-    "bouillon de bœuf à faible teneur en sodium",
-    "moutarde de Dijon",
-    "thym frais",
-    "crème fraîche épaisse (facultatif)"
   ]
 },
 {
@@ -4962,56 +4598,6 @@
     "sauce worcestershire",
     "thym",
     "beurre"
-  ]
-},
-{
-  "id": 19141,
-  "livreId": 146,
-  "titre": "Filet de Poulet Barbecue et miel",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7584.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1986642835620967",
-  "ingredients": [
-    "500 g de filets de poulet (coupés en lanières épaisses)",
-    "200 ml de babeurre (ou lait fermenté, ou lait + 1 c.à.s de vinaigre blanc)",
-    "150 g de farine",
-    "1 c.à.c de levure chimique (pour le côté aérien)",
-    "1 c.à.c de paprika fumé",
-    "1 c.à.c d'ail en poudre",
-    "1/2 c.à.c de piment de Cayenne (optionnel)",
-    "150 ml de sauce barbecue (votre préférée)",
-    "3 c.à.s de miel liquide",
-    "1 c.à.c de flocons de piment rouge (type piment de la Rioja ou piment d'Espelette)",
-    "1 c.à.s de beurre",
-    "Sel et poivre du moulin"
-  ]
-},
-{
-  "id": 19143,
-  "livreId": 146,
-  "titre": "Côtes de dos de boeuf BBQ",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_4168.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://fr.canadabeef.ca/recipes/c%C3%B4tes-de-dos-de-boeuf-bbq/",
-  "ingredients": [
-    "Sel et poivre",
-    "1 morceau de côtes de dos à griller (environ 7 pouces de long) approx 3 lb (1,5 kg)",
-    "2 gousses d'ail émincées",
-    "1 oignon en dés",
-    "1 boîte (14 oz/398 ml) de sauce tomate",
-    "1/3 tasse (75 ml) chacun de sirop d'érable et de vinaigre balsamique",
-    "1/4 tasse (50 ml) de pâte de tomate",
-    "2 c. à soupe (30 ml) chacun de piments chipotle en conserve émincés et de sauce Worcestershire"
   ]
 },
 {
@@ -5299,46 +4885,6 @@
   ]
 },
 {
-  "id": 19160,
-  "livreId": 146,
-  "titre": "Filet de poulet Buffalo",
-  "page": null,
-  "categorie": "Poulet, Sauce",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4235.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://grillnationbbq.com/2025/01/07/spicy-buffalo-chicken-tenders/",
-  "ingredients": [
-    "2 lb de poitrines de poulet (coupées en lanières)",
-    "1/2 gallon de babeurre",
-    "10 onces de sauce piquante",
-    "1 c. à soupe d'ail en poudre",
-    "1 c. à soupe d'oignon en poudre",
-    "1 c. à soupe de paprika fumé",
-    "1 c. à soupe d'assaisonnement ranch",
-    "2 c. à soupe d'assaisonnement Tony's Bold",
-    "2 tasses de farine tout usage",
-    "1/2 tasse de fécule de maïs",
-    "1 c. à soupe d'ail en poudre",
-    "1 c. à soupe d'oignon en poudre",
-    "1 c. à soupe de paprika fumé",
-    "1 c. à soupe d'assaisonnement ranch",
-    "2 c. à soupe d'assaisonnement Tony's Bold",
-    "Huile de cuisson (végétale ou d'arachide, pour la friture)",
-    "Sauce buffalo épicée : beurre",
-    "Sauce buffalo épicée : sauce piquante",
-    "Sauce buffalo épicée : miel",
-    "Sauce buffalo épicée : sauce Worcestershire",
-    "Sauce buffalo épicée : ail en poudre",
-    "Sauce buffalo épicée : oignon en poudre",
-    "Sauce buffalo épicée : paprika fumé",
-    "Sauce buffalo épicée : assaisonnement ranch",
-    "Sauce buffalo épicée : assaisonnement Tony's Bold"
-  ]
-},
-{
   "id": 19161,
   "livreId": 146,
   "titre": "Wrap poulet ail et parmesan",
@@ -5441,29 +4987,6 @@
     "1/4 c. à café de poivre noir",
     "Une pincée de flocons de piment rouge (facultatif)",
     "Persil haché pour garnir (facultatif)"
-  ]
-},
-{
-  "id": 19164,
-  "livreId": 146,
-  "titre": "Farfalles crémeuses aux champignons poêlés",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Champignons de Paris",
-  "image": "IMG_4265.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1398446268695207",
-  "ingredients": [
-    "400 g de farfalles (pâtes papillon)",
-    "400 g de champignons de Paris frais",
-    "250 ml de crème fraîche liquide ou entière",
-    "1 petit oignon (100 g)",
-    "2 gousses d'ail",
-    "20 g de beurre",
-    "1 c. à soupe d'huile d'olive",
-    "40 g de parmesan râpé (facultatif)"
   ]
 },
 {
@@ -6018,28 +5541,6 @@
   ]
 },
 {
-  "id": 19193,
-  "livreId": 146,
-  "titre": "Croquettes de poulet genre McDo",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poitrine de poulet",
-  "image": "IMG_4374.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/26073034568986154",
-  "ingredients": [
-    "500 g de poitrine de poulet",
-    "80 g de farine",
-    "150 ml d'eau gazeuse",
-    "1 c. à s. de maïzena",
-    "Épices (paprika, curry, épices à poulet, sel et poivre)",
-    "Huile de tournesol (cuisson)",
-    "Papier cellophane"
-  ]
-},
-{
   "id": 19195,
   "livreId": 146,
   "titre": "Spaghetti alle vongole (spaghetti aux palourdes)",
@@ -6216,25 +5717,6 @@
   ]
 },
 {
-  "id": 19208,
-  "livreId": 146,
-  "titre": "El Diablo",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_4440.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://www.1001cocktails.com/recettes/recette_el-diablo_355187.aspx",
-  "ingredients": [
-    "4 cl de tequila",
-    "2 quartiers de citron vert",
-    "2 cl de crème de cassis",
-    "12 cl de ginger ale (canada dry)"
-  ]
-},
-{
   "id": 19209,
   "livreId": 146,
   "titre": "Pink coco lopez",
@@ -6344,42 +5826,6 @@
     "Beurre clarifié",
     "Jus de citron",
     "Assaisonnement"
-  ]
-},
-{
-  "id": 19215,
-  "livreId": 146,
-  "titre": "Côtes courtes braisées façon Michelin (Beef Short Ribs)",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Côtes de bœuf",
-  "image": "IMG_4471.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=G0n2OHlBPcQ",
-  "ingredients": [
-    "4 côtes courtes, dans l'os (environ 1,5 à 2 kg au total)",
-    "2 bouteilles de vin rouge (quelque chose que vous boiriez, pas de vin de cuisine)",
-    "30 ml d'huile végétale",
-    "Farine nature, pour draguage (assaisonnée de sel et de poivre)",
-    "4 échalotes, pelées et coupées en deux",
-    "2 carottes moyennes, grossièrement hachées (2 à 3 cm de morceaux)",
-    "2 côtes de céleri, grossièrement hachées",
-    "1 petit poireau, grossièrement haché",
-    "2 gousses d'ail, écrasées",
-    "2 cuillères à soupe de pâte de tomate",
-    "1,5 L de bouillon de bœuf (ou en magasin)",
-    "2 feuilles de laurier",
-    "1 brin de thym",
-    "1 cuillère à soupe de moutarde complète",
-    "1 cuillère à soupe de vinaigre de vin rouge ou de vinaigre de sherry",
-    "Sel et poivre, au goût",
-    "— Pour la purée de céleri : 1 céleri-rave moyen, pelé et haché",
-    "2 pommes de terre moyennes, pelées et hachées",
-    "500 ml de lait",
-    "Sel, au goût",
-    "Bouton de beurre, pour finir"
   ]
 },
 {
@@ -6691,34 +6137,6 @@
     "1 c. à soupe de miel",
     "1 c. à soupe de vinaigre balsamique",
     "Sel et poivre du moulin"
-  ]
-},
-{
-  "id": 19251,
-  "livreId": 146,
-  "titre": "Dumpling lasagne",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_4607.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/kalejunkie/videos/kalejunkie-the-viral-dumpling-lasagna-has-got-to-be-one-of-the-best-food-trends-/1774960203347940/?mibextid=wwXIfr&rdid=8VMJi1t67R0F4cTu",
-  "ingredients": [
-    "1 lb de porc haché",
-    "1 tasse de chou napa, haché",
-    "3 oignons verts, finement tranchés",
-    "1 c. à soupe de gingembre frais, haché",
-    "2 gousses d'ail, en purée",
-    "6 champignons, finement hachés",
-    "1/2 c. à café de bicarbonate de soude (facultatif mais recommandé pour une texture plus moelleuse)",
-    "2 c. à soupe d'huile de sésame",
-    "2 c. à soupe de mirin (ou de vin shaoxing)",
-    "2 c. à soupe de sauce aux huîtres",
-    "1/4 tasse de sauce soja à faible teneur en sodium",
-    "1 paquet d'emballages wonton",
-    "Huile de piment et oignons verts pour la garniture"
   ]
 },
 {
@@ -7075,37 +6493,6 @@
   ]
 },
 {
-  "id": 19268,
-  "livreId": 146,
-  "titre": "Coupelles de laitue aux crevettes grillées et sauce crémeuse",
-  "page": null,
-  "categorie": "Asiatique, Poisson, Salade",
-  "ingredientPrincipal": "Crevette",
-  "image": "IMG_4685.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/coupelles-de-laitue-aux-crevettes-grillees-et-sauce-cremeuse/",
-  "ingredients": [
-    "— Pour les coupelles :",
-    "300 g de crevettes décortiquées",
-    "8 à 10 feuilles de laitue croquante (beurre ou iceberg)",
-    "1 petit piment vert ou jalapeño, en fines rondelles",
-    "4 radis coupés en fines rondelles",
-    "2 oignons verts émincés",
-    "Un petit bouquet de persil frais",
-    "20 g de beurre",
-    "Sel & poivre, au goût",
-    "— Pour la sauce crémeuse :",
-    "80 g de crème fraîche ou yaourt grec",
-    "1 c. à soupe de jus de citron frais",
-    "1 petite gousse d'ail râpée",
-    "1 c. à café de ciboulette ou autres herbes fraîches hachées",
-    "1 c. à café de moutarde douce",
-    "Sel & poivre"
-  ]
-},
-{
   "id": 19269,
   "livreId": 146,
   "titre": "Ribs BBQ glacés à l'ananas et gingembre, inspiration hawaïenne",
@@ -7455,31 +6842,6 @@
   ]
 },
 {
-  "id": 19287,
-  "livreId": 146,
-  "titre": "Filet mignon au boursin et champignons",
-  "page": null,
-  "categorie": "Boeuf, Sauce",
-  "ingredientPrincipal": "Filet mignon",
-  "image": "IMG_4767.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/filet-mignon-au-boursin-et-champignons",
-  "ingredients": [
-    "400 g de filet mignon, coupé en tranches",
-    "200 ml d'eau",
-    "12 g de Maïzena",
-    "1 oignon, émincé",
-    "100 g de Boursin ail et fines herbes light",
-    "4 cuillères à soupe de crème fraîche à 4% de matière grasse",
-    "1 bouillon cube de légumes",
-    "150 g de champignons de Paris, émincés",
-    "3 cuillères à café d'huile d'olive",
-    "Sel et poivre, au goût"
-  ]
-},
-{
   "id": 19288,
   "livreId": 146,
   "titre": "Salade de poulet sésame et mangue",
@@ -7504,34 +6866,6 @@
     "1 c. à soupe de jus de citron vert",
     "1 c. à café de miel ou sucre",
     "1 c. à café de gingembre frais râpé"
-  ]
-},
-{
-  "id": 19289,
-  "livreId": 146,
-  "titre": "Feuilleté de poulet aux champignons et crème",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4777.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/feuillete-de-poulet-aux-champignons-et-creme-gourmandise-en-croute-doree/",
-  "ingredients": [
-    "2 filets de poulet (env. 300 g), coupés en petits morceaux",
-    "200 g de champignons de Paris, émincés",
-    "1 petit oignon, finement haché",
-    "1 gousse d'ail, émincée",
-    "20 cl de crème fraîche épaisse (ou liquide entière)",
-    "1 c. à soupe de farine",
-    "1 c. à soupe d'huile d'olive",
-    "20 g de beurre",
-    "Sel, poivre, muscade (optionnel)",
-    "— Pour le montage :",
-    "1 pâte feuilletée rectangulaire (pur beurre de préférence)",
-    "1 jaune d'œuf (pour la dorure)",
-    "Persil frais ciselé (pour le dressage)"
   ]
 },
 {
@@ -7654,27 +6988,6 @@
     "10 feuilles de pâte filo",
     "1 œuf, battu (pour la dorure)",
     "Sel et poivre, au goût"
-  ]
-},
-{
-  "id": 19295,
-  "livreId": 146,
-  "titre": "Frites au fromage Philly Steak",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Steak",
-  "image": "IMG_4812.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/frites-au-fromage-philly-steak-un-voyage-gastronomique/",
-  "ingredients": [
-    "Steak en tranches fines (1 lb, idéalement ribeye)",
-    "1 cuillère à café de sel d'ail",
-    "1/2 cuillère à café de poivre noir moulu",
-    "1 poivron vert, en tranches",
-    "1 oignon, en tranches",
-    "8 à 10 tranches de fromage américain blanc"
   ]
 },
 {
@@ -8179,32 +7492,6 @@
     "Enrobage : ½ c. à thé de poudre d'ail",
     "Enrobage : ½ c. à thé de poudre d'oignon",
     "Enrobage : environ ½ tasse d'eau froide (ajouter graduellement; la pâte doit être légèrement liquide)"
-  ]
-},
-{
-  "id": 19320,
-  "livreId": 146,
-  "titre": "Filet de poulet croustillant façon Long John Silver's",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4935.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1793087204685661",
-  "ingredients": [
-    "1 lb d'aiguillettes de poulet (ou filets de poisson)",
-    "¾ tasse de farine tout usage",
-    "2 c. à soupe de fécule de maïs (ou poudre d'arrow-root)",
-    "¼ c. à thé de bicarbonate de soude",
-    "¼ c. à thé de poudre à pâte",
-    "1 c. à thé de sel",
-    "1 c. à thé de sucre",
-    "¼ c. à thé de poudre d'oignon",
-    "¼ c. à thé de poudre d'ail",
-    "¾ tasse d'eau",
-    "Huile, pour la friture"
   ]
 },
 {
@@ -8724,53 +8011,6 @@
   ]
 },
 {
-  "id": 19344,
-  "livreId": 146,
-  "titre": "Cuisses de poulet à la sauce soya",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Cuisses de poulet",
-  "image": "IMG_5050.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/cuisses-de-poulet-a-la-sauce-soya/",
-  "ingredients": [
-    "4 cuisses de poulet avec os et peau",
-    "4 gousses d'ail (hachées)",
-    "1½ c. à table de gingembre (haché)",
-    "85 ml d'eau",
-    "5 c. à table de sauce soya claire",
-    "3 c. à table de sirop de maïs",
-    "2 c. à table de miel",
-    "1 c. à table de sauce soya foncée",
-    "1 c. à table de Mei Kuei Lu Chiew (peut être remplacé par du vin de cuisson Shaoxing)",
-    "2 étoiles d'anis",
-    "Huile de canola"
-  ]
-},
-{
-  "id": 19345,
-  "livreId": 146,
-  "titre": "Crème glacée à la vanille (la meilleure)",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Crème 35%",
-  "image": "IMG_5054.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/7973-creme-glacee-a-la-vanille-la-meilleure",
-  "ingredients": [
-    "160 g (3/4 tasse) de sucre",
-    "15 ml (1 c. à soupe) de fécule de maïs",
-    "4 jaunes d'œufs",
-    "1/2 gousse de vanille, fendue en deux et grattée",
-    "375 ml (1 1/2 tasse) de crème 35%, chaude",
-    "375 ml (1 1/2 tasse) de lait, chaud"
-  ]
-},
-{
   "id": 19346,
   "livreId": 146,
   "titre": "Roux (le meilleur épaississant) - Chef Jean-Pierre",
@@ -8785,53 +8025,6 @@
   "ingredients": [
     "347 g de farine",
     "1 tasse de beurre clarifié"
-  ]
-},
-{
-  "id": 19348,
-  "livreId": 146,
-  "titre": "Filets de poulet croustillants à la friteuse à air",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Filets de poulet",
-  "image": "IMG_5064.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cuisinez.telequebec.tv/recettes/6175/filets-de-poulet-croustillants-a-la-friteuse-a-air",
-  "ingredients": [
-    "1 1/2 lb de filets de poulet",
-    "Sel casher",
-    "Poivre noir fraîchement moulu",
-    "1 1/2 tasse de farine tout usage",
-    "2 1/2 tasses de chapelure panko",
-    "2 gros œufs",
-    "1/4 de tasse de babeurre",
-    "Enduit à cuisson",
-    "Sauce - 1/3 de tasse de mayonnaise",
-    "Sauce - 3 c. à soupe de miel",
-    "Sauce - 2 c. à soupe de moutarde de Dijon",
-    "Sauce - 1/4 de c. à thé de sauce piquante (facultatif)"
-  ]
-},
-{
-  "id": 19349,
-  "livreId": 146,
-  "titre": "Crème glacée maison au café",
-  "page": null,
-  "categorie": "Creme glacee",
-  "ingredientPrincipal": "Grains de café noir",
-  "image": "IMG_5068.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/creme-glacee-maison-au-cafe",
-  "ingredients": [
-    "45 ml (3 c. à soupe) de grains de café noir, légèrement concassés (ou instantané: 1/4 tasse + 1 grosse c. à soupe)",
-    "565 ml (2 1/4 tasses) de lait 3,25%",
-    "6 jaunes d'œufs",
-    "125 ml (1/2 tasse) de sucre",
-    "125 ml (1/2 tasse) de crème 35%"
   ]
 },
 {
@@ -9133,33 +8326,6 @@
   ]
 },
 {
-  "id": 19365,
-  "livreId": 146,
-  "titre": "Côtes levées fumées parfaites",
-  "page": null,
-  "categorie": "Fumoir, Porc",
-  "ingredientPrincipal": "Porc",
-  "image": "IMG_5141.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtube.com/watch?v=OekCa-hP1QU&si=M2wPCsmr07FPYV_t",
-  "ingredients": [
-    "2 carrés de côtes levées (½ à 2 lb chacun)",
-    "6 c. à soupe de saindoux de porc",
-    "1 c. à soupe de gros sel",
-    "2 c. à thé de poivre noir moulu",
-    "1 c. à soupe d'ail granulé",
-    "1 c. à soupe d'oignon granulé",
-    "1 c. à soupe de paprika",
-    "2 tasses de sauce BBQ",
-    "½ tasse de vinaigre de cidre de pomme",
-    "½ tasse de jus de pomme",
-    "½ tasse d'eau",
-    "1 bâtonnet de beurre non salé"
-  ]
-},
-{
   "id": 19366,
   "livreId": 146,
   "titre": "Tortillas de maïs maison",
@@ -9175,42 +8341,6 @@
     "3 tasses de masa harina",
     "1 c. à thé de sel marin",
     "2⅔ tasses d'eau tiède"
-  ]
-},
-{
-  "id": 19367,
-  "livreId": 146,
-  "titre": "Coquilles farcies aux fruits de mer",
-  "page": null,
-  "categorie": "Poisson, Pâte",
-  "ingredientPrincipal": "Crabe et crevettes",
-  "image": "IMG_5151.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://youtube.com/watch?v=QXr1OJsUEbg&si=DLLx9RBW4HvFcH31",
-  "ingredients": [
-    "1 lb de grosses coquilles à pâtes (jumbo)",
-    "1 lb de grosses crevettes",
-    "1 lb de chair de crabe en morceaux",
-    "¼ tasse de tomates séchées",
-    "2 tasses d'épinards",
-    "1 oignon",
-    "1 poivron (rouge et vert)",
-    "2-3 gousses d'ail émincées ou 1 c. à soupe de pâte d'ail",
-    "1 tasse de mozzarella",
-    "½ tasse de parmesan",
-    "assaisonnement AP et Lemon Bae (ou assaisonnement au choix)",
-    "Sauce: 2-3 c. à soupe de beurre",
-    "Sauce: 1 échalote coupée en dés",
-    "Sauce: 1 tête d'ail rôtie",
-    "Sauce: 1 c. à thé de base de homard",
-    "Sauce: 1-2 c. à soupe de pâte de tomate",
-    "Sauce: ½ tasse de vin blanc sec ou bouillon",
-    "Sauce: 1 tasse de crème 35%",
-    "Sauce: assaisonnement AP et Lemon Bae",
-    "Sauce: ½ tasse de parmesan",
-    "Sauce: assaisonnement ail et fines herbes"
   ]
 },
 {
@@ -9777,43 +8907,6 @@
   ]
 },
 {
-  "id": 19385,
-  "livreId": 146,
-  "titre": "Escargot Left Bank",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Escargot",
-  "image": "IMG_5233.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/appetizers/escargot-recipe/",
-  "ingredients": [
-    "1 boîte 96 (3 boîtes du Costco) escargot Comte",
-    "1 bouteille de Chardonnay (prix modéré)",
-    "sel et poivre, au goût",
-    "6-7 gousses d'ail",
-    "4 à 5 brins de thym frais",
-    "1-2 brins d'estragon frais, plus pour la garniture",
-    "1 cuillère à soupe de beurre, plus 2 cuillères à soupe pour la finition",
-    "1 grosse échalote, finement hachée",
-    "8 onces de champignons, tranchés",
-    "2 cuillères à soupe d'ail, haché",
-    "¼ tasse de farine",
-    "2 tasses de vin rouge (Cabernet Sauvignon)",
-    "1 cuillère à soupe de thym, fraîchement haché",
-    "1 cuillère à soupe d'estragon, fraîchement haché",
-    "1¼ tasse de bouillon de bœuf",
-    "¼ tasse de purée de tomates",
-    "2 cuillères à soupe de persil, fraîchement haché",
-    "1 cuillère à soupe de grains de poivre vert",
-    "¼ tasse de crème épaisse",
-    "2 cuillères à soupe de Cognac",
-    "tranches de baguette",
-    "beurre à l'ail"
-  ]
-},
-{
   "id": 19386,
   "livreId": 146,
   "titre": "Tartelettes aux champignons, échalotes et chèvre aux herbes",
@@ -9974,32 +9067,6 @@
     "75 g de fromage cheddar en dés",
     "50 g de fromage cheddar râpé",
     "35 g (environ 2) d'échalotes hachées"
-  ]
-},
-{
-  "id": 19393,
-  "livreId": 146,
-  "titre": "Croissants",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5267.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cooking.nytimes.com/recipes/1022053-croissants",
-  "ingredients": [
-    "4⅔ tasses (605 g) de farine tout usage ou de pain, plus pour le dépoussiérer",
-    "⅓ tasse (66 g) de sucre cristallisé",
-    "1 c. à soupe plus ½ c. à café (12 g) de sel casher",
-    "2¼ c. à café (7 g) de levure sèche active",
-    "¾ tasse plus 2 c. à soupe (214 g) d'eau, à température ambiante",
-    "½ tasse (120 g) de lait entier, à température ambiante",
-    "¼ tasse (57 g) de beurre non salé, coupé en morceaux de ½ pouce, réfrigéré",
-    "1½ tasse (340 g) de beurre européen ou de style européen non salé (3 bâtonnets), réfrigéré",
-    "farine tout usage, pour rouler",
-    "1 gros jaune d'œuf",
-    "1 cuillère à soupe de crème épaisse"
   ]
 },
 {
@@ -10218,37 +9285,6 @@
   ]
 },
 {
-  "id": 19401,
-  "livreId": 146,
-  "titre": "Coquille Saint-Jacques revisitée",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "IMG_5305.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/coquille-saint-jacques-revisitee",
-  "ingredients": [
-    "450 g (1 lb) de pétoncles",
-    "300 g (2/3 lb) de shiitakés, émincés",
-    "60 ml (1/4 tasse) de beurre",
-    "3 ml (1/2 c. à thé) d'huile végétale",
-    "1/2 citron, pour le jus",
-    "250 ml (1 tasse) de vermouth sec, type Noilly Prat",
-    "1 feuille de laurier",
-    "2 petites branches de thym frais",
-    "1 morceau de citronnelle de 1,5 cm (1/2 po) de long",
-    "30 ml (2 c. à soupe) de farine",
-    "85 ml (1/3 tasse) de lait",
-    "170 ml (2/3 tasse) de crème 35%",
-    "2 ml (1/2 c. à thé) de piments d'Espelette",
-    "3 ml (1/2 c. à thé) de persil frais, haché",
-    "85 ml (1/3 tasse) de chapelure panko",
-    "85 ml (1/3 tasse) de fromage emmental râpé"
-  ]
-},
-{
   "id": 19402,
   "livreId": 146,
   "titre": "Ravioli à la courge musquée sauce au beurre et à la sauge",
@@ -10275,29 +9311,6 @@
     "Sauce - 6-7 unités de sauge fraîche",
     "Sauce - Parmesan fraîchement râpé en quantité suffisante",
     "Sauce - Biscuits Amaretti écrasés, pour garnir"
-  ]
-},
-{
-  "id": 19403,
-  "livreId": 146,
-  "titre": "Crevettes frites au panko",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_5318.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/crevettes-frites-panko",
-  "ingredients": [
-    "225 g (1/2 lb) de crevettes, écaillées et déveinées, avec la queue",
-    "3 ml (1/2 c. à thé) de poivre",
-    "3 ml (1/2 c. à thé) de sel",
-    "3 ml (1/2 c. à thé) de poudre d'ail",
-    "250 ml (1 tasse) de farine tout usage",
-    "2 oeufs, battus",
-    "250 ml (1 tasse) de chapelure panko",
-    "1 L (4 tasses) d'huile végétale pour la friture"
   ]
 },
 {
@@ -10501,27 +9514,6 @@
   ]
 },
 {
-  "id": 19420,
-  "livreId": 146,
-  "titre": "Croûtons de roquefort et raisins verts confits",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Roquefort",
-  "image": "IMG_5388.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/2199-croutons-de-roquefort-et-raisins-verts-confits",
-  "ingredients": [
-    "48 raisins verts sans pépins (environ 500 ml / 2 tasses)",
-    "30 ml (2 c. à soupe) de miel",
-    "15 ml (1 c. à soupe) d'estragon frais, ciselé",
-    "16 fines tranches de pain baguette coupées en diagonale",
-    "115 g (1/4 lb) de fromage roquefort, émietté",
-    "Sel et poivre"
-  ]
-},
-{
   "id": 19421,
   "livreId": 146,
   "titre": "Salade Arc-en-Ciel de Pâtes Orzo",
@@ -10695,25 +9687,6 @@
     "1/2 c. à café de levure chimique",
     "4-5 livres d'ailes de poulet",
     "1 c. à soupe d'huile (comme l'huile d'olive ou l'huile d'avocat)"
-  ]
-},
-{
-  "id": 19458,
-  "livreId": 146,
-  "titre": "Ganache",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_5560.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4543-ganache",
-  "ingredients": [
-    "400g (14 oz) de chocolat mi-amer, haché",
-    "250ml (1 tasse) de crème 35% m.g.",
-    "75ml (1/3 tasse) de sirop de maïs incolore",
-    "75ml (1/3 tasse) de beurre non salé, ramolli"
   ]
 },
 {
@@ -12091,69 +11064,6 @@
   ]
 },
 {
-  "id": 19798,
-  "livreId": 146,
-  "titre": "Ganaches pour macaron (13 sortes)",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_7060.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.espace-recettes.fr/patisseries-sucrees-recettes/ganaches-pour-macaron-13-sortes/mvjkhzci-a9992-953764-cfcd2-42iunljg",
-  "ingredients": [
-    "citron-chocolat blanc - jus d'1 citron",
-    "citron-chocolat blanc - 100 g chocolat blanc",
-    "citron-chocolat blanc - 20 g crème fraîche",
-    "au citron - 1 jaune d'oeuf",
-    "au citron - 20 g maizena",
-    "au citron - 10 g beurre",
-    "au citron - 1 citron",
-    "au citron - 20 g sucre poudre",
-    "framboise-chocolat blanc - 20 g sirop à la framboise",
-    "framboise-chocolat blanc - 100 g chocolat blanc",
-    "framboise-chocolat blanc - 20 g crème fraîche",
-    "noix de coco - 100 g noix de coco en poudre",
-    "noix de coco - 130 g crème fraîche 30%",
-    "noix de coco - 15 cl de lait de coco",
-    "noix de coco - 4 sachets de sucre vanillé",
-    "fraise-chocolat blanc - 75 g chocolat blanc",
-    "fraise-chocolat blanc - 75 g crème liquide entière",
-    "fraise-chocolat blanc - 50 g fraises séchées",
-    "fraise-chocolat blanc - 12 g beurre (facultatif)",
-    "chocolat orange - 50 g crème liquide entière",
-    "chocolat orange - 100 g chocolat noir",
-    "chocolat orange - 1 pincée muscade",
-    "chocolat orange - 1 orange",
-    "chocolat special - 50 g chocolat à l'orange ou chocolat à la framboise, à la menthe, etc",
-    "chocolat special - 50 g crème liquide entière",
-    "chocolat special - 15 g beurre",
-    "poire - 100 g chocolat noir",
-    "poire - 50 g lait",
-    "poire - 50 g beurre très mou",
-    "poire - 30 g purée de poire",
-    "poire - 1 petite pincée de sel",
-    "pistache/amande/vanille/menthe - 125 g mascarpone",
-    "pistache/amande/vanille/menthe - 2 à 3 gouttes d'arôme pistache, amande, vanille, ou autre",
-    "pistache/amande/vanille/menthe - 10 g sucre glace",
-    "pistache - 100 g pistaches mondées non salées (pour la pâte de pistache)",
-    "pistache - 100 g sucre poudre (pour la pâte de pistache)",
-    "pistache - 1 blanc d'oeuf (pour la pâte de pistache)",
-    "pistache - 55 g chocolat lait (pour la ganache)",
-    "pistache - 55 g chocolat blanc (pour la ganache)",
-    "pistache - 30 g crème épaisse (pour la ganache)",
-    "after eight - 60 g d'After Eight",
-    "after eight - 30 g crème épaisse",
-    "after eight - 10 g beurre",
-    "chocolat gingembre - 100 g chocolat noir",
-    "chocolat gingembre - 6 morceaux de gingembre confit ou 3 c. à café de gingembre en poudre",
-    "chocolat gingembre - 90 g crème",
-    "carambars - 22 bâtons de carambar mous",
-    "carambars - 130 g crème fraîche 30%"
-  ]
-},
-{
   "id": 19820,
   "titre": "Smoked fumée (brisket fumé)",
   "livreId": 146,
@@ -12407,25 +11317,6 @@
   ]
 },
 {
-  "id": 19935,
-  "livreId": 146,
-  "titre": "Confiture de poires",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Poires",
-  "image": "IMG_7657.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.meilleurduchef.com/fr/recette/confiture-poire.html",
-  "ingredients": [
-    "1,2 kg de poires",
-    "500 à 600 g de sucre (selon les goûts)",
-    "1 jus de citron",
-    "1 gousse de vanille"
-  ]
-},
-{
   "id": 19951,
   "livreId": 146,
   "titre": "Soupe tonkinoise",
@@ -12579,25 +11470,6 @@
     "500 à 600 g de sucre (selon les goûts)",
     "1 jus de citron",
     "1 gousse de vanille"
-  ]
-},
-{
-  "id": 19984,
-  "livreId": 146,
-  "titre": "Confiture de poires au miel et garam masala",
-  "page": null,
-  "categorie": "Confiture",
-  "ingredientPrincipal": "Poires",
-  "image": "IMG_7661.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/1222/confiture-poires",
-  "ingredients": [
-    "2 poires",
-    "125 ml (1/2 tasse) de miel",
-    "1 pincée garam masala",
-    "30 ml (2 c. à soupe) de jus de citron"
   ]
 },
 {
@@ -13523,27 +12395,6 @@
     "5 ml (1 c. à thé) de levure instantanée",
     "5 ml (1 c. à thé) de sel",
     "250 ml (1 tasse) d'eau tiède"
-  ]
-},
-{
-  "id": 20189,
-  "livreId": 146,
-  "titre": "Coquilles au fromage de chèvre et aux cerises griottes",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Fromage de chèvre",
-  "image": "app-complete-2/IMG_8580.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/4400-coquilles-au-fromage-de-chevre-et-aux-cerises-griottes",
-  "ingredients": [
-    "150 g (5 oz) de fromage de chèvre frais non affiné, tempéré ou fromage bleu",
-    "125 ml (1/2 tasse) de bébé roquette ciselée finement",
-    "1 boîte de 40 g de 24 coquilles (croustades) de marque Siljans",
-    "24 griottes confites (voir recette) ou griottes en pot",
-    "24 minifeuilles de bébé roquette",
-    "Poivre"
   ]
 },
 {
