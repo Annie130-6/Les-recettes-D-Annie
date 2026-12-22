@@ -71,40 +71,6 @@
   ]
 },
 {
-  "id": 18902,
-  "livreId": 146,
-  "titre": "Poulet cordon bleu (sauce crémeuse à l'ail)",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3161.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1558445972044536",
-  "ingredients": [
-    "Poitrines de poulet, coupées en papillon",
-    "Jambon tranché",
-    "Fromage tranché",
-    "Fromage coupé en bâtonnets (optionnel)",
-    "Poudre d'ail",
-    "Poudre d'oignon",
-    "Paprika",
-    "Sel",
-    "Poivre noir moulu",
-    "Huile de cuisson",
-    "Farine tout usage",
-    "Œufs battus",
-    "Chapelure panko",
-    "Beurre",
-    "Lait",
-    "Crème à cuisson",
-    "Fromage parmesan",
-    "Ail, râpé ou haché finement",
-    "Persil séché"
-  ]
-},
-{
   "id": 18903,
   "livreId": 146,
   "titre": "Poulet curry rouge et sauce aux épinards",
@@ -167,26 +133,6 @@
   ]
 },
 {
-  "id": 18906,
-  "livreId": 146,
-  "titre": "Popovers",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3176.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://preppykitchen.com/popovers/",
-  "ingredients": [
-    "Gros œufs (température ambiante)",
-    "Lait entier",
-    "Sel",
-    "Farine tout usage",
-    "Beurre non salé (fondu)"
-  ]
-},
-{
   "id": 18908,
   "livreId": 146,
   "titre": "Trempette burrata et huile d'olive",
@@ -211,26 +157,6 @@
     "Origan et/ou basilic frais pour garnir",
     "Vinaigre balsamique",
     "Pain frais au choix (pour servir)"
-  ]
-},
-{
-  "id": 18909,
-  "livreId": 146,
-  "titre": "Popovers au gruyère TCI",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Gruyère",
-  "image": "IMG_3176.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "Lait tiède",
-    "Œufs",
-    "Farine tout usage",
-    "Sel",
-    "Gruyère râpé"
   ]
 },
 {
@@ -260,80 +186,6 @@
   "statut": "Indexé",
   "source": "https://www.tiktok.com/@onclevov/video/7314759103870405893?_r=1&_t=ZS-95XXF4aIQHH",
   "ingredients": []
-},
-{
-  "id": 18912,
-  "livreId": 146,
-  "titre": "Œuf frit et caviar",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Œuf",
-  "image": "IMG_3201.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/3322481297901687",
-  "ingredients": [
-    "Jaunes d'œufs",
-    "Chapelure",
-    "Sel",
-    "Poivre",
-    "Paprika",
-    "Huile végétale (pour la friture)",
-    "Crème fraîche",
-    "Caviar"
-  ]
-},
-{
-  "id": 18914,
-  "livreId": 146,
-  "titre": "Pad Gra Prow Sloppy Joe",
-  "page": null,
-  "categorie": "Asiatique, Sandwich, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3241.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.scoolinary.com/recipes/s/pad-gra-prow-sloppy-joe",
-  "ingredients": [
-    "Poulet haché",
-    "Poivron rouge, coupé en dés",
-    "Poivron vert, coupé en dés",
-    "Ail, émincé",
-    "Sauce de poisson",
-    "Sauce soja foncée",
-    "Sauce aux huîtres",
-    "Miel",
-    "Pâte de piment sambal",
-    "Jus de citron vert",
-    "Basilic thaïlandais (feuilles)",
-    "Concombre tranché",
-    "Petits pains briochés"
-  ]
-},
-{
-  "id": 18915,
-  "livreId": 146,
-  "titre": "Magret de canard fumée au poivre rose et Grand Marnier",
-  "page": null,
-  "categorie": "Canard, Fumoir",
-  "ingredientPrincipal": "Canard",
-  "image": "IMG_3213.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "Sel casher",
-    "Nitrite",
-    "Érythorbate",
-    "Poivre noir concassé",
-    "Magret de canard",
-    "Poivre rose concassé",
-    "Liqueur d'agrumes type Grand Marnier",
-    "Miel"
-  ]
 },
 {
   "id": 18917,
@@ -669,35 +521,6 @@
   ]
 },
 {
-  "id": 18933,
-  "livreId": 146,
-  "titre": "Pain à la citrouille de Sandra",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citrouille",
-  "image": "",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": null,
-  "ingredients": [
-    "Graisse et farine pour le moule",
-    "2 oeufs",
-    "250 ml (1 tasse) de purée de citrouille",
-    "80 ml (1/3 tasse) d'huile végétale",
-    "80 ml (1/3 tasse) d'eau froide",
-    "400 ml (1 2/3 tasse) de farine tout usage",
-    "5 ml (1 c. à thé) de bicarbonate de soude",
-    "5 ml (1 c. à thé) de poudre à pâte",
-    "2,5 ml (1/2 c. à thé) de sel",
-    "2,5 ml (1/2 c. à thé) de cannelle",
-    "1 ml (1/4 c. à thé) de gingembre moulu",
-    "2,5 ml (1/2 c. à thé) de muscade moulue",
-    "375 ml (1½ tasse) de lait",
-    "60 ml (1/4 tasse) de noix de Grenoble hachées"
-  ]
-},
-{
   "id": 18934,
   "livreId": 146,
   "titre": "Rôti de côte de boeuf (56 jours)",
@@ -817,37 +640,6 @@
     "Une pincée de poivre",
     "Huile de piment croustillant (pour garnir)",
     "Oignon vert (pour garnir)"
-  ]
-},
-{
-  "id": 18939,
-  "livreId": 146,
-  "titre": "Poulet crémeux au gochujang et lait de coco",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3321.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cookingwithgenius.com/creamy-gochujang-coconut-chicken/",
-  "ingredients": [
-    "4 hauts de cuisse de poulet désossés",
-    "1 c. à café de poudre d'ail",
-    "1 c. à café de poudre d'oignon",
-    "1 c. à café de paprika fumé",
-    "1 c. à café de poudre de piment coréen (gochugaru)",
-    "1/2 c. à café de glutamate monosodique",
-    "4 gousses d'ail, hachées",
-    "1 échalote, finement coupée",
-    "2 c. à soupe de gochujang",
-    "1 c. à soupe de pâte de tomate",
-    "400 ml de lait de coco",
-    "1 tige de citronnelle, écrasée",
-    "4-5 feuilles de kaffir lime",
-    "Riz vapeur",
-    "Ciboulette, tranchée",
-    "Légumes au choix facultatif"
   ]
 },
 {
@@ -1504,25 +1296,6 @@
   ]
 },
 {
-  "id": 18976,
-  "livreId": 146,
-  "titre": "Polish 2 pizza",
-  "page": null,
-  "categorie": "Pâtes et pains",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3481.png",
-  "favori": true,
-  "note": 3,
-  "statut": "Indexé",
-  "ingredients": [
-    "Farine",
-    "Eau",
-    "Miel",
-    "Levure",
-    "Sel"
-  ]
-},
-{
   "id": 18978,
   "livreId": 146,
   "titre": "Salade de roquette au balsamique blanc",
@@ -1543,35 +1316,6 @@
     "Herbes de Provence",
     "Sel",
     "Poivre du moulin"
-  ]
-},
-{
-  "id": 18979,
-  "livreId": 146,
-  "titre": "Poulet à la G",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3491.png",
-  "favori": true,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://foodlavie.com/recettes/poulet-a-la-g",
-  "ingredients": [
-    "Hauts de cuisse de poulet",
-    "Sauce soya",
-    "Miel",
-    "Ail",
-    "Sambal oelek",
-    "Wasabi",
-    "Vinaigre de riz",
-    "Huile végétale",
-    "Lime",
-    "Gingembre râpé",
-    "Sel",
-    "Poivre",
-    "Haricots verts",
-    "Riz basmati ou riz à sushi"
   ]
 },
 {
@@ -1623,53 +1367,6 @@
   ]
 },
 {
-  "id": 18981,
-  "livreId": 146,
-  "titre": "Pita fourré",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Bœuf haché",
-  "image": "IMG_3507.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1546991973488479",
-  "ingredients": [
-    "Farine (mélange de farine de blé et de semoule de blé dur)",
-    "Eau",
-    "Levure fraîche",
-    "Sel",
-    "Bœuf haché mi-gras",
-    "Oignon",
-    "Poivre noir"
-  ]
-},
-{
-  "id": 18982,
-  "livreId": 146,
-  "titre": "Poulet Frit Coréen Air fryer",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3511.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/894590853094648",
-  "ingredients": [
-    "Hauts de cuisse de poulet",
-    "Fécule de maïs (Maïzena)",
-    "Gingembre frais râpé",
-    "Ail en poudre",
-    "Sauce soja",
-    "Miel",
-    "Vinaigre de riz",
-    "Concentré de tomate (ou Gochujang)",
-    "Huile neutre en spray",
-    "Graines de sésame"
-  ]
-},
-{
   "id": 18985,
   "livreId": 146,
   "titre": "Nouilles ramen maison et kansui",
@@ -1688,25 +1385,6 @@
     "Farine à pain",
     "Fécule de pomme de terre",
     "Bicarbonate de soude"
-  ]
-},
-{
-  "id": 18987,
-  "livreId": 146,
-  "titre": "Nouilles udon maison",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3532.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nouilles-udon-maison/",
-  "ingredients": [
-    "Eau à température ambiante",
-    "Sel",
-    "Farine tout usage",
-    "Fécule de maïs"
   ]
 },
 {
@@ -1740,29 +1418,6 @@
     "Ail",
     "Arachides non-salées concassées",
     "Poivre de Sichuan moulu"
-  ]
-},
-{
-  "id": 18989,
-  "livreId": 146,
-  "titre": "Poires cuites au fromage bleu, noix et miel",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Poires",
-  "image": "IMG_3540.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recipesbysylvia.com/baked-pears-with-berries-honey-walnuts-and-blue-cheese/",
-  "ingredients": [
-    "Poires mûres",
-    "Beurre fondu",
-    "Miel",
-    "Fruits rouges frais mélangés (bleuets, framboises ou canneberges)",
-    "Noix hachées",
-    "Fromage bleu ou gorgonzola émietté",
-    "Cannelle",
-    "Thym frais"
   ]
 },
 {
@@ -1840,64 +1495,6 @@
     "Légumes",
     "Oignon vert",
     "Ail"
-  ]
-},
-{
-  "id": 18994,
-  "livreId": 146,
-  "titre": "Poulet grillé thaï (Gai Yang)",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3567.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recipetineats.com/thai-grilled-chicken-gai-yang/",
-  "ingredients": [
-    "filets de cuisses de poulet",
-    "citronnelle",
-    "ail",
-    "sauce de poisson",
-    "sauce soya claire",
-    "sauce soya foncée",
-    "cassonade",
-    "huile végétale",
-    "sauce Nam Jim Jaew",
-    "sauce chili douce",
-    "quartiers de lime",
-    "piment rouge",
-    "feuilles de coriandre",
-    "riz à la noix de coco"
-  ]
-},
-{
-  "id": 18995,
-  "livreId": 146,
-  "titre": "Taco au bœuf",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_3572.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2545942495803551",
-  "ingredients": [
-    "vinaigre blanc",
-    "sauce soja",
-    "ail",
-    "citrons verts",
-    "huile d'olive",
-    "sel",
-    "poivre noir moulu",
-    "poudre d'ail",
-    "poudre de chili",
-    "origan séché",
-    "cumin moulu",
-    "paprika",
-    "steak de flanc",
-    "oignon blanc"
   ]
 },
 {
@@ -2014,29 +1611,6 @@
   ]
 },
 {
-  "id": 19008,
-  "livreId": 146,
-  "titre": "Pain hot dog",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3628.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "40 g de farine",
-    "57 ml d'eau bouillante",
-    "450 g de farine",
-    "35 g de sucre",
-    "175 ml de lait",
-    "115 ml d'eau",
-    "6 g de levure instantanée",
-    "8 g de sel",
-    "65 g de beurre"
-  ]
-},
-{
   "id": 19009,
   "livreId": 146,
   "titre": "Blackberry Margarita",
@@ -2128,28 +1702,6 @@
     "125 g (4½ oz) de pois chiches dans un bocal",
     "Jus de 1 citron",
     "250 ml (1 tasse) de crème double"
-  ]
-},
-{
-  "id": 19017,
-  "livreId": 146,
-  "titre": "Popcorn caramel et arachides",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Popcorn",
-  "image": "IMG_3668.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/957262877158787",
-  "ingredients": [
-    "100 g maïs à éclater",
-    "1 à 2 cuillères à soupe d'huile neutre",
-    "100 g cacahuètes grillées",
-    "100 g beurre",
-    "150 g cassonade",
-    "60 g glucose, miel ou sirop d'érable",
-    "1 pincée de sel"
   ]
 },
 {
@@ -2306,36 +1858,6 @@
   ]
 },
 {
-  "id": 19033,
-  "livreId": 146,
-  "titre": "Pain de viande farci au fromage",
-  "page": null,
-  "categorie": "Boeuf",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": "IMG_3734.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1447171447055834",
-  "ingredients": [
-    "680 g (1,5 lb) de boeuf haché (ou moitié boeuf, moitié porc)",
-    "1 tasse de chapelure",
-    "2 oeufs",
-    "1 petit oignon finement haché",
-    "2 gousses d'ail hachées",
-    "2 c. à soupe de persil haché",
-    "1 c. à café de sel",
-    "1 c. à café de poivre noir",
-    "1 c. à café de paprika",
-    "1 c. à café d'assaisonnement italien",
-    "2 c. à soupe de lait",
-    "2 c. à soupe de ketchup ou de sauce BBQ",
-    "200 g (1 tasse) de mozzarella ou de cheddar (ou les deux)",
-    "fromage à la crème (facultatif, pour plus de crémeux)",
-    "10 à 12 tranches de bacon"
-  ]
-},
-{
   "id": 19036,
   "livreId": 146,
   "titre": "Choux au fraise et craquelin",
@@ -2368,31 +1890,6 @@
   ]
 },
 {
-  "id": 19037,
-  "livreId": 146,
-  "titre": "Poulet Chasseur Crémeux à la tomate et champignons",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3750.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1469439541456942",
-  "ingredients": [
-    "2 à 3 belles cuisses de poulet (ou des blancs avec peau)",
-    "200 g de champignons de Paris (coupés en quartiers)",
-    "200 g de purée de tomates (passata) ou tomates concassées",
-    "10 cl de crème liquide entière",
-    "1 échalote (ciselée)",
-    "10 cl de vin blanc sec",
-    "1 c.à.s de concentré de tomates",
-    "1 branche de thym et 1 feuille de laurier",
-    "1 c.à.s d'huile d'olive et une noix de beurre",
-    "sel et poivre du moulin"
-  ]
-},
-{
   "id": 19038,
   "livreId": 146,
   "titre": "Ragoût de Pommes de Terre",
@@ -2417,32 +1914,6 @@
   ]
 },
 {
-  "id": 19041,
-  "livreId": 146,
-  "titre": "Pizza romaine, fine et croustillante",
-  "page": null,
-  "categorie": "Pizza",
-  "ingredientPrincipal": "Pâte à pizza",
-  "image": "IMG_3766.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://saintelucie.ch/blogs/quelques-idees-pour-la-cuisine/la-recette-de-la-pizza-romaine-fine-et-croustillante",
-  "ingredients": [
-    "500 g de farine 00",
-    "325 ml d'eau",
-    "10 g de sel",
-    "10 g de sucre",
-    "2 g de levure de bière sèche (ou 5 g de levure de bière fraîche)",
-    "2 c. à soupe d'huile d'olive extra vierge",
-    "Sauce tomate ou tomates fraîches écrasées",
-    "Mozzarella (idéalement fiordilatte ou mozzarella pour pizza)",
-    "Huile d'olive extra vierge",
-    "Sel, poivre et origan au goût",
-    "Jambon cuit, salami, champignons (au choix)"
-  ]
-},
-{
   "id": 19043,
   "livreId": 146,
   "titre": "Sauce au poivre",
@@ -2463,31 +1934,6 @@
     "20 cl de fond de veau ou boeuf",
     "80 g de crème liquide 30% MG",
     "50 g de beurre"
-  ]
-},
-{
-  "id": 19045,
-  "livreId": 146,
-  "titre": "Poitrine de poulet au parmesan",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3783.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/3937605413039592",
-  "ingredients": [
-    "2 grosses poitrines de poulet, tranchées en escalopes fines",
-    "1 tasse de parmesan râpé",
-    "1/2 tasse de chapelure",
-    "2 oeufs",
-    "2 c. à soupe de lait",
-    "1 c. à thé de poudre d'ail",
-    "1 c. à thé de paprika",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de poivre noir",
-    "2 c. à soupe d'huile d'olive"
   ]
 },
 {
@@ -3043,120 +2489,6 @@
   ]
 },
 {
-  "id": 19077,
-  "livreId": 146,
-  "titre": "Piña colada à l'érable",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Ananas",
-  "image": "IMG_3863.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://erableduquebec.ca/recettes/pina-colada-a-lerable/",
-  "ingredients": [
-    "80 ml de rhum blanc",
-    "22 ml de sirop d'érable ambré",
-    "270 g d'ananas congelés en cubes",
-    "190 ml de lait de coco",
-    "parapluie en papier et flocons d'érable ou tranche d'ananas pour décorer"
-  ]
-},
-{
-  "id": 19078,
-  "livreId": 146,
-  "titre": "Pain au levain et citrouille",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_3868.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/840433515121049",
-  "ingredients": [
-    "500 g de farine tout usage",
-    "100 g de levain actif",
-    "250 g de purée de citrouille",
-    "150 g d'eau",
-    "10 g de sel",
-    "15 g de sirop d'érable",
-    "1 à 2 c. à thé d'épices à tarte à la citrouille"
-  ]
-},
-{
-  "id": 19079,
-  "livreId": 146,
-  "titre": "Pain au levain à l'érable et aux noix de pécan",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Noix de pécan",
-  "image": "IMG_3873.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pantrymama.com/sourdough-maple-pecan-loaf/",
-  "ingredients": [
-    "100 g de levain",
-    "350 g d'eau",
-    "50 g de sirop d'érable",
-    "500 g de farine à pain",
-    "10 g de sel",
-    "50 g de noix de pécan hachées",
-    "20 g d'avoine roulée (pas d'avoine rapide)",
-    "20 g de cassonade",
-    "10 g de farine tout usage",
-    "1/2 c. à soupe de cannelle"
-  ]
-},
-{
-  "id": 19080,
-  "livreId": 146,
-  "titre": "Pain au cheddar Jalapeño",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Cheddar",
-  "image": "IMG_3877.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pantrymama.com/jalapeno-cheddar-sourdough/",
-  "ingredients": [
-    "50 g de levain",
-    "350 g d'eau",
-    "40 g de miel",
-    "500 g de farine à pain",
-    "10 g de sel",
-    "150 g de fromage cheddar en petits cubes",
-    "40 g de jalapeños en petits dés"
-  ]
-},
-{
-  "id": 19081,
-  "livreId": 146,
-  "titre": "Pain à la citrouille (Pumpkin Swirl Loaf)",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Citrouille",
-  "image": "IMG_3881.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/677696958702055",
-  "ingredients": [
-    "500 g de farine à pain tout usage",
-    "100 g de levain actif",
-    "250 g de purée de citrouille",
-    "150 g d'eau",
-    "10 g de sel",
-    "15 g de miel ou de sirop d'érable",
-    "1 à 2 c. à thé d'épices à tarte à la citrouille",
-    "100 g de beurre ramolli",
-    "150 g de cassonade",
-    "10 g de cannelle"
-  ]
-},
-{
   "id": 19083,
   "livreId": 146,
   "titre": "Sauce cocktail pour crevettes",
@@ -3274,32 +2606,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/reel/656635843386069",
   "ingredients": []
-},
-{
-  "id": 19093,
-  "livreId": 146,
-  "titre": "Poitrine de poulet fondante",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3932.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/780065361735075",
-  "ingredients": [
-    "907 g (2 lb) de poitrines de poulet désossées et sans peau",
-    "250 ml (1 tasse) de babeurre (buttermilk)",
-    "1 c. à café de poudre d'ail",
-    "1 c. à café de poudre d'oignon",
-    "1 c. à café de paprika",
-    "1 c. à café de sel",
-    "1/2 c. à café de poivre noir",
-    "250 ml (1 tasse) de farine tout usage",
-    "125 ml (1/2 tasse) de parmesan râpé",
-    "1 c. à café d'herbes italiennes séchées (facultatif)",
-    "65 ml (1/4 tasse) de beurre non salé fondu"
-  ]
 },
 {
   "id": 19095,
@@ -3520,20 +2826,6 @@
     "Microgreens",
     "Huile de paprika fumée"
   ]
-},
-{
-  "id": 19119,
-  "livreId": 146,
-  "titre": "Pain d'épices",
-  "page": null,
-  "categorie": "Dessert, Pain",
-  "ingredientPrincipal": null,
-  "image": "IMG_4065.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/Danslacuisinedejeremy/videos/-pain-depices-cest-la-meilleure-recette-du-mondepour-1-pain-depices-150g-de-miel/866909689095573/",
-  "ingredients": []
 },
 {
   "id": 19120,
@@ -3873,36 +3165,6 @@
   ]
 },
 {
-  "id": 19153,
-  "livreId": 146,
-  "titre": "One-Pot Orzo au Poulet, Gingembre & Piment",
-  "page": null,
-  "categorie": "Poulet, Pâte",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4205.png",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=1447204133990841&set=a.53870158150772",
-  "ingredients": [
-    "400 g de blancs de poulet coupés en dés",
-    "1 oignon émincé",
-    "3 gousses d'ail hachées",
-    "1 morceau de gingembre (2 à 3 cm), râpé",
-    "1 petit piment rouge ou 1 c. à café de chili flakes",
-    "250 g d'orzo (pâtes en forme de riz)",
-    "2 c. à soupe d'huile d'olive",
-    "1 c. à soupe de sauce soja",
-    "1 c. à soupe de miel",
-    "1 c. à café de paprika",
-    "1 litre de bouillon de poulet",
-    "150 ml de crème liquide ou lait de coco",
-    "1 citron (zeste + un peu de jus)",
-    "Sel, poivre",
-    "Coriandre ou persil pour servir"
-  ]
-},
-{
   "id": 19154,
   "livreId": 146,
   "titre": "Sphère de mangue cristalline",
@@ -4196,34 +3458,6 @@
   ]
 },
 {
-  "id": 19170,
-  "livreId": 146,
-  "titre": "Pain au lait moelleux",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Lait",
-  "image": "IMG_4290.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/24299679986374890",
-  "ingredients": [
-    "— Poolish : 100 g de farine à pain",
-    "— Poolish : 100 ml d'eau tiède",
-    "— Poolish : 3 g de levure sèche active",
-    "— Pâte principale : 260 g de farine à pain",
-    "— Pâte principale : 50 g de farine à gâteau ou pâtissière",
-    "— Pâte principale : 8 g de levure sèche instantanée",
-    "— Pâte principale : 50 g de sucre",
-    "— Pâte principale : 1 gros œuf (50 g)",
-    "— Pâte principale : 25 g de lait en poudre",
-    "— Pâte principale : 55 ml de crème épaisse",
-    "— Pâte principale : 95 ml de lait",
-    "— Pâte principale : 5 g de sel",
-    "— Pâte principale : 25 g de beurre non salé"
-  ]
-},
-{
   "id": 19171,
   "livreId": 146,
   "titre": "Tarte Tatin aux oignons",
@@ -4247,30 +3481,6 @@
     "2,5 g de persil",
     "1/4 de citron (jus)",
     "1/2 citron (zeste)"
-  ]
-},
-{
-  "id": 19172,
-  "livreId": 146,
-  "titre": "Pain brioché à la fleur d'oranger",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine de blé",
-  "image": "IMG_4299.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1539955740387509",
-  "ingredients": [
-    "200 g de lait",
-    "15 g de levure boulangère fraîche",
-    "500 g de farine de blé (+ un peu pour le plan de travail)",
-    "75 g de jaunes d'œufs (environ 3 jaunes) + 1 jaune pour la dorure",
-    "90 g de sucre en poudre",
-    "2 cuillères à café de sel",
-    "125 g de beurre demi-sel ramolli",
-    "1 cuillère à soupe d'eau de fleur d'oranger",
-    "50 g de sucre en grains"
   ]
 },
 {
@@ -4312,29 +3522,6 @@
   ]
 },
 {
-  "id": 19175,
-  "livreId": 146,
-  "titre": "Pain jalapeño, cheddar et tomates séchées au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine à pain",
-  "image": "IMG_4313.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1473860364333726",
-  "ingredients": [
-    "500 g de farine à pain",
-    "275 g d'eau",
-    "100 g de jus de jalapeño (du bocal)",
-    "100 g de levain actif",
-    "10 g de sel",
-    "3/4 tasse de cheddar râpé",
-    "1/2 tasse de tranches de jalapeño (en bocal ou fraîches)",
-    "1/4 tasse de tomates séchées"
-  ]
-},
-{
   "id": 19176,
   "livreId": 146,
   "titre": "Salade asiatique express",
@@ -4364,20 +3551,6 @@
     "— Sauce au sésame : 1 cuillère à soupe de sésame",
     "— Sauce au sésame (facultatif) : 2 cuillères à soupe de beurre de cacahuètes"
   ]
-},
-{
-  "id": 19177,
-  "livreId": 146,
-  "titre": "Pain au levain même jour",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine à pain",
-  "image": "IMG_4323.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/reel/811818938598952",
-  "ingredients": []
 },
 {
   "id": 19178,
@@ -4643,25 +3816,6 @@
   ]
 },
 {
-  "id": 19199,
-  "livreId": 146,
-  "titre": "Œuf de Pâques au beurre d'arachide",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Beurre d'arachide",
-  "image": "IMG_4403.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1955245701867008",
-  "ingredients": [
-    "250 g de beurre d'arachide crémeux",
-    "57 g de beurre ramolli",
-    "240 g de sucre en poudre",
-    "340 g de chocolat, fondu"
-  ]
-},
-{
   "id": 19202,
   "livreId": 146,
   "titre": "Salsa rapide maison",
@@ -4684,70 +3838,6 @@
     "½ c. à c. de sel",
     "⅛ c. à c. de sucre blanc",
     "½ jus de citron vert"
-  ]
-},
-{
-  "id": 19203,
-  "livreId": 146,
-  "titre": "Pain kebab",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_4425.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/804314439309543",
-  "ingredients": [
-    "110 g de yaourt (nature / grecques / fromage blanc)",
-    "130 ml de lait tiède",
-    "130 ml d'eau tiède",
-    "12 g de sucre",
-    "20 g de levure fraîche (ou 7 g de levure déshydratée)",
-    "10 ml d'huile neutre",
-    "530 g de farine (ici T45)",
-    "5 g de sel"
-  ]
-},
-{
-  "id": 19206,
-  "livreId": 146,
-  "titre": "Pici all'Aglione",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Ail",
-  "image": "IMG_4433.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://pastagrammar.com/blogs/recipes/pici-all-aglione-italian-garlic-pasta-recipe",
-  "ingredients": [
-    "400 g de farine de semoule, plus un supplément pour saupoudrer",
-    "180 ml d'eau",
-    "4 c. à s. d'huile d'olive extra vierge",
-    "4 gousses d'ail, pelées",
-    "120 ml de vin blanc",
-    "1 ½ tasse de tomates entières pelées en conserve, écrasées avec une fourchette",
-    "Poivre noir frais",
-    "Sel"
-  ]
-},
-{
-  "id": 19209,
-  "livreId": 146,
-  "titre": "Pink coco lopez",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Lait de coco",
-  "image": "IMG_4443.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.1001cocktails.com/recettes/recette_pink-coco-lopez_356052.aspx",
-  "ingredients": [
-    "2 cl de sirop de cassis",
-    "5 cl de jus d'orange",
-    "5 cl de lait de coco"
   ]
 },
 {
@@ -4842,57 +3932,6 @@
     "Beurre clarifié",
     "Jus de citron",
     "Assaisonnement"
-  ]
-},
-{
-  "id": 19216,
-  "livreId": 146,
-  "titre": "Poulet à l'ail et beurre avec pâtes crémeuses au parmesan",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4477.png",
-  "favori": false,
-  "note": 2,
-  "statut": "Indexé",
-  "source": "https://recettes.gernarb.com/poulet-a-lail-et-beurre-avec-pates-cremeuses-au-parmesan/",
-  "ingredients": [
-    "— Pour les bouchées de poulet : 450 g de blancs de poulet désossés et sans peau, coupés en morceaux",
-    "2 cuillères à soupe d'huile d'olive",
-    "4 cuillères à soupe de beurre doux",
-    "4 gousses d'ail, hachées",
-    "Sel et poivre, selon le goût",
-    "1 cuillère à café d'assaisonnement italien",
-    "Persil frais haché (pour la garniture)",
-    "— Pour les pâtes crémeuses au parmesan : 340 g de fettuccine ou de pâtes de votre choix",
-    "2 cuillères à soupe de beurre",
-    "2 gousses d'ail, hachées",
-    "25 cl de crème liquide entière",
-    "100 g de parmesan râpé",
-    "12 cl de bouillon de volaille",
-    "Sel et poivre, selon le goût",
-    "Beurre à l'ail supplémentaire (facultatif, pour arroser)"
-  ]
-},
-{
-  "id": 19217,
-  "livreId": 146,
-  "titre": "Pain jalapeños et cheddar au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Jalapeños et cheddar",
-  "image": "IMG_4482.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/861921463479464",
-  "ingredients": [
-    "— Pâte à pain : 100 g de levain actif",
-    "350 g d'eau tiède",
-    "500 g de farine à pain (marque King Arthur)",
-    "12 g de sel",
-    "— Ajouts : 100 g de piments jalapeños",
-    "60 g de cheddar"
   ]
 },
 {
@@ -5204,58 +4243,6 @@
   ]
 },
 {
-  "id": 19256,
-  "livreId": 146,
-  "titre": "Poulet à la Toscane Crémeux",
-  "page": null,
-  "categorie": "Poulet, Pâte",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4629.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/poulet-toscane-epinards-creme",
-  "ingredients": [
-    "675 g de demi-poitrines de poulet désossées et sans peau (environ 4 petites demi-poitrines)",
-    "30 ml d'huile d'olive",
-    "40 g de tomates séchées dans l'huile, coupées en julienne",
-    "2 gousses d'ail, hachées",
-    "140 g de bébés épinards",
-    "180 ml de crème à cuisson (15 % ou 35 %)",
-    "35 g de fromage parmesan frais râpé",
-    "2,5 ml d'origan séché",
-    "1 ml de flocons de piment broyé",
-    "225 g de petites pâtes coquilles ou autre petite pâte",
-    "Quartiers de citron pour le service"
-  ]
-},
-{
-  "id": 19259,
-  "livreId": 146,
-  "titre": "Poulet au lait de coco",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4644.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com",
-  "ingredients": [
-    "600 g de blancs de poulet ou hauts de cuisses désossés",
-    "1 boîte de lait de coco (400 ml)",
-    "Le zeste et le jus de 1 citron vert",
-    "1 oignon ou 2 échalotes, finement émincés",
-    "2 gousses d'ail, hachées",
-    "1 morceau de gingembre frais (2-3 cm), râpé",
-    "1 c. à soupe d'huile végétale (tournesol, coco ou arachide)",
-    "1 c. à soupe de sauce soja",
-    "1 c. à café de curry doux ou pâte de curry (optionnel)",
-    "Coriandre fraîche (facultatif, pour le service)",
-    "Sel & poivre"
-  ]
-},
-{
   "id": 19261,
   "livreId": 146,
   "titre": "Salade Thaï au Bœuf",
@@ -5281,85 +4268,6 @@
     "1 cuillère à soupe de sauce poisson ou sauce soja",
     "1 cuillère à café de sucre ou sucre de coco",
     "1/2 cuillère à café de piment (optionnel)"
-  ]
-},
-{
-  "id": 19262,
-  "livreId": 146,
-  "titre": "Poké Bowl au Poulet, Mangue et Avocat",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4657.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Plats Plus",
-  "ingredients": [
-    "200 g de riz à sushi ou riz basmati",
-    "2 filets de poulet grillés ou poêlés",
-    "1 mangue mûre coupée en dés",
-    "1 avocat mûr coupé en dés",
-    "1/2 concombre coupé en fines rondelles",
-    "2 cuillères à soupe de sauce soja",
-    "1 cuillère à soupe d'huile de sésame grillé",
-    "1 cuillère à café de miel ou sirop d'érable",
-    "1 cuillère à soupe de jus de citron vert",
-    "Quelques graines de sésame et coriandre pour la décoration"
-  ]
-},
-{
-  "id": 19264,
-  "livreId": 146,
-  "titre": "Poulet au Chili Doux",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4665.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://khinskitchen.com/sweet-chilli-chicken/",
-  "ingredients": [
-    "400 g de blanc de poulet (blanc ou haut de cuisse désossé)",
-    "1/4 c. à café de poivre blanc",
-    "1 c. à soupe de sauce soja",
-    "150 g de fécule de maïs (environ 1 tasse, ajouter plus si besoin)",
-    "1 œuf",
-    "Huile pour la friture",
-    "Oignons verts (pour la garniture)",
-    "2 gousses d'ail",
-    "1 c. à café de flocons de piment séché (optionnel)",
-    "1 c. à soupe d'huile de cuisson (huile neutre)",
-    "6 c. à soupe de sauce chili douce (thaïe ou chinoise)",
-    "2 c. à soupe de sauce soja",
-    "1 c. à soupe de sucre (roux ou blanc)",
-    "1/2 c. à café de fécule de maïs (mélangée avec 3 c. à soupe d'eau)"
-  ]
-},
-{
-  "id": 19265,
-  "livreId": 146,
-  "titre": "Poires rôties au bleu et noix",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Poire",
-  "image": "IMG_4669.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Easy Homemade Recipes",
-  "ingredients": [
-    "3 poires mûres, coupées en deux et évidées",
-    "1 c. à soupe (15 ml) d'huile d'olive",
-    "1 c. à soupe (15 ml) de miel ou sirop d'érable",
-    "1/2 c. à café (2-3 g) de cannelle (optionnel)",
-    "Pincée de sel de mer",
-    "— Garnitures :",
-    "1/2 tasse (75 g) de fromage bleu émietté",
-    "1/4 tasse (40 g) de noix grillées, hachées",
-    "Thym frais (optionnel)",
-    "Filet de miel supplémentaire (optionnel)"
   ]
 },
 {
@@ -5444,29 +4352,6 @@
   ]
 },
 {
-  "id": 19272,
-  "livreId": 146,
-  "titre": "Vinaigrette sésame et arachide",
-  "page": null,
-  "categorie": "Asiatique, Vinaigrette",
-  "ingredientPrincipal": "Beurre de cacahuète",
-  "image": "IMG_4704.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Plats Plus",
-  "ingredients": [
-    "2 cuillères à soupe de beurre de cacahuète",
-    "1 cuillère à soupe d'huile de sésame grillé",
-    "1 cuillère à soupe de sauce soja",
-    "1 cuillère à soupe de vinaigre de riz ou de jus de citron",
-    "1 cuillère à café de miel ou de sirop d'érable",
-    "1 petite gousse d'ail râpée",
-    "1 cuillère à café de gingembre frais râpé (optionnel)",
-    "2 à 3 cuillères à soupe d'eau tiède"
-  ]
-},
-{
   "id": 19273,
   "livreId": 146,
   "titre": "Sauce à fondue au chili",
@@ -5489,30 +4374,6 @@
   ]
 },
 {
-  "id": 19274,
-  "livreId": 146,
-  "titre": "Vol-au-vent Saint-Jacques poireaux",
-  "page": null,
-  "categorie": "Poisson, Quiche/Pâté",
-  "ingredientPrincipal": "Saint-Jacques",
-  "image": "IMG_4712.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/saint-jacques-poireaux-citron",
-  "ingredients": [
-    "4 vol-au-vent pur beurre prêts à garnir",
-    "8 noix de Saint-Jacques fraîches, corail retiré",
-    "2 poireaux moyens, finement émincés",
-    "20 g de beurre doux",
-    "100 ml de crème fraîche entière",
-    "1 cuillère à café de jus de citron jaune frais",
-    "Sel fin",
-    "Poivre noir du moulin",
-    "Oignons frits ou persil plat frit, selon votre choix"
-  ]
-},
-{
   "id": 19276,
   "livreId": 146,
   "titre": "Café glacé maison",
@@ -5525,24 +4386,6 @@
   "statut": "À indexer",
   "source": "https://www.facebook.com/story.php?story_fbid=838166559070093&id=100086302694589",
   "ingredients": []
-},
-{
-  "id": 19277,
-  "livreId": 146,
-  "titre": "Nouilles udon maison",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_4723.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 tasses de farine tout usage",
-    "1/4 tasse d'eau",
-    "1 c. à thé de sel",
-    "Farine supplémentaire ou fécule de maïs (pour fariner)"
-  ]
 },
 {
   "id": 19279,
@@ -5621,36 +4464,6 @@
   ]
 },
 {
-  "id": 19285,
-  "livreId": 146,
-  "titre": "Poulet crémeux champignons bacon",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4759.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/poulet-cremeux-champignons-bacon",
-  "ingredients": [
-    "4 filets de poulet, environ 150 g chacun",
-    "1 cuillère à soupe d'huile d'olive",
-    "Sel fin",
-    "Poivre noir du moulin",
-    "1 cuillère à café de paprika doux (facultatif)",
-    "200 g de champignons de Paris frais, émincés",
-    "150 g de bacon fumé, coupé en lardons (à confirmer, premier chiffre coupé sur la photo)",
-    "2 gousses d'ail émincées",
-    "1 petit oignon jaune, finement émincé",
-    "30 g de beurre doux",
-    "20 cl de crème liquide entière",
-    "10 cl de bouillon de volaille",
-    "1 cuillère à soupe de moutarde de Dijon (facultatif)",
-    "40 g de parmesan râpé (optionnel, mais recommandé)",
-    "Quelques brins de thym frais ou persil plat, pour servir"
-  ]
-},
-{
   "id": 19288,
   "livreId": 146,
   "titre": "Salade de poulet sésame et mangue",
@@ -5701,27 +4514,6 @@
     "Sel, poivre noir du moulin",
     "1 c. à soupe de vinaigre balsamique (pour équilibrer le sucré)",
     "Papier aluminium pour l'os (présentation facultative mais chic)"
-  ]
-},
-{
-  "id": 19291,
-  "livreId": 146,
-  "titre": "Pain à l'ail gratiné aux crevettes – Spécial Noël",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_4789.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "6 grandes tranches de pain (baguette rustique ou pain de campagne)",
-    "150 g de fromage râpé (mozzarella, emmental ou mélange spécial gratin)",
-    "100 g de beurre doux très mou",
-    "2 à 3 gousses d'ail finement hachées ou râpées",
-    "12 grosses crevettes décortiquées (surgelées ou fraîches)",
-    "1 c. à soupe de persil frais haché",
-    "Sel, poivre"
   ]
 },
 {
@@ -5788,32 +4580,6 @@
     "2 c. à soupe de vinaigre blanc",
     "1 c. à café de poivre noir fraîchement moulu",
     "Sel selon le goût"
-  ]
-},
-{
-  "id": 19298,
-  "livreId": 146,
-  "titre": "Poulet à l'orange asiatique",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4826.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "500 g de poulet (blancs ou cuisses désossés), coupé en morceaux",
-    "2 c. à soupe de fécule de maïs",
-    "2 c. à soupe d'huile végétale",
-    "Zeste et jus d'1 grosse orange",
-    "3 c. à soupe de sauce soja",
-    "2 c. à soupe de miel ou sucre brun",
-    "1 c. à soupe de vinaigre de riz",
-    "2 gousses d'ail, hachées",
-    "1 c. à café de gingembre frais râpé",
-    "1 c. à café d'huile de sésame",
-    "1 c. à café de graines de sésame",
-    "Oignons verts émincés pour garnir"
   ]
 },
 {
@@ -6114,65 +4880,6 @@
   "ingredients": []
 },
 {
-  "id": 19315,
-  "livreId": 146,
-  "titre": "Poulet Marsala avec sauce aux champignons",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4909.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/714549954671375",
-  "ingredients": [
-    "4 poitrines de poulet désossées et sans peau (environ 1½ lb au total)",
-    "1 tasse de farine tout usage",
-    "1 c. à thé de sel casher",
-    "3 c. à soupe d'huile d'olive",
-    "4 c. à soupe de beurre non salé, divisé",
-    "8 onces de champignons cremini, coupés en quartiers",
-    "2 gousses d'ail, hachées",
-    "¾ tasse de vin de Marsala sec",
-    "¾ tasse de bouillon de poulet faible en sodium",
-    "¼ tasse de crème 35%",
-    "Pâtes cuites, comme des cheveux d'ange, pour servir",
-    "Persil frais plat, haché",
-    "Quartiers de citron"
-  ]
-},
-{
-  "id": 19317,
-  "livreId": 146,
-  "titre": "Poulet Crispy Lemon Garlic",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4919.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1103717981743096",
-  "ingredients": [
-    "1½ lb de filets de poulet (aiguillettes)",
-    "1 tasse de babeurre",
-    "1 tasse de chapelure panko",
-    "½ tasse de parmesan râpé",
-    "1 c. à thé de poudre d'ail",
-    "1 c. à thé de poudre d'oignon",
-    "1 c. à thé de paprika",
-    "½ c. à thé de sel",
-    "½ c. à thé de poivre noir",
-    "Huile végétale, pour la friture",
-    "Persil frais haché (optionnel)",
-    "Sauce trempette citron-ail : ½ tasse de mayonnaise",
-    "Sauce trempette citron-ail : 1 c. à soupe de jus de citron frais",
-    "Sauce trempette citron-ail : 1 c. à thé de moutarde de Dijon",
-    "Sauce trempette citron-ail : 1 gousse d'ail, hachée",
-    "Sauce trempette citron-ail : sel et poivre, au goût"
-  ]
-},
-{
   "id": 19319,
   "livreId": 146,
   "titre": "Croquette de poulet",
@@ -6201,62 +4908,6 @@
     "Enrobage : ½ c. à thé de poudre d'ail",
     "Enrobage : ½ c. à thé de poudre d'oignon",
     "Enrobage : environ ½ tasse d'eau froide (ajouter graduellement; la pâte doit être légèrement liquide)"
-  ]
-},
-{
-  "id": 19321,
-  "livreId": 146,
-  "titre": "Poisson croustillant pané à la bière",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Poisson blanc",
-  "image": "IMG_4939.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recipetineats.com/crispy-beer-battered-fish/",
-  "ingredients": [
-    "700 g / 1,4 lb de filets de poisson blanc (comme tilapia, morue, aiglefin, vivaneau), sans peau et sans arêtes",
-    "¼ tasse de farine de riz (pour fariner)",
-    "¾ tasse de farine tout usage",
-    "¼ tasse de farine de riz (rend la pâte super croustillante)",
-    "1¼ c. à thé de poudre à pâte",
-    "¼ c. à thé de sel",
-    "1 tasse de bière très froide (autre qu'une bière brune comme la stout ou la porter)",
-    "4 à 5 tasses d'huile d'arachide (ou huile végétale, canola ou de coton)",
-    "Sauce tartare, pour servir",
-    "Quartiers de citron, pour servir",
-    "Frites maison croustillantes ou quartiers de pommes de terre au four, pour servir"
-  ]
-},
-{
-  "id": 19322,
-  "livreId": 146,
-  "titre": "Orzo et poulet à la française (oignons caramélisés)",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Orzo",
-  "image": "IMG_4944.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/862504583396101",
-  "ingredients": [
-    "2 c. à soupe de beurre non salé",
-    "1 c. à soupe d'huile d'olive",
-    "2 gros oignons jaunes, tranchés finement",
-    "1 c. à thé de sucre",
-    "½ c. à thé de sel",
-    "3 gousses d'ail, hachées",
-    "1½ tasse de pâtes orzo",
-    "2 tasses de poulet cuit, effiloché",
-    "½ c. à thé de thym séché",
-    "¼ c. à thé de poivre noir",
-    "2 tasses de bouillon de poulet faible en sodium",
-    "1 tasse de crème 35% ou de crème à café",
-    "1½ tasse de mozzarella râpée, divisée",
-    "½ tasse de parmesan râpé",
-    "½ c. à thé de sauce Worcestershire ou de glaçage balsamique (optionnel)"
   ]
 },
 {
@@ -6510,29 +5161,6 @@
   ]
 },
 {
-  "id": 19341,
-  "livreId": 146,
-  "titre": "Pain doré façon Michelin",
-  "page": null,
-  "categorie": "Dejeuner",
-  "ingredientPrincipal": "Pain brioché",
-  "image": "IMG_5035.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=xP5WmZg7OMg",
-  "ingredients": [
-    "Tranches de pain rassis ou de brioche",
-    "500 g de lait entier",
-    "250 g de crème épaisse",
-    "1 gousse de vanille",
-    "2 jaunes d'œufs",
-    "55 g de sucre",
-    "Beurre non salé",
-    "Sucre semoule doré"
-  ]
-},
-{
   "id": 19342,
   "livreId": 146,
   "titre": "Rösti croustillants (hash browns)",
@@ -6555,29 +5183,6 @@
   ]
 },
 {
-  "id": 19343,
-  "livreId": 146,
-  "titre": "Pommes de terre mille-feuille au bacon",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pommes de terre farineuses",
-  "image": "IMG_5046.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.youtube.com/watch?v=8DBxafTthrM",
-  "ingredients": [
-    "8 grosses pommes de terre farineuses (environ 1,35 kg), ex. King Edward ou Maris Piper",
-    "350 g de beurre non salé",
-    "Environ 50 g de fécule (pomme de terre, maïzena ou tapioca)",
-    "Bacon, assez pour deux fines couches (précuit croustillant)",
-    "Sel fin",
-    "Huile neutre, pour la friture",
-    "Pour finir - Miel liquide (ou sirop d'érable)",
-    "Pour finir - Fleur de sel"
-  ]
-},
-{
   "id": 19346,
   "livreId": 146,
   "titre": "Roux (le meilleur épaississant) - Chef Jean-Pierre",
@@ -6592,50 +5197,6 @@
   "ingredients": [
     "347 g de farine",
     "1 tasse de beurre clarifié"
-  ]
-},
-{
-  "id": 19350,
-  "livreId": 146,
-  "titre": "Pain aux raisins et à la cannelle au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine à pain",
-  "image": "IMG_5072.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pantrymama.com/sourdough-fruit-bread/",
-  "ingredients": [
-    "500 g de farine à pain",
-    "350 g d'eau",
-    "100 g de levain (nourri et pétillant)",
-    "10 g de sel",
-    "30 g de miel",
-    "100 g de fruits secs mélangés (essayer 150 g)",
-    "40 g de beurre",
-    "10 g de cannelle",
-    "30 g de farine tout usage"
-  ]
-},
-{
-  "id": 19351,
-  "livreId": 146,
-  "titre": "Œuf soufflé au four (cloud eggs)",
-  "page": null,
-  "categorie": "Dejeuner",
-  "ingredientPrincipal": "Œufs",
-  "image": "IMG_5076.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/887117317087165",
-  "ingredients": [
-    "2 gros œufs",
-    "1 pincée de sel",
-    "Parmesan fraîchement râpé",
-    "Roquette",
-    "Huile d'olive extra vierge"
   ]
 },
 {
@@ -6680,28 +5241,6 @@
     "1 gousse d'ail râpée",
     "Coriandre fraîche hachée",
     "Sel et poivre"
-  ]
-},
-{
-  "id": 19354,
-  "livreId": 146,
-  "titre": "Pain baguette pour Banh Mi",
-  "page": null,
-  "categorie": "Recette iles turquoise, Asiatique, Pain",
-  "ingredientPrincipal": "Farine tout usage",
-  "image": "IMG_5091.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/pain-baguette-pour-banh-mi/",
-  "ingredients": [
-    "500 g de farine tout usage",
-    "7 g de levure instantanée",
-    "8 g de sel",
-    "6 g de sucre",
-    "30 g de beurre fondu",
-    "1 œuf extra large",
-    "265 ml d'eau"
   ]
 },
 {
@@ -6907,31 +5446,6 @@
     "¼ tasse de cassonade légère",
     "4 cuillères à soupe de beurre non salé, fondu et refroidi",
     "sucre à la cannelle et huile, pour l'assemblage"
-  ]
-},
-{
-  "id": 19370,
-  "livreId": 146,
-  "titre": "Pain de seigle sur poolish",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine de seigle",
-  "image": "IMG_5165.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/6370/pain-seigle-poolish",
-  "ingredients": [
-    "Poolish: 180 ml (¾ tasse) d'eau",
-    "Poolish: 1 g (¼ c. à thé) de levure instantanée",
-    "Poolish: 120 g de farine tout usage",
-    "Poolish: 60 g de farine de seigle",
-    "Poolish: 8 g (2 c. à thé) de sucre",
-    "90 g de farine de seigle",
-    "175 g de farine tout usage",
-    "7 g (1 c. à thé) de sel de mer",
-    "125 ml (½ tasse) d'eau",
-    "15 ml (1 c. à soupe) d'huile végétale"
   ]
 },
 {
@@ -7599,35 +6113,6 @@
   ]
 },
 {
-  "id": 19398,
-  "livreId": 146,
-  "titre": "Poitrine de poulet en croûte de noix de coco, sauce thaï aux crevettes",
-  "page": null,
-  "categorie": "Poisson, Poulet, Quiche/Paté",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5291.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/coconut-crusted-chicken-breast-recipe/",
-  "ingredients": [
-    "Poulet - 4 poitrines de poulet scaloppini de 170 g (6 oz) chacune (poitrine coupée en fines escalopes)",
-    "Poulet - 500 ml (2 tasses) de farine tout usage (assaisonnée de sel et de poivre)",
-    "Poulet - 2 oeufs légèrement battus (assaisonnés de sel et de poivre)",
-    "Poulet - 375 ml (1 1/2 tasse) de panko (chapelure japonaise mélangée à la noix de coco)",
-    "Poulet - 250 ml (1 tasse) de noix de coco râpée",
-    "Poulet - 15 ml (1 c. à soupe) d'huile de coco",
-    "Sauce thaï aux crevettes - 15 ml (1 c. à soupe) d'huile de coco ou d'huile de sésame grillée",
-    "Sauce thaï aux crevettes - 2 échalotes ou oignon rouge émincés (si pas d'échalotes)",
-    "Sauce thaï aux crevettes - 450 g (1 lb) de crevettes moyennes (21/25), coupées en deux sur la longueur",
-    "Sauce thaï aux crevettes - Zeste d'un lime",
-    "Sauce thaï aux crevettes - 15 ml (1 c. à soupe) de pâte de cari rouge",
-    "Sauce thaï aux crevettes - 375 ml (1 1/2 tasse) de bouillon de poulet",
-    "Sauce thaï aux crevettes - 125 ml (1/2 tasse) de lait de coco",
-    "Sauce thaï aux crevettes - Fécule de maïs, au besoin"
-  ]
-},
-{
   "id": 19399,
   "livreId": 146,
   "titre": "Raviolis fromage, tomates et basilic",
@@ -7778,32 +6263,6 @@
   ]
 },
 {
-  "id": 19413,
-  "livreId": 146,
-  "titre": "Oeufs farcis 3 façons",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Oeufs",
-  "image": "IMG_5360.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/oeufs-farcis-3-facons",
-  "ingredients": [
-    "6 oeufs",
-    "Base - 125 ml (1/2 tasse) de mayonnaise",
-    "Base - 15 ml (1 c. à soupe) de moutarde jaune",
-    "Base - Sel et poivre, au goût",
-    "Base - 15 ml (1 c. à soupe) de paprika",
-    "Variation fines herbes - 30 ml (2 c. à soupe) de ciboule fraîche, hachée",
-    "Variation fines herbes - Du persil frais, haché (par moitié d'oeuf)",
-    "Variation saumon fumé - 100 g (3,5 oz) de saumon fumé finement haché",
-    "Variation saumon fumé - De l'aneth frais, haché finement",
-    "Variation épices BBQ - 15 ml (1 c. à soupe) d'épices BBQ",
-    "Variation épices BBQ - Des feuilles de coriandre fraîches"
-  ]
-},
-{
   "id": 19414,
   "livreId": 146,
   "titre": "Trempette chaude aux artichauts et aux épinards",
@@ -7839,33 +6298,6 @@
   "statut": "À indexer",
   "source": "https://www.zeste.ca/articles/sauces-pour-la-raclette-et-la-fondue",
   "ingredients": []
-},
-{
-  "id": 19416,
-  "livreId": 146,
-  "titre": "Oeufs bénédictine au homard sur röstis",
-  "page": null,
-  "categorie": "Dejeuner, Poisson",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_5371.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/5497-oeufs-benedictine-au-homard-sur-rostis",
-  "ingredients": [
-    "2 grosses pommes de terre, pelées",
-    "1 oignon vert, haché finement",
-    "30 ml (2 c. à soupe) de beurre",
-    "30 ml (2 c. à soupe) d'huile d'olive",
-    "Sel et poivre",
-    "30 ml (2 c. à soupe) de jus de citron",
-    "30 ml (2 c. à soupe) d'eau",
-    "3 jaunes d'oeufs",
-    "180 ml (3/4 tasse) de beurre, fondu et tempéré",
-    "15 ml (1 c. à soupe) de vinaigre blanc",
-    "4 oeufs",
-    "4 pinces de homard décortiquées, chaudes"
-  ]
 },
 {
   "id": 19421,
@@ -7954,59 +6386,6 @@
     "1/2 c. à café de levure chimique",
     "4-5 livres d'ailes de poulet",
     "1 c. à soupe d'huile (comme l'huile d'olive ou l'huile d'avocat)"
-  ]
-},
-{
-  "id": 19464,
-  "livreId": 146,
-  "titre": "Pain au levain",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Levain",
-  "image": "IMG_5585.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/share/r/1DYHPfSMgW/",
-  "ingredients": [
-    "levain - 138 g de farine de type 85 à haute extraction",
-    "levain - 138 g d'eau",
-    "levain - 69 g de levain mûr",
-    "pâte principale - 1013 g de farine de blé entier (octane)",
-    "pâte principale - 322 g de farine de type 85",
-    "pâte principale - 368 g de farine blanche à protéines moyennes (Central Milling ABC Plus)",
-    "pâte principale - 33 g de sel fin",
-    "pâte principale - 1150 g d'eau 1",
-    "pâte principale - 368 g d'eau 2",
-    "pâte principale - 345 g de levain"
-  ]
-},
-{
-  "id": 19474,
-  "livreId": 146,
-  "titre": "Nouilles Thaï au Curry Jaune",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet et nouilles de riz",
-  "image": "IMG_5628.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/story.php?story_fbid=825060773714005&id=100086302694589",
-  "ingredients": [
-    "200 g de nouilles de riz (moyennes ou fines)",
-    "200 g de blanc de poulet émincé",
-    "1 c. à soupe (15 g) de pâte de curry jaune",
-    "200 ml de lait de coco",
-    "1 c. à soupe (15 ml) de sauce soja",
-    "50 g de carotte en fines lamelles",
-    "80 g de pak choï ou feuilles asiatiques",
-    "2 tiges (30 g) d'oignons verts / ciboule",
-    "1 gousse (5 g) d'ail haché",
-    "1 c. à soupe (15 ml) d'huile végétale",
-    "10 g de coriandre fraîche",
-    "1 (5 g) piment rouge frais",
-    "1 c. à café (3 g) de graines de sésame (optionnel)"
   ]
 },
 {
@@ -8190,42 +6569,6 @@
     "salsa - 1 tasse de grains de maïs",
     "salsa - 1 avocat mûr, coupé en dés",
     "salsa - 1 petit poivron rouge (ou oignon rouge)"
-  ]
-},
-{
-  "id": 19508,
-  "livreId": 146,
-  "titre": "Poulet au citron et au gingembre avec salsa à l'ananas et à la mangue",
-  "page": null,
-  "categorie": "Poulet, Recette iles turquoise",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5764.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/share/p/1KRXqfNdGZ/",
-  "ingredients": [
-    "poulet - 1 lb de poitrine de poulet, coupée en morceaux de la taille d'une bouchée",
-    "poulet - 1 c. à soupe de gingembre frais, râpé",
-    "poulet - zeste d'un citron",
-    "poulet - 1/4 tasse de jus de citron",
-    "poulet - 2 c. à soupe de miel",
-    "poulet - 1 c. à soupe de sauce soja",
-    "poulet - 1 c. à soupe d'huile d'olive",
-    "poulet - sel et poivre au goût",
-    "riz coco - 1 tasse de riz au jasmin ou basmati",
-    "riz coco - 1 tasse de lait de coco",
-    "riz coco - 1/2 tasse d'eau",
-    "riz coco - 1/2 c. à café de sel",
-    "salsa - 1/2 tasse d'ananas en dés",
-    "salsa - 1/2 tasse de mangue coupée en dés",
-    "salsa - 1/4 tasse d'oignon rouge en dés",
-    "salsa - 1 c. à soupe de jus de citron vert",
-    "salsa - coriandre fraîche hachée (facultatif)",
-    "salsa - sel et poivre au goût",
-    "mayo épicée - 1/4 tasse de mayonnaise",
-    "mayo épicée - 1-2 c. à café de sriracha (ajuster pour l'épice)",
-    "mayo épicée - 1 c. à café de jus de citron vert"
   ]
 },
 {
@@ -9166,34 +7509,6 @@
   ]
 },
 {
-  "id": 19780,
-  "livreId": 146,
-  "titre": "Gigot d'agneau mariné aux herbes",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_6973.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.marieclaire.fr/cuisine/les-meilleures-sauces-pour-accompagner-l-agneau-en-grillade,1190570.asp",
-  "ingredients": [
-    "2 carrés d'agneau (environ 1,2 kg au total)",
-    "400 g de germes de soja frais",
-    "600 g de champignons de Paris",
-    "50 g de beurre",
-    "1 gousse d'ail",
-    "2 cuil. à soupe d'huile",
-    "1 botte de coriandre",
-    "1/2 botte de persil plat",
-    "2 cuil. à soupe de sauce soja",
-    "3 cuil. à soupe de miel liquide",
-    "1 cuil. à soupe de graines d'anis",
-    "sel",
-    "poivre du moulin"
-  ]
-},
-{
   "id": 19795,
   "livreId": 146,
   "titre": "Poulet au beurre façon restaurant avec naan à l'ail maison",
@@ -9416,42 +7731,6 @@
     "8 feuilles de basilic, ciselées fin",
     "125 ml (1/2 tasse) fromage type parmesan, râpé",
     "Sel et poivre au goût"
-  ]
-},
-{
-  "id": 19916,
-  "livreId": 146,
-  "titre": "Poulet aux noix de cajou",
-  "page": null,
-  "categorie": "Asiatique, Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_7573.png",
-  "favori": false,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/poulet-aux-noix-de-cajou/",
-  "ingredients": [
-    "marinade - 500g de hauts de cuisses de poulet désossés",
-    "marinade - 1 c. à thé d'ail haché",
-    "marinade - 1 c. à table de sauce soya claire",
-    "marinade - 1 c. à table de sauce d'huîtres",
-    "sauce - 1 tasse de bouillon de poulet",
-    "sauce - 3 c. à table de sauce thaï chili sucrée",
-    "sauce - 1½ c. à table de sauce soya claire",
-    "sauce - 1 c. à table de sauce d'huîtres",
-    "sauce - 1/2 c. à thé de sauce soya foncée",
-    "sauce - 1/2 c. à thé d'huile de sésame",
-    "sauce - 1 c. à table de fécule de maïs",
-    "2 c. à thé d'ail haché",
-    "1/2 c. à thé de gingembre haché",
-    "3/4 tasse de noix de cajou grillées non-salées (115 grammes)",
-    "1/3 de poivron rouge coupé en morceaux de 2cm x 2cm",
-    "1/3 de poivron jaune coupé en morceaux de 2cm x 2cm",
-    "5-6 champignons blancs coupés en 4",
-    "1 moyen oignon jaune coupé en morceaux de 2cm x 2cm",
-    "3-4 branches d'oignons verts (partie verte seulement) en morceaux de 4 cm",
-    "5 piments chili séchés (optionnels) coupés en deux avec graines retirées",
-    "Riz jasmin"
   ]
 },
 {
@@ -10329,30 +8608,6 @@
     "70 grammes d'emmental râpé",
     "1 œuf",
     "1 blanc d'œuf (pour coller les bricks)"
-  ]
-},
-{
-  "id": 20125,
-  "livreId": 146,
-  "titre": "Poulet libanais shish taouk",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "app-complete-2/IMG_8310.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.recettes.qc.ca/recettes/recette/poulet-libanais-shish-taouk",
-  "ingredients": [
-    "4 poitrines de poulet désossées",
-    "1/8 tasse d'huile d'olive",
-    "2 gousses d'ail hachées",
-    "100 ml de yogourt nature",
-    "1/2 cuillère à table de vinaigre blanc",
-    "1/4 cuillère à thé d'origan séché",
-    "1/4 cuillère à thé de thym séché",
-    "1/2 cuillère à thé de jus de citron frais",
-    "Sel et poivre"
   ]
 },
 {
