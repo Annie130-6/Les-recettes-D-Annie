@@ -5999,5 +5999,242 @@
     "6) À l'aide d'un batteur électrique, fouettez le fromage à la crème, le beurre et la vanille 3 minutes. Incorporez le miel tout en fouettant.",
     "7) Avec une petite cuillère ou une spatule coudée, étendez une généreuse couche de crémage sur un biscuit. Mettez délicatement un deuxième biscuit sur le crémage. Répéter l'opération avec le reste des ingrédients."
   ]
+},
+  {
+  "id": 22523,
+  "livreId": 146,
+  "titre": "Sauce dumpling",
+  "page": null,
+  "categorie": "Asiatique, Sauce",
+  "ingredientPrincipal": "Vinaigre de riz",
+  "image": null,
+  "favori": false,
+  "note": 3,
+  "statut": "Indexé",
+  "source": "",
+  "ingredients": [
+    "125 ml (1/2 tasse) de vinaigre de riz (92 grammes)",
+    "125 ml (1/2 tasse) de sucre (114 grammes)",
+    "15 ml (1 c. à soupe) de gingembre frais, coupé en julienne fine",
+    "45 ml (3 c. à soupe) de sauce soya",
+    "5 ml (1 c. à thé) d'huile de sésame grillé"
+  ],
+  "preparation": [
+    "1) Dans une petite casserole, porter à ébullition le vinaigre, le sucre et le gingembre en remuant jusqu'à ce que le sucre soit dissous. Retirer du feu. Ajouter la sauce soya et l'huile de sésame grillé. Réserver."
+  ]
+},
+{
+  "id": 22524,
+  "livreId": 146,
+  "titre": "La brioche pur crème, sans beurre",
+  "page": null,
+  "categorie": "Brioches, Pain",
+  "ingredientPrincipal": "Farine",
+  "image": "livres/146-mon-livre-de-recettes-personnelles/images/Brioche.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://www.facebook.com/reel/1675713503913809",
+  "ingredients": [
+    "Pour une brioche :",
+    "500 g de farine de gruau (ou T45)",
+    "20 g de levure boulangère fraîche (ou 7 g sèche)",
+    "90 ml de lait entier tiède",
+    "2 œufs",
+    "80 g de sucre",
+    "200 g de crème fraîche entière épaisse (30 % MG)",
+    "6 g de sel",
+    "Sucre glace (facultatif)"
+  ],
+  "preparation": [
+    "1) Activer la levure : mélanger la levure avec le lait tiède (35–38 °C) et laisser reposer 10 minutes.",
+    "2) Pétrissage : dans le bol du robot, ajouter la farine, le sucre, les œufs, la crème fraîche, le sel et le mélange lait-levure. Pétrir pendant 12 à 15 minutes, jusqu'à obtenir une pâte souple, élastique et légèrement collante.",
+    "3) Première pousse : couvrir et laisser pousser 1 h 30 à 2 h, jusqu'à ce que la pâte double de volume.",
+    "4) Façonnage : dégazer délicatement et former des boules bien lisses. Les disposer dans un moule.",
+    "5) Deuxième pousse : laisser lever 45 minutes à 1 heure, jusqu'à ce que la brioche soit bien gonflée.",
+    "6) Cuisson : enfourner à 170/180 °C, chaleur statique avec un récipient d'eau pour le moelleux, pendant 25 à 30 minutes, selon le moule et le four. Laisser tiédir avant de démouler."
+  ]
+},
+{
+  "id": 22525,
+  "livreId": 146,
+  "titre": "Cocktail pétillant au sirop de fleurs, aux mûres et aux framboises",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Tequila",
+  "image": "IMG_3412.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
+  "ingredients": [
+    "Pour le sirop aux fleurs :",
+    "310 ml (1 1/4 tasse) d'eau",
+    "210 g (1 tasse) de sucre",
+    "4 branches de géranium avec les feuilles",
+    "2 roses, lavées",
+    "Pour le cocktail :",
+    "125 ml (4 oz) de tequila",
+    "60 ml (2 oz) de liqueur de sureau",
+    "90 ml (3 oz) de jus de citron",
+    "Sel noir, quantité suffisante",
+    "Fleur de sel, quantité suffisante",
+    "12 petits pétales de fleurs",
+    "90 ml (3 oz) d'eau pétillante à la mûre et à la framboise (voir note)"
+  ],
+  "preparation": [
+    "Préparation : 15 minutes. Macération : 2 heures. Pour 2 à 3 cocktails.",
+    "Pour le sirop aux fleurs :",
+    "1) Dans une casserole, mettre l'eau et le sucre. Faire chauffer le tout jusqu'à ce que le sucre soit dissous.",
+    "2) Ajouter les feuilles de géranium et les roses. Faire infuser le sirop à 65 °C (150 °F) 2 heures ou toute une nuit au réfrigérateur.",
+    "Pour le cocktail :",
+    "1) Dans un mélangeur à cocktail (shaker), ajouter la tequila, la liqueur de sureau, le jus de citron et 90 ml (3 oz) de sirop de géranium.",
+    "2) Ajouter une bonne quantité de glaçons et secouer le tout vigoureusement.",
+    "3) Dans une assiette, mélanger du sel noir, de la fleur de sel et des pétales de fleurs.",
+    "4) Tremper la moitié du rebord de chaque verre dans du sirop et, ensuite, dans le mélange de sel.",
+    "5) Remplir les verres avec des gros glaçons et répartir le cocktail. Ajouter de l'eau pétillante et servir immédiatement.",
+    "Note : pour l'eau pétillante, la cheffe recommande l'eau Montellier à la mûre et à la framboise."
+  ]
+},
+{
+  "id": 22526,
+  "livreId": 146,
+  "titre": "Spritz québécois",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Vin mousseux",
+  "image": "IMG_3415.jpeg",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
+  "ingredients": [
+    "Glaçons, quantité suffisante",
+    "90 ml (3 oz) de vin mousseux",
+    "60 ml (2 oz) d'apéritif québécois à base de gentiane (voir note)",
+    "30 ml (1 oz) d'eau gazéifiée",
+    "1 tranche d'orange"
+  ],
+  "preparation": [
+    "Préparation : 5 minutes. Pour 1 spritz.",
+    "1) Remplir la moitié d'un verre de glaçons. Verser le vin mousseux, le spritz et l'eau gazéifiée.",
+    "2) Garnir d'une tranche d'orange et servir.",
+    "Note : la gentiane est une plante utilisée dans la fabrication de spiritueux amers. L'un des apéritifs à base de gentiane les plus connus est le célèbre Apérol italien. Pour boire local, tournez-vous vers une des nombreuses versions québécoises : Amermelade, Orange Électrique, Les îles, Noroi Aperitivo. Ces spiritueux se distinguent par leur goût d'orange un peu sucré, mais surtout par leur amertume, la touche essentielle d'un bon spritz! Et pour un cocktail local jusqu'au bout, optez pour un vin mousseux québécois comme celui du domaine de Lavoie ou du Coteau Rougemont et une eau gazéifiée québécoise comme la Montellier ou la Eska!",
+    "Conservation : cette recette est meilleure préparée à la dernière minute."
+  ]
+},
+{
+  "id": 22527,
+  "livreId": 146,
+  "titre": "Spritz à la purée de fraises ou au melon d'eau",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Fraises",
+  "image": "IMG_3419.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
+  "ingredients": [
+    "Pour le spritz à la purée de fraises (Spritz alla purea di fragole) :",
+    "750 ml (3 tasses) de fraises fraîches coupées en 2 + environ 8 pour décorer",
+    "125 ml (1/2 tasse) de sucre",
+    "15 ml (1 c. à soupe) de jus de citron frais",
+    "Glaçons, au goût",
+    "180 ml (6 oz) de liqueur amère italienne (de type Aperol)",
+    "1 L (4 tasses) de champagne ou de prosecco",
+    "Pour le spritz au melon d'eau (Spritz al cocomero) :",
+    "1 petit melon d'eau sans pépins coupé en cubes + 4 tranches pour décorer",
+    "30 ml (1 oz) de sirop d'érable",
+    "Glaçons, au goût",
+    "750 ml (3 tasses) de champagne ou de prosecco",
+    "180 ml (6 oz) de liqueur amère italienne (de type Aperol)",
+    "250 ml (1 tasse) d'eau pétillante"
+  ],
+  "preparation": [
+    "Préparation : 20 minutes. Macération : 1 heure. Réfrigération : 15 minutes. Pour 4 spritz de chaque recette.",
+    "Pour le spritz à la purée de fraises :",
+    "1) Dans un bol, mélanger les fraises, le sucre et le jus de citron. Laisser macérer au minimum 1 heure à température ambiante.",
+    "2) À l'aide du mélangeur à main, réduire la préparation en une purée lisse.",
+    "3) À l'aide d'un tamis, filtrer la préparation au-dessus d'un autre bol pour retirer les pépins. Réfrigérer au minimum 15 minutes.",
+    "4) Remplir un verre à vin de glaçons. Verser 45 ml (1 1/2 oz) de liqueur amère, puis ajouter 80 ml (1/3 tasse) de purée de fraises. Remplir le reste du verre de champagne. Garnir de quelques tranches de fraises.",
+    "Pour le spritz au melon d'eau :",
+    "1) Dans le robot culinaire ou dans l'extracteur à jus, déposer les cubes de melon d'eau. Mélanger jusqu'à l'obtention d'un jus (cela donnera environ 750 ml – 3 tasses de jus). Si le robot culinaire a été utilisé, filtrer le jus au-dessus d'un bol à l'aide d'un tamis pour retirer la pulpe.",
+    "2) Remettre le jus dans le robot et ajouter le sirop d'érable. Mélanger de nouveau. Réfrigérer au minimum 15 minutes.",
+    "3) Pour un spritz : remplir un verre de glaçons. Verser environ 180 ml (3/4 tasse) de jus de melon d'eau, 180 ml (3/4 tasse) de champagne et 45 ml (1 1/2 oz) de liqueur amère dans le verre (ajuster au goût, certains préfèrent avec un peu plus de liqueur amère).",
+    "4) Remplir le reste du verre d'eau pétillante (environ 60 ml – 1/4 tasse). Garnir d'une tranche de melon d'eau.",
+    "Conservation : la purée de fraises et le jus de melon d'eau se conservent trois jours au frais."
+  ]
+},
+{
+  "id": 22528,
+  "livreId": 146,
+  "titre": "Cocktail au citron, à la lavande et à l'amaretto",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Amaretto",
+  "image": "IMG_3425.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
+  "ingredients": [
+    "Pour le sirop à la lavande :",
+    "250 ml (1 tasse) d'eau",
+    "105 g (1/2 tasse) de sucre",
+    "30 ml (2 c. à soupe) de fleurs de lavande séchées (voir notes)",
+    "Pour le cocktail :",
+    "1 long zeste de citron prélevé à l'économe",
+    "1 gros cube de glace",
+    "60 ml (2 oz) d'amaretto ou autre liqueur d'amandes",
+    "45 ml (1 1/2 oz) de jus de citron",
+    "30 ml (1 oz) de sirop de lavande",
+    "5 gouttes d'émulsifiant végétalien (voir notes)",
+    "Quelques glaçons",
+    "Fleurs de lavande fraîches avec la tige (facultatif), au goût"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Cuisson : 5 minutes. Réfrigération : 1 heure. Macération : 15 minutes. Pour 1 portion.",
+    "Pour le sirop à la lavande :",
+    "1) Dans une petite casserole, porter à ébullition l'eau et le sucre jusqu'à ce que ce dernier soit dissous. Retirer le sirop du feu. Ajouter les fleurs de lavande. Couvrir et laisser infuser 15 minutes.",
+    "2) Dans un tamis placé au-dessus d'un bol, filtrer le sirop en pressant les fleurs avec le dos d'une louche pour en extraire le maximum de sirop. Composter les fleurs. Couvrir et réfrigérer le sirop jusqu'à refroidissement complet, soit environ 1 heure (voir note).",
+    "Pour le cocktail :",
+    "1) Frotter l'ouverture d'un verre à whisky avec le zeste de citron. Déposer le gros cube de glace dans le verre.",
+    "2) Dans un mélangeur à cocktail, brasser l'amaretto, le jus de citron, le sirop de lavande et l'émulsifiant. Ajouter les glaçons puis mélanger vigoureusement. Verser le liquide dans le verre en le filtrant. Décorer le rebord du verre avec le zeste de citron et une tige de fleurs de lavande.",
+    "Notes : on trouve facilement de la lavande séchée dans les magasins d'aliments naturels ou dans l'allée des thés dans quelques supermarchés. Ce type de lavande est conçu spécialement pour être utilisé en cuisine.",
+    "L'émulsifiant végétalien, qui est sans goût ni couleur, sert à créer une mousse légère et stable sur les cocktails lorsqu'ils sont mélangés avec seulement quelques gouttes. On le trouve à la SAQ ou en ligne. Il peut être remplacé par 10 ml (2 c. à thé) de blanc d'œuf.",
+    "Il y aura assez de sirop à la lavande pour réaliser 8 cocktails."
+  ]
+},
+{
+  "id": 22529,
+  "livreId": 146,
+  "titre": "Sangria à la rhubarbe",
+  "page": null,
+  "categorie": "Boisson",
+  "ingredientPrincipal": "Vin rosé",
+  "image": "IMG_3428.png",
+  "favori": false,
+  "note": 0,
+  "statut": "Indexé",
+  "source": "https://ici.radio-canada.ca/mordu/inspirations/2502/cocktails-etancher-votre-soif-dete",
+  "ingredients": [
+    "1 L (4 tasses) d'eau gazéifiée québécoise (voir notes)",
+    "1 bouteille de 750 ml de vin rosé québécois",
+    "1 recette de sirop à la rhubarbe",
+    "60 ml (2 oz) de gin québécois",
+    "500 ml (2 tasses) de glaçons",
+    "500 ml (2 tasses) de fruit local de saison, au choix (voir notes)",
+    "Menthe fraîche, au goût"
+  ],
+  "preparation": [
+    "Préparation : 10 minutes. Pour 10 portions.",
+    "1) Dans un pichet, verser l'eau gazéifiée, le vin, le sirop à la rhubarbe et le gin.",
+    "2) Répartir les glaçons et le fruit choisi dans des verres. Verser la sangria, garnir de menthe fraîche et servir.",
+    "Notes : pour un cocktail 100 % local, choisir une eau gazéifiée québécoise comme la Montellier, un vin rosé québécois comme celui du vignoble Les Vents d'Ange ou celui de Coteau Rougemont, et un gin québécois comme le Loop, le Noroi ou le Rosemont.",
+    "Varier le fruit choisi selon les arrivages du marché : framboises, fraises, bleuets, cubes de melon d'eau… on peut aussi choisir des fruits d'ici surgelés!",
+    "Conservation : cette recette est meilleure préparée à la dernière minute."
+  ]
 }
+
 ]
