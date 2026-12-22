@@ -9268,36 +9268,6 @@
   ]
 },
 {
-  "id": 22003,
-  "livreId": 146,
-  "titre": "Sauce du diable",
-  "page": null,
-  "categorie": "Fondue, Sauce",
-  "ingredientPrincipal": "Tomates",
-  "image": "IMG_5509.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/sauce-du-diable",
-  "ingredients": [
-    "2 gousses d'ail",
-    "Sel et poivre, au goût",
-    "1 c. à soupe de sucre",
-    "2 c. à thé de moutarde",
-    "1/2 tasse d'huile",
-    "1/4 tasse de vinaigre",
-    "1/2 tasse de ketchup",
-    "2 échalotes françaises, émincées",
-    "Persil frais, au goût",
-    "1 boîte de crème de tomates"
-  ],
-  "preparation": [
-    "Donne 1 pot de sauce.",
-    "1) Mettre tous les ingrédients dans un pot avec couvercle. Bien brasser.",
-    "2) Laisser reposer 30 minutes avant de servir."
-  ]
-},
-{
   "id": 22004,
   "livreId": 146,
   "titre": "Lasagne aux fruits de mer",
@@ -12695,35 +12665,6 @@
     "7) Étaler la moitié de la pâte dans le moule préparé et lisser. Saupoudrer la garniture à la cannelle sur le dessus. Déposer le reste de la pâte par cuillérées sur la garniture, puis l'étaler en une couche égale en allant du centre vers les bords. Saupoudrer le streusel sur le dessus, en commençant par les bords et en allant vers le centre. (Cela permet d'avoir assez de garniture sur les bords pour que le gâteau ne lève pas de façon inégale.)",
     "8) Cuire 55 minutes ou jusqu'à ce qu'un cure-dent inséré au centre en ressorte propre. Laisser le gâteau refroidir dans le moule 30 minutes avant de servir.",
     "9) Pour le glaçage, fouetter ensemble le sucre en poudre, le lait et la vanille dans un petit bol jusqu'à consistance lisse. Napper le gâteau avant ou après l'avoir tranché."
-  ]
-},
-{
-  "id": 22090,
-  "livreId": 146,
-  "titre": "Spaghetti Carbonara",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "pâtes",
-  "image": "IMG_5110.png",
-  "favori": true,
-  "note": 3,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/recipes/spaghetti-carbonara/",
-  "ingredients": [
-    "4 œufs entiers",
-    "2 oz de fromage Pecorino",
-    "3 oz de fromage parmesan",
-    "Poivre noir fraîchement moulu",
-    "4 oz de guanciale (peau enlevée) ou de pancetta, ou de bacon si vous ne trouvez pas les deux autres",
-    "10 oz de spaghettoni ou de spaghettis épais"
-  ],
-  "preparation": [
-    "Quantité : 4.",
-    "1) Dans un bol en verre, mélanger les œufs avec le parmesan, le fromage pecorino et le poivre.",
-    "2) Dans une poêle à frire à feu doux, chauffer le guanciale pour faire fondre le gras et caraméliser la viande maigre. Enlever quelques cuillères à soupe de gras et mettre de côté.",
-    "3) Faire cuire les pâtes pendant 10 à 13 minutes (en suivant les instructions du fabricant) dans de l'eau salée.",
-    "4) Transférer les pâtes de l'eau bouillante dans la poêle à frire. Mélanger et mélanger le mélange d'œufs. S'assurer de mélanger vigoureusement pour éviter de brouiller les œufs. (C'est à ce moment-là que les Français ajoutent environ 4 onces de crème à fouetter épaisse.) Incorporer quelques onces d'eau de cuisson pour pâtes.",
-    "5) Diviser dans une assiette de service et éviter un peu de gras de faire sauter le guanciale, et raser plus de fromage et de poivre noir fraîchement moulu."
   ]
 },
 {
