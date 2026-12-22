@@ -4330,35 +4330,6 @@
   ]
 },
 {
-  "id": 22470,
-  "livreId": 146,
-  "titre": "Margarita framboise coco (crémeuse, tropicale et parfaite pour l'été)",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3205.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/raspberry-coconut-margarita-recipe-creamy-tropical-perfect-for-summer/",
-  "ingredients": [
-    "6 cl de tequila",
-    "3 cl de jus de lime frais",
-    "3 cl de liqueur d'orange",
-    "3 cl de sirop de framboise",
-    "2 cl de crème de coco",
-    "3 framboises fraîches",
-    "1 rondelle de lime",
-    "Flocons de noix de coco"
-  ],
-  "preparation": [
-    "1) Dans un shaker, ajouter la tequila, la liqueur d'orange, le jus de lime, le sirop de framboise et la crème de coco.",
-    "2) Remplir le shaker de glace et secouer pendant au moins 15 secondes.",
-    "3) Verser le contenu du shaker dans un verre à cocktail. Garnir d'une rondelle de lime, de framboises et de copeaux de noix de coco.",
-    "4) À votre santé !"
-  ]
-},
-{
   "id": 22471,
   "livreId": 146,
   "titre": "Œuf frit et caviar",

@@ -71,37 +71,6 @@
   ]
 },
 {
-  "id": 18901,
-  "livreId": 146,
-  "titre": "Pâte au poulet stroganoff",
-  "page": null,
-  "categorie": "Poulet, Quiche/Paté",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_3159.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1196389689232049",
-  "ingredients": [
-    "Poitrines ou hauts de cuisse de poulet, coupés en lanières ou en cubes",
-    "Beurre",
-    "Huile d'olive",
-    "Oignon, en dés",
-    "Champignons tranchés",
-    "Ail, haché",
-    "Poudre d'ail",
-    "Poudre d'oignon",
-    "Paprika",
-    "Sel",
-    "Poivre",
-    "Farine",
-    "Bouillon de poulet",
-    "Crème sure",
-    "Sauce Worcestershire",
-    "Nouilles aux œufs (cuites séparément)"
-  ]
-},
-{
   "id": 18902,
   "livreId": 146,
   "titre": "Poulet cordon bleu (sauce crémeuse à l'ail)",
@@ -316,29 +285,6 @@
   ]
 },
 {
-  "id": 18913,
-  "livreId": 146,
-  "titre": "Margarita framboise coco (crémeuse, tropicale et parfaite pour l'été)",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3205.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/raspberry-coconut-margarita-recipe-creamy-tropical-perfect-for-summer/",
-  "ingredients": [
-    "Tequila",
-    "Jus de lime frais",
-    "Liqueur d'orange",
-    "Sirop de framboise",
-    "Crème de coco",
-    "Framboises fraîches",
-    "Rondelle de lime",
-    "Flocons de noix de coco"
-  ]
-},
-{
   "id": 18914,
   "livreId": 146,
   "titre": "Pad Gra Prow Sloppy Joe",
@@ -507,38 +453,6 @@
   "statut": "Indexé",
   "source": "https://www.facebook.com/reel/1399652578585324",
   "ingredients": []
-},
-{
-  "id": 18923,
-  "livreId": 146,
-  "titre": "Nouilles Dan Dan (Sichuan)",
-  "page": null,
-  "categorie": "Asiatique, Porc, Pâte",
-  "ingredientPrincipal": "Porc haché",
-  "image": "IMG_3258.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cookingwithgenius.com/dan-dan-noodles/",
-  "ingredients": [
-    "2 c. à soupe de pâte de sésame chinoise",
-    "3 c. à soupe de sauce soja claire",
-    "1 c. à café de sauce soja foncée",
-    "1 c. à café d'huile de sésame",
-    "1 c. à soupe de vinaigre noir chinois",
-    "2 c. à café de sucre",
-    "4 c. à soupe d'huile de poivre du Sichuan",
-    "2 gousses d'ail",
-    "½ c. à café de glutamate monosodique",
-    "250 g de porc haché",
-    "2 c. à soupe d'huile de cuisson",
-    "2 c. à café de gingembre",
-    "Oignons verts",
-    "¼ tasse de Sui Mi Ya Cai (feuilles de moutarde marinées)",
-    "2 c. à soupe de vin de Shaoxing",
-    "2 c. à café de sauce soja foncée",
-    "2 c. à café de sauce soja"
-  ]
 },
 {
   "id": 18924,
@@ -1118,38 +1032,6 @@
   ]
 },
 {
-  "id": 18949,
-  "livreId": 146,
-  "titre": "Lasagne de raviolis chinois",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Porc haché",
-  "image": "IMG_3370.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1316257307383178",
-  "ingredients": [
-    "300 g de porc haché",
-    "1 oignon vert, haché",
-    "1 gousse d'ail, hachée",
-    "1 c. à thé de gingembre frais, haché",
-    "1 c. à soupe de fécule de maïs",
-    "1 c. à soupe de sauce soja",
-    "1/2 c. à soupe de sauce soja foncée",
-    "1 c. à soupe de sauce aux huîtres",
-    "1 c. à thé d'huile de sésame",
-    "1 c. à thé de mirin (ou vin de Shaoxing)",
-    "Sel et poivre, au goût",
-    "2 c. à soupe d'eau froide",
-    "Emballages de wonton",
-    "2 c. à soupe d'eau (pour le ramequin)",
-    "Huile de piment (pour garnir)",
-    "Oignon vert tranché (pour garnir)",
-    "Graines de sésame (pour garnir)"
-  ]
-},
-{
   "id": 18950,
   "livreId": 146,
   "titre": "Shawarma croustillant au bœuf",
@@ -1200,68 +1082,6 @@
   ]
 },
 {
-  "id": 18951,
-  "livreId": 146,
-  "titre": "Pâtes crémeuse citron et ail",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Spaghetti",
-  "image": "IMG_3378.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1728322821521746",
-  "ingredients": [
-    "1 c. à soupe d'huile",
-    "2 c. à soupe de beurre",
-    "1/2 tasse d'oignon jaune",
-    "1 c. à soupe d'ail frais, haché",
-    "1 1/2 c. à soupe de farine tout usage",
-    "3/4 tasse de bouillon de poulet",
-    "1 1/2 tasse de crème 35 % non sucrée, à température ambiante",
-    "Sel, au goût",
-    "1/2 c. à thé de poivre noir",
-    "1 c. à thé de poudre d'ail",
-    "1 c. à thé d'assaisonnement italien",
-    "1 c. à thé de persil",
-    "3/4 tasse de parmesan fraîchement râpé",
-    "1 c. à soupe de zeste de citron",
-    "2 c. à thé de jus de citron",
-    "1 c. à thé de flocons de piment rouge",
-    "1 tasse d'eau de cuisson des pâtes réservée (vous n'aurez peut-être pas besoin de toute la tasse)",
-    "9 oz de spaghetti",
-    "1 tasse d'eau de cuisson des pâtes"
-  ]
-},
-{
-  "id": 18952,
-  "livreId": 146,
-  "titre": "Jarrets d'agneau braisés au sirop d'érable",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Jarret d'agneau",
-  "image": "IMG_3384.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/8477/jarrets-agneau-braise-sirop-erable",
-  "ingredients": [
-    "6 jarrets d'agneau",
-    "Quantité suffisante sel et poivre",
-    "90 ml (6 c. à soupe) d'huile d'olive",
-    "90 ml (6 c. à soupe) de beurre non salé",
-    "250 ml (1 tasse) de carotte",
-    "250 ml (1 tasse) de céleri",
-    "250 ml (1 tasse) de poireau",
-    "2 ail",
-    "125 ml (1/2 tasse) de sirop d'érable",
-    "250 ml (1 tasse) de vin blanc",
-    "250 ml (1 tasse) de bouillon de volaille",
-    "10 sauge",
-    "1 romarin frais"
-  ]
-},
-{
   "id": 18953,
   "livreId": 146,
   "titre": "Ramen sauce arachide",
@@ -1284,48 +1104,6 @@
     "1/4 tasse de crème épaisse",
     "2 c. à soupe d'eau de nouilles réservées",
     "Graines de sésame, oignons verts et flocons de piment, pour garnir (facultatif)"
-  ]
-},
-{
-  "id": 18954,
-  "livreId": 146,
-  "titre": "Limonade à la pêche",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Pêches",
-  "image": "IMG_3391.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ricardocuisine.com/recettes/10502-limonade-a-la-peche",
-  "ingredients": [
-    "680 g (4 tasses) de fins quartiers de pêches mûres",
-    "160 g (3/4 tasse) de sucre",
-    "1,5 litre (6 tasses) d'eau",
-    "125 ml (1/2 tasse) de jus de citron",
-    "15 g (1/2 tasse) de feuilles de basilic, et plus pour le service",
-    "Glaçons, pour le service"
-  ]
-},
-{
-  "id": 18955,
-  "livreId": 146,
-  "titre": "Margarita pastèque coco",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3395.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/watermelon-coconut-margarita/",
-  "ingredients": [
-    "1,5 oz de tequila",
-    "1 oz de sirop de pastèque",
-    "3/4 oz de liqueur d'orange",
-    "1 oz de jus de lime",
-    "3/4 oz d'agave",
-    "3/4 oz de crème de coco"
   ]
 },
 {
@@ -1892,30 +1670,6 @@
   ]
 },
 {
-  "id": 18984,
-  "livreId": 146,
-  "titre": "Homard grillé avec beurre chili et lime",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_3519.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.iga.ca/fr/recettes/homard_grille_avec_beurre_chili_et_lime",
-  "ingredients": [
-    "Sel de mer",
-    "Homards vivants",
-    "Beurre à température ambiante",
-    "Coriandre hachée finement",
-    "Flocons de chili écrasés",
-    "Ail émincé",
-    "Zeste de lime",
-    "Huile d'olive",
-    "Quartiers de lime"
-  ]
-},
-{
   "id": 18985,
   "livreId": 146,
   "titre": "Nouilles ramen maison et kansui",
@@ -1934,27 +1688,6 @@
     "Farine à pain",
     "Fécule de pomme de terre",
     "Bicarbonate de soude"
-  ]
-},
-{
-  "id": 18986,
-  "livreId": 146,
-  "titre": "Nouilles aux oeufs maison (style wonton)",
-  "page": null,
-  "categorie": "Asiatique, Pâte",
-  "ingredientPrincipal": "Œufs",
-  "image": "IMG_3528.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/nouilles-aux-oeufs-maison-style-wonton/",
-  "ingredients": [
-    "Œufs larges",
-    "Eau",
-    "Kansui en poudre",
-    "Sel",
-    "Farine à pain",
-    "Fécule de pomme de terre ou fécule de maïs"
   ]
 },
 {
@@ -2168,61 +1901,6 @@
   ]
 },
 {
-  "id": 18996,
-  "livreId": 146,
-  "titre": "Limonade brésilienne à la fraise",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Fraise",
-  "image": "IMG_3578.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1285768977091574",
-  "ingredients": [
-    "citrons verts BIO",
-    "fraises",
-    "eau de coco",
-    "lait concentré",
-    "sucre",
-    "glaçons"
-  ]
-},
-{
-  "id": 18997,
-  "livreId": 146,
-  "titre": "Limonade brésilienne",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citron vert",
-  "image": "IMG_3578.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1539624984397265",
-  "ingredients": [
-    "5 citrons verts bio",
-    "1 litre d'eau",
-    "80 g de sucre",
-    "200 g de lait concentré sucré",
-    "glaçons"
-  ]
-},
-{
-  "id": 18999,
-  "livreId": 146,
-  "titre": "Mix de 10 recettes tortilla originales",
-  "page": null,
-  "categorie": "Sandwich",
-  "ingredientPrincipal": "Tortilla",
-  "image": "IMG_3589.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/story.php?story_fbid=834453489441400&id=100086302694589",
-  "ingredients": []
-},
-{
   "id": 19001,
   "livreId": 146,
   "titre": "Yogourt maison",
@@ -2293,29 +1971,6 @@
   ]
 },
 {
-  "id": 19003,
-  "livreId": 146,
-  "titre": "Gâteau de voyage au citron et yuzu",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Citron",
-  "image": "IMG_3608.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "70 g beurre fondu",
-    "175 g oeufs",
-    "245 g sucre",
-    "13 g zeste de citron",
-    "110 g crème épaisse",
-    "22 g jus de yuzu",
-    "185 g farine",
-    "4 g levure chimique",
-    "1 g sel"
-  ]
-},
-{
   "id": 19005,
   "livreId": 146,
   "titre": "Tacos gochujang",
@@ -2337,27 +1992,6 @@
     "gochujang",
     "fourme d'ambert",
     "concentré de tomate"
-  ]
-},
-{
-  "id": 19006,
-  "livreId": 146,
-  "titre": "Margarita framboise",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3620.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/raspberry-margarita-recipe-with-agave/",
-  "ingredients": [
-    "2 oz tequila",
-    "1 oz liqueur d'orange",
-    "1 oz jus de lime fraîchement pressé",
-    "5-6 framboises",
-    "1 oz agave",
-    "glace"
   ]
 },
 {
@@ -2424,28 +2058,6 @@
   ]
 },
 {
-  "id": 19010,
-  "livreId": 146,
-  "titre": "Petit pain sandwich",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_3636.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1576377970255012",
-  "ingredients": [
-    "500 g de farine à pain",
-    "6 g de levure instantanée",
-    "30 g de sucre",
-    "270 ml de lait",
-    "1 gros oeuf",
-    "60 g de beurre",
-    "5 g de sel"
-  ]
-},
-{
   "id": 19011,
   "livreId": 146,
   "titre": "Cocktail vodka redbull",
@@ -2458,52 +2070,6 @@
   "statut": "À indexer",
   "source": "https://www.instagram.com/reel/DXiUeLYDQp9/",
   "ingredients": []
-},
-{
-  "id": 19013,
-  "livreId": 146,
-  "titre": "Margarita aux mûres",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3647.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/black-cherry-margarita-recipe-sweet-bold-perfect-over-ice/",
-  "ingredients": [
-    "2 oz tequila",
-    "1 oz liqueur d'orange",
-    "3/4 oz jus de lime",
-    "1,5 oz sirop de mûres",
-    "1/2 à 3/4 oz agave (optionnel)",
-    "sel ou sucre pour le rebord",
-    "rondelle de lime fraîche pour garnir",
-    "mûres pour garnir"
-  ]
-},
-{
-  "id": 19014,
-  "livreId": 146,
-  "titre": "Margarita aux fruits du dragon",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3651.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/frozen-dragonfruit-margarita-recipe/",
-  "ingredients": [
-    "3/4 tasse de morceaux de fruit du dragon congelés",
-    "2 oz tequila ou mezcal",
-    "1 oz liqueur d'orange",
-    "1 oz jus de lime fraîchement pressé",
-    "3/4 oz agave",
-    "glace",
-    "flocons de noix de coco",
-    "tranche de lime"
-  ]
 },
 {
   "id": 19015,
@@ -2656,69 +2222,6 @@
     "1 oz de jus d'ananas",
     "1 oz de crème de coco",
     "1/2 oz de sirop simple"
-  ]
-},
-{
-  "id": 19024,
-  "livreId": 146,
-  "titre": "Martini glacé noix de coco et lime (tropical crémeux)",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Rhum",
-  "image": "IMG_3695.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/coconut-key-lime-frozen-martini-creamy-tropical-cocktail-recipe/",
-  "ingredients": [
-    "1 oz de rhum à la lime et à la crème",
-    "1 oz de rhum coco",
-    "1 oz de jus de lime",
-    "1 oz de lait de coco ou crème de coco",
-    "glace",
-    "flocons de coco",
-    "1 rondelle de lime pour garnir"
-  ]
-},
-{
-  "id": 19026,
-  "livreId": 146,
-  "titre": "Limonade coco",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citron",
-  "image": "IMG_3703.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/925360886784702",
-  "ingredients": [
-    "6 citrons jaunes (jus + quelques rondelles)",
-    "500 ml d'eau de coco",
-    "200 ml de lait de coco (idéalement bien froid)",
-    "2 à 3 c. à soupe de sirop d'érable (ajuster selon le goût)",
-    "1 poignée de glaçons"
-  ]
-},
-{
-  "id": 19027,
-  "livreId": 146,
-  "titre": "Margarita crémeuse à la mûre et à la noix de coco avec agave",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_3707.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://styledbydaisies.com/creamy-blackberry-coconut-margarita-with-agave/",
-  "ingredients": [
-    "5 à 6 mûres",
-    "45 ml de tequila",
-    "22 ml de liqueur d'orange",
-    "30 ml de jus de lime",
-    "22 ml de crème de coco",
-    "22 ml de sirop d'agave"
   ]
 },
 {
@@ -2911,31 +2414,6 @@
     "persil frais",
     "sel (à doser)",
     "poivre du moulin"
-  ]
-},
-{
-  "id": 19040,
-  "livreId": 146,
-  "titre": "Panini au boeuf teriyaki",
-  "page": null,
-  "categorie": "Asiatique, Boeuf, Sandwich",
-  "ingredientPrincipal": "Boeuf",
-  "image": "IMG_3762.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/panini-au-boeuf-teriyaki/",
-  "ingredients": [
-    "300 g de boeuf à fondue",
-    "3 c. à table de sauce soya japonaise (marque Kikkoman)",
-    "2 c. à table de sucre",
-    "1 c. à table de mirin",
-    "1 c. à table de saké",
-    "Pain tranché de type miche paysanne",
-    "Beurre",
-    "Fromage au choix (provolone, mozzarella, suisse, etc.)",
-    "Mélange printanier ou roquette",
-    "Mayonnaise japonaise (Kewpie)"
   ]
 },
 {
@@ -3679,33 +3157,6 @@
   ]
 },
 {
-  "id": 19082,
-  "livreId": 146,
-  "titre": "Muffins au fromage à la crème",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Fromage à la crème",
-  "image": "IMG_3885.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefcuisto.com/recette/muffins-au-fromage-a-la-creme/",
-  "ingredients": [
-    "750 ml (3 tasses) de farine",
-    "250 ml (1 tasse) de sucre",
-    "4 c. à thé de poudre à pâte",
-    "1 c. à thé de sel",
-    "165 ml (2/3 tasse) de lait",
-    "125 ml (1/2 tasse) d'huile végétale",
-    "2 œufs",
-    "250 ml (1 tasse) de fromage à la crème ramolli",
-    "250 ml (1 tasse) de sucre",
-    "125 ml (1/2 tasse) de farine",
-    "250 ml (1 tasse) de sucre",
-    "65 ml (1/4 tasse) de beurre ramolli"
-  ]
-},
-{
   "id": 19083,
   "livreId": 146,
   "titre": "Sauce cocktail pour crevettes",
@@ -3746,67 +3197,6 @@
     "16 tranches de fromage provolone",
     "4 tortillas",
     "huile végétale"
-  ]
-},
-{
-  "id": 19085,
-  "livreId": 146,
-  "titre": "Jarret d'agneau braisé",
-  "page": null,
-  "categorie": "Agneau",
-  "ingredientPrincipal": "Agneau",
-  "image": "IMG_3898.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.tasteshow.com/product/braised-lamb-shank-with-mashed-potato_24102.html",
-  "ingredients": [
-    "1½ lb de jarret d'agneau",
-    "2 c. à soupe d'oignons verts",
-    "1 c. à soupe de gingembre",
-    "1 c. à soupe de vin de cuisine",
-    "2 anis étoilé",
-    "1 c. à café de cannelle moulue",
-    "2 feuilles de laurier",
-    "½ c. à café de sel moulu",
-    "½ c. à café de poivre noir moulu",
-    "1½ c. à café de sauce soja noire",
-    "¼ tasse de sucre granulé",
-    "2 c. à soupe d'huile de cuisson",
-    "1 c. à soupe de gingembre",
-    "1 tige d'oignons verts",
-    "5 gousses d'ail",
-    "2 c. à soupe de pâte de haricots au chili",
-    "1 grosse pomme de terre",
-    "1 c. à café de sel moulu",
-    "¼ c. à thé de poivre noir moulu",
-    "½ tasse de lait",
-    "1 c. à soupe de persil",
-    "½ c. à café de jus de citron",
-    "⅔ tasse de carotte",
-    "1 c. à soupe de fécule de maïs",
-    "2 c. à soupe d'eau"
-  ]
-},
-{
-  "id": 19086,
-  "livreId": 146,
-  "titre": "Glace au chocolat noir intense et fleur de sel",
-  "page": null,
-  "categorie": "Creme glacee, Dessert",
-  "ingredientPrincipal": "Chocolat noir",
-  "image": "IMG_3901.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.mauricettefrenchfood.com/glace-au-chocolat-noir-intense-et-fleur-de-sel/",
-  "ingredients": [
-    "25 cl de lait",
-    "20 g de cacao en poudre",
-    "100 g de chocolat noir",
-    "3 jaunes d'œufs",
-    "20 g de cassonade",
-    "3 pincées de fleur de sel"
   ]
 },
 {
@@ -3909,37 +3299,6 @@
     "125 ml (1/2 tasse) de parmesan râpé",
     "1 c. à café d'herbes italiennes séchées (facultatif)",
     "65 ml (1/4 tasse) de beurre non salé fondu"
-  ]
-},
-{
-  "id": 19094,
-  "livreId": 146,
-  "titre": "Pâte au bœuf crémeux",
-  "page": null,
-  "categorie": "Boeuf, Pâte",
-  "ingredientPrincipal": "Bœuf",
-  "image": "IMG_3937.jpeg",
-  "favori": false,
-  "note": 4,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2519057121881513",
-  "ingredients": [
-    "340 g (12 onces) de pâtes penne (ou rotini)",
-    "453 g (1 lb) de bœuf haché",
-    "1 c. à soupe d'huile d'olive",
-    "1 petit oignon finement coupé en dés",
-    "3 gousses d'ail hachées",
-    "1 c. à café d'assaisonnement italien",
-    "1/2 c. à café de paprika",
-    "1/2 c. à café de sel",
-    "1/4 c. à café de poivre noir",
-    "1/4 c. à café de flocons de poivron rouge (facultatif)",
-    "1 c. à soupe de pâte de tomate",
-    "250 ml (1 tasse) de bouillon de bœuf",
-    "250 ml (1 tasse) de crème épaisse",
-    "125 ml (1/2 tasse) de crème sure",
-    "250 ml (1 tasse) de fromage mozzarella râpé",
-    "125 ml (1/2 tasse) de parmesan râpé"
   ]
 },
 {
@@ -4111,54 +3470,6 @@
   ]
 },
 {
-  "id": 19112,
-  "livreId": 146,
-  "titre": "Gyros maison",
-  "page": null,
-  "categorie": "Boeuf, Sandwich",
-  "ingredientPrincipal": "Boeuf haché",
-  "image": "IMG_4032.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1364210962122676",
-  "ingredients": [
-    "2 lb boeuf haché",
-    "1/2 oignon, haché très finement (on veut une pâte)",
-    "1/4 tasse yogourt grec",
-    "1 c. à thé paprika",
-    "1 c. à thé ail en poudre",
-    "1 c. à thé poudre de chili",
-    "1 c. à thé poivre",
-    "1 c. à thé oignon en poudre",
-    "Sel au goût"
-  ]
-},
-{
-  "id": 19113,
-  "livreId": 146,
-  "titre": "Gratin de riz au poulet et aux champignons",
-  "page": null,
-  "categorie": "Poulet",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_4037.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/gratin-de-riz-au-poulet-et-aux-champignons/",
-  "ingredients": [
-    "250 g riz blanc (long grain ou basmati)",
-    "2 filets de poulet, coupés en dés",
-    "250 g champignons de Paris, émincés",
-    "1 oignon, haché finement",
-    "2 gousses d'ail, émincées",
-    "30 g beurre",
-    "2 c. à soupe huile d'olive",
-    "100 g fromage râpé (emmental, comté ou mozzarella)",
-    "Persil frais pour la décoration (facultatif)"
-  ]
-},
-{
   "id": 19114,
   "livreId": 146,
   "titre": "Sauce Quick Shatta",
@@ -4211,58 +3522,6 @@
   ]
 },
 {
-  "id": 19117,
-  "livreId": 146,
-  "titre": "Homard poché au beurre avec risotto au safran",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_4057.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/story.php?story_fbid=pfbid023LdgtvcQWKZKheei3JUAVycWopLeM5ob7nwNFfVixdgsfSNsHR95VvH8kSYCJr37I&id=100006335263665",
-  "ingredients": [
-    "2 queues de homard",
-    "100 g beurre non salé",
-    "1 brin de thym frais",
-    "Zeste d'un citron",
-    "200 g riz au carnaroli",
-    "1 échalote, finement coupée en dés",
-    "50 ml vin blanc sec",
-    "500 ml bouillon de fruits de mer chaud",
-    "Pincée de fils de safran",
-    "30 g beurre",
-    "40 g Parmigiano Reggiano râpé",
-    "100 ml vin blanc",
-    "50 ml jus d'orange",
-    "30 ml jus de citron",
-    "80 g beurre froid, coupé en cubes"
-  ]
-},
-{
-  "id": 19118,
-  "livreId": 146,
-  "titre": "Macarons inratables",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Amandes",
-  "image": "IMG_4061.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/Danslacuisinedejeremy/videos/1268522291313836/?fs=e&mibextid=wwXIfr&rdid=tc5HnrTU9UM3hkhG",
-  "ingredients": [
-    "90 g poudre d'amandes",
-    "90 g sucre glace",
-    "80 g blanc d'oeuf",
-    "105 g sucre",
-    "75 g chocolat blanc",
-    "70 g crème liquide",
-    "1 gousse de vanille"
-  ]
-},
-{
   "id": 19119,
   "livreId": 146,
   "titre": "Pain d'épices",
@@ -4298,36 +3557,6 @@
     "sucre",
     "sel",
     "poivre noir"
-  ]
-},
-{
-  "id": 19122,
-  "livreId": 146,
-  "titre": "Macarons Crabe & Citron Vert",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "crabe",
-  "image": "IMG_4081.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/macarons-crabe-citron/",
-  "ingredients": [
-    "poudre d'amande",
-    "sucre glace",
-    "blancs d'œufs",
-    "sucre en poudre",
-    "eau",
-    "colorant blanc ou ivoire (facultatif)",
-    "chair de crabe bien égouttée",
-    "fromage frais nature type Philadelphia",
-    "citron vert (jus et zeste)",
-    "ciboulette fraîche ciselée",
-    "mayonnaise légère (facultatif)",
-    "sel",
-    "poivre noir du moulin",
-    "zestes de citron vert frais (décoration)",
-    "brins de ciboulette fraîche (décoration)"
   ]
 },
 {
@@ -4420,29 +3649,6 @@
   ]
 },
 {
-  "id": 19132,
-  "livreId": 146,
-  "titre": "Pains à Hamburger",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "farine",
-  "image": "IMG_4122.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/3274665599347671",
-  "ingredients": [
-    "lait",
-    "œuf",
-    "eau",
-    "farine de blé",
-    "sucre",
-    "sel",
-    "levure biologique sèche instantanée",
-    "beurre"
-  ]
-},
-{
   "id": 19133,
   "livreId": 146,
   "titre": "Sauce Bibimbap",
@@ -4488,25 +3694,6 @@
     "sel",
     "poivre",
     "court-bouillon"
-  ]
-},
-{
-  "id": 19135,
-  "livreId": 146,
-  "titre": "Perles de Citron",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "citron",
-  "image": "IMG_4134.jpeg",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1784190412283718",
-  "ingredients": [
-    "jus de citron",
-    "sucre en poudre",
-    "agar-agar",
-    "huile neutre"
   ]
 },
 {
@@ -4642,31 +3829,6 @@
   ]
 },
 {
-  "id": 19147,
-  "livreId": 146,
-  "titre": "Pâtes au boursin et bacon",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Pâtes",
-  "image": "IMG_4184.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1425616065328159",
-  "ingredients": [
-    "250 g de pâtes",
-    "1 paquet de fromage Boursin ail et fines herbes",
-    "1 tasse de crème 15 % ou 35 %",
-    "1/4 tasse d'eau de cuisson des pâtes",
-    "1 c. à thé de ciboulette",
-    "6 à 8 tranches de bacon cuites et hachées",
-    "3 c. à soupe de beurre",
-    "1/4 tasse de sirop d'érable",
-    "1 c. à soupe de cassonade",
-    "1/2 c. à thé de piment de Cayenne en poudre"
-  ]
-},
-{
   "id": 19148,
   "livreId": 146,
   "titre": "Bouchée apéritive",
@@ -4708,31 +3870,6 @@
     "Vinaigrette : 30 ml (2 c. à soupe) de jus de lime",
     "Vinaigrette : 15 ml (1 c. à soupe) de gingembre haché",
     "Vinaigrette : 5 ml (1 c. à thé) d'ail haché"
-  ]
-},
-{
-  "id": 19152,
-  "livreId": 146,
-  "titre": "Homard mikadoyaki à la japonaise",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Homard",
-  "image": "IMG_4200.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lapetitebette.com/recette/homard-mikadoyaki/",
-  "ingredients": [
-    "2 homards de 1 3/4-2 lb (ou 3-4 homards de 1 1/4 lb)",
-    "2 oeufs (cuits durs, puis hachés)",
-    "1 c. à soupe (15 ml) de vinaigre de riz",
-    "1/2 c. à thé de gingembre (râpé)",
-    "1 c. à soupe (15 ml) de shiro miso (pâte de miso « blanc », le plus pâle)",
-    "2 c. à thé d'huile de sésame grillée",
-    "1/2 c. à thé de sauce sriracha",
-    "2 c. à thé de jus de citron",
-    "1 oignon vert (émincé)",
-    "125 ml (1/2 tasse) de mayonnaise"
   ]
 },
 {
@@ -4990,20 +4127,6 @@
   ]
 },
 {
-  "id": 19165,
-  "livreId": 146,
-  "titre": "Gratin de Saint-Jacques à la crème et champignons",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Noix de Saint-Jacques",
-  "image": "IMG_4269.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/reel/1903008856954870",
-  "ingredients": []
-},
-{
   "id": 19166,
   "livreId": 146,
   "titre": "Sauce Buffalo maison",
@@ -5070,30 +4193,6 @@
     "20 g de levure fraîche",
     "3 œufs + 1 jaune d'œuf pour la dorure",
     "300 g de beurre"
-  ]
-},
-{
-  "id": 19169,
-  "livreId": 146,
-  "titre": "Mini Batbout maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_4285.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/ismadelices74/videos/919998453802969",
-  "ingredients": [
-    "350 g de farine",
-    "150 g de semoule extra fine",
-    "10 g de sel",
-    "10 g de sucre",
-    "20 g de levure boulangère fraîche (ou 10 g de levure boulangère sèche)",
-    "18 ml d'huile neutre",
-    "22 g de beurre fondu refroidi",
-    "250 ml d'eau tiède (+ 1 cuillère à soupe de vinaigre blanc facultatif pour une mie alvéolée)",
-    "80 à 100 ml de lait froid (à ajuster)"
   ]
 },
 {
@@ -5419,25 +4518,6 @@
   ]
 },
 {
-  "id": 19187,
-  "livreId": 146,
-  "titre": "Limonade brésilienne",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citron vert",
-  "image": "IMG_4349.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2493678197600510",
-  "ingredients": [
-    "4 citrons verts lavés et brossés",
-    "5 cuillères à soupe de sucre",
-    "4 tasses d'eau",
-    "1/2 tasse de lait concentré sucré"
-  ]
-},
-{
   "id": 19188,
   "livreId": 146,
   "titre": "Piña colada",
@@ -5469,46 +4549,6 @@
     "1/2 citron vert coupé, ou 1/2 oz de jus de citron vert",
     "1 cuillère à café d'édulcorant au fruit du moine (ou l'édulcorant de votre choix)",
     "1 tasse d'eau gazeuse ou d'eau pétillante au citron vert"
-  ]
-},
-{
-  "id": 19190,
-  "livreId": 146,
-  "titre": "Pâtes aux oignons caramélisées",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Oignons",
-  "image": "IMG_4362.png",
-  "favori": false,
-  "note": 0,
-  "statut": "À indexer",
-  "source": "https://www.facebook.com/reel/2009201593309955",
-  "ingredients": []
-},
-{
-  "id": 19191,
-  "livreId": 146,
-  "titre": "Pâtes sauce crémeuse au bœuf et paprika",
-  "page": null,
-  "categorie": "Pâtes",
-  "ingredientPrincipal": "Bœuf haché",
-  "image": "IMG_4366.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/962439386110263",
-  "ingredients": [
-    "400 g de pâtes (rigatoni)",
-    "1 oignon, coupé en dés",
-    "500 g de bœuf haché",
-    "4 gousses d'ail, hachées",
-    "1 cuillère à soupe de paprika fumé",
-    "1 cuillère à soupe de pâte de tomate",
-    "1 boîte de 400 g de tomates hachées",
-    "150 ml de bouillon de bœuf",
-    "150 g de mascarpone",
-    "40 g de parmesan râpé, plus un supplément pour servir",
-    "10 g de persil haché"
   ]
 },
 {
@@ -5600,30 +4640,6 @@
     "3 kg d'oignons, émincés",
     "15 g de concentré de tomate",
     "Sel"
-  ]
-},
-{
-  "id": 19198,
-  "livreId": 146,
-  "titre": "Penne alla Vodka",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Penne",
-  "image": "IMG_4399.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://pastagrammar.com/blogs/recipes/penne-alla-vodka-the-authentic-italian-recipe",
-  "ingredients": [
-    "2 à 3 c. à s. d'huile d'olive extra vierge",
-    "¼ de gros oignon, coupé en dés",
-    "2 tranches épaisses de bacon, hachées",
-    "60 ml de vodka",
-    "250 ml de purée de tomate",
-    "Sel",
-    "Poivre noir fraîchement moulu",
-    "180 g de penne",
-    "2 à 3 c. à s. de crème épaisse, ou au goût"
   ]
 },
 {
@@ -6090,33 +5106,6 @@
   "ingredients": []
 },
 {
-  "id": 19248,
-  "livreId": 146,
-  "titre": "Naan au fromage (Cheese naan) facile et moelleux",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Fromage",
-  "image": "IMG_4593.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.micheldumas.com/naan-fromage-facile-moelleux/",
-  "ingredients": [
-    "6 g de levure sèche instantanée (levure à action rapide)",
-    "170 ml d'eau tiède (~40°C)",
-    "20 g de sucre blanc",
-    "30 g de lait entier",
-    "1 petit œuf (battu)",
-    "3 g de sel",
-    "360 g de farine de blé (T55 ou tout usage)",
-    "40 g de ghee ou de beurre doux (fondu)",
-    "150 g de fromage râpé (cheddar, gruyère, emmental)",
-    "60 g de ghee ou de beurre fondu",
-    "2 à 3 gousses d'ail (finement hachées ou pressées)",
-    "Coriandre fraîche (finement hachée)"
-  ]
-},
-{
   "id": 19249,
   "livreId": 146,
   "titre": "Salade poires rôties et gorgonzola",
@@ -6137,27 +5126,6 @@
     "1 c. à soupe de miel",
     "1 c. à soupe de vinaigre balsamique",
     "Sel et poivre du moulin"
-  ]
-},
-{
-  "id": 19252,
-  "livreId": 146,
-  "titre": "Margarita parfaite à l'ananas",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Tequila",
-  "image": "IMG_4610.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.patrontequila.com/en-ca/cocktails/patron-silver/perfect-pineapple-margarita.html",
-  "ingredients": [
-    "1,5 oz Tequila Patrón Silver",
-    "0,5 oz Liqueur d'orange Patrón Citrónge",
-    "1 oz Jus d'ananas",
-    "0,5 oz Jus de lime",
-    "Bord de verre au Tajín",
-    "Quartier de lime pour garnir"
   ]
 },
 {
@@ -6262,30 +5230,6 @@
   ]
 },
 {
-  "id": 19258,
-  "livreId": 146,
-  "titre": "Patates duchesse à l'ail",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pommes de terre",
-  "image": "IMG_4640.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.dontgobaconmyheart.co.uk/garlic-parmesan-duchess-potatoes/",
-  "ingredients": [
-    "1 grosse tête d'ail",
-    "1,3 kg de pommes de terre à cuire au four",
-    "5 c. à soupe / 75 g de beurre (2 c. à soupe/30 g fondu, le reste à température ambiante)",
-    "2 c. à soupe de crème épaisse, à température ambiante",
-    "60 g de parmesan fraîchement râpé (plus pour servir)",
-    "4 gros jaunes d'œufs",
-    "Persil frais finement haché, pour servir",
-    "Huile d'olive, au besoin",
-    "Sel et poivre, au besoin"
-  ]
-},
-{
   "id": 19259,
   "livreId": 146,
   "titre": "Poulet au lait de coco",
@@ -6309,49 +5253,6 @@
     "1 c. à café de curry doux ou pâte de curry (optionnel)",
     "Coriandre fraîche (facultatif, pour le service)",
     "Sel & poivre"
-  ]
-},
-{
-  "id": 19260,
-  "livreId": 146,
-  "titre": "Gâteau au fromage pistache et mûres",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Pistache",
-  "image": "IMG_4646.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "Facebook - Recipes Aleena",
-  "ingredients": [
-    "— Croûte pistache :",
-    "1,5 tasse de biscuits pistache ou biscuits graham, émiettés",
-    "1/3 tasse de pistaches moulues",
-    "6 c. à soupe de beurre non salé, fondu",
-    "— Couche cheesecake pistache :",
-    "16 oz de fromage à la crème, ramolli",
-    "1/2 tasse de sucre fin",
-    "1/2 tasse de pâte de pistache",
-    "1 c. à café de poudre de myrte citronné",
-    "1/2 tasse de crème épaisse",
-    "2 œufs",
-    "1 c. à café d'extrait de vanille",
-    "— Compote et glaçage aux mûres :",
-    "2 tasses de mûres fraîches ou surgelées",
-    "1/3 tasse de sucre",
-    "1 c. à soupe de jus de citron",
-    "1 c. à café de fécule de maïs mélangée à 1 c. à soupe d'eau",
-    "— Garniture :",
-    "Poudre de macadamia grillée",
-    "Pistaches confites",
-    "Perles de caviar de citron caviar (finger lime)",
-    "Éclats de nid d'abeille au wattleseed",
-    "Éclats de chocolat blanc",
-    "Poudre de mûres lyophilisées",
-    "Crumble de chocolat au poivre baie indigène",
-    "Pulpe de fruit de la passion",
-    "Feuilles de basilic frais",
-    "Paillettes de feuille d'or comestible"
   ]
 },
 {
@@ -6459,37 +5360,6 @@
     "1/4 tasse (40 g) de noix grillées, hachées",
     "Thym frais (optionnel)",
     "Filet de miel supplémentaire (optionnel)"
-  ]
-},
-{
-  "id": 19267,
-  "livreId": 146,
-  "titre": "Millefeuille de Saint-Jacques, crème de panais, noisettes & chips de chorizo",
-  "page": null,
-  "categorie": "Entrée, Poisson",
-  "ingredientPrincipal": "Saint-Jacques",
-  "image": "IMG_4680.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/millefeuille-de-saint-jacques-creme-de-panais-noisettes-chips-de-chorizo/",
-  "ingredients": [
-    "12 noix de Saint-Jacques (env. 360 g, sans corail)",
-    "1 rouleau de pâte feuilletée pur beurre (230-280 g)",
-    "1 jaune d'œuf + 1 c. à soupe d'eau (dorure)",
-    "Fleur de sel",
-    "80 g de chorizo (doux ou fort) ou jambon cru très fin",
-    "50 g de noisettes entières",
-    "10 g de beurre (facultatif, pour enrober les noisettes)",
-    "Quelques pluches de persil ou de cerfeuil",
-    "— Crème de panais (velouté épais) :",
-    "500 g de panais (poids épluché)",
-    "120 g d'oignon",
-    "20 g de beurre",
-    "600 ml de bouillon (volaille ou légumes)",
-    "150 ml de crème liquide entière",
-    "1 pincée de noix de muscade (facultatif)",
-    "Sel, poivre"
   ]
 },
 {
@@ -6643,27 +5513,6 @@
   ]
 },
 {
-  "id": 19275,
-  "livreId": 146,
-  "titre": "Gratin de patate et oignon caramélisé (Pommes Boulangères)",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pomme de terre",
-  "image": "IMG_4717.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1155350896146918",
-  "ingredients": [
-    "800 g de pommes de terre",
-    "2 oignons",
-    "50 g de beurre",
-    "Sel",
-    "Poivre",
-    "Bouillon (à hauteur)"
-  ]
-},
-{
   "id": 19276,
   "livreId": 146,
   "titre": "Café glacé maison",
@@ -6716,46 +5565,6 @@
     "1 c. à café de gingembre frais râpé",
     "1 petit piment rouge, finement haché (optionnel)",
     "1 c. à soupe de coriandre fraîche, ciselée"
-  ]
-},
-{
-  "id": 19280,
-  "livreId": 146,
-  "titre": "Noix de Saint-Jacques à la crème de curry",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Noix de Saint-Jacques",
-  "image": "IMG_4735.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://mrcuisto.com/recipes/noix-st-jacques-creme-curry",
-  "ingredients": [
-    "1 c. à café de curry en poudre",
-    "Sel, quantité à ajuster selon le goût",
-    "Poivre du moulin, quantité à ajuster selon le goût",
-    "20 noix de Saint-Jacques fraîches",
-    "150 ml de crème fraîche entière"
-  ]
-},
-{
-  "id": 19281,
-  "livreId": 146,
-  "titre": "Naan (pain plat indien moelleux)",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_4738.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "ingredients": [
-    "2 tasses de farine tout usage",
-    "1/2 tasse de yogourt",
-    "2 c. à thé de levure instantanée",
-    "1 c. à thé de sucre",
-    "1/2 c. à thé de sel",
-    "2 c. à soupe d'huile"
   ]
 },
 {
@@ -6916,37 +5725,6 @@
   ]
 },
 {
-  "id": 19292,
-  "livreId": 146,
-  "titre": "Macarons à la betterave et chèvre frais",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Betterave",
-  "image": "IMG_4795.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://recettes.newsgeet.com/macarons-a-la-betterave-et-chevre-frais-elegance-sucree-salee-a-croquer/",
-  "ingredients": [
-    "— Pour les coques de macarons :",
-    "100 g de poudre d'amande",
-    "100 g de sucre glace",
-    "75 g de blancs d'œufs (à température ambiante)",
-    "100 g de sucre en poudre",
-    "25 ml d'eau",
-    "Une pointe de colorant violet naturel (ou à base de betterave)",
-    "— Pour la garniture :",
-    "150 g de fromage de chèvre frais",
-    "100 g de betterave cuite (en tranches très fines)",
-    "1 c. à soupe de miel liquide",
-    "Quelques gouttes de jus de citron",
-    "Poivre noir fraîchement moulu",
-    "— Pour la décoration :",
-    "Herbes fraîches (aneth, roquette ou pousses de saison)",
-    "Éclats de noix ou crumble salé maison"
-  ]
-},
-{
   "id": 19293,
   "livreId": 146,
   "titre": "Tartelettes aux coquilles Saint-Jacques sur fondue de poireaux",
@@ -7010,26 +5788,6 @@
     "2 c. à soupe de vinaigre blanc",
     "1 c. à café de poivre noir fraîchement moulu",
     "Sel selon le goût"
-  ]
-},
-{
-  "id": 19297,
-  "livreId": 146,
-  "titre": "Panini Infarinati maison",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_4822.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.ourcookingjourney.com/recipe-pages/panini-infarinati",
-  "ingredients": [
-    "600 g de farine blanche forte, plus un peu pour fariner",
-    "200 g de levain actif ou 6 g de levure sèche",
-    "420 g d'eau",
-    "13 g de sel",
-    "Huile d'olive"
   ]
 },
 {
@@ -7290,32 +6048,6 @@
   ]
 },
 {
-  "id": 19309,
-  "livreId": 146,
-  "titre": "Ketchup maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Tomate",
-  "image": "IMG_4882.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1457032463098611",
-  "ingredients": [
-    "1 boîte (28 oz) de tomates concassées",
-    "1/2 tasse de vinaigre de cidre de pomme",
-    "1/2 tasse de sucre brun",
-    "1 petit oignon, finement haché",
-    "2 gousses d'ail, hachées",
-    "1/2 c. à café de sel",
-    "1/2 c. à café de poivre noir",
-    "1/2 c. à café de paprika",
-    "1/4 c. à café de clous de girofle moulus",
-    "1/4 c. à café de piment de la Jamaïque (allspice)",
-    "1/4 c. à café de cannelle"
-  ]
-},
-{
   "id": 19310,
   "livreId": 146,
   "titre": "Sauce jalapeño et coriandre",
@@ -7407,29 +6139,6 @@
     "Pâtes cuites, comme des cheveux d'ange, pour servir",
     "Persil frais plat, haché",
     "Quartiers de citron"
-  ]
-},
-{
-  "id": 19316,
-  "livreId": 146,
-  "titre": "Morue épicée aux agrumes",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Morue",
-  "image": "IMG_4914.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/2907123292811090",
-  "ingredients": [
-    "4 filets de morue (environ 6 onces chacun)",
-    "Jus de 2 limes",
-    "1 c. à soupe d'huile d'olive",
-    "2 c. à thé de poudre de chili",
-    "1 c. à thé de poudre d'ail",
-    "Sel et poivre au goût",
-    "Coriandre fraîche hachée (pour garnir)",
-    "Quartiers de lime (pour servir)"
   ]
 },
 {
@@ -7580,56 +6289,6 @@
   ]
 },
 {
-  "id": 19324,
-  "livreId": 146,
-  "titre": "Lasagne en rouleau aux crevettes, sauce Alfredo",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Crevettes",
-  "image": "IMG_4954.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/",
-  "ingredients": [
-    "1 lb de crevettes, décortiquées et déveinées",
-    "1 c. à soupe d'huile d'olive",
-    "Sel et poivre noir, au goût",
-    "6 lasagnes cuites (ou crêpes fines)",
-    "1 tasse de mozzarella râpée",
-    "½ tasse de parmesan râpé",
-    "Persil frais, haché",
-    "Sauce Alfredo : 3 c. à soupe de beurre non salé",
-    "Sauce Alfredo : 3 gousses d'ail, hachées",
-    "Sauce Alfredo : 1 tasse de crème 35%",
-    "Sauce Alfredo : ¾ tasse de parmesan râpé",
-    "Sauce Alfredo : pincée de muscade (optionnel)"
-  ]
-},
-{
-  "id": 19325,
-  "livreId": 146,
-  "titre": "Ketchup maison",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Pâte de tomate",
-  "image": "IMG_4959.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/877027634711935",
-  "ingredients": [
-    "1 tasse de pâte de tomate",
-    "¼ tasse d'eau",
-    "¼ tasse de vinaigre blanc distillé",
-    "¼ tasse de miel",
-    "¼ c. à thé de poudre d'oignon",
-    "⅛ c. à thé de poudre d'ail",
-    "1 c. à thé de sauce Worcestershire",
-    "½ c. à thé de sel"
-  ]
-},
-{
   "id": 19327,
   "livreId": 146,
   "titre": "Soupe à l'oignon et champignons",
@@ -7662,28 +6321,6 @@
     "Garniture : 3 gousses d'ail, hachées finement",
     "Garniture : 2 c. à soupe de persil frais, haché",
     "Garniture : 4 tasses de fromage râpé façon Gruyère"
-  ]
-},
-{
-  "id": 19328,
-  "livreId": 146,
-  "titre": "Pétoncles au beurre à l'ail",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "IMG_4973.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cwfeats.com/garlic-butter-scallops-recipe/",
-  "ingredients": [
-    "1,5 à 2 lb de gros pétoncles de mer (calibre U-10 ou U-12)",
-    "2 c. à soupe d'huile d'olive",
-    "Sel et poivre noir au goût",
-    "4 c. à soupe de beurre non salé, froid",
-    "4 gousses d'ail, hachées",
-    "Jus de ½ citron",
-    "2 c. à soupe de persil frais, haché"
   ]
 },
 {
@@ -7754,53 +6391,6 @@
   ]
 },
 {
-  "id": 19332,
-  "livreId": 146,
-  "titre": "Patates fondantes",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Pomme de terre",
-  "image": "IMG_4989.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://lindseyeatsla.com/how-to-make-fondant-potatoes/",
-  "ingredients": [
-    "4 grosses pommes de terre russet",
-    "Sel casher",
-    "2 c. à soupe d'huile neutre (comme l'huile de canola ou de végétal)",
-    "1 grosse tête d'ail (coupée en deux avec la peau, ou 4 grosses gousses d'ail pelées)",
-    "2 grandes branches de romarin frais",
-    "4 c. à soupe de beurre non salé",
-    "1 tasse de bouillon de poulet ou de légumes",
-    "Poivre noir fraîchement moulu"
-  ]
-},
-{
-  "id": 19333,
-  "livreId": 146,
-  "titre": "Pâte farcie sauce aux truffes",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Pâtes fraîches",
-  "image": "IMG_4994.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/reel/1406958521131333",
-  "ingredients": [
-    "Pâte - 1 tasse (130 g) de farine \"00\"",
-    "Pâte - 1/2 tasse de semoule de blé dur",
-    "Pâte - 2 œufs entiers + 3 jaunes d'œufs",
-    "Garniture - 1 tasse de ricotta de lait entier",
-    "Garniture - 1/3 tasse de parmigiano reggiano, finement râpé",
-    "Garniture - 1/4 c. à thé de sel",
-    "Sauce aux truffes noires - 1 tasse de crème 35%",
-    "Sauce aux truffes noires - 1 c. à soupe de sauce ou pâte de truffe noire",
-    "Sauce aux truffes noires - 1/2 tasse de parmigiano reggiano, finement râpé"
-  ]
-},
-{
   "id": 19334,
   "livreId": 146,
   "titre": "Pain au levain 65% hydratation",
@@ -7863,29 +6453,6 @@
     "1 litre de crème à fouetter (35%)",
     "1/2 tasse de poudre de lait malté",
     "6 c. à soupe de jus de citron"
-  ]
-},
-{
-  "id": 19337,
-  "livreId": 146,
-  "titre": "Pâtes épicées au mascarpone",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Pâtes",
-  "image": "IMG_5015.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.creamyconfusion.com.au/spicy-mascarpone-pasta",
-  "ingredients": [
-    "200 g de pâtes séchées au choix",
-    "2 gousses d'ail, finement tranchées",
-    "1 cuillère à soupe bombée de gochujang",
-    "2 cuillères à soupe bombées de crème de mascarpone",
-    "1/2 citron, le jus",
-    "Huile d'olive",
-    "Sel",
-    "Garniture - Persil frais, grossièrement haché"
   ]
 },
 {
@@ -8264,37 +6831,6 @@
   ]
 },
 {
-  "id": 19362,
-  "livreId": 146,
-  "titre": "Les Profiteroles d'amour",
-  "page": null,
-  "categorie": "Dessert",
-  "ingredientPrincipal": "Chocolat",
-  "image": "IMG_5132.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.julietteetchocolat.com/blogs/recettes/les-profiteroles-damour",
-  "ingredients": [
-    "Crème pâtissière classique: 500 ml de lait",
-    "Crème pâtissière classique: 100 g de sucre",
-    "Crème pâtissière classique: 45 g de fécule de maïs",
-    "Crème pâtissière classique: 3 jaunes d'œufs (gros)",
-    "Crème pâtissière classique: ½ gousse de vanille",
-    "Crème pâtissière classique: 50 g de beurre",
-    "Pâte à choux: 150 g de farine tout usage",
-    "Pâte à choux: 100 g de beurre",
-    "Pâte à choux: 250 ml d'eau",
-    "Pâte à choux: 4 gros œufs",
-    "Pâte à choux: 4 g de sel",
-    "Pâte à choux: 10 g de sucre",
-    "Pâte à choux: crème fouettée (quantité non précisée)",
-    "Ganache au chocolat: 100 g de crème 35%",
-    "Ganache au chocolat: 100 g de chocolat au choix",
-    "Ganache au chocolat: 20 g de beurre"
-  ]
-},
-{
   "id": 19364,
   "livreId": 146,
   "titre": "Ravioli au homard",
@@ -8423,40 +6959,6 @@
     "sel, au goût",
     "olives, au goût",
     "aneth frais, au goût"
-  ]
-},
-{
-  "id": 19372,
-  "livreId": 146,
-  "titre": "Paupiettes d'aubergine aux tomates séchées et fromage",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Aubergine",
-  "image": "IMG_5173.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/8979/paupiettes-aubergine-tomates-sechees-fromage",
-  "ingredients": [
-    "Sauce: ½ oignon espagnol",
-    "Sauce: 1 gousse d'ail",
-    "Sauce: 60 ml (¼ tasse) d'huile d'olive",
-    "Sauce: 1 pot de 750 ml (3 tasses) de coulis de tomate (passata)",
-    "Sauce: 250 ml (1 tasse) d'eau",
-    "Sauce: sel et poivre au goût",
-    "Sauce: 45 ml (3 c. à soupe) de ciboulette",
-    "Sauce: 8 feuilles de persil plat",
-    "Sauce: 4 feuilles de basilic",
-    "Sauce: 4 feuilles de menthe",
-    "1 aubergine d'environ 450 g (1 lb)",
-    "15 ml (1 c. à soupe) de sel fin",
-    "30 ml (2 c. à soupe) de farine tout usage",
-    "125 ml (½ tasse) d'huile de tournesol",
-    "30 ml (2 c. à soupe) d'huile d'olive extra vierge",
-    "230 g (8 oz) d'épinard",
-    "10 feuilles de basilic frais, et un peu plus pour le service",
-    "10 tomates séchées",
-    "250 g (½ lb) de mozzarella fior di latte"
   ]
 },
 {
@@ -8613,30 +7115,6 @@
     "Décoration: 1 truffe noire",
     "Décoration: poudre de cacao, au goût",
     "Décoration: fleur comestible, au goût"
-  ]
-},
-{
-  "id": 19377,
-  "livreId": 146,
-  "titre": "Gyros de poulet grec épicé",
-  "page": null,
-  "categorie": "Poulet, Sandwich",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5182.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/story.php?story_fbid=pfbid05tmvXL7V2nYR7BdFDaunAgqsq6z1NU6HMWWvDgHL8n6MGWW56G6aVxo33cSXdhdnl&id=61555755746328",
-  "ingredients": [
-    "Marinade: 4 poitrines de poulet désossées et sans peau",
-    "Marinade: 3 c. à soupe d'huile d'olive",
-    "Marinade: 2 c. à soupe de jus de citron",
-    "Marinade: 2 c. à soupe de yaourt grec",
-    "Marinade: 3 gousses d'ail, hachées",
-    "Marinade: 1 c. à soupe d'origan séché",
-    "Marinade: 1 c. à café de cumin moulu",
-    "Marinade: 1 c. à café de paprika",
-    "Marinade: sel et poivre, au goût"
   ]
 },
 {
@@ -8957,52 +7435,6 @@
   ]
 },
 {
-  "id": 19388,
-  "livreId": 146,
-  "titre": "Pesto classique au basilic",
-  "page": null,
-  "categorie": "Sauce",
-  "ingredientPrincipal": "Basilic",
-  "image": "IMG_5245.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/pesto",
-  "ingredients": [
-    "1 L (4 tasses) de basilic frais, lavé et égoutté",
-    "4 gousses d'ail",
-    "125 ml (½ tasse) de pignons de pins torréfiés",
-    "125 ml (½ tasse) de parmesan râpé",
-    "170 ml (⅔ tasse) d'huile d'olive",
-    "sel et poivre"
-  ]
-},
-{
-  "id": 19389,
-  "livreId": 146,
-  "titre": "Pétoncles sauce au vin et citron",
-  "page": null,
-  "categorie": "Poisson",
-  "ingredientPrincipal": "Pétoncles",
-  "image": "IMG_5250.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://m.facebook.com/story.php?story_fbid=pfbid022tPoRy7tQSDzHZ8Cd52GjwhcsUaq7LdFTvhqvZ8SFv7NdcEmYB3kVwkQVYcv1Fswl&id=61555755746328",
-  "ingredients": [
-    "1 lb de gros pétoncles de mer",
-    "sel et poivre au goût",
-    "2 cuillères à soupe d'huile d'olive",
-    "3 cuillères à soupe de beurre",
-    "3 gousses d'ail, hachées",
-    "¼ tasse de vin blanc sec",
-    "¼ tasse de bouillon de poulet",
-    "2 cuillères à soupe de jus de citron",
-    "1 cuillère à soupe de persil frais haché",
-    "tranches de citron pour garnir"
-  ]
-},
-{
   "id": 19390,
   "livreId": 146,
   "titre": "Bruschetta aux tomates",
@@ -9022,28 +7454,6 @@
     "10 ml (2 c. à thé) d'origan séché",
     "125 ml (½ tasse) de feuilles de basilic, déchirées à la main",
     "sel et poivre fraîchement moulu, au goût"
-  ]
-},
-{
-  "id": 19391,
-  "livreId": 146,
-  "titre": "Pâte feuilletée classique",
-  "page": null,
-  "categorie": "Pain",
-  "ingredientPrincipal": "Farine",
-  "image": "IMG_5258.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/6402/ithq-pate-feuilletee",
-  "ingredients": [
-    "340 g (1¼ tasse) de beurre non salé",
-    "34 g de farine tout usage",
-    "360 g de farine tout usage",
-    "9 g (½ c. à soupe) de sel",
-    "60 g (¼ tasse) de beurre non salé",
-    "180 ml (¾ tasse) d'eau",
-    "7,5 ml (1½ c. à thé) de vinaigre blanc"
   ]
 },
 {
@@ -9256,35 +7666,6 @@
   ]
 },
 {
-  "id": 19400,
-  "livreId": 146,
-  "titre": "Gratin de haricots verts au fromage",
-  "page": null,
-  "categorie": "Legumes",
-  "ingredientPrincipal": "Haricots verts",
-  "image": "IMG_5300.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/thanksgiving-recipes/cheesy-green-bean-casserole/",
-  "ingredients": [
-    "450 g (1 lb) de haricots verts, parés et coupés en deux ou trois",
-    "115 g (4 oz) de bacon, coupé en dés",
-    "225 g (8 oz) de champignons blancs, tranchés",
-    "Sel et poivre au goût",
-    "115 g (4 oz) de jambon, coupé en dés",
-    "85 g (3 oz) de beurre",
-    "85 g (3 oz) de farine tout usage",
-    "560 ml (2 1/4 tasses) de lait entier, plus au besoin",
-    "225 g (8 oz) de fromage brie, croûte retirée et haché",
-    "115 g (4 oz) de cheddar, râpé",
-    "1,25 ml (1/4 c. à thé) de muscade fraîchement moulue",
-    "Sel et poivre, au goût",
-    "60 ml (1/4 tasse) de parmesan, râpé",
-    "60 ml (1/4 tasse) de morceaux de bacon, facultatif pour garnir"
-  ]
-},
-{
   "id": 19402,
   "livreId": 146,
   "titre": "Ravioli à la courge musquée sauce au beurre et à la sauge",
@@ -9487,33 +7868,6 @@
   ]
 },
 {
-  "id": 19417,
-  "livreId": 146,
-  "titre": "Lasagne",
-  "page": null,
-  "categorie": "Pâte",
-  "ingredientPrincipal": "Bœuf haché",
-  "image": "IMG_5376.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.facebook.com/photo.php?fbid=1141290734228589&set=a.23733489624182&type=3",
-  "ingredients": [
-    "12 nouilles à lasagne",
-    "1 lb de bœuf haché",
-    "1 pot de sauce marinara",
-    "2 tasses de fromage ricotta",
-    "2 tasses de fromage mozzarella râpé",
-    "1/2 tasse de parmesan râpé",
-    "1 œuf",
-    "1 cuillère à soupe d'huile d'olive",
-    "1/2 cuillère à café de poudre d'ail",
-    "1/2 cuillère à café d'origan séché",
-    "Sel et poivre au goût",
-    "Persil frais pour la garniture"
-  ]
-},
-{
   "id": 19421,
   "livreId": 146,
   "titre": "Salade Arc-en-Ciel de Pâtes Orzo",
@@ -9569,93 +7923,6 @@
     "4 pains hamburgers",
     "1 tasse de fromage suisse râpé",
     "Persil frais haché"
-  ]
-},
-{
-  "id": 19425,
-  "livreId": 146,
-  "titre": "Houmous à l'harissa et à la lime",
-  "page": null,
-  "categorie": "Entrée",
-  "ingredientPrincipal": "Pois chiche",
-  "image": "IMG_5411.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://ici.radio-canada.ca/mordu/recettes/8931/houmous-harissa-lime",
-  "ingredients": [
-    "750 ml (3 tasses) de pois chiche en conserve",
-    "5 ml (1 c. à thé) de bicarbonate de soude",
-    "2 gousses d'ail",
-    "250 ml (1 tasse) de tahini",
-    "125 ml (1/2 tasse) de jus de lime",
-    "40 ml (8 c. à thé) d'eau",
-    "10 ml (2 c. à thé) de pâte de harissa marocaine",
-    "5 ml (1 c. à thé) de cumin moulu",
-    "5 ml (1 c. à thé) de sel",
-    "10 ml (2 c. à thé) d'huile d'olive",
-    "Quelques-uns glaçons",
-    "Au goût graine de sésame noir",
-    "Au goût coriandre fraîche",
-    "Au goût pain plat",
-    "Au goût légumes"
-  ]
-},
-{
-  "id": 19426,
-  "livreId": 146,
-  "titre": "Gyros de poulet grec avec tzatziki au concombre",
-  "page": null,
-  "categorie": "Poulet, Sandwich",
-  "ingredientPrincipal": "Poulet",
-  "image": "IMG_5416.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://cookerycrafters.com/greek-chicken-gyros-with-cucumber-tzatziki/",
-  "ingredients": [
-    "Marinade : 680 g de hauts ou poitrines de poulet désossés, sans peau",
-    "2 c. à soupe d'huile d'olive",
-    "Jus d'un citron",
-    "3 gousses d'ail, hachées",
-    "1 c. à café d'origan séché",
-    "1 c. à café de cumin moulu",
-    "1/2 c. à café de paprika fumé",
-    "Sel et poivre au goût",
-    "250 ml de yogourt grec nature",
-    "Tzatziki : 1 concombre, râpé et pressé pour retirer l'excès d'eau",
-    "1 gousse d'ail, hachée",
-    "1 c. à soupe d'huile d'olive",
-    "1 c. à soupe d'aneth frais ou de persil, finement haché",
-    "Jus d'un demi-citron",
-    "Sel au goût",
-    "Assemblage : 4 à 6 pains pita ou galettes",
-    "250 ml de tomates cerises, coupées en deux",
-    "1 oignon rouge, tranché finement",
-    "125 ml de laitue râpée ou jeunes pousses",
-    "En option : fromage feta émietté pour garnir"
-  ]
-},
-{
-  "id": 19442,
-  "livreId": 146,
-  "titre": "Limonade maison",
-  "page": null,
-  "categorie": "Boisson",
-  "ingredientPrincipal": "Citron",
-  "image": "IMG_5484.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.zeste.ca/recettes/limonade-maison",
-  "ingredients": [
-    "Citron (quantité non précisée)",
-    "Lime (quantité non précisée)",
-    "Eau (quantité non précisée)",
-    "Sucre (quantité non précisée)",
-    "Eau pétillante (quantité non précisée)",
-    "Concombre libanais (quantité non précisée)",
-    "Menthe fraîche (quantité non précisée)"
   ]
 },
 {
@@ -9902,28 +8169,6 @@
   ]
 },
 {
-  "id": 19505,
-  "livreId": 146,
-  "titre": "Pâtes à la 'nduja",
-  "page": null,
-  "categorie": "Pâte, Recette iles turquoise",
-  "ingredientPrincipal": "Pâtes",
-  "image": "IMG_5747.png",
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://www.pastagrammar.com/post/pasta-with-nduja-recipe-the-best-spicy-pasta-you-ll-ever-try",
-  "ingredients": [
-    "sel",
-    "15 ml d'huile d'olive extra vierge",
-    "1 gousse d'ail, pelée",
-    "400 g de tomates pelées entières en conserve",
-    "100 g de 'nduja, ou au goût",
-    "200 g de pâtes fileja pour 2",
-    "fromage Pecorino Romano râpé pour la garniture"
-  ]
-},
-{
   "id": 19507,
   "livreId": 146,
   "titre": "Bol de crevettes grillées, salsa de maïs à l'avocat et sauce crémeuse",
@@ -10044,36 +8289,6 @@
     "panure - 2 1/2 c. à café de sel (7 gr)",
     "panure - 1/4 c. à café de poivre noir (0,5 gr)",
     "panure - 4 tasses d'huile végétale ou de canola"
-  ]
-},
-{
-  "id": 19523,
-  "livreId": 146,
-  "titre": "Jarret d'agneau braisé",
-  "page": null,
-  "categorie": "Agneau, Chef Jean-Pierre",
-  "ingredientPrincipal": "agneau",
-  "image": "IMG_5847.png",
-  "favori": false,
-  "note": 1,
-  "statut": "Indexé",
-  "source": "https://chefjeanpierre.com/lamb-recipes/braised-lamb-shank/",
-  "ingredients": [
-    "4 jarrets d'agneau",
-    "Sel et poivre, au goût",
-    "1 1/2 tasse de farine (pour le dragage)",
-    "2 c. à soupe d'huile d'olive à l'ail",
-    "1 gros oignon, haché",
-    "2 c. à café de romarin frais, haché",
-    "2 c. à café de thym frais, haché",
-    "12 gousses d'ail",
-    "3/4 bouteille de vin rouge (facultatif)",
-    "3 tasses de céleri, haché",
-    "2 tasses de carottes, hachées",
-    "1 boîte de 28 onces de tomates entières",
-    "1 1/2 tasse de purée de tomates",
-    "16 onces de bouillon de bœuf",
-    "2 c. à soupe de persil haché"
   ]
 },
 {
@@ -10508,34 +8723,6 @@
   "note": 0,
   "page": null,
   "statut": "Indexé"
-},
-{
-  "id": 19608,
-  "livreId": 146,
-  "titre": "Gâteau quatre-quarts au citron et graines de pavot",
-  "ingredients": [
-    "4-5 citrons moyens",
-    "1 c. à soupe de zeste de citron",
-    "1/2 c. à thé de lavande culinaire (1g)",
-    "1/2 tasse de lait entier (120 ml, tiède)",
-    "1 3/4 tasse de farine tout usage (250g)",
-    "1/4 c. à thé de sel",
-    "1 1/2 c. à thé de poudre à pâte (6g)",
-    "1 2/3 tasse de sucre granulé (379g)",
-    "1 c. à soupe de graines de pavot (12g)",
-    "1/3 tasse de jus de citron (80ml)",
-    "1/2 tasse de crème sure (120ml, température pièce)",
-    "3/4 tasse de beurre non salé (170g, presque fondu)",
-    "3 gros œufs",
-    "1 tasse de sucre glace (environ 120g)",
-    "glaçage - jus de 1 1/2 citron"
-  ],
-  "statut": "Complet",
-  "note": 3,
-  "favori": true,
-  "image": "IMG_6240.png",
-  "source": "https://preppykitchen.com/lemon-poppy-seed-pound-cake/",
-  "page": null
 },
 {
   "id": 19612,
@@ -11894,36 +10081,6 @@
     "1 gousse d'ail écrasée",
     "3 tranches de bacon pré-cuites coupées en fines lanières",
     "Quelques feuilles de persil en juliennes, pour garnir"
-  ]
-},
-{
-  "id": 20053,
-  "livreId": 146,
-  "titre": "Pâte de curry rouge maison",
-  "page": null,
-  "categorie": "Asiatique",
-  "ingredientPrincipal": "Piments séchés",
-  "image": null,
-  "favori": false,
-  "note": 0,
-  "statut": "Indexé",
-  "source": "https://christinapotvin.com/curry-panang-au-poulet/",
-  "ingredients": [
-    "2 à 15 piments séchés doux, coupés en 2, graines enlevées (selon tolérance au piquant)",
-    "1/3 tasse d'échalotes françaises hachées (1 à 2 échalotes)",
-    "2 c. à table d'ail hachée grossièrement (6-7 gousses)",
-    "3 c. à table de citronnelle hachée",
-    "1 1/2 c. à table de galanga haché",
-    "1 c. à thé de tiges de coriandre hachées",
-    "3 feuilles de lime kaffir hachées finement",
-    "1 c. à thé de zestes de lime",
-    "1 c. à thé de pâte de crevettes",
-    "1 c. à table d'arachides grillées et non salées, broyées",
-    "1 1/2 c. à thé de graines de coriandre moulues",
-    "1/4 c. à thé de poivre blanc moulu",
-    "1/2 c. à thé de sel",
-    "1/2 c. à thé de cumin moulu",
-    "1 c. à thé de paprika (optionnel, pour la couleur)"
   ]
 },
 {
