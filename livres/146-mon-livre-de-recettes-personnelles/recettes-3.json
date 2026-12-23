@@ -7380,6 +7380,58 @@
       "À l’aide d’un emporte-pièce de 7,6 cm (3 po), découper un disque rond dans chacun des morceaux de pâte. Empiler les feuilles en les recouvrant bien de fécule pour éviter qu’elles collent ensemble.",
       "Les feuilles de dumpling peuvent être gardées 3 jours au réfrigérateur. Pour une conservation plus longue, il est préférable de les congeler."
     ]
+  },
+  {
+    "id": 22569,
+    "livreId": 146,
+    "titre": "Baklavas grecs roulés aux pistaches (Saragli)",
+    "categorie": "Dessert",
+    "ingredientPrincipal": "Pistache, Pâte phyllo, Noix, Miel",
+    "image": "livres/146-mon-livre-de-recettes-personnelles/images/Baklava.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "https://www.facebook.com/reel/1196889252815012",
+    "ingredients": [
+      "Pour les rouleaux de Saragli :",
+      "500 g de pâte phyllo (environ 20 feuilles)",
+      "350 g de pistaches décortiquées, finement hachées",
+      "50 g de noix de Grenoble finement hachées (facultatif)",
+      "2 c. à soupe de sucre granulé",
+      "1 c. à thé de cannelle moulue",
+      "1/4 c. à thé de clou de girofle moulu (facultatif)",
+      "250 g de beurre non salé, fondu",
+      "Pour le sirop :",
+      "400 g de sucre granulé",
+      "300 ml d’eau",
+      "100 g de miel",
+      "2 c. à soupe de jus de citron frais",
+      "1 bande de zeste de citron",
+      "1 bâton de cannelle",
+      "2 clous de girofle entiers (facultatif)",
+      "Pour la décoration :",
+      "50 g de pistaches finement hachées",
+      "Un peu de cannelle moulue (facultatif)"
+    ],
+    "preparation": [
+      "1. Préparer la farce aux pistaches : hacher finement les pistaches au couteau ou au robot culinaire en conservant une texture légèrement grossière, sans les réduire en poudre. Les déposer dans un bol, ajouter les noix hachées, le sucre, la cannelle et le clou de girofle moulu, si utilisé. Mélanger et réserver.",
+      "2. Préparer le sirop : dans une casserole, réunir le sucre, l’eau, le miel, le jus de citron, le zeste de citron, le bâton de cannelle et les clous de girofle. Porter à légère ébullition à feu moyen en remuant jusqu’à dissolution du sucre. Réduire le feu et laisser mijoter de 8 à 10 minutes, jusqu’à obtenir une consistance légèrement sirupeuse. Retirer du feu, enlever le zeste et les épices, puis laisser refroidir complètement.",
+      "3. Préparer la pâte phyllo : préchauffer le four à 170 °C (160 °C à convection). Dérouler délicatement les feuilles sur un plan de travail propre. Couvrir les feuilles inutilisées d’un linge légèrement humide pour éviter qu’elles sèchent. Faire fondre le beurre et le laisser tiédir.",
+      "4. Superposer les feuilles : déposer une feuille de phyllo sur le plan de travail et la badigeonner légèrement de beurre fondu. Superposer une deuxième feuille et la badigeonner également. Ajouter une troisième feuille si désiré pour obtenir un rouleau plus épais. Répartir une fine couche uniforme de farce le long d’un des grands côtés, en laissant un peu d’espace aux extrémités.",
+      "5. Rouler les Saragli : placer une fine brochette en bois ou une tige à rouler le long du bord garni. Enrouler délicatement la pâte autour de la tige, uniformément et sans trop serrer. Pousser doucement les deux extrémités vers le centre pour obtenir l’aspect plissé caractéristique. Retirer délicatement la tige et déposer le rouleau dans le plat de cuisson préparé, jointure vers le bas. Répéter avec le reste de la pâte et de la farce.",
+      "6. Couper et beurrer les rouleaux : disposer les rouleaux côte à côte, bien serrés dans le plat. Badigeonner généreusement le dessus avec le beurre fondu restant, en couvrant toute la pâte exposée. À l’aide d’un couteau bien aiguisé, couper les rouleaux en portions de 4 à 5 cm.",
+      "7. Cuire : enfourner de 40 à 50 minutes, jusqu’à ce que la pâte soit bien dorée, croustillante et feuilletée. Surveiller les dernières minutes pour éviter une coloration trop rapide.",
+      "8. Ajouter le sirop : sortir les Saragli chauds du four et verser immédiatement le sirop complètement refroidi sur les rouleaux, uniformément à l’aide d’une louche. Laisser reposer à découvert au moins 4 heures, idéalement toute la nuit, afin que la pâte absorbe le sirop tout en conservant sa texture.",
+      "9. Décorer et servir : une fois le sirop absorbé, parsemer généreusement de pistaches finement hachées. Disposer les Saragli sur un plat de service et ajouter un peu de cannelle moulue si désiré. Servir à température ambiante avec du café grec ou du thé.",
+      "Conseil de Malika : garder les feuilles de phyllo inutilisées sous un linge légèrement humide, car elles sèchent rapidement.",
+      "Conseil de Malika : utiliser des pistaches fraîches de bonne qualité pour une saveur optimale et une belle couleur naturelle.",
+      "Conseil de Malika : ne pas trop garnir les rouleaux. Une couche fine et uniforme facilite le roulage et évite de déchirer la pâte.",
+      "Conseil de Malika : badigeonner chaque feuille de beurre pour obtenir un feuilletage délicat et croustillant.",
+      "Conseil de Malika : rouler délicatement sans trop serrer la pâte autour de la tige.",
+      "Conseil de Malika : verser le sirop froid sur la pâte chaude. Ce contraste de température favorise l’absorption sans trop ramollir la pâte.",
+      "Conseil de Malika : laisser reposer suffisamment longtemps, idéalement toute la nuit, pour développer les saveurs.",
+      "Conseil de Malika : laisser refroidir à découvert pour préserver le croustillant de la pâte."
+    ]
   }
 
   
