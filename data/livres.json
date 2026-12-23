@@ -166,6 +166,16 @@
   "statut": "En cours",
   "couverture": "livres/159-La-cuisine-des-saisons-de-clodine-plats-recon/images/Page-couverture.jpegPage-couverture.jpeg",
   "dossier": "159-la-cuisine-des-saisons-de-clodine-plats-recon"
+},
+  {
+  "id": 160,
+  "titre": "Ricardo - On répond à toutes vos questions !",
+  "langue": "Français",
+  "editeur": "Ricardo",
+  "nbRecettes": 0,
+  "statut": "En cours",
+  "couverture": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/page-couverture.jpeg",
+  "dossier": "160-ricardo-on-repond-a-toutes-vos-questions"
 }
   
  ]
