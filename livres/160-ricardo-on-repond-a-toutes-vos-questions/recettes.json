@@ -1,1 +1,1573 @@
-[]
+[
+  {
+    "id": 22578,
+    "livreId": 160,
+    "titre": "Biftecks de haut de surlonge, petits pois et patate douce",
+    "categorie": "Plat principal, Boeuf",
+    "ingredientPrincipal": "Boeuf, Petits pois, Patate douce",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Biftecks-de-haut-de-surlonge-petits-pois-et-patate-douce27.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Légumes :",
+      "1 gousse d’ail hachée",
+      "15 ml (1 c. à soupe) de beurre",
+      "375 ml (1 1/2 tasse) de bouillon de boeuf",
+      "15 ml (1 c. à soupe) de pâte de tomates",
+      "10 ml (2 c. à thé) de sauce Worcestershire",
+      "1 grosse patate douce pelée et coupée en dés",
+      "225 g (1 1/2 tasse) de petits pois surgelés, décongelés",
+      "Biftecks :",
+      "5 ml (1 c. à thé) d’assaisonnement au chili",
+      "2,5 ml (1/2 c. à thé) de cumin moulu",
+      "2,5 ml (1/2 c. à thé) de cassonade",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "4 biftecks de haut de surlonge de 170 g (6 oz) chacun",
+      "30 ml (2 c. à soupe) de beurre",
+      "Crème sure pour le service (facultatif)"
+    ],
+    "preparation": [
+      "1. Dorer légèrement l’ail dans le beurre. Ajouter le bouillon, la pâte de tomates, la sauce Worcestershire et la patate douce. Porter à ébullition et mijoter 8 minutes ou jusqu’à tendreté.",
+      "2. Mélanger les épices, la cassonade et le sel. Poivrer généreusement et assaisonner les biftecks des deux côtés.",
+      "3. Dans une poêle très chaude, dorer les biftecks 2 minutes de chaque côté dans le beurre; réserver.",
+      "4. Ajouter les petits pois et les biftecks aux patates douces. Cuire 2 minutes en retournant la viande ou jusqu’à cuisson désirée. Ajouter du bouillon au besoin.",
+      "5. Laisser reposer la viande 5 minutes puis trancher. Servir avec les légumes, la sauce et, si désiré, de la crème sure."
+    ]
+  },
+  {
+    "id": 22579,
+    "livreId": 160,
+    "titre": "Panini au poulet, au poivron rôti et au gouda fumé",
+    "categorie": "Sandwich, Poulet",
+    "ingredientPrincipal": "Poulet, Poivron, Gouda",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Panini-au-poulet-au-poivron-roti-et-au-gouda-fume28.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "450 g (1 lb) de hauts de cuisses de poulet désossés et sans la peau, coupés en trois",
+      "1 poivron rouge épépiné, en lanières",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "5 ml (1 c. à thé) de paprika doux",
+      "2,5 ml (1/2 c. à thé) de poudre d’ail",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "1 croûte à pizza carrée de 25 cm (10 po)",
+      "Mayonnaise, au goût",
+      "115 g (4 oz) de gouda fumé en tranches",
+      "25 g (1 tasse) de roquette"
+    ],
+    "preparation": [
+      "1. Mélanger le poulet, le poivron, le jus de citron, l’huile, les épices et le sel.",
+      "2. Dorer poulet et poivron dans une poêle striée à feu élevé 4 minutes de chaque côté. Retirer le poivron et terminer la cuisson du poulet. Réserver et nettoyer la poêle.",
+      "3. Huiler légèrement le dessus de la croûte à pizza, couper en deux rectangles, retourner et badigeonner de mayonnaise. Garnir de poulet, poivron, gouda et roquette. Refermer.",
+      "4. À feu moyen-doux, griller le sandwich 3 minutes en le pressant. Retourner à l’aide d’une assiette et griller encore 3 minutes.",
+      "5. Couper en quatre triangles."
+    ]
+  },
+  {
+    "id": 22580,
+    "livreId": 160,
+    "titre": "Tilapia poêlé, salade de maïs et de tomates cerises",
+    "categorie": "Poisson, Plat principal",
+    "ingredientPrincipal": "Tilapia, Maïs, Tomate",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Tilapia-poele-salade-de-mais-et-de-tomates-cerises30.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Salade :",
+      "225 g (1 1/2 tasse) de maïs surgelé décongelé",
+      "210 g (1 1/2 tasse) de tomates cerises en quartiers",
+      "25 g (3 c. à soupe) d’olives noires séchées, dénoyautées et hachées",
+      "2 oignons verts hachés",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de vinaigre de vin blanc",
+      "Tilapia :",
+      "675 g (1 1/2 lb) de filets de tilapia",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "1 citron en quartiers (facultatif)"
+    ],
+    "preparation": [
+      "1. Mélanger les ingrédients de la salade, saler et poivrer.",
+      "2. Dans une poêle antiadhésive à feu moyen-élevé, dorer la moitié des filets dans la moitié de l’huile 3 à 4 minutes par côté. Saler, poivrer et réserver au chaud. Nettoyer la poêle et cuire les autres filets.",
+      "3. Répartir les trois quarts de la salade dans les assiettes, déposer le poisson et garnir du reste de salade. Servir avec le citron si désiré."
+    ]
+  },
+  {
+    "id": 22581,
+    "livreId": 160,
+    "titre": "Spaghettis aux asperges et aux crevettes",
+    "categorie": "Pâtes, Fruits de mer",
+    "ingredientPrincipal": "Crevettes, Asperges, Spaghettis",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Spaghettis-aux-asperges-et-aux-crevettes31.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "450 g (1 lb) d’asperges parées",
+      "340 g (3/4 lb) de petites crevettes décortiquées (91-110)",
+      "340 g (3/4 lb) de spaghettis",
+      "1 échalote française hachée",
+      "1 gousse d’ail hachée",
+      "30 ml (2 c. à soupe) de beurre non salé",
+      "180 ml (3/4 tasse) de crème à cuisson 35 % ou 15 %",
+      "1 branche de thym (facultatif)",
+      "Zeste de 1 citron",
+      "15 ml (1 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Cuire les asperges 2 minutes dans l’eau bouillante salée, refroidir dans l’eau glacée et couper en deux sur la longueur puis en tronçons biseautés.",
+      "2. Dans la même eau, cuire les crevettes 1 minute et réserver.",
+      "3. Cuire les pâtes très al dente (environ 6 minutes).",
+      "4. Attendrir l’échalote et l’ail dans le beurre, ajouter crème et thym puis mijoter 5 minutes. Saler et poivrer, retirer le thym.",
+      "5. Réserver 250 ml d’eau de cuisson, égoutter et remettre les pâtes dans la casserole.",
+      "6. Ajouter la crème et l’eau réservée, cuire 1 minute. Incorporer les asperges, les crevettes, le zeste et le jus de citron. Réchauffer et rectifier l’assaisonnement."
+    ]
+  },
+  {
+    "id": 22582,
+    "livreId": 160,
+    "titre": "Mini-omelettes au fromage et salade crémeuse",
+    "categorie": "Déjeuner, Oeufs",
+    "ingredientPrincipal": "Oeuf, Cheddar, Cottage",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Mini-omelettes-au-fromage-et-salade-cremeuse31.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Mini-omelettes :",
+      "10 oeufs",
+      "100 g (1 tasse) de cheddar râpé",
+      "60 ml (1/4 tasse) de fromage cottage",
+      "Piment d’Espelette au goût (facultatif)",
+      "Garnitures facultatives : jambon cuit haché, brocoli cuit en petits fleurons, herbes ciselées (ciboulette, basilic, persil)",
+      "Salade :",
+      "75 ml (1/3 tasse) de crème 35 % à fouetter",
+      "15 ml (1 c. à soupe) de moutarde de Dijon",
+      "1 laitue frisée déchiquetée",
+      "4 radis finement tranchés",
+      "1 carotte finement tranchée",
+      "2 oignons verts émincés"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 190 °C (375 °F), grille au centre. Beurrer ou chemiser un moule à muffins de 12 cavités.",
+      "2. Fouetter les oeufs et les fromages, ajouter le piment au goût et saler. Répartir à raison de 60 ml par cavité.",
+      "3. Ajouter 15 ml de garniture par mini-omelette si désiré.",
+      "4. Cuire 20 minutes jusqu’à ce que les omelettes soient gonflées et dorées.",
+      "5. Fouetter la crème et la moutarde jusqu’à obtenir des pics mous. Saler et poivrer, ajouter les légumes et mélanger. Servir avec les omelettes."
+    ]
+  },
+  {
+    "id": 22583,
+    "livreId": 160,
+    "titre": "Muffins à l’avoine, aux pommes et aux carottes",
+    "categorie": "Déjeuner, Muffin",
+    "ingredientPrincipal": "Avoine, Pomme, Carotte",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Muffins-a-lavoine-aux-pommes-et-aux-carottes38.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "190 g (1 1/4 tasse) de farine tout usage non blanchie",
+      "30 ml (2 c. à soupe) de graines de chia moulues",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "5 ml (1 c. à thé) de bicarbonate de soude",
+      "5 ml (1 c. à thé) de cannelle moulue",
+      "2,5 ml (1/2 c. à thé) de gingembre moulu",
+      "160 g (3/4 tasse) de cassonade",
+      "125 ml (1/2 tasse) de yogourt végétal à l’avoine nature",
+      "75 ml (1/3 tasse) de boisson végétale à l’avoine ou de jus de pomme",
+      "75 ml (1/3 tasse) d’huile de canola",
+      "75 ml (1/3 tasse) de compote de pommes",
+      "55 g (3/4 tasse) de céréales de son de blé",
+      "180 g (1 tasse) de pomme pelée râpée",
+      "110 g (1 tasse) de carotte râpée"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F). Chemiser un moule de 12 muffins.",
+      "2. Mélanger la farine, le chia, la poudre à pâte, le bicarbonate et les épices.",
+      "3. Fouetter la cassonade, le yogourt, la boisson végétale, l’huile et la compote. Ajouter les céréales, laisser reposer 5 minutes.",
+      "4. Incorporer les ingrédients secs puis pomme et carotte sans trop mélanger. Répartir dans le moule.",
+      "5. Cuire 30 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Laisser tiédir puis refroidir sur une grille."
+    ]
+  },
+  {
+    "id": 22584,
+    "livreId": 160,
+    "titre": "Bols-smoothie aux framboises et aux amandes",
+    "categorie": "Déjeuner, Smoothie",
+    "ingredientPrincipal": "Framboise, Amande, Banane",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Bols-smoothie-aux-framboises-et-aux-amandes38.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "190 g (1 1/2 tasse) de framboises surgelées",
+      "1 banane en morceaux",
+      "125 ml (1/2 tasse) de yogourt végétal aux amandes nature ou aux fruits, et plus pour servir",
+      "60 ml (1/4 tasse) de boisson végétale aux amandes ou d’eau",
+      "30 ml (2 c. à soupe) de graines de lin, et plus pour servir",
+      "30 ml (2 c. à soupe) de graines de chanvre, et plus pour servir",
+      "15 ml (1 c. à soupe) de miel",
+      "Framboises fraîches",
+      "Amandes rôties concassées"
+    ],
+    "preparation": [
+      "1. Réduire les ingrédients en purée lisse au mélangeur et verser dans des bols.",
+      "2. Garnir de framboises, de yogourt, de graines de lin et de chanvre, puis d’amandes."
+    ]
+  },
+  {
+    "id": 22585,
+    "livreId": 160,
+    "titre": "Parfaits-déjeuner coco-mangue aux céréales de riz",
+    "categorie": "Déjeuner",
+    "ingredientPrincipal": "Mangue, Noix de coco, Riz",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Parfaits-dejeuner-coco-mangue-aux-cereales-de-riz38.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Céréales :",
+      "30 ml (2 c. à soupe) de sirop d’érable",
+      "30 g (1 tasse) de céréales de riz croquant",
+      "30 ml (2 c. à soupe) de noix de coco en flocons",
+      "Parfaits :",
+      "210 g (1 1/2 tasse) de mangue surgelée en cubes, décongelée",
+      "15 ml (1 c. à soupe) de sirop d’érable (facultatif)",
+      "375 ml (1 1/2 tasse) de yogourt végétal à la noix de coco nature non sucré",
+      "Zeste de 1 lime"
+    ],
+    "preparation": [
+      "1. Porter le sirop d’érable à ébullition dans une petite poêle antiadhésive. Ajouter les céréales et cuire à feu moyen-élevé environ 4 minutes en remuant jusqu’à ce qu’elles soient dorées. Refroidir sur une assiette et incorporer la noix de coco.",
+      "2. Répartir la mangue dans des verrines, ajouter le sirop si désiré puis le yogourt. Garnir des céréales et du zeste de lime."
+    ]
+  },
+  {
+    "id": 22586,
+    "livreId": 160,
+    "titre": "Burgers doubles végés à l’américaine",
+    "categorie": "Sandwich, Végétarien",
+    "ingredientPrincipal": "Tofu, Fromage, Pain hamburger",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Burgers-doubles-veges-a-lamericaine41.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 recette de sauce à hamburger à l’américaine (voir fiche séparée)",
+      "340 g (3/4 lb) de tofu ferme",
+      "50 g (1/3 tasse) de farine tout usage non blanchie",
+      "30 g (1/3 tasse) de chapelure panko",
+      "15 ml (1 c. à soupe) de levure alimentaire (facultatif)",
+      "15 ml (1 c. à soupe) de sauce soya",
+      "5 ml (1 c. à thé) de poudre d’ail ou d’oignon",
+      "5 ml (1 c. à thé) de paprika",
+      "1 oeuf",
+      "4 tranches de fromage orange",
+      "4 pains à hamburger au sésame, dessus coupé en deux à l’horizontale",
+      "8 tranches de cornichons",
+      "120 g (2 tasses) de laitue iceberg émincée",
+      "1 petit oignon émincé"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à gril, grille dans le tiers supérieur. Tapisser une plaque de papier d’aluminium.",
+      "2. Réduire les ingrédients des galettes sauf le fromage en purée au robot, racler les parois, saler et poivrer.",
+      "3. Façonner 8 galettes minces avec les mains huilées et déposer sur la plaque.",
+      "4. Griller environ 5 minutes en retournant à mi-cuisson. Garnir la moitié des galettes de fromage.",
+      "5. Griller les pains, côtés coupés vers le haut, 1 à 2 minutes.",
+      "6. Tartiner la base des pains de sauce, garnir de galettes sans fromage, cornichons et moitié de laitue. Ajouter la tranche centrale, sauce, galettes au fromage, reste de laitue et oignon; refermer."
+    ]
+  },
+  {
+    "id": 22587,
+    "livreId": 160,
+    "titre": "Sauce à hamburger à l’américaine",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Mayonnaise, Cornichon, Relish",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Sauce-a-hamburger-a-lamericaine41.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "180 ml (3/4 tasse) de mayonnaise",
+      "40 g (1/4 tasse) d’oignon haché",
+      "15 ml (1 c. à soupe) de relish",
+      "15 ml (1 c. à soupe) de cornichons hachés",
+      "15 ml (1 c. à soupe) de ketchup",
+      "5 ml (1 c. à thé) de cassonade",
+      "5 ml (1 c. à thé) de vinaigre blanc ou de saumure de cornichons"
+    ],
+    "preparation": [
+      "1. Mélanger tous les ingrédients, saler et poivrer. Réfrigérer jusqu’au service."
+    ]
+  },
+  {
+    "id": 22588,
+    "livreId": 160,
+    "titre": "Nouilles au boeuf épicé et au tamari",
+    "categorie": "Asiatique, Boeuf, Nouilles",
+    "ingredientPrincipal": "Boeuf, Udon, Tamari",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Nouilles-au-boeuf-epice-et-au-tamari53.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Légumes marinés :",
+      "1/2 concombre anglais finement tranché",
+      "1 petit oignon rouge finement émincé",
+      "30 ml (2 c. à soupe) de vinaigre de riz",
+      "10 ml (2 c. à thé) de sirop d’érable",
+      "Boeuf et nouilles :",
+      "450 g (1 lb) de boeuf haché maigre",
+      "1 oignon rouge émincé",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "5 ml (1 c. à thé) de coriandre moulue",
+      "2,5 ml (1/2 c. à thé) de flocons de piment broyé",
+      "2,5 ml (1/2 c. à thé) de poivre noir moulu",
+      "2,5 ml (1/2 c. à thé) de poivre de Sichuan moulu (facultatif)",
+      "4 paquets de 200 g de nouilles udon fraîches",
+      "75 ml (1/3 tasse) de sauce tamari",
+      "45 ml (3 c. à soupe) de sirop d’érable",
+      "15 ml (1 c. à soupe) de graines de sésame grillées"
+    ],
+    "preparation": [
+      "1. Mélanger les légumes à mariner, laisser macérer 10 minutes et égoutter.",
+      "2. Cuire le boeuf et l’oignon dans l’huile à feu moyen-élevé en émiettant la viande jusqu’à ce qu’elle soit dorée. Ajouter les épices et cuire 1 minute. Réserver au chaud.",
+      "3. Cuire les nouilles 3 à 4 minutes dans l’eau bouillante et égoutter.",
+      "4. Incorporer les nouilles, le tamari et le sirop d’érable au boeuf. Mélanger.",
+      "5. Servir dans des bols avec les légumes marinés et le sésame."
+    ]
+  },
+  {
+    "id": 22589,
+    "livreId": 160,
+    "titre": "Escalopes de poulet, gnocchis et kale, sauce crémeuse aux champignons",
+    "categorie": "Poulet, Pâtes",
+    "ingredientPrincipal": "Poulet, Gnocchi, Champignon, Kale",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Escalopes-de-poulet-gnocchis-et-kale-sauce-cremeuse-aux-champignons53.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "30 ml (2 c. à soupe) de beurre",
+      "2 branches de sauge",
+      "1 gousse d’ail écrasée",
+      "450 g (1 lb) d’escalopes de poulet",
+      "1 recette de sauce crémeuse aux champignons (voir fiche séparée)",
+      "2 paquets de 350 g de gnocchis frais ou sous vide",
+      "90 g (3 tasses) de chou kale, sans tiges et grossièrement haché"
+    ],
+    "preparation": [
+      "1. Faire mousser le beurre dans une grande poêle avec la sauge et l’ail. Dorer les escalopes 2 minutes de chaque côté; saler et poivrer. Réserver et retirer la sauge et l’ail.",
+      "2. Préparer la sauce crémeuse aux champignons dans la même poêle selon la fiche séparée.",
+      "3. Ajouter les gnocchis et mijoter jusqu’à épaississement de la sauce.",
+      "4. Ajouter le kale et remettre le poulet. Poursuivre la cuisson environ 2 minutes en arrosant le poulet, jusqu’à tendreté des gnocchis et cuisson du poulet. Ajouter du bouillon au besoin et rectifier l’assaisonnement."
+    ]
+  },
+  {
+    "id": 22590,
+    "livreId": 160,
+    "titre": "Sauce crémeuse aux champignons",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Champignon, Crème, Vin blanc",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Sauce-cremeuse-aux-champignons53.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "15 ml (1 c. à soupe) de beurre",
+      "225 g (1/2 lb) de champignons blancs tranchés",
+      "125 ml (1/2 tasse) de vin blanc sec",
+      "310 ml (1 1/4 tasse) de bouillon de poulet",
+      "150 ml (2/3 tasse) de crème 35 %"
+    ],
+    "preparation": [
+      "1. Dorer les champignons dans le beurre.",
+      "2. Déglacer avec le vin et réduire de moitié.",
+      "3. Ajouter le bouillon et la crème, porter à ébullition. Pour la recette de poulet et gnocchis, poursuivre la cuisson avec les gnocchis jusqu’à épaississement."
+    ]
+  },
+  {
+    "id": 22591,
+    "livreId": 160,
+    "titre": "Tortillas farcies au poulet (taquitos)",
+    "categorie": "Mexicain, Poulet",
+    "ingredientPrincipal": "Poulet, Tortilla, Fromage",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Tortillas-farcies-au-poulet-taquitos54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 recette de guacamole (voir fiche séparée)",
+      "340 g (2 tasses) de poulet cuit grossièrement haché",
+      "100 g (1 tasse) de fromage tex-mex râpé",
+      "2 oignons verts émincés",
+      "10 petites tortillas de blé souples de 15 cm (6 po)",
+      "30 ml (2 c. à soupe) d’huile de canola",
+      "Laitue iceberg émincée (facultatif)",
+      "Salsa maison ou du commerce (facultatif)",
+      "Crème sure (facultatif)"
+    ],
+    "preparation": [
+      "1. Mélanger vigoureusement le poulet, le fromage et les oignons verts pour obtenir une farce légèrement collante. Saler et poivrer.",
+      "2. Répartir environ 45 ml de farce au bas de chaque tortilla, rouler fermement et maintenir avec un cure-dent ou une brochette.",
+      "3. Chauffer l’huile dans une poêle antiadhésive à feu moyen. Dorer la moitié des tortillas 2 à 3 minutes par côté; retirer les cure-dents et dorer les autres côtés. Égoutter sur du papier absorbant. Répéter.",
+      "4. Servir avec le guacamole, la laitue, la salsa et la crème sure au goût."
+    ]
+  },
+  {
+    "id": 22592,
+    "livreId": 160,
+    "titre": "Guacamole",
+    "categorie": "Trempette, Mexicain",
+    "ingredientPrincipal": "Avocat, Lime, Jalapeno",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Guacamole54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 gros avocat mûr, pelé et dénoyauté",
+      "Jus de 1 lime",
+      "1 oignon vert haché",
+      "1/2 piment jalapeño épépiné et haché",
+      "Sel et poivre"
+    ],
+    "preparation": [
+      "1. Écraser l’avocat à la fourchette. Ajouter le jus de lime, l’oignon vert et le piment. Saler, poivrer et mélanger. Réserver."
+    ]
+  },
+  {
+    "id": 22593,
+    "livreId": 160,
+    "titre": "Salade de saumon à la rémoulade de céleri-rave et de pommes de terre",
+    "categorie": "Salade, Poisson",
+    "ingredientPrincipal": "Saumon, Céleri-rave, Pomme de terre",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Salade-de-saumon-a-la-remoulade-de-celeri-rave-et-de-pommes-de-terre54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Saumon :",
+      "30 ml (2 c. à soupe) de moutarde de Dijon",
+      "15 ml (1 c. à soupe) de sauce tamari",
+      "15 ml (1 c. à soupe) de sirop d’érable",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "450 g (1 lb) de filet de saumon frais sans peau",
+      "Rémoulade :",
+      "320 g (2 tasses) de pommes de terre non pelées, en gros dés",
+      "1 recette de sauce rémoulade (voir fiche séparée)",
+      "330 g (2 tasses) de céleri-rave pelé et râpé",
+      "Salade :",
+      "1 botte de cresson grossièrement hachée",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de vinaigre de vin blanc",
+      "3 petits cornichons surs tranchés en biseau"
+    ],
+    "preparation": [
+      "1. Mélanger moutarde, tamari, sirop d’érable et huile dans un plat de verre ou céramique. Enrober le saumon, saler et poivrer. Couvrir.",
+      "2. Cuire au micro-ondes par intervalles d’une minute (2 à 3 minutes au total) jusqu’à cuisson. Réfrigérer 1 heure, égoutter et défaire en gros morceaux.",
+      "3. Couvrir les pommes de terre d’eau froide salée, porter à ébullition et cuire environ 10 minutes. Égoutter et réfrigérer 45 minutes sur une assiette.",
+      "4. Mélanger délicatement la sauce rémoulade avec le céleri-rave et les pommes de terre.",
+      "5. Assaisonner le cresson avec l’huile et le vinaigre, saler, poivrer.",
+      "6. Répartir la salade, la rémoulade et le saumon dans des assiettes creuses. Garnir de cornichons."
+    ]
+  },
+  {
+    "id": 22594,
+    "livreId": 160,
+    "titre": "Sauce rémoulade au yogourt et aux cornichons",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Mayonnaise, Yogourt, Cornichon",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Sauce-remoulade-au-yogourt-et-aux-cornichons54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "60 ml (1/4 tasse) de mayonnaise",
+      "60 ml (1/4 tasse) de yogourt nature",
+      "15 ml (1 c. à soupe) de moutarde de Dijon",
+      "30 ml (2 c. à soupe) de petits cornichons surs finement hachés"
+    ],
+    "preparation": [
+      "1. Mélanger la mayonnaise, le yogourt, la moutarde et les cornichons. Utiliser pour assaisonner le céleri-rave et les pommes de terre."
+    ]
+  },
+  {
+    "id": 22595,
+    "livreId": 160,
+    "titre": "Gratin de morue aux herbes",
+    "categorie": "Poisson, Plat principal",
+    "ingredientPrincipal": "Morue, Persil, Aneth",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Gratin-de-morue-aux-herbes55.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "30 g (1 tasse) de feuilles de persil frisé",
+      "15 ml (1 c. à soupe) de feuilles d’aneth",
+      "1 oignon vert en tronçons",
+      "1 gousse d’ail coupée en deux",
+      "1/2 piment Fresno ou jalapeño épépiné et coupé en deux",
+      "75 ml (1/3 tasse) d’huile d’olive",
+      "675 g (1 1/2 lb) de filets de morue en pavés",
+      "40 g (1/2 tasse) de chapelure panko",
+      "Quartiers de citron"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 230 °C (450 °F), grille au centre.",
+      "2. Hacher finement les herbes, l’oignon vert, l’ail et le piment avec 60 ml d’huile. Saler et poivrer généreusement. Verser dans un plat de 28 x 20 cm, enrober les pavés de morue et les répartir dans le plat.",
+      "3. Mélanger le panko et le reste d’huile. Répartir sur le poisson en pressant légèrement.",
+      "4. Cuire environ 12 minutes jusqu’à cuisson du poisson et coloration de la chapelure. Servir avec les quartiers de citron."
+    ]
+  },
+  {
+    "id": 22596,
+    "livreId": 160,
+    "titre": "Ragoût d’épinards aux herbes et lentilles croustillantes",
+    "categorie": "Végétarien, Plat principal",
+    "ingredientPrincipal": "Épinard, Lentille, Riz",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Ragout-depinards-aux-herbes-et-lentilles-croustillantes55.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 boîte de 398 ml de lentilles rincées et égouttées",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "1 oignon en demi-rondelles",
+      "2 gousses d’ail hachées",
+      "5 ml (1 c. à thé) de curcuma moulu",
+      "1 litre (4 tasses) de bouillon de poulet ou de légumes réduit en sodium",
+      "140 g (6 tasses) de bébés épinards hachés grossièrement",
+      "35 g (1 tasse) d’aneth haché grossièrement, et plus pour servir",
+      "20 g (1/2 tasse) de persil haché grossièrement, et plus pour servir",
+      "20 g (1/2 tasse) de coriandre hachée grossièrement, et plus pour servir",
+      "10 g (1/4 tasse) de feuilles de menthe hachées grossièrement, et plus pour servir",
+      "300 g (2 tasses) de riz basmati cuit chaud",
+      "125 ml (1/2 tasse) de yogourt grec nature",
+      "Quartiers de citron"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), grille au centre.",
+      "2. Enrober les lentilles de 30 ml d’huile sur une plaque, saler et poivrer. Rôtir 15 minutes en remuant à mi-cuisson.",
+      "3. Dorer l’oignon dans le reste d’huile 5 minutes. Ajouter l’ail et le curcuma, cuire 2 minutes. Ajouter le bouillon, mijoter 10 minutes ou jusqu’à réduction du tiers.",
+      "4. Ajouter épinards et herbes, cuire 2 minutes. Assaisonner.",
+      "5. Répartir les épinards dans les assiettes, garnir de riz, lentilles, yogourt et herbes fraîches. Servir avec du citron."
+    ]
+  },
+  {
+    "id": 22597,
+    "livreId": 160,
+    "titre": "Lasagne végé au tofu et aux épinards",
+    "categorie": "Pâtes, Végétarien",
+    "ingredientPrincipal": "Tofu, Épinard, Lasagne, Ricotta",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Lasagne-vege-au-tofu-et-aux-epinards56.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 recette de sauce tomate pour lasagne (voir fiche séparée)",
+      "225 g (1/2 lb) de tofu mi-ferme épongé",
+      "1 paquet de 500 g d’épinards surgelés, décongelés et pressés",
+      "300 g de ricotta",
+      "20 g (1/4 tasse) de parmesan frais finement râpé",
+      "12 pâtes à lasagne cuites al dente",
+      "400 g (14 oz) de caciocavallo râpé",
+      "20 g (1/4 tasse) de parmesan frais finement râpé"
+    ],
+    "preparation": [
+      "1. Écraser le tofu à la fourchette, mélanger avec les épinards, la ricotta et 20 g de parmesan; saler et poivrer.",
+      "2. Préchauffer le four à 190 °C (375 °F), grille au centre.",
+      "3. Dans un plat de 33 x 23 cm, étaler 250 ml de sauce, couvrir de pâtes, de la moitié de garniture, de 250 ml de sauce et 50 g de caciocavallo. Ajouter un rang de pâtes, 500 ml de sauce et 50 g de caciocavallo. Ajouter un rang de pâtes, le reste de garniture, 250 ml de sauce et 50 g de caciocavallo. Couvrir du dernier rang de pâtes et du reste de sauce; garnir du parmesan et du reste de caciocavallo.",
+      "4. Déposer le plat sur une plaque et cuire 35 minutes. Laisser reposer 10 minutes."
+    ]
+  },
+  {
+    "id": 22598,
+    "livreId": 160,
+    "titre": "Sauce tomate pour lasagne",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Tomate, Oignon, Ail",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Sauce-tomate-pour-lasagne56.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 oignon finement haché",
+      "2 gousses d’ail hachées",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "2 bouteilles de 680 ml de coulis de tomates",
+      "250 ml (1 tasse) de bouillon de légumes",
+      "2,5 ml (1/2 c. à thé) d’origan séché",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé"
+    ],
+    "preparation": [
+      "1. Attendrir l’oignon et l’ail dans l’huile 5 minutes à feu moyen.",
+      "2. Ajouter le reste des ingrédients, porter à ébullition et mijoter 15 minutes en remuant fréquemment. Saler et poivrer."
+    ]
+  },
+  {
+    "id": 22599,
+    "livreId": 160,
+    "titre": "Filets de porc laqués à l’érable, patates douces et panais sur une plaque",
+    "categorie": "Porc, Plat principal",
+    "ingredientPrincipal": "Porc, Érable, Patate douce, Panais",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Filets-de-porc-laques-a-lerable-patates-douces-et-panais-sur-une-plaque56.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "675 g (1 1/2 lb) de petites patates douces pelées, en quartiers de 2 cm",
+      "450 g (1 lb) de panais pelés et coupés en deux ou quatre sur la longueur",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "2 filets de porc d’environ 340 g chacun, coupés en deux tronçons",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "1 recette de laque à l’érable et au miso (voir fiche séparée)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), grille au centre.",
+      "2. Enrober les légumes d’huile sur la plaque, saler, poivrer et couvrir d’un papier parchemin. Cuire 15 minutes puis retirer le papier.",
+      "3. Préparer la laque selon la fiche séparée.",
+      "4. Dorer le porc dans l’huile 2 minutes de chaque côté à feu moyen-élevé. Badigeonner de laque et déposer sur la plaque parmi les légumes. Poursuivre la cuisson au four jusqu’à cuisson sécuritaire de la viande. Laisser reposer 5 minutes.",
+      "5. Trancher le porc, servir avec les légumes et napper du reste de la laque."
+    ]
+  },
+  {
+    "id": 22600,
+    "livreId": 160,
+    "titre": "Laque à l’érable et au miso",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Érable, Miso",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Laque-a-lerable-et-au-miso56.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "60 ml (1/4 tasse) de bouillon de poulet",
+      "45 ml (3 c. à soupe) de sirop d’érable",
+      "30 ml (2 c. à soupe) de miso",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de vinaigre de cidre",
+      "5 ml (1 c. à thé) de sambal oelek"
+    ],
+    "preparation": [
+      "1. Fouetter les ingrédients dans une petite casserole. Porter à ébullition en fouettant et mijoter environ 5 minutes, jusqu’à consistance sirupeuse. Saler légèrement et poivrer."
+    ]
+  },
+  {
+    "id": 22601,
+    "livreId": 160,
+    "titre": "Carrés à l’érable et aux noisettes",
+    "categorie": "Dessert",
+    "ingredientPrincipal": "Érable, Noisette",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Carres-a-lerable-et-aux-noisettes65.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Croûte aux noisettes :",
+      "70 g (1/2 tasse) de noisettes mondées et grillées",
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "40 g (1/4 tasse) de sucre d’érable",
+      "1 ml (1/4 c. à thé) de poudre à pâte",
+      "1 pincée de sel",
+      "85 g (6 c. à soupe) de beurre non salé froid en dés",
+      "1 jaune d’oeuf",
+      "Garniture :",
+      "30 g (3 c. à soupe) de farine tout usage non blanchie",
+      "30 ml (2 c. à soupe) de fécule de maïs",
+      "310 ml (1 1/4 tasse) de sirop d’érable",
+      "180 ml (3/4 tasse) de crème 35 %",
+      "1 oeuf",
+      "Quelques noisettes coupées en deux (facultatif)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Beurrer un moule carré de 20 cm et le tapisser de papier parchemin.",
+      "2. Au robot, réduire les noisettes en poudre avec farine, sucre d’érable, poudre à pâte et sel. Ajouter le beurre, pulser puis incorporer le jaune d’oeuf. Presser la pâte au fond du moule.",
+      "3. Cuire 18 minutes ou jusqu’à légère coloration.",
+      "4. Fouetter farine et fécule, ajouter le sirop puis la crème et l’oeuf. Fouetter jusqu’à homogénéité.",
+      "5. Verser sur la croûte chaude et cuire environ 35 minutes jusqu’à prise et légère coloration. Décorer de noisettes au goût. Refroidir complètement et couper en carrés."
+    ]
+  },
+  {
+    "id": 22602,
+    "livreId": 160,
+    "titre": "Pancakes à la laitue et tzatziki",
+    "categorie": "Déjeuner, Végétarien",
+    "ingredientPrincipal": "Laitue, Pomme de terre",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pancakes-a-la-laitue-et-tzatziki67.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 recette de tzatziki (voir fiche séparée)",
+      "75 g (3 tasses) de laitue ou autre verdure émincée",
+      "15 ml (1 c. à soupe) de beurre, et plus pour la cuisson",
+      "150 g (1 tasse) de farine tout usage non blanchie",
+      "15 ml (1 c. à soupe) de poudre à pâte",
+      "5 ml (1 c. à thé) de sucre",
+      "1 ml (1/4 c. à thé) de sel",
+      "125 ml (1/2 tasse) de lait",
+      "2 oeufs",
+      "180 g (1 tasse) de pomme de terre Russet pelée et râpée"
+    ],
+    "preparation": [
+      "1. Dans une poêle à feu moyen, cuire la laitue dans le beurre 1 minute, saler légèrement, égoutter et laisser tiédir.",
+      "2. Mélanger farine, poudre à pâte, sucre et sel.",
+      "3. Fouetter le lait et les oeufs, incorporer la pomme de terre, la laitue cuite et les ingrédients secs.",
+      "4. Dans la poêle beurrée à feu moyen, verser 60 ml de pâte par pancake et étaler légèrement. Retourner lorsque des bulles se forment et terminer la cuisson jusqu’à ce que les pancakes soient dorés et cuits. Donne 10 pancakes.",
+      "5. Servir avec le tzatziki."
+    ]
+  },
+  {
+    "id": 22603,
+    "livreId": 160,
+    "titre": "Tzatziki",
+    "categorie": "Trempette, Grec",
+    "ingredientPrincipal": "Yogourt, Concombre, Menthe",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Tzatziki67.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "250 ml (1 tasse) de yogourt nature",
+      "2 concombres libanais râpés",
+      "1 gousse d’ail râpée",
+      "30 ml (2 c. à soupe) de menthe ciselée",
+      "Sel et poivre"
+    ],
+    "preparation": [
+      "1. Mélanger tous les ingrédients. Saler généreusement, poivrer et réfrigérer jusqu’au service."
+    ]
+  },
+ {
+    "id": 22604,
+    "livreId": 160,
+    "titre": "Fèves sans lard au sirop d’érable",
+    "categorie": "Végétarien, Déjeuner",
+    "ingredientPrincipal": "Haricot blanc, Sirop d’érable",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Feves-sans-lard-au-sirop-derable90.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "450 g (2 1/4 tasses) de haricots blancs secs ou de haricots Navy secs",
+      "1 oignon haché",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "1,5 litre (6 tasses) d’eau froide",
+      "125 ml (1/2 tasse) de sirop d’érable",
+      "15 ml (1 c. à soupe) de mélasse",
+      "5 ml (1 c. à thé) de moutarde de Dijon",
+      "5 ml (1 c. à thé) de sel",
+      "2,5 ml (1/2 c. à thé) de poivre moulu"
+    ],
+    "preparation": [
+      "1. Déposer les haricots dans un grand bol, couvrir d’eau froide et laisser tremper 12 heures ou toute la nuit à température ambiante. Ajouter de l’eau pour les maintenir immergés. Rincer et égoutter.",
+      "2. Préchauffer le four à 150 °C (300 °F), grille au centre.",
+      "3. Dans une cocotte à feu moyen-élevé, attendrir l’oignon dans l’huile. Ajouter les autres ingrédients et porter à ébullition. Couvrir et cuire au four 4 heures.",
+      "4. Retirer du four, remuer les haricots, remettre le couvercle et laisser reposer 15 minutes pour épaissir la sauce. Rectifier l’assaisonnement. Rendement : 4 à 6 portions. Les haricots plus vieux nécessitent davantage de cuisson."
+    ]
+  },
+  {
+    "id": 22605,
+    "livreId": 160,
+    "titre": "Tofu brouillé",
+    "categorie": "Déjeuner, Végétalien",
+    "ingredientPrincipal": "Tofu, Soya",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Tofu-brouille90.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "125 ml (1/2 tasse) de préparation crémeuse de soya pour cuisiner (de type Belsoy)",
+      "5 ml (1 c. à thé) de pâte de bouillon aux légumes",
+      "1 échalote française hachée",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "450 g (1 lb) de tofu mi-ferme égoutté et émietté",
+      "15 ml (1 c. à soupe) de levure alimentaire",
+      "2,5 ml (1/2 c. à thé) de poudre d’ail ou d’oignon",
+      "2,5 ml (1/2 c. à thé) de curcuma",
+      "0,5 ml (1/8 c. à thé) de piment de Cayenne",
+      "30 ml (2 c. à soupe) de ciboulette ciselée (facultatif)"
+    ],
+    "preparation": [
+      "1. Chauffer la préparation de soya et la pâte de bouillon dans une petite casserole à feu moyen en fouettant environ 5 minutes ou jusqu’à dissolution du bouillon. Réserver au chaud.",
+      "2. Dans une poêle antiadhésive à feu moyen, attendrir l’échalote dans l’huile 3 minutes. Ajouter le tofu, la levure alimentaire et les épices. Saler et poivrer généreusement. Cuire 6 à 8 minutes en remuant jusqu’à évaporation du liquide.",
+      "3. Incorporer la préparation de soya et cuire 1 minute en remuant jusqu’à consistance crémeuse et homogène. Rectifier l’assaisonnement et garnir de ciboulette si désiré. Rendement : 4 portions. Le bouillon en pâte peut être remplacé par la même quantité de miso. Choisir un tofu mi-ferme à texture souple."
+    ]
+  },
+  {
+    "id": 22606,
+    "livreId": 160,
+    "titre": "Cretons végétaliens",
+    "categorie": "Déjeuner, Tartinade, Végétalien",
+    "ingredientPrincipal": "Tofu, Champignon",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Cretons-vegetaliens90.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "225 g (1/2 lb) de champignons blancs coupés en quartiers",
+      "1 oignon haché",
+      "60 ml (1/4 tasse) d’huile de coco raffinée",
+      "250 ml (1 tasse) d’eau",
+      "340 g (3/4 lb) de tofu extra-ferme râpé",
+      "2 gousses d’ail hachées",
+      "30 g (1/4 tasse) de chapelure",
+      "5 ml (1 c. à thé) d’origan séché",
+      "2,5 ml (1/2 c. à thé) de poivre noir moulu",
+      "1 ml (1/4 c. à thé) de cannelle moulue",
+      "1 ml (1/4 c. à thé) de piment de la Jamaïque moulu",
+      "1 ml (1/4 c. à thé) de clou de girofle moulu",
+      "1 ml (1/4 c. à thé) de muscade moulue"
+    ],
+    "preparation": [
+      "1. Dorer les champignons et l’oignon dans 30 ml d’huile de coco dans une grande poêle antiadhésive à feu moyen-élevé. Saler, poivrer, déglacer avec 125 ml d’eau et retirer du feu.",
+      "2. Au robot culinaire, broyer finement les champignons avec la moitié du tofu (170 g). Réserver.",
+      "3. Dans la même poêle, dorer le reste du tofu avec l’ail dans le reste de l’huile en l’émiettant. Saler et poivrer, racler les sucs. Ajouter la chapelure, l’origan, les épices, la purée et le reste de l’eau. Porter à ébullition en remuant et laisser mijoter 3 minutes ou jusqu’à consistance crémeuse. Rectifier l’assaisonnement.",
+      "4. Répartir dans des ramequins ou pots hermétiques. Réfrigérer au moins 4 heures jusqu’à refroidissement complet. Rendement : 750 ml (3 tasses)."
+    ]
+  },
+  {
+    "id": 22607,
+    "livreId": 160,
+    "titre": "Jambon mijoté à l’érable",
+    "categorie": "Porc, Plat principal",
+    "ingredientPrincipal": "Jambon, Sirop d’érable",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Jambon-mijote-a-lerable93.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 jambon fumé dans l’épaule avec os d’environ 2 kg (4,4 lb)",
+      "250 ml (1 tasse) de sirop d’érable ambré",
+      "1 oignon coupé en deux",
+      "5 ml (1 c. à thé) de grains de poivre"
+    ],
+    "preparation": [
+      "1. Retirer le filet du jambon. Le déposer dans une grande casserole et couvrir d’eau froide. Porter à ébullition, laisser mijoter à feu moyen 30 minutes, retirer le jambon et jeter l’eau.",
+      "2. Remettre le jambon dans la casserole avec les autres ingrédients, couvrir d’eau froide et porter à ébullition. Couvrir et mijoter doucement environ 3 heures ou jusqu’à ce que la viande se détache facilement de l’os. Retourner à mi-cuisson et ajouter de l’eau au besoin. Laisser reposer 15 minutes hors du feu. Égoutter et réserver le bouillon.",
+      "3. Retirer la couenne, désosser et dégraisser. Disposer les morceaux dans un plat et arroser légèrement de bouillon chaud. Servir avec une purée de pommes de terre et des légumes si désiré. Rendement : 8 portions."
+    ]
+  },
+  {
+    "id": 22608,
+    "livreId": 160,
+    "titre": "La rosée",
+    "categorie": "Cocktail, Boisson",
+    "ingredientPrincipal": "Pamplemousse, Gin, Hibiscus",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/La-rosee96.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "90 ml (3 oz) de jus de pamplemousse frais",
+      "60 ml (2 oz) de jus d’aloès",
+      "45 ml (1 1/2 oz) de gin",
+      "30 ml (1 oz) de sirop simple à l’hibiscus (voir fiche séparée)",
+      "5 ml (1 c. à thé) de blanc d’œuf ou 4 à 5 gouttes d’émulsifiant végane",
+      "Glaçons",
+      "1 fin quartier de pamplemousse et quelques fleurs d’hibiscus séchées (facultatif)"
+    ],
+    "preparation": [
+      "1. Mélanger quelques secondes le jus de pamplemousse, le jus d’aloès, le gin, le sirop et le blanc d’œuf ou l’émulsifiant au mélangeur personnel. On peut aussi agiter vigoureusement dans un shaker.",
+      "2. Verser dans un grand verre rempli de glaçons. Garnir au goût d’un quartier de pamplemousse et de fleurs d’hibiscus séchées."
+    ]
+  },
+  {
+    "id": 22609,
+    "livreId": 160,
+    "titre": "Sirop simple à l’hibiscus",
+    "categorie": "Sirop, Cocktail",
+    "ingredientPrincipal": "Hibiscus, Sucre",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/La-rosee96.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "250 ml (1 tasse) d’eau",
+      "210 g (1 tasse) de sucre",
+      "25 g (1/4 tasse) de fleurs d’hibiscus séchées ou le contenu de 3 sachets de thé à l’hibiscus"
+    ],
+    "preparation": [
+      "1. Porter l’eau et le sucre à ébullition dans une petite casserole jusqu’à dissolution du sucre. Retirer du feu.",
+      "2. Ajouter les fleurs d’hibiscus et laisser infuser 15 minutes.",
+      "3. Filtrer au tamis dans un bol, laisser tiédir, couvrir et réfrigérer environ 1 heure jusqu’à refroidissement complet. Rendement : assez de sirop pour huit cocktails."
+    ]
+  },
+  {
+    "id": 22610,
+    "livreId": 160,
+    "titre": "Crêpes de sarrasin à l’eau pétillante",
+    "categorie": "Déjeuner, Crêpe",
+    "ingredientPrincipal": "Sarrasin, Pomme, Eau pétillante",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Crepes-de-sarrasin-a-leau-petillante101.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Pâte à crêpes :",
+      "150 g (1 tasse) de farine de sarrasin",
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "1 ml (1/4 c. à thé) de sel",
+      "2 œufs",
+      "500 ml (2 tasses) d’eau pétillante",
+      "30 ml (2 c. à soupe) de beurre fondu, et plus pour la cuisson",
+      "30 ml (2 c. à soupe) de sirop d’érable, et plus pour servir",
+      "Pommes caramélisées (facultatif) :",
+      "3 pommes Empire épépinées et coupées en rondelles de 1 cm (1/2 po)",
+      "45 ml (3 c. à soupe) de sirop d’érable",
+      "15 ml (1 c. à soupe) de beurre"
+    ],
+    "preparation": [
+      "1. Mélanger les farines et le sel. Ajouter les œufs, 250 ml d’eau pétillante et le beurre fondu. Fouetter jusqu’à homogénéité, puis incorporer le reste de l’eau pétillante et le sirop d’érable.",
+      "2. Chauffer une poêle antiadhésive d’environ 25 cm à feu moyen-élevé et la badigeonner de beurre.",
+      "3. Verser environ 60 ml de pâte au centre, incliner la poêle pour la répartir. Quand le bord se décolle et dore, après environ 1 minute, retourner et cuire encore 30 secondes. Répéter pour les autres crêpes.",
+      "4. Dans une autre grande poêle à feu élevé, dorer les rondelles de pommes des deux côtés dans le beurre et le sirop d’érable, la moitié à la fois.",
+      "5. Servir avec les pommes ou des petits fruits et du sirop d’érable si désiré. Rendement : 12 crêpes. La poêle doit être suffisamment chaude pour former les petits trous."
+    ]
+  },
+  {
+    "id": 22611,
+    "livreId": 160,
+    "titre": "Gaufres aux blancs d’œufs",
+    "categorie": "Déjeuner, Gaufre",
+    "ingredientPrincipal": "Blanc d’œuf, Lait de beurre, Farine",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Gaufres-aux-blancs-dufs105.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "300 g (2 tasses) de farine tout usage non blanchie",
+      "50 g (6 c. à soupe) de sucre à glacer",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "375 ml (1 1/2 tasse) de lait de beurre",
+      "60 ml (1/4 tasse) d’huile de canola",
+      "4 blancs d’œufs"
+    ],
+    "preparation": [
+      "1. Fouetter la farine, le sucre à glacer, la poudre à pâte, le bicarbonate et le sel dans un grand bol.",
+      "2. Ajouter le lait de beurre, l’huile et les blancs d’œufs, puis bien mélanger.",
+      "3. Préchauffer le gaufrier. Verser environ 125 ml de pâte à la fois, ou selon les indications du fabricant, refermer et cuire 2 à 3 minutes jusqu’à ce que la gaufre soit dorée.",
+      "4. Réserver au chaud dans un four préchauffé à 95 °C (200 °F) ou servir au fur et à mesure. Les gaufres cuites se congèlent et se réchauffent au four ou au grille-pain. Rendement : 6 gaufres. Pour remplacer le lait de beurre, ajouter 22,5 ml (1 1/2 c. à soupe) de vinaigre blanc ou de jus de citron à du lait; laisser reposer 5 minutes et remuer."
+    ]
+  },
+  {
+    "id": 22612,
+    "livreId": 160,
+    "titre": "Pain aux bananes moins sucré",
+    "categorie": "Dessert, Déjeuner, Pain",
+    "ingredientPrincipal": "Banane, Sirop d’érable, Pacane",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pain-aux-bananes-moins-sucre109.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "375 ml (1 1/2 tasse) de bananes bien mûres réduites en purée (environ 3 bananes)",
+      "125 ml (1/2 tasse) de crème sure",
+      "75 ml (1/3 tasse) de sirop d’érable",
+      "60 ml (1/4 tasse) d’huile de canola",
+      "1 œuf",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "150 g (1 tasse) de farine tout usage non blanchie",
+      "75 g (1/2 tasse) de farine de blé entier",
+      "7,5 ml (1 1/2 c. à thé) de bicarbonate de soude",
+      "2,5 ml (1/2 c. à thé) de cannelle moulue",
+      "1 ml (1/4 c. à thé) de sel",
+      "100 g (1 tasse) de pacanes (facultatif)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Beurrer un moule à pain de 23 x 13 cm de 1,5 litre et le tapisser d’une bande de papier parchemin qui dépasse sur deux côtés.",
+      "2. Mélanger les bananes, la crème sure, le sirop d’érable, l’huile, l’œuf et la vanille dans un bol.",
+      "3. Mélanger les farines, le bicarbonate, la cannelle et le sel dans un grand bol. Incorporer le mélange de bananes à la spatule jusqu’à ce que les ingrédients soient tout juste humectés. Ajouter les pacanes si désiré. Répartir dans le moule.",
+      "4. Cuire 50 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Laisser refroidir 1 heure sur une grille avant de démouler et trancher. Rendement : 8 à 10 portions."
+    ]
+  },
+  {
+    "id": 22613,
+    "livreId": 160,
+    "titre": "Pouding chômeur à l’érable moins sucré",
+    "categorie": "Dessert",
+    "ingredientPrincipal": "Érable, Poire",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pouding-chomeur-a-lerable-moins-sucre110.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 recette de sauce aux poires et à l’érable pour pouding chômeur (voir fiche séparée)",
+      "150 g (1 tasse) de farine tout usage non blanchie",
+      "7,5 ml (1 1/2 c. à thé) de poudre à pâte",
+      "1 pincée de sel",
+      "55 g (1/4 tasse) de beurre non salé ramolli",
+      "70 g (1/3 tasse) de sucre",
+      "1 œuf",
+      "75 ml (1/3 tasse) de lait",
+      "2,5 ml (1/2 c. à thé) d’extrait de vanille"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre.",
+      "2. Préparer la sauce selon la fiche séparée et la répartir dans un moule à soufflé de 2,5 litres (10 tasses).",
+      "3. Mélanger la farine, la poudre à pâte et le sel.",
+      "4. Crémer le beurre et le sucre au batteur électrique. Ajouter l’œuf et fouetter jusqu’à homogénéité. À basse vitesse, incorporer les ingrédients secs en alternant avec le lait et la vanille.",
+      "5. Déposer la pâte à la cuillère sur la sauce chaude. Placer le moule sur une plaque de cuisson.",
+      "6. Cuire 40 minutes ou jusqu’à ce qu’un cure-dents inséré au centre du gâteau ressorte propre. Laisser refroidir 15 minutes et servir tiède ou froid. Rendement : 8 à 10 portions."
+    ]
+  },
+  {
+    "id": 22614,
+    "livreId": 160,
+    "titre": "Sauce aux poires et à l’érable pour pouding chômeur",
+    "categorie": "Sauce, Dessert",
+    "ingredientPrincipal": "Poire, Sirop d’érable",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pouding-chomeur-a-lerable-moins-sucre110.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "4 poires mûres pelées, épépinées et coupées en morceaux",
+      "375 ml (1 1/2 tasse) d’eau",
+      "125 ml (1/2 tasse) de sirop d’érable",
+      "15 ml (1 c. à soupe) de fécule de maïs"
+    ],
+    "preparation": [
+      "1. Réduire tous les ingrédients en purée lisse au mélangeur.",
+      "2. Verser dans une casserole et porter à ébullition en fouettant constamment.",
+      "3. Utiliser chaude pour la recette de pouding chômeur."
+    ]
+  },
+  {
+    "id": 22615,
+    "livreId": 160,
+    "titre": "Galettes à l’avoine moins sucrées",
+    "categorie": "Dessert, Collation, Biscuit",
+    "ingredientPrincipal": "Avoine, Cassonade",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Galettes-a-lavoine-moins-sucrees113.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "250 g (2 1/2 tasses) de flocons d’avoine à cuisson rapide",
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "70 g (1/2 tasse) de raisins secs (facultatif)",
+      "7,5 ml (1 1/2 c. à thé) de cannelle moulue",
+      "5 ml (1 c. à thé) de gingembre moulu",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "1 ml (1/4 c. à thé) de sel",
+      "115 g (1/2 tasse) de beurre non salé ramolli",
+      "105 g (1/2 tasse) de cassonade",
+      "60 ml (1/4 tasse) d’huile de canola",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "1 œuf"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 190 °C (375 °F), grille au centre. Tapisser deux plaques de cuisson de papier parchemin ou de tapis de silicone.",
+      "2. Mélanger l’avoine, la farine, les raisins si désiré, les épices, le bicarbonate et le sel.",
+      "3. Crémer le beurre avec la cassonade, l’huile et la vanille au batteur électrique, ajouter l’œuf et fouetter jusqu’à homogénéité. Incorporer les ingrédients secs à basse vitesse ou à la cuillère de bois.",
+      "4. Former 12 boules de pâte, les disposer espacées sur les plaques et les aplatir à 2 cm d’épaisseur.",
+      "5. Cuire une plaque à la fois environ 10 minutes jusqu’à légère coloration. Laisser tiédir sur la plaque avant de manipuler. Rendement : 12 galettes."
+    ]
+  },
+  {
+    "id": 22616,
+    "livreId": 160,
+    "titre": "Cupcakes à la vanille moins sucrés",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Vanille, Yogourt grec",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Cupcakes-a-la-vanille-moins-sucres115.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "265 g (1 3/4 tasse) de farine tout usage non blanchie",
+      "5 ml (1 c. à thé) de bicarbonate de soude",
+      "1 ml (1/4 c. à thé) de sel",
+      "125 ml (1/2 tasse) d’huile de canola",
+      "105 g (1/2 tasse) de sucre",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "2 œufs",
+      "180 ml (3/4 tasse) de yogourt grec nature",
+      "1 recette de glaçage à la vanille au fromage à la crème et yogourt grec (voir fiche séparée)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Chemiser un moule de 12 muffins de caissettes.",
+      "2. Mélanger la farine, le bicarbonate et le sel.",
+      "3. Fouetter l’huile, le sucre et la vanille au batteur électrique. Ajouter les œufs un à un et fouetter jusqu’à homogénéité. Incorporer les ingrédients secs en alternant avec le yogourt. Répartir la pâte dans le moule.",
+      "4. Cuire 25 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Laisser refroidir complètement sur une grille environ 1 heure.",
+      "5. Préparer le glaçage selon la fiche séparée et glacer à la poche ou à la spatule. Rendement : 12 cupcakes. Les cupcakes se congèlent sans glaçage."
+    ]
+  },
+  {
+    "id": 22617,
+    "livreId": 160,
+    "titre": "Glaçage à la vanille au fromage à la crème et yogourt grec",
+    "categorie": "Glaçage, Dessert",
+    "ingredientPrincipal": "Fromage à la crème, Yogourt grec, Vanille",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Cupcakes-a-la-vanille-moins-sucres115.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 bloc de 250 g de fromage à la crème ramolli",
+      "45 g (1/3 tasse) de sucre à glacer",
+      "125 ml (1/2 tasse) de yogourt grec nature",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "Colorant alimentaire (facultatif)"
+    ],
+    "preparation": [
+      "1. Fouetter le fromage à la crème et le sucre à glacer au batteur électrique jusqu’à dissolution du sucre.",
+      "2. Incorporer le yogourt et la vanille. Ajouter quelques gouttes de colorant si désiré.",
+      "3. Utiliser une poche à pâtisserie à douille unie ou cannelée, ou une petite spatule coudée, pour glacer les cupcakes."
+    ]
+  },
+  {
+    "id": 22618,
+    "livreId": 160,
+    "titre": "Gâteau au chocolat moins sucré",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Chocolat, Amande, Cacao",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Gateau-au-chocolat-moins-sucre116.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "65 g (1/2 tasse) de poudre d’amandes",
+      "25 g (1/4 tasse) de cacao tamisé",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "2,5 ml (1/2 c. à thé) de poudre à pâte",
+      "1 ml (1/4 c. à thé) de sel",
+      "2 œufs tempérés",
+      "105 g (1/2 tasse) de sucre",
+      "60 ml (1/4 tasse) d’huile de canola",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "150 ml (2/3 tasse) de lait de beurre",
+      "1 recette de glaçage au chocolat noir et à l’érable (voir fiche séparée)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Beurrer les parois d’un moule à charnière de 20 cm et tapisser le fond de papier parchemin.",
+      "2. Mélanger la farine, la poudre d’amandes, le cacao, le bicarbonate, la poudre à pâte et le sel.",
+      "3. Fouetter les œufs, le sucre, l’huile et la vanille dans un autre bol. Incorporer les ingrédients secs en alternant avec le lait de beurre puis répartir dans le moule.",
+      "4. Cuire selon l’étape de préparation du magazine environ 40 minutes, ou jusqu’à ce qu’un cure-dents ressorte propre. L’indication de cuisson en en-tête est de 30 minutes : vérifier dès ce moment. Refroidir complètement sur une grille, puis démouler.",
+      "5. Préparer le glaçage selon la fiche séparée et le répartir sur le gâteau à l’aide d’une spatule. Rendement : 8 portions. Le gâteau se congèle sans glaçage."
+    ]
+  },
+  {
+    "id": 22619,
+    "livreId": 160,
+    "titre": "Glaçage au chocolat noir et à l’érable",
+    "categorie": "Glaçage, Dessert",
+    "ingredientPrincipal": "Chocolat noir, Sirop d’érable",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Gateau-au-chocolat-moins-sucre116.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "60 ml (1/4 tasse) d’eau",
+      "15 ml (1 c. à soupe) de sirop d’érable",
+      "85 g (3 oz) de chocolat noir 70 % haché",
+      "30 ml (2 c. à soupe) de beurre"
+    ],
+    "preparation": [
+      "1. Porter l’eau et le sirop d’érable à ébullition dans une petite casserole. Retirer du feu.",
+      "2. Ajouter le chocolat et laisser reposer 5 minutes. Fouetter jusqu’à texture lisse.",
+      "3. Incorporer le beurre puis laisser tiédir jusqu’à léger épaississement. Étaler à la spatule sur le gâteau."
+    ]
+  },
+   {
+    "id": 22620,
+    "livreId": 160,
+    "titre": "Soupe au bœuf et à l’orge à l’autocuiseur",
+    "categorie": "Soupe, Boeuf",
+    "ingredientPrincipal": "Boeuf, Orge, Tomate",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Soupe-au-boeuf-et-a-lorge-a-lautocuiseur75.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "450 g (1 lb) de jarret de bœuf avec l’os",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "2 carottes coupées en dés",
+      "2 branches de céleri coupées en dés",
+      "1 oignon haché",
+      "1 poivron jaune épépiné et coupé en dés",
+      "2 gousses d’ail hachées",
+      "1 boîte de 398 ml (14 oz) de tomates en dés",
+      "1,5 litre (6 tasses) de bouillon de poulet",
+      "100 g (1/2 tasse) d’orge perlé rincé et égoutté"
+    ],
+    "preparation": [
+      "1. Préchauffer la cuve de l’autocuiseur 2 minutes à la fonction sauté. Dorer la viande des deux côtés dans l’huile. Saler, poivrer et réserver sur une assiette.",
+      "2. Attendrir les légumes dans la cuve; ajouter de l’huile au besoin. Ajouter les autres ingrédients puis remettre la viande.",
+      "3. Fermer l’autocuiseur, sélectionner la fonction soupe et régler à 25 minutes.",
+      "4. Laisser la pression redescendre naturellement environ 15 minutes avant d’ouvrir. Retirer le jarret, effilocher la viande et la remettre dans la soupe. Jeter l’os et rectifier l’assaisonnement. Rendement : 6 portions. Se congèle."
+    ]
+  },
+  {
+    "id": 22621,
+    "livreId": 160,
+    "titre": "Pains à hamburger maison",
+    "categorie": "Pain, Boulangerie",
+    "ingredientPrincipal": "Farine, Levure, Oeuf",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pains-a-hamburger-maison77.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "2 œufs tempérés",
+      "195 ml (3/4 tasse et 1 c. à soupe) d’eau à la température ambiante",
+      "75 ml (1/3 tasse) de lait tiède",
+      "30 ml (2 c. à soupe) de sucre",
+      "7,5 ml (1 1/2 c. à thé) de levure instantanée",
+      "450 g (3 tasses) de farine tout usage non blanchie",
+      "30 ml (2 c. à soupe) de beurre non salé ramolli",
+      "5 ml (1 c. à thé) de sel",
+      "Graines de sésame au goût (facultatif)"
+    ],
+    "preparation": [
+      "1. Battre un œuf dans un bol, puis incorporer 180 ml d’eau, le lait, le sucre et la levure.",
+      "2. Au batteur sur socle muni du crochet, mélanger la farine, le beurre et le sel jusqu’à texture granuleuse. Incorporer le mélange à l’œuf et pétrir à vitesse moyenne 5 minutes ou jusqu’à ce que la pâte soit lisse. Former une boule et la déposer dans un bol propre légèrement huilé. Couvrir et laisser lever dans un endroit tiède et humide 1 h 30 ou jusqu’au double du volume.",
+      "3. Tapisser une plaque de papier parchemin ou d’un tapis de silicone.",
+      "4. Renverser la pâte sur un plan légèrement fariné, diviser en huit parts égales et façonner des boules. Les espacer sur la plaque, couvrir et laisser lever 1 heure ou jusqu’au double du volume.",
+      "5. Préchauffer le four à 190 °C (375 °F), grille au centre.",
+      "6. Battre le deuxième œuf avec les 15 ml d’eau restants. Badigeonner les boules et parsemer de sésame si désiré.",
+      "7. Cuire 20 minutes ou jusqu’à ce que les pains soient bien dorés. Laisser refroidir. Rendement : 8 pains. Ils se conservent 2 à 3 jours à température ambiante dans un contenant hermétique et se congèlent."
+    ]
+  },
+  {
+    "id": 22622,
+    "livreId": 160,
+    "titre": "Dessert étagé au fromage à la crème et aux framboises sans cuisson",
+    "categorie": "Dessert",
+    "ingredientPrincipal": "Fromage à la crème, Framboise, Biscuit au gingembre",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Dessert-etage-au-fromage-a-la-creme-et-aux-framboises-sans-cuisson78.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 bloc de 250 g de fromage à la crème ramolli",
+      "70 g (1/3 tasse) de sucre",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "60 ml (1/4 tasse) de crème 35 %",
+      "170 g (1 1/4 tasse) de framboises fraîches",
+      "18 biscuits fins au gingembre"
+    ],
+    "preparation": [
+      "1. Crémer le fromage avec le sucre et la vanille au batteur électrique. Ajouter la crème graduellement et fouetter 5 à 6 minutes jusqu’à obtention de pics fermes. Incorporer délicatement les framboises à la spatule.",
+      "2. Répartir la moitié des biscuits au fond d’un plat carré de 20 cm (8 po). Étaler la garniture au fromage et couvrir des biscuits restants. Congeler au moins 30 minutes avant de servir.",
+      "3. Rendement : 9 portions. Les restes se conservent jusqu’à 2 jours au réfrigérateur. Si le dessert a été congelé plus de 30 minutes, le tempérer avant de le servir."
+    ]
+  },
+  {
+    "id": 22623,
+    "livreId": 160,
+    "titre": "Falafels sans friteuse",
+    "categorie": "Végétarien, Moyen-Orient",
+    "ingredientPrincipal": "Pois chiche, Boulgour",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Falafels-sans-friteuse80.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 boîte de 540 ml (19 oz) de pois chiches rincés et égouttés",
+      "10 g (1/4 tasse) de persil ciselé",
+      "10 g (1/4 tasse) de coriandre ciselée",
+      "1 échalote française grossièrement hachée",
+      "1 gousse d’ail grossièrement hachée",
+      "15 ml (1 c. à soupe) de coriandre moulue",
+      "15 ml (1 c. à soupe) de cumin moulu",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "2,5 ml (1/2 c. à thé) de poudre à pâte",
+      "1 ml (1/4 c. à thé) de bicarbonate de soude",
+      "1 œuf",
+      "30 ml (2 c. à soupe) de farine de pois chiches ou de farine tout usage non blanchie",
+      "125 ml (1/2 tasse) de boulgour cuit",
+      "Sauce tahini verte au goût (voir fiche séparée)"
+    ],
+    "preparation": [
+      "1. Broyer les pois chiches au robot culinaire. Ajouter les autres ingrédients sauf la farine et le boulgour, puis mélanger jusqu’à homogénéité en raclant les parois au besoin. Transférer dans un bol et incorporer la farine et le boulgour.",
+      "2. Préchauffer le four à 220 °C (425 °F), grille au centre. Tapisser une plaque d’un tapis de silicone.",
+      "3. Former des boules de 30 ml de préparation, les déposer sur la plaque et façonner avec les mains légèrement huilées des galettes d’environ 5 cm de largeur et 2,5 cm d’épaisseur. Huiler et réfrigérer 15 minutes.",
+      "4. Cuire 20 minutes ou jusqu’à ce que les falafels soient dorés et croustillants, en les retournant à mi-cuisson.",
+      "5. Servir le jour même avec la sauce tahini verte si désiré. Rendement : 4 portions. Pour obtenir 125 ml de boulgour cuit, porter à ébullition 60 ml d’eau légèrement salée, ajouter 45 g (1/4 tasse) de boulgour fin, couvrir et laisser gonfler hors du feu 10 minutes. Égrainer à la fourchette."
+    ]
+  },
+  {
+    "id": 22624,
+    "livreId": 160,
+    "titre": "Sauce tahini verte",
+    "categorie": "Sauce, Trempette",
+    "ingredientPrincipal": "Tahini, Yogourt grec, Persil, Coriandre",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Sauce-tahini-verte80.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "10 g (1/4 tasse) de persil ciselé",
+      "10 g (1/4 tasse) de coriandre ciselée",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de tahini",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "1 petite gousse d’ail hachée",
+      "250 ml (1 tasse) de yogourt grec nature"
+    ],
+    "preparation": [
+      "1. Au mélangeur, mixer le persil, la coriandre, l’huile, le tahini, le citron, l’ail et la moitié du yogourt jusqu’à homogénéité.",
+      "2. Verser dans un bol, incorporer le reste du yogourt et saler généreusement. Rendement : 250 ml (1 tasse)."
+    ]
+  },
+  {
+    "id": 22625,
+    "livreId": 160,
+    "titre": "Bœuf braisé au cari rouge",
+    "categorie": "Asiatique, Boeuf, Plat principal",
+    "ingredientPrincipal": "Boeuf, Cari rouge, Lait de coco",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Boeuf-braise-au-cari-rouge81.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Bœuf braisé :",
+      "1 kg (2,2 lb) de rôti de palette de bœuf désossé coupé en quatre morceaux",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "1 oignon haché",
+      "2 boîtes de 398 ml (14 oz) de lait de coco léger",
+      "75 ml (1/3 tasse) de pâte de cari rouge",
+      "1 rondelle de lime",
+      "15 ml (1 c. à soupe) de sauce de poisson",
+      "15 ml (1 c. à soupe) de sucre",
+      "1 pincée de cannelle moulue",
+      "Légumes :",
+      "2 aubergines asiatiques en rondelles de 1,5 cm (3/4 po) d’épaisseur",
+      "340 g (3/4 lb) de haricots verts fins",
+      "1 poivron rouge épépiné et finement émincé",
+      "Feuilles de basilic thaï ou de coriandre (facultatif)"
+    ],
+    "preparation": [
+      "1. Dorer la viande dans l’huile à feu élevé, saler et poivrer. Ajouter l’oignon et cuire 3 minutes en remuant. Ajouter lait de coco, cari, lime, sauce de poisson, sucre et cannelle. Porter à ébullition, couvrir et mijoter à feu doux environ 2 heures ou jusqu’à ce que la viande se défasse à la fourchette. Retirer la rondelle de lime.",
+      "2. Dans une autre casserole, installer un panier vapeur au-dessus de l’eau et porter à ébullition. Y cuire les aubergines et les haricots à couvert 5 minutes ou jusqu’à tendreté.",
+      "3. Ajouter les légumes au bœuf et faire mijoter 2 minutes en remuant.",
+      "4. Servir avec le poivron cru, le basilic thaï ou la coriandre, et du riz si désiré. Rendement : 4 portions. On peut remplacer les deux boîtes de lait de coco léger par une boîte de lait de coco ordinaire et une boîte d’eau."
+    ]
+  },
+  {
+    "id": 22626,
+    "livreId": 160,
+    "titre": "Salade de brocoli, de crevettes et de betteraves",
+    "categorie": "Salade, Fruits de mer",
+    "ingredientPrincipal": "Brocoli, Crevette, Betterave",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Salade-de-brocoli-de-crevettes-et-de-betteraves81.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "140 g (2 tasses) de brocoli en petits bouquets",
+      "115 g (1/4 lb) de grosses crevettes cuites, épongées et coupées en deux sur l’épaisseur",
+      "150 g (3/4 tasse) de betteraves jaunes cuites et coupées en dés",
+      "1 concombre libanais en demi-rondelles biseautées",
+      "1 échalote française hachée",
+      "30 ml (2 c. à soupe) de graines de citrouille grillées",
+      "1 recette de vinaigrette crémeuse à l’estragon (voir fiche séparée)"
+    ],
+    "preparation": [
+      "1. Cuire le brocoli dans l’eau bouillante salée jusqu’à ce qu’il soit très al dente. Égoutter, rincer à l’eau froide et laisser égoutter pour le sécher; éponger au besoin.",
+      "2. Mélanger le brocoli avec les crevettes, les betteraves, le concombre, l’échalote et les graines de citrouille.",
+      "3. Préparer la vinaigrette selon la fiche séparée et l’ajouter à la salade en mélangeant délicatement. Rectifier l’assaisonnement. Rendement : 1 portion."
+    ]
+  },
+  {
+    "id": 22627,
+    "livreId": 160,
+    "titre": "Vinaigrette crémeuse à l’estragon",
+    "categorie": "Vinaigrette, Sauce",
+    "ingredientPrincipal": "Mayonnaise, Estragon, Vinaigre de vin blanc",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Salade-de-brocoli-de-crevettes-et-de-betteraves81.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "30 ml (2 c. à soupe) de mayonnaise",
+      "10 ml (2 c. à thé) de vinaigre de vin blanc",
+      "1 ml (1/4 c. à thé) d’estragon séché",
+      "1 pincée de sel d’ail",
+      "Poivre au goût"
+    ],
+    "preparation": [
+      "1. Dans un petit bol, fouetter tous les ingrédients. Poivrer. Ajouter à la salade de brocoli, de crevettes et de betteraves et mélanger délicatement."
+    ]
+  },
+  {
+    "id": 22628,
+    "livreId": 160,
+    "titre": "Pâte fraîche",
+    "categorie": "Pâtes, Pâte de base",
+    "ingredientPrincipal": "Farine, Oeuf",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Pate-fraiche82.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "225 g (1 1/2 tasse) de farine tout usage non blanchie",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "4 jaunes d’œufs",
+      "1 œuf entier",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) d’eau"
+    ],
+    "preparation": [
+      "1. Mélanger la farine et le sel sur un plan de travail ou dans un bol et creuser un puits.",
+      "2. Y déposer les jaunes, l’œuf entier, l’huile et l’eau. Battre à la fourchette en incorporant graduellement la farine, puis mélanger aux doigts et à la main lorsque la pâte épaissit.",
+      "3. N’incorporer que la quantité de farine nécessaire, selon l’humidité de la farine et la taille des œufs.",
+      "4. Pétrir 10 minutes jusqu’à obtenir une pâte lisse et non collante. Fariner légèrement si nécessaire.",
+      "5. Envelopper et laisser reposer 30 minutes à température ambiante. Rendement : 340 g (3/4 lb). Variante au robot : mélanger la farine, le sel, les œufs, l’huile et l’eau 30 secondes pour obtenir une pâte grumeleuse. Ajouter de la farine ou de l’eau par quantités de 15 ml au besoin, puis presser et pétrir à la main 1 minute avant de laisser reposer."
+    ]
+  },
+  {
+    "id": 22629,
+    "livreId": 160,
+    "titre": "Mezzelune à la ricotta et à la courgette",
+    "categorie": "Italien, Pâtes",
+    "ingredientPrincipal": "Ricotta, Courgette, Pâte fraîche",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Mezzelune-a-la-ricotta-et-a-la-courgette82.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "1 courgette râpée",
+      "1 gousse d’ail hachée",
+      "30 ml (2 c. à soupe) de beurre",
+      "1 contenant de 300 g de ricotta",
+      "30 ml (2 c. à soupe) de parmesan frais râpé, et plus pour servir",
+      "1 citron, pour le zeste",
+      "1 recette de pâte fraîche (voir fiche séparée)",
+      "1 boîte de 284 ml (10 oz) de bouillon de poulet concentré",
+      "Quelques feuilles de basilic au goût (facultatif)"
+    ],
+    "preparation": [
+      "1. Attendrir la courgette et l’ail à feu moyen-élevé dans la moitié du beurre pendant 5 minutes. Saler. Égoutter dans un tamis et laisser tiédir 10 minutes en pressant pour retirer l’eau.",
+      "2. Mélanger la courgette avec la ricotta, le parmesan et la moitié du zeste. Rectifier l’assaisonnement. Transférer la farce dans une poche munie d’une douille unie de 1 cm et réfrigérer.",
+      "3. Diviser la pâte en quatre rectangles. Les laminer graduellement, une portion à la fois, jusqu’à une épaisseur 7, 8 ou 9 selon la machine. Ne pas trop fariner; couvrir les feuilles pour éviter qu’elles se dessèchent.",
+      "4. Découper des disques d’environ 10 cm de diamètre. Déposer environ 10 ml de farce au centre de chacun, humidifier les bords, replier en demi-lune et sceller. Déposer sur une plaque tapissée de papier parchemin.",
+      "5. Porter le bouillon à ébullition 2 minutes. Incorporer le reste du beurre au fouet et réserver au chaud.",
+      "6. Cuire les mezzelune dans l’eau bouillante salée, la moitié à la fois, environ 2 minutes ou jusqu’à cuisson al dente. Les retirer à l’écumoire et les déposer sur une plaque huilée.",
+      "7. Répartir dans des assiettes creuses, verser le bouillon chaud, garnir de zeste, parmesan et basilic au goût. Rendement : 4 à 6 portions. Les retailles de pâte peuvent être laminées à nouveau ou servir à préparer des maltagliati."
+    ]
+  },
+  {
+    "id": 22630,
+    "livreId": 160,
+    "titre": "Magrets de canard cuits sous vide, pommes de terre confites et endives poêlées",
+    "categorie": "Canard, Sous vide, Plat principal",
+    "ingredientPrincipal": "Canard, Pomme de terre, Endive",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Magrets-de-canard-cuits-sous-vide-pommes-de-terre-confites-et-endives-poelees84.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "Pommes de terre :",
+      "675 g (1 1/2 lb) de pommes de terre à chair jaune pelées et coupées en cubes",
+      "40 g (3 c. à soupe) de beurre non salé en dés",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "1 branche de thym",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "Canard :",
+      "2 magrets de canard d’environ 400 g chacun",
+      "10 ml (2 c. à thé) de fumée liquide (facultatif)",
+      "1 recette de sauce balsamique aux raisins de Corinthe et au miel (voir fiche séparée)",
+      "2 endives effeuillées et coupées en deux sur la largeur",
+      "15 ml (1 c. à soupe) de pistaches hachées"
+    ],
+    "preparation": [
+      "1. Remplir le récipient de cuisson sous vide jusqu’au niveau requis et régler le bain à 87 °C (190 °F) pour les pommes de terre.",
+      "2. Mettre les pommes de terre, le beurre, l’huile, le thym et le sel dans un sac approprié à la cuisson sous vide. Retirer l’air, immerger et cuire 1 heure.",
+      "3. Retirer prudemment le sac avec des pinces ou des mitaines et réserver. Pour une préparation à l’avance, refroidir rapidement dans un bain glacé et réfrigérer. Le magazine indique une conservation de 3 à 4 jours au réfrigérateur.",
+      "4. Préparer les magrets en retirant l’excédent de gras pour conserver une mince couche. Quadriller celle-ci sans entailler la chair. Badigeonner la chair de fumée liquide si désiré.",
+      "5. Le magazine décrit une cuisson sous vide mi-saignante à 54 °C (129 °F) pendant 1 heure, mais ce réglage ne garantit pas l’atteinte de la température sécuritaire recommandée pour la volaille. Adapter la cuisson pour atteindre une température interne de 74 °C (165 °F), mesurée au thermomètre, conformément à Santé Canada. Mettre les magrets côte à côte dans un sac adapté, retirer l’air et immerger.",
+      "6. Retirer prudemment les magrets du sac, les déposer sur une assiette, saler et poivrer. Dorer le côté gras à feu moyen jusqu’à ce que la peau soit croustillante, en réservant le gras fondu; retourner pour dorer le côté chair. Vérifier la température interne et laisser reposer 5 minutes.",
+      "7. Préparer la sauce balsamique dans la poêle selon la fiche séparée.",
+      "8. Dans une autre grande poêle antiadhésive à feu moyen-élevé, verser le contenu du sac de pommes de terre et réduire le liquide entièrement. Dorer les pommes de terre sur toutes les faces, ajouter les endives et cuire environ 3 minutes jusqu’à tendreté et coloration. Rectifier l’assaisonnement.",
+      "9. Trancher les magrets et napper de sauce. Parsemer de pistaches et servir avec les pommes de terre et les endives. Rendement : 4 portions. Note : si un sac à glissière adapté à la cuisson est utilisé, maintenir son ouverture hors de l’eau et les aliments complètement immergés."
+    ]
+  },
+  {
+    "id": 22631,
+    "livreId": 160,
+    "titre": "Sauce balsamique aux raisins de Corinthe et au miel",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Vinaigre balsamique, Raisin de Corinthe, Miel",
+    "image": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Magrets-de-canard-cuits-sous-vide-pommes-de-terre-confites-et-endives-poelees84.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": null,
+    "ingredients": [
+      "15 ml (1 c. à soupe) de vinaigre balsamique",
+      "250 ml (1 tasse) de bouillon de poulet",
+      "30 ml (2 c. à soupe) de raisins de Corinthe",
+      "10 ml (2 c. à thé) de miel",
+      "15 ml (1 c. à soupe) de gras de canard réservé",
+      "Sel et poivre au goût"
+    ],
+    "preparation": [
+      "1. Après la cuisson des magrets, déglacer la poêle avec le vinaigre balsamique. Ajouter le bouillon, les raisins et le miel.",
+      "2. Porter à ébullition et laisser réduire la sauce aux deux tiers.",
+      "3. Incorporer le gras de canard réservé, saler et poivrer. Napper les magrets tranchés."
+    ]
+  }
+]
+
