@@ -172,11 +172,21 @@
   "titre": "Ricardo - On répond à toutes vos questions !",
   "langue": "Français",
   "editeur": "Ricardo",
-  "nbRecettes": 0,
-  "statut": "En cours",
+  "nbRecettes": 54,
+  "statut": "Complet",
   "couverture": "livres/160-ricardo-on-repond-a-toutes-vos-questions/images/Page-couverture.jpeg",
   "dossier": "160-ricardo-on-repond-a-toutes-vos-questions"
-}
+},
+  {
+  "id": 161,
+  "titre": "Ricardo - Envie de réconfort",
+  "langue": "Français",
+  "editeur": "Ricardo",
+  "nbRecettes": 0,
+  "statut": "Complet",
+  "couverture": "livres/161-ricardo-envie-de-reconfort/images/Page-couverture.jpeg",
+  "dossier": "161-ricardo-envie-de-reconfort"
+},
   
  ]
 
