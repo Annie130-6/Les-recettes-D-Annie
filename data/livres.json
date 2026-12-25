@@ -186,6 +186,16 @@
   "statut": "Complet",
   "couverture": "livres/161-ricardo-envie-de-reconfort/images/Page-couverture.jpeg",
   "dossier": "161-ricardo-envie-de-reconfort"
+},
+  {
+  "id": 162,
+  "titre": "Ricardo - Retour aux sources",
+  "langue": "Français",
+  "editeur": "Ricardo",
+  "nbRecettes": 0,
+  "statut": "En cours",
+  "couverture": "livres/162-ricardo-retour-aux-sources/images/page-couverture.jpeg",
+  "dossier": "162-ricardo-retour-aux-sources"
 }
   
  ]
