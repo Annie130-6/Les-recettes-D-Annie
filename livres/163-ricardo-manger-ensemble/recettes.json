@@ -1,1 +1,1574 @@
-[]
+[
+  {
+    "id": 5006,
+    "livreId": 163,
+    "titre": "Pilons de poulet à l’orange et à la bière",
+    "categorie": "Poulet, Barbecue",
+    "ingredientPrincipal": "Poulet, Orange, Bière",
+    "image": "livres/163-ricardo-manger-ensemble/images/Pilon-orange30.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 30",
+    "ingredients": [
+      "60 ml (1/4 tasse) de jus d’orange",
+      "60 ml (1/4 tasse) de bière blonde",
+      "60 ml (1/4 tasse) d’huile végétale",
+      "45 ml (3 c. à soupe) de vinaigre de cidre",
+      "40 g (3 c. à soupe) de cassonade",
+      "5 ml (1 c. à thé) de sel",
+      "5 ml (1 c. à thé) de coriandre moulue",
+      "2,5 ml (1/2 c. à thé) de cumin moulu",
+      "2,5 ml (1/2 c. à thé) de flocons de piment broyé",
+      "1 kg (2,2 lb) de pilons de poulet avec la peau",
+      "2 oranges, coupées en deux",
+      "30 ml (2 c. à soupe) de coriandre ciselée",
+      "Yogourt grec nature, au goût"
+    ],
+    "preparation": [
+      "1. Mélanger le jus, la bière, l’huile, le vinaigre, la cassonade, le sel et les épices. Enrober les pilons et réfrigérer 12 heures. Égoutter et jeter la marinade.",
+      "2. Préchauffer le barbecue à puissance moyenne-élevée et huiler la grille.",
+      "3. Griller le poulet environ 25 minutes jusqu’à cuisson complète en retournant régulièrement. Griller également les demi-oranges côté coupé.",
+      "4. Presser les oranges sur le poulet, garnir de coriandre et servir avec le yogourt, si désiré. Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 5007,
+    "livreId": 163,
+    "titre": "Médaillons de porc, tombée de poireau et d’épinards",
+    "categorie": "Porc",
+    "ingredientPrincipal": "Porc, Poireau, Épinard, Crème",
+    "image": "livres/163-ricardo-manger-ensemble/images/Medaillons-porc33.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 33",
+    "ingredients": [
+      "Porc :",
+      "10 ml (2 c. à thé) de graines de coriandre",
+      "2,5 ml (1/2 c. à thé) de poivre en grains",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé",
+      "1 ml (1/4 c. à thé) de sel",
+      "675 g (1 1/2 lb) de surlonge de porc en médaillons de 1,5 cm",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "Légumes :",
+      "1 blanc de poireau en rondelles",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "125 ml (1/2 tasse) de vin blanc",
+      "75 ml (1/3 tasse) de bouillon de poulet",
+      "75 ml (1/3 tasse) de crème 35 % ou 15 % à cuisson",
+      "140 g (6 tasses) de bébés épinards",
+      "15 ml (1 c. à soupe) d’aneth ciselé",
+      "1 citron, le zeste râpé finement"
+    ],
+    "preparation": [
+      "1. Moudre les épices et le sel et enrober les médaillons.",
+      "2. Dans une poêle antiadhésive à feu élevé, cuire les médaillons dans l’huile environ 3 minutes par côté ou jusqu’à cuisson désirée. Réserver et nettoyer la poêle.",
+      "3. Attendrir le poireau à feu moyen dans l’huile. Déglacer avec le vin et réduire presque à sec. Ajouter le bouillon, la crème, les épinards et le jus de cuisson du porc. Réduire jusqu’à légère épaississement. Ajouter l’aneth et le zeste, saler et poivrer.",
+      "4. Réchauffer les médaillons dans la sauce. Servir avec une purée de pommes de terre si désiré. Pour une sauce plus onctueuse, ajouter 85 g de fromage Oka sans croûte avec le bouillon. Portions : 4."
+    ]
+  },
+  {
+    "id": 5008,
+    "livreId": 163,
+    "titre": "Salade-repas à l’orge, au chou et au jambon",
+    "categorie": "Salade, Jambon, Orge",
+    "ingredientPrincipal": "Orge, Chou rouge, Jambon, Betterave",
+    "image": "livres/163-ricardo-manger-ensemble/images/Salade-repas-orge33.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 33",
+    "ingredients": [
+      "Vinaigrette :",
+      "60 ml (1/4 tasse) de mayonnaise",
+      "30 ml (2 c. à soupe) de moutarde de Dijon",
+      "15 ml (1 c. à soupe) de vinaigre de cidre",
+      "15 ml (1 c. à soupe) de sirop d’érable",
+      "Salade :",
+      "400 g (5 tasses) de chou rouge en tranches de 1,5 cm",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "750 ml (3 tasses) d’orge perlé cuit",
+      "300 g (2 tasses) de betteraves rouges cuites en fins quartiers",
+      "1 laitue Boston, feuilles déchirées",
+      "85 g (3 oz) de jambon blanc en tranches, déchirées",
+      "175 g (1 tasse) de raisins rouges coupés en deux",
+      "2 oignons verts hachés"
+    ],
+    "preparation": [
+      "1. Fouetter les ingrédients de la vinaigrette, poivrer et réfrigérer.",
+      "2. Préchauffer le four à 220 °C (425 °F). Sur une plaque tapissée de parchemin, enrober le chou d’huile, saler et poivrer. Cuire 25 minutes ou jusqu’à tendreté et laisser tiédir.",
+      "3. Mélanger l’orge avec le tiers de la vinaigrette. Déposer sur un plat et répartir le reste des ingrédients. Napper de la vinaigrette restante. Portions : 6. Pour obtenir 750 ml d’orge cuit, cuire 150 g (3/4 tasse) d’orge cru environ 40 minutes dans l’eau bouillante salée."
+    ]
+  },
+  {
+    "id": 5009,
+    "livreId": 163,
+    "titre": "Sandwichs de tofu grillé",
+    "categorie": "Sandwich, Tofu, Barbecue",
+    "ingredientPrincipal": "Tofu, Chipotle, Radis, Tomate",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sandwichs-tofu34.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 34",
+    "ingredients": [
+      "Tofu :",
+      "3 piments chipotle en sauce adobo, hachés",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de miel",
+      "1 lime, le zeste râpé finement",
+      "15 ml (1 c. à soupe) de jus de lime",
+      "450 g (1 lb) de tofu ferme en 8 tranches",
+      "Garniture :",
+      "180 g (3 tasses) de laitue iceberg émincée",
+      "8 radis râpés",
+      "2 oignons verts hachés",
+      "10 g (1/4 tasse) de coriandre ciselée",
+      "60 ml (1/4 tasse) de mayonnaise",
+      "15 ml (1 c. à soupe) de jus de lime",
+      "4 pains plats à hamburger ou autres",
+      "1 tomate en 4 tranches"
+    ],
+    "preparation": [
+      "1. Mélanger les piments, l’huile, le miel, le zeste et le jus de lime. Enrober le tofu et laisser mariner 15 minutes. Égoutter le tofu et réserver la marinade.",
+      "2. Préchauffer le barbecue à puissance élevée, huiler la grille et griller le tofu 2 minutes de chaque côté. Griller les pains si désiré.",
+      "3. Mélanger la laitue, les radis, les oignons, la coriandre, la mayonnaise, le jus de lime et la marinade restante. Saler et poivrer.",
+      "4. Garnir les pains de tofu, de salade et de tomate. Servir avec le reste de salade. Portions : 4."
+    ]
+  },
+  {
+    "id": 5010,
+    "livreId": 163,
+    "titre": "Pâtes aux petits pois et au saumon",
+    "categorie": "Pâtes, Poisson, Saumon",
+    "ingredientPrincipal": "Pâtes, Petits pois, Saumon",
+    "image": "livres/163-ricardo-manger-ensemble/images/Pates-pois34.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 34",
+    "ingredients": [
+      "340 g (3/4 lb) de petites coquilles",
+      "12 oignons verts émincés",
+      "30 ml (2 c. à soupe) de beurre",
+      "115 g (1/4 lb) de pois sucrés parés",
+      "300 g (2 tasses) de petits pois surgelés",
+      "125 ml (1/2 tasse) de crème 35 % ou 15 % à cuisson",
+      "125 ml (1/2 tasse) de bouillon de poulet",
+      "450 g (1 lb) de filet de saumon sans peau",
+      "30 ml (2 c. à soupe) d’huile d’olive"
+    ],
+    "preparation": [
+      "1. Cuire les pâtes al dente dans l’eau bouillante salée. Réserver 125 ml d’eau de cuisson, égoutter et huiler légèrement.",
+      "2. Attendrir les oignons verts dans le beurre à feu moyen-élevé. Ajouter les pois sucrés et cuire 2 minutes, puis les petits pois, la crème et le bouillon. Mijoter 3 minutes. Ajouter les pâtes et cuire jusqu’à absorption partielle de la sauce. Saler et poivrer.",
+      "3. Enrober le saumon d’huile dans un plat en verre, saler et poivrer. Couvrir d’une pellicule adaptée au micro-ondes et cuire 1 à 2 minutes selon la puissance ou jusqu’à cuisson complète. Défaire en flocons.",
+      "4. Répartir les pâtes dans les assiettes et garnir de saumon. Portions : 4."
+    ]
+  },
+  {
+    "id": 5011,
+    "livreId": 163,
+    "titre": "Trempette aux épinards et à la crème sure",
+    "categorie": "Trempette",
+    "ingredientPrincipal": "Épinard, Fromage à la crème, Crème sure",
+    "image": "livres/163-ricardo-manger-ensemble/images/Trempette-epinarda58.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 58",
+    "ingredients": [
+      "1 oignon haché",
+      "1 gousse d’ail hachée",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "100 g (4 tasses) de bébés épinards hachés",
+      "125 g (4 oz) de fromage à la crème ramolli",
+      "125 ml (1/2 tasse) de crème sure"
+    ],
+    "preparation": [
+      "1. Attendrir l’oignon et l’ail dans l’huile à feu moyen-élevé. Ajouter les épinards et cuire 30 secondes ou jusqu’à ce qu’ils tombent. Saler, poivrer, éponger et laisser tiédir.",
+      "2. Mélanger le fromage à la crème et la crème sure, incorporer les épinards et rectifier l’assaisonnement. Couvrir et réfrigérer 1 heure.",
+      "3. Servir avec crudités ou craquelins. Rendement : 375 ml (1 1/2 tasse)."
+    ]
+  },
+  {
+    "id": 5012,
+    "livreId": 163,
+    "titre": "Slush au citron",
+    "categorie": "Boisson, Granité",
+    "ingredientPrincipal": "Citron, Sucre",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 58",
+    "ingredients": [
+      "1 citron",
+      "750 ml (3 tasses) d’eau",
+      "210 g (1 tasse) de sucre",
+      "250 ml (1 tasse) de jus de citron"
+    ],
+    "preparation": [
+      "1. Prélever et hacher finement le zeste de la moitié du citron.",
+      "2. Faire bouillir 250 ml d’eau avec le sucre et le zeste jusqu’à dissolution. Verser dans un bol, ajouter le reste de l’eau et le jus de citron. Couvrir et réfrigérer 4 heures.",
+      "3. Turbiner le sirop froid en sorbetière environ 20 minutes jusqu’à consistance de granité.",
+      "4. Servir avec une grosse paille. Rendement : 1 litre (4 tasses)."
+    ]
+  },
+  {
+    "id": 5013,
+    "livreId": 163,
+    "titre": "Eau rhubarbe-fraises",
+    "categorie": "Boisson, Eau aromatisée",
+    "ingredientPrincipal": "Rhubarbe, Fraise",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 58",
+    "ingredients": [
+      "2 tiges de rhubarbe coupées en 2 tronçons",
+      "140 g (1 tasse) de fraises coupées en deux",
+      "1,5 litre (6 tasses) d’eau froide",
+      "Glaçons"
+    ],
+    "preparation": [
+      "1. À l’économe, prélever de longs rubans de rhubarbe. Les déposer dans un pichet.",
+      "2. Ajouter les fraises et l’eau. Réfrigérer 1 heure, ajouter des glaçons et servir dans les 24 heures. Rendement : 2 litres (8 tasses)."
+    ]
+  },
+  {
+    "id": 5014,
+    "livreId": 163,
+    "titre": "Thé glacé à l’ananas et à la fleur de sureau",
+    "categorie": "Boisson, Thé glacé",
+    "ingredientPrincipal": "Thé, Ananas, Fleur de sureau",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 58",
+    "ingredients": [
+      "1,5 litre (6 tasses) d’eau",
+      "3 sachets de thé Orange Pekoe",
+      "60 ml (1/4 tasse) de sirop de canne",
+      "60 ml (1/4 tasse) de sirop de fleur de sureau",
+      "60 ml (1/4 tasse) de jus de citron",
+      "180 g (1 tasse) d’ananas en petits morceaux",
+      "Glaçons"
+    ],
+    "preparation": [
+      "1. Porter 500 ml d’eau à ébullition. Hors du feu, infuser le thé 5 minutes et retirer les sachets sans trop presser.",
+      "2. Verser dans un pichet avec le reste des ingrédients sauf les glaçons. Réfrigérer 12 heures ou une nuit. Servir avec des glaçons. Rendement : 2 litres (8 tasses)."
+    ]
+  },
+  {
+    "id": 5015,
+    "livreId": 163,
+    "titre": "Saumon fumé",
+    "categorie": "Poisson, Saumon, Barbecue",
+    "ingredientPrincipal": "Saumon, Fumée liquide",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 59 (publicité)",
+    "ingredients": [
+      "1 filet de saumon (environ 1 kg/2 lb)",
+      "1 c. à table de cassonade",
+      "2 c. à thé de sel",
+      "1/2 c. à thé de poivre",
+      "1 à 2 c. à table de fumée liquide Encore Woodland",
+      "Quartiers de citron pour garnir"
+    ],
+    "preparation": [
+      "1. Déposer le saumon peau vers le bas. Saupoudrer de cassonade, saler et poivrer, arroser de fumée liquide. Couvrir et réfrigérer de 4 à 8 heures.",
+      "2. Égoutter et jeter la marinade.",
+      "3. Chauffer et huiler le barbecue. Griller à feu vif en commençant peau vers le haut 5 à 7 minutes, retourner et cuire jusqu’à ce que la chair s’effeuille facilement, environ 5 à 7 minutes.",
+      "4. Garnir de citron et servir avec une salade d’épinards. Portions : 4."
+    ]
+  },
+  {
+    "id": 5016,
+    "livreId": 163,
+    "titre": "Hot-dogs au chili à partager",
+    "categorie": "Hot-dog, Saucisse, Bœuf",
+    "ingredientPrincipal": "Merguez, Bœuf haché, Cheddar, Haricot rouge",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 60",
+    "ingredients": [
+      "Chili :",
+      "450 g (1 lb) de bœuf haché",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "1 oignon haché",
+      "1 gousse d’ail hachée",
+      "30 ml (2 c. à soupe) d’assaisonnement au chili",
+      "5 ml (1 c. à thé) de cumin moulu",
+      "1 boîte de 398 ml (14 oz) de tomates en dés",
+      "1 boîte de 398 ml (14 oz) de haricots rouges, rincés et égouttés",
+      "250 ml (1 tasse) de bouillon de poulet",
+      "150 g (1 tasse) de maïs surgelé, décongelé",
+      "Sauce au fromage :",
+      "300 g (3 tasses) de cheddar orange fort râpé",
+      "15 ml (1 c. à soupe) de fécule de maïs",
+      "5 ml (1 c. à thé) d’assaisonnement au chili",
+      "1 boîte de 354 ml de lait évaporé",
+      "15 ml (1 c. à soupe) de sambal oelek",
+      "Hot-dogs :",
+      "12 saucisses merguez cuites et chaudes",
+      "2 pains baguettes tendres",
+      "3 oignons verts émincés"
+    ],
+    "preparation": [
+      "1. Dorer la viande dans l’huile en l’émiettant. Ajouter l’oignon et l’ail, puis les autres ingrédients du chili. Saler, poivrer et mijoter 20 minutes jusqu’à épaississement. Garder chaud.",
+      "2. Dans une casserole hors du feu, mélanger le cheddar avec la fécule et l’assaisonnement. Ajouter le lait évaporé et le sambal. Porter à ébullition à feu moyen en fouettant et raclant, jusqu’à épaississement, environ 10 minutes.",
+      "3. Ouvrir les baguettes sans les séparer, puis les réchauffer. Répartir le quart de la sauce dans chaque baguette, disposer les merguez en les chevauchant, ajouter le chili et le reste de la sauce. Parsemer d’oignons verts, fermer et couper en tronçons. Portions : 16."
+    ]
+  },
+  {
+    "id": 5017,
+    "livreId": 163,
+    "titre": "Salade de macaronis froids jambon-moutarde",
+    "categorie": "Salade, Pâtes, Jambon",
+    "ingredientPrincipal": "Macaroni, Jambon, Moutarde",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 60",
+    "ingredients": [
+      "450 g (1 lb) de macaronis",
+      "180 ml (3/4 tasse) de mayonnaise",
+      "30 ml (2 c. à soupe) de moutarde de Dijon",
+      "1 citron, le zeste râpé",
+      "5 ml (1 c. à thé) de jus de citron",
+      "2,5 ml (1/2 c. à thé) de sucre",
+      "350 g (2 tasses) de jambon blanc en dés",
+      "2 branches de céleri avec les feuilles, émincées",
+      "10 g (1/4 tasse) de persil plat ciselé"
+    ],
+    "preparation": [
+      "1. Cuire les macaronis al dente dans l’eau bouillante salée. Égoutter, huiler et laisser tiédir.",
+      "2. Fouetter la mayonnaise, la moutarde, le zeste, le jus de citron et le sucre.",
+      "3. Ajouter les pâtes, le jambon, le céleri et le persil. Saler, poivrer et mélanger. Portions : 8."
+    ]
+  },
+  {
+    "id": 5018,
+    "livreId": 163,
+    "titre": "Pizza antipasti",
+    "categorie": "Pizza, Fromage, Végétarien",
+    "ingredientPrincipal": "Bocconcini, Artichaut, Tomate",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 60",
+    "ingredients": [
+      "1 contenant de 200 g de bocconcinis en perles, égouttés",
+      "30 ml (2 c. à soupe) de persil ciselé",
+      "30 ml (2 c. à soupe) de basilic ciselé",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "1 boîte de 170 ml d’artichauts marinés dans l’huile, égouttés et en fins quartiers",
+      "280 g (2 tasses) de tomates cerises coupées en deux",
+      "1/2 citron, le zeste finement râpé",
+      "1 pizza froide aux tomates du commerce de 43 x 30 cm (17 x 12 po)"
+    ],
+    "preparation": [
+      "1. Mélanger les bocconcinis, les herbes et 30 ml d’huile. Saler et poivrer.",
+      "2. Mélanger les artichauts, les tomates, le zeste et le reste d’huile. Saler et poivrer.",
+      "3. Déposer la pizza sur une planche et garnir des deux mélanges. Portions : 8 à 10."
+    ]
+  },
+  {
+    "id": 5019,
+    "livreId": 163,
+    "titre": "Pitas aux boulettes de dinde",
+    "categorie": "Dinde, Sandwich",
+    "ingredientPrincipal": "Dinde hachée, Pita, Tahini, Carotte",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 62",
+    "ingredients": [
+      "Boulettes :",
+      "1 tranche de pain sans croûte en petits dés",
+      "30 ml (2 c. à soupe) de lait",
+      "675 g (1 1/2 lb) de dinde hachée",
+      "1 œuf",
+      "1 gousse d’ail finement hachée",
+      "10 g (1/4 tasse) de menthe ciselée",
+      "15 ml (1 c. à soupe) d’harissa",
+      "2,5 ml (1/2 c. à thé) de coriandre moulue",
+      "2,5 ml (1/2 c. à thé) de cumin moulu",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "45 ml (3 c. à soupe) d’huile végétale",
+      "Pitas :",
+      "3 pitas de 15 cm (6 po)",
+      "1 recette de sauce yogourt-tahini (p. 62)",
+      "1 recette de salade de carottes et de radis (p. 62)"
+    ],
+    "preparation": [
+      "1. Imbiber le pain de lait 5 minutes. Ajouter les autres ingrédients des boulettes sauf l’huile, mélanger.",
+      "2. Façonner les boulettes avec environ 15 ml de mélange chacune, les mains légèrement huilées.",
+      "3. Cuire les boulettes en deux fois dans une poêle à feu moyen dans l’huile, en remuant jusqu’à ce qu’elles soient dorées et bien cuites.",
+      "4. Couper et ouvrir les pitas. Ajouter la sauce yogourt-tahini, les boulettes, la salade de carottes et de radis et le reste de sauce. Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 5020,
+    "livreId": 163,
+    "titre": "Salade de carottes et de radis",
+    "categorie": "Salade, Accompagnement",
+    "ingredientPrincipal": "Carotte, Radis, Menthe",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 62",
+    "ingredients": [
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de jus de citron",
+      "5 ml (1 c. à thé) de miel",
+      "4 grosses carottes en fine julienne",
+      "10 radis finement émincés",
+      "15 ml (1 c. à soupe) de menthe ciselée"
+    ],
+    "preparation": [
+      "1. Fouetter l’huile, le jus de citron et le miel. Incorporer les légumes et la menthe, saler et poivrer. Laisser macérer 15 minutes avant de servir. Rendement : 500 ml (2 tasses)."
+    ]
+  },
+  {
+    "id": 5021,
+    "livreId": 163,
+    "titre": "Sauce yogourt-tahini",
+    "categorie": "Sauce",
+    "ingredientPrincipal": "Yogourt, Tahini, Menthe",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 62",
+    "ingredients": [
+      "250 ml (1 tasse) de yogourt grec nature",
+      "30 ml (2 c. à soupe) de tahini",
+      "15 ml (1 c. à soupe) de menthe ciselée",
+      "15 ml (1 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Mélanger tous les ingrédients. Saler et poivrer. Rendement : 250 ml (1 tasse)."
+    ]
+  },
+  {
+    "id": 5022,
+    "livreId": 163,
+    "titre": "Biftecks d’aloyau de veau de grain du Québec aux herbes fraîches",
+    "categorie": "Veau, Barbecue",
+    "ingredientPrincipal": "Veau, Herbes, Vinaigre balsamique",
+    "image": "livres/163-ricardo-manger-ensemble/images/Veau-herbes63.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 63 (publicité)",
+    "ingredients": [
+      "4 biftecks d’aloyau ou côtelettes de longe de veau de grain du Québec de 300 g (2/3 lb) chacun",
+      "Marinade :",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "30 ml (2 c. à soupe) de vinaigre balsamique",
+      "30 ml (2 c. à soupe) de ciboulette ciselée",
+      "15 ml (1 c. à soupe) de basilic haché",
+      "5 ml (1 c. à thé) d’estragon haché"
+    ],
+    "preparation": [
+      "1. Mélanger la marinade et y déposer les biftecks. Réfrigérer 1 heure.",
+      "2. Préchauffer le barbecue à intensité maximale et marquer les biftecks sur tous les côtés.",
+      "3. Poursuivre la cuisson sur la grille du haut ou à intensité réduite jusqu’à 64 °C (147 °F) au cœur, selon la recette.",
+      "4. Couvrir légèrement de papier d’aluminium et laisser reposer jusqu’à 66 °C (150 °F). Servir avec légumes de saison et salade. Portions : 4."
+    ]
+  },
+  {
+    "id": 5023,
+    "livreId": 163,
+    "titre": "Biscuits à la meringue au chocolat",
+    "categorie": "Dessert, Biscuit, Chocolat",
+    "ingredientPrincipal": "Blanc d’œuf, Chocolat, Cacao",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 64",
+    "ingredients": [
+      "3 blancs d’œufs",
+      "260 g (2 tasses) de sucre à glacer",
+      "50 g (1/2 tasse) de cacao",
+      "170 g (6 oz) de chocolat noir haché"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Tapisser deux plaques de silicone ou parchemin.",
+      "2. Fouetter les blancs jusqu’à pics mous, incorporer progressivement la moitié du sucre (130 g) jusqu’à pics fermes.",
+      "3. Tamiser le cacao et le reste du sucre sur la meringue, ajouter le chocolat et mélanger. Reposer 10 minutes.",
+      "4. Former des biscuits avec une cuillère à crème glacée de 15 ml en les espaçant.",
+      "5. Cuire une plaque à la fois 8 minutes, jusqu’à ce que les biscuits craquent, soient croustillants au pourtour et tendres au centre. Refroidir sur la plaque. Rendement : 3 douzaines. Pour des sandwichs glacés, garnir de 45 ml de crème glacée entre deux biscuits."
+    ]
+  },
+  {
+    "id": 5024,
+    "livreId": 163,
+    "titre": "Gâteau à la vanille dans une plaque et garniture aux framboises",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Vanille, Framboise, Crème",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 64",
+    "ingredients": [
+      "Gâteau :",
+      "150 g (1 tasse) de farine tout usage non blanchie",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "1 ml (1/4 c. à thé) de sel",
+      "6 œufs",
+      "160 g (3/4 tasse) de sucre, et plus pour saupoudrer",
+      "Coulis :",
+      "1 sac de 500 g de framboises surgelées décongelées",
+      "70 g (1/3 tasse) de sucre",
+      "Garniture :",
+      "430 ml (1 3/4 tasse) de crème 35 %",
+      "55 g (1/4 tasse) de sucre, et plus pour le service",
+      "1/2 gousse de vanille fendue et grattée",
+      "540 g (4 tasses) de framboises fraîches"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F). Tapisser une plaque à rebords de 43 x 30 cm de parchemin en le laissant dépasser de deux côtés; beurrer papier et côtés nus.",
+      "2. Mélanger farine, poudre à pâte et sel. Fouetter les œufs avec le sucre environ 10 minutes jusqu’à ce que le volume triple et que le mélange forme un ruban. Tamiser les ingrédients secs dessus et incorporer en pliant. Étaler la pâte.",
+      "3. Cuire 15 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Saupoudrer de sucre et laisser refroidir environ 1 heure.",
+      "4. Réduire les framboises du coulis et le sucre en purée, passer au tamis.",
+      "5. Fouetter la crème, le sucre et la vanille jusqu’à pics fermes.",
+      "6. Saupoudrer une planche de 15 ml de sucre, renverser le gâteau et retirer le papier. Étaler les trois quarts du coulis, la crème chantilly, les framboises fraîches et le reste du coulis. Portions : 16."
+    ]
+  },
+  {
+    "id": 5025,
+    "livreId": 163,
+    "titre": "Endives au yogourt et aux pacanes",
+    "categorie": "Entrée, Amuse-gueule, Collation",
+    "ingredientPrincipal": "Endive, Yogourt, Pacane, Cheddar",
+    "image": "livres/163-ricardo-manger-ensemble/images/Endives-pacanes68.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 68",
+    "ingredients": [
+      "60 ml (1/4 tasse) de yogourt grec nature",
+      "25 g (1/4 tasse) de cheddar fort râpé",
+      "15 ml (1 c. à soupe) de pacanes grillées hachées",
+      "2,5 ml (1/2 c. à thé) de miel",
+      "8 feuilles d’endive (1 endive)",
+      "4 raisins verts en rondelles",
+      "15 ml (1 c. à soupe) d’aneth frais"
+    ],
+    "preparation": [
+      "1. Mélanger le yogourt, le fromage, les pacanes et le miel.",
+      "2. Répartir dans les feuilles d’endive, garnir de raisins et d’aneth. Portions : 2."
+    ]
+  },
+  {
+    "id": 5026,
+    "livreId": 163,
+    "titre": "Bocconcinis et tomates soya-sésame",
+    "categorie": "Entrée, Amuse-gueule, Brochette",
+    "ingredientPrincipal": "Bocconcini, Tomate, Sauce soya, Sésame",
+    "image": "livres/163-ricardo-manger-ensemble/images/Bocconcinis-tomates69.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 69",
+    "ingredients": [
+      "30 ml (2 c. à soupe) de sauce soya",
+      "30 ml (2 c. à soupe) de cassonade",
+      "8 bocconcinis cocktail",
+      "8 tomates cerises",
+      "1 ml (1/4 c. à thé) de graines de sésame grillées"
+    ],
+    "preparation": [
+      "1. Faire réduire de moitié la sauce soya et la cassonade dans une petite casserole à feu moyen, 1 à 2 minutes, jusqu’à texture légèrement sirupeuse.",
+      "2. Enfiler un bocconcini et une tomate sur chaque cure-dent. Napper de sirop de soya et parsemer de sésame. Portions : 2."
+    ]
+  },
+  {
+    "id": 5027,
+    "livreId": 163,
+    "titre": "Barres tendres au riz soufflé",
+    "categorie": "Dessert, Collation, Barre tendre",
+    "ingredientPrincipal": "Riz soufflé, Amande, Miel, Raisin sec",
+    "image": "livres/163-ricardo-manger-ensemble/images/Barres-tendres70.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 70",
+    "ingredients": [
+      "170 g (1 tasse) d’amandes",
+      "45 g (2 1/2 tasses) de céréales de riz soufflé ou 75 g (2 1/2 tasses) de céréales de riz croquant",
+      "60 ml (1/4 tasse) de miel",
+      "55 g (1/4 tasse) de beurre",
+      "55 g (1/4 tasse) de cassonade légèrement tassée",
+      "70 g (1/2 tasse) de raisins secs"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F). Tapisser un moule carré de 20 cm de parchemin dépassant de deux côtés.",
+      "2. Griller les amandes et les céréales sur une plaque 10 minutes, laisser tiédir.",
+      "3. Porter à ébullition le miel, le beurre et la cassonade, mijoter 1 minute.",
+      "4. Mélanger céréales, amandes, raisins et mélange au miel. Presser fermement dans le moule, refroidir complètement et couper en barres. Rendement : 12; conservation 1 semaine dans un contenant hermétique à température ambiante."
+    ]
+  },
+  {
+    "id": 5028,
+    "livreId": 163,
+    "titre": "Carrés de céréales au riz croquant et aux chips",
+    "categorie": "Dessert, Carré, Collation",
+    "ingredientPrincipal": "Guimauve, Croustille, Riz croquant",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 73",
+    "ingredients": [
+      "5 parts de miniguimauves",
+      "Un peu de beurre",
+      "2 parts de croustilles concassées",
+      "3 parts de céréales de riz croquant"
+    ],
+    "preparation": [
+      "1. Faire fondre les miniguimauves avec un peu de beurre.",
+      "2. Incorporer les croustilles et les céréales.",
+      "3. Presser dans un moule carré beurré et laisser refroidir."
+    ]
+  },
+  {
+    "id": 5029,
+    "livreId": 163,
+    "titre": "Nachos au chili",
+    "categorie": "Entrée, Amuse-gueule, Nachos",
+    "ingredientPrincipal": "Croustilles de maïs, Chili, Fromage, Avocat",
+    "image": "livres/163-ricardo-manger-ensemble/images/Nachos-chili73.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 73",
+    "ingredients": [
+      "75 g (3 tasses) de croustilles de maïs",
+      "125 ml (1/2 tasse) de reste de chili (p. 60)",
+      "125 ml (1/2 tasse) de reste de sauce au fromage maison (p. 60) ou du commerce",
+      "1 petite tomate en dés",
+      "1 petit avocat en dés",
+      "1 oignon vert émincé",
+      "Quartiers de lime",
+      "Crème sure (facultatif)",
+      "Salsa (facultatif)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F). Tapisser une plaque de parchemin.",
+      "2. Répartir la moitié des croustilles sur la plaque, ajouter la moitié du chili et de la sauce au fromage, puis répéter.",
+      "3. Cuire 10 minutes ou jusqu’à ce que la sauce soit légèrement gratinée.",
+      "4. Garnir de tomate, avocat et oignon vert; servir avec lime, crème sure et salsa. Portions : 4. Le chili peut être remplacé par un reste de sauce à spaghetti, du bœuf haché rissolé ou des haricots noirs en conserve."
+    ]
+  },
+  {
+    "id": 5030,
+    "livreId": 163,
+    "titre": "Boulard mojito",
+    "categorie": "Boisson, Cocktail",
+    "ingredientPrincipal": "Calvados, Lime, Menthe, Ginger ale",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 74 (publicité)",
+    "ingredients": [
+      "1,5 oz de calvados Boulard",
+      "10 ml de sirop simple",
+      "1 demi-citron vert",
+      "Feuilles de menthe",
+      "3 oz de ginger ale"
+    ],
+    "preparation": [
+      "1. Verser le sirop de sucre et le citron vert, couvrir de menthe. Presser doucement sans tourner le pilon.",
+      "2. Ajouter la glace, le calvados et un trait de ginger ale; remuer, compléter de ginger ale et décorer de menthe."
+    ]
+  },
+  {
+    "id": 5031,
+    "livreId": 163,
+    "titre": "Agua de Valencia",
+    "categorie": "Boisson, Cocktail",
+    "ingredientPrincipal": "Orange, Vodka, Gin, Vin mousseux",
+    "image": "livres/163-ricardo-manger-ensemble/images/Agua-valencia75.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 75",
+    "ingredients": [
+      "250 ml (1 tasse) de jus d’orange fraîchement pressé",
+      "75 ml (1/3 tasse) de sirop de canne clair",
+      "60 ml (1/4 tasse) de vodka",
+      "60 ml (1/4 tasse) de gin",
+      "750 ml (3 tasses) de cava ou de vin mousseux froid",
+      "Tranches d’orange et glaçons, si désiré"
+    ],
+    "preparation": [
+      "1. Mélanger le jus d’orange, le sirop de canne, la vodka et le gin dans un pichet. Ajouter le cava ou le vin mousseux et servir dans des verres à vin avec des tranches d’orange et des glaçons."
+    ]
+  },
+  {
+    "id": 5032,
+    "livreId": 163,
+    "titre": "Plateau de gros fruits grillés",
+    "categorie": "Dessert, Fruit, Barbecue",
+    "ingredientPrincipal": "Ananas, Melon d’eau, Orange, Mangue, Banane",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 93",
+    "ingredients": [
+      "1 ananas pelé, cœur retiré",
+      "1 petit melon d’eau non pelé, coupé en deux",
+      "1 orange pelée à vif",
+      "1 mangue pelée, coupée de chaque côté du noyau",
+      "1 banane non pelée, à peine mûre, coupée en deux sur la longueur"
+    ],
+    "preparation": [
+      "1. Préchauffer la moitié du barbecue à puissance élevée.",
+      "2. Emballer hermétiquement l’ananas dans deux épaisseurs de papier aluminium. Cuire sur la section éteinte, couvercle fermé, environ 1 heure à 200 °C (400 °F), en retournant à mi-cuisson. Déballer.",
+      "3. Préchauffer ensuite toute la grille à puissance élevée, huiler la grille et la banane.",
+      "4. Griller tous les fruits de 5 à 12 minutes selon leur grosseur, en retournant plusieurs fois jusqu’à ce qu’ils soient marqués. Laisser refroidir, couper et napper de sirop (p. 104) si désiré. Portions : 6 à 8."
+    ]
+  },
+  {
+    "id": 5033,
+    "livreId": 163,
+    "titre": "Marinade sèche de base",
+    "categorie": "Marinade sèche, Épices, Barbecue",
+    "ingredientPrincipal": "Poivre, Coriandre, Paprika fumé",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 93",
+    "ingredients": [
+      "45 ml (3 c. à soupe) de grains de poivre",
+      "22,5 ml (1 1/2 c. à soupe) de graines de coriandre",
+      "45 ml (3 c. à soupe) de sel",
+      "22,5 ml (1 1/2 c. à soupe) de paprika fumé",
+      "7,5 ml (1 1/2 c. à thé) de poudre d’oignon"
+    ],
+    "preparation": [
+      "1. Concasser le poivre et la coriandre avec le sel au moulin ou au mortier. Incorporer les autres ingrédients. Conserver jusqu’à 3 mois à température ambiante dans un contenant hermétique. Rendement : 125 ml (1/2 tasse)."
+    ]
+  },
+  {
+    "id": 5034,
+    "livreId": 163,
+    "titre": "Bifteck tomahawk grillé",
+    "categorie": "Bœuf, Bifteck, Barbecue",
+    "ingredientPrincipal": "Bœuf, Marinade sèche",
+    "image": "livres/163-ricardo-manger-ensemble/images/Tomahawk93.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 93",
+    "ingredients": [
+      "1 bifteck de côte de bœuf de 900 g (2 lb), 5 cm d’épaisseur avec un os d’environ 30 cm (tomahawk)",
+      "7,5 ml (1 1/2 c. à thé) de marinade sèche de base (p. 93)",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de beurre salé",
+      "15 ml (1 c. à soupe) de ciboulette ciselée",
+      "Fleur de sel, au goût"
+    ],
+    "preparation": [
+      "1. Frotter la viande avec la marinade sèche. Laisser macérer 1 heure à température ambiante.",
+      "2. Préchauffer le barbecue à puissance moyenne-élevée et huiler la grille.",
+      "3. Badigeonner la viande d’huile, griller avec le couvercle fermé environ 18 minutes en la retournant plusieurs fois, jusqu’à 48 °C (118 °F) pour une cuisson saignante selon la recette. Retirer, couvrir d’aluminium et laisser reposer 10 minutes.",
+      "4. Augmenter le barbecue à puissance élevée et griller le bifteck 1 minute de chaque côté.",
+      "5. Servir avec le beurre fondant, la ciboulette et la fleur de sel; poivrer. Portions : 4."
+    ]
+  },
+  {
+    "id": 5035,
+    "livreId": 163,
+    "titre": "Sauce à la moutarde",
+    "categorie": "Sauce, Barbecue",
+    "ingredientPrincipal": "Moutarde, Cassonade, Vinaigre de cidre",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sauce-moutarde-et-sauce-miel-et-bbq-et-bbq-tomate95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 95",
+    "ingredients": [
+      "60 ml (1/4 tasse) de moutarde jaune",
+      "30 ml (2 c. à soupe) de moutarde à l’ancienne",
+      "30 ml (2 c. à soupe) de cassonade",
+      "15 ml (1 c. à soupe) de vinaigre de cidre",
+      "15 ml (1 c. à soupe) de sauce Worcestershire"
+    ],
+    "preparation": [
+      "1. Porter tous les ingrédients à ébullition en fouettant. Poivrer et mijoter 5 minutes. Se conserve 10 jours au réfrigérateur dans un contenant hermétique. Rendement : 125 ml (1/2 tasse)."
+    ]
+  },
+  {
+    "id": 5036,
+    "livreId": 163,
+    "titre": "Sauce barbecue minute",
+    "categorie": "Sauce, Barbecue",
+    "ingredientPrincipal": "Ketchup, Moutarde, Gelée de pommes",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sauce-moutarde-et-sauce-miel-et-bbq-et-bbq-tomate95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 95",
+    "ingredients": [
+      "180 ml (3/4 tasse) de ketchup",
+      "60 ml (1/4 tasse) de bouillon de poulet",
+      "30 ml (2 c. à soupe) de moutarde jaune",
+      "30 ml (2 c. à soupe) de gelée de pommes",
+      "15 ml (1 c. à soupe) de vinaigre de cidre",
+      "15 ml (1 c. à soupe) de sauce Worcestershire",
+      "5 ml (1 c. à thé) d’assaisonnement au chili",
+      "2,5 ml (1/2 c. à thé) de poudre d’oignon",
+      "1 ml (1/4 c. à thé) de poudre d’ail"
+    ],
+    "preparation": [
+      "1. Porter tous les ingrédients à ébullition en fouettant. Poivrer et laisser mijoter 5 minutes. Se conserve 10 jours au réfrigérateur dans un contenant hermétique et se congèle. Rendement : 325 ml (1 1/3 tasse)."
+    ]
+  },
+  {
+    "id": 5037,
+    "livreId": 163,
+    "titre": "Sauce au miel et au bourbon",
+    "categorie": "Sauce, Barbecue",
+    "ingredientPrincipal": "Miel, Bourbon, Pâte de tomates",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sauce-moutarde-et-sauce-miel-et-bbq-et-bbq-tomate95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 95",
+    "ingredients": [
+      "60 ml (1/4 tasse) de miel",
+      "60 ml (1/4 tasse) de pâte de tomates",
+      "60 ml (1/4 tasse) de bourbon",
+      "15 ml (1 c. à soupe) de moutarde de Dijon",
+      "5 ml (1 c. à thé) de vinaigre de vin blanc",
+      "5 ml (1 c. à thé) de poudre d’oignon",
+      "1 ml (1/4 c. à thé) de poudre d’ail"
+    ],
+    "preparation": [
+      "1. Porter tous les ingrédients à ébullition en fouettant. Poivrer, mijoter 10 minutes en remuant à quelques reprises. Conserver jusqu’à 10 jours au réfrigérateur dans un contenant hermétique. Rendement : 125 ml (1/2 tasse)."
+    ]
+  },
+  {
+    "id": 5038,
+    "livreId": 163,
+    "titre": "Sauce barbecue à la tomate",
+    "categorie": "Sauce, Barbecue",
+    "ingredientPrincipal": "Tomate, Mélasse, Échalote",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sauce-moutarde-et-sauce-miel-et-bbq-et-bbq-tomate95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 95",
+    "ingredients": [
+      "1 échalote française hachée",
+      "2 gousses d’ail hachées",
+      "30 ml (2 c. à soupe) de beurre",
+      "15 ml (1 c. à soupe) de moutarde sèche",
+      "15 ml (1 c. à soupe) d’assaisonnement au chili",
+      "2,5 ml (1/2 c. à thé) de paprika fumé",
+      "375 ml (1 1/2 tasse) de coulis de tomates",
+      "60 ml (1/4 tasse) de vinaigre de vin blanc",
+      "60 ml (1/4 tasse) de mélasse",
+      "55 g (1/4 tasse) de cassonade légèrement tassée",
+      "30 ml (2 c. à soupe) de sauce Worcestershire"
+    ],
+    "preparation": [
+      "1. Attendrir l’échalote et l’ail dans le beurre à feu moyen. Ajouter les épices, cuire 1 minute en remuant puis ajouter le reste des ingrédients. Couvrir d’un écran anti-éclaboussures et cuire 10 minutes en remuant parfois.",
+      "2. Réduire en purée lisse au mélangeur. Remettre dans la casserole et cuire encore 10 minutes à feu moyen sous l’écran, jusqu’à épaississement. Se conserve 10 jours au réfrigérateur et se congèle. Rendement : 430 ml (1 3/4 tasse)."
+    ]
+  },
+  {
+    "id": 5039,
+    "livreId": 163,
+    "titre": "Salade tiède de pommes de terre et de haricots jaunes",
+    "categorie": "Salade, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Pomme de terre, Haricot jaune, Céleri",
+    "image": "livres/163-ricardo-manger-ensemble/images/Salade-tiede-pommes-terre97.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 97",
+    "ingredients": [
+      "Salade :",
+      "1 kg (2,2 lb) de pommes de terre à chair jaune en 8 quartiers",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "225 g (1/2 lb) de haricots jaunes parés",
+      "2 branches de céleri avec feuilles finement émincées",
+      "Vinaigrette :",
+      "60 ml (1/4 tasse) de mayonnaise",
+      "30 ml (2 c. à soupe) de moutarde à l’ancienne",
+      "15 ml (1 c. à soupe) de vinaigre de cidre",
+      "15 ml (1 c. à soupe) de sirop d’érable"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance élevée.",
+      "2. Mettre les pommes de terre dans deux épaisseurs de papier aluminium, ajouter 30 ml d’huile, saler, poivrer et fermer hermétiquement. Cuire 12 minutes avec le couvercle fermé.",
+      "3. Préparer une papillote de haricots avec le reste d’huile, saler et poivrer. Déposer sur la grille, retourner les pommes de terre et cuire 8 minutes ou jusqu’à tendreté.",
+      "4. Fouetter les ingrédients de la vinaigrette dans un grand bol. Ajouter les légumes cuits et le céleri, saler, poivrer et mélanger délicatement. Portions : 6 à 8."
+    ]
+  },
+  {
+    "id": 5040,
+    "livreId": 163,
+    "titre": "Gigot d’agneau grillé",
+    "categorie": "Agneau, Barbecue",
+    "ingredientPrincipal": "Gigot d’agneau, Citron, Origan",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gigot97-et-salade-kale97-et-sauce-moutarde95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 97",
+    "ingredients": [
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "45 ml (3 c. à soupe) de jus de citron",
+      "5 ml (1 c. à thé) d’origan séché",
+      "5 ml (1 c. à thé) de sel",
+      "2,5 ml (1/2 c. à thé) de flocons de piment broyé",
+      "3 gousses d’ail hachées",
+      "1 gigot d’agneau désossé d’environ 1 kg (2,2 lb), 4 cm d’épaisseur"
+    ],
+    "preparation": [
+      "1. Mélanger huile, citron, origan, sel, piment et ail, poivrer et enrober la viande. Couvrir et réfrigérer 4 heures.",
+      "2. Préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "3. Griller les deux côtés. Réduire à feu moyen et poursuivre environ 15 minutes en retournant à mi-cuisson, jusqu’à 50 °C (122 °F) pour une cuisson rosée selon la recette. Laisser reposer 5 minutes.",
+      "4. Trancher et servir avec la sauce à la moutarde (p. 95) et la salade de bébé kale (p. 97). Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 5041,
+    "livreId": 163,
+    "titre": "Salade de bébé kale citronnée",
+    "categorie": "Salade, Accompagnement",
+    "ingredientPrincipal": "Kale, Tomate, Citron",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gigot97-et-salade-kale97-et-sauce-moutarde95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 97",
+    "ingredients": [
+      "2 tomates en demi-quartiers",
+      "1 échalote française finement émincée",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "125 g (5 tasses) de bébé chou kale"
+    ],
+    "preparation": [
+      "1. Mélanger les tomates, l’échalote, l’huile et le jus de citron. Saler et poivrer. Au moment de servir, ajouter le kale et mélanger. Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 5042,
+    "livreId": 163,
+    "titre": "Côtes levées de porc au BBQ",
+    "categorie": "Porc, Côtes levées, Barbecue",
+    "ingredientPrincipal": "Côtes levées de porc, Marinade sèche",
+    "image": "livres/163-ricardo-manger-ensemble/images/Cotes-levees99et-petit-pain99.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 99",
+    "ingredients": [
+      "2,3 kg (5 lb) de côtes levées de dos de porc",
+      "45 ml (3 c. à soupe) de marinade sèche de base (p. 93)"
+    ],
+    "preparation": [
+      "1. Retirer la membrane au dos des côtes avec du papier absorbant. Frotter de marinade sèche des deux côtés et laisser macérer 15 minutes.",
+      "2. Préchauffer le barbecue à puissance élevée et huiler la grille. Griller quelques minutes de chaque côté.",
+      "3. Retirer et emballer chaque section hermétiquement dans deux épaisseurs d’aluminium. Éteindre une section du barbecue et y déposer la viande.",
+      "4. Cuire en chaleur indirecte, couvercle fermé, 2 heures à 200 °C (400 °F) ou jusqu’à cuisson et tendreté. Servir avec la sauce au miel et au bourbon (p. 95), si désiré. Portions : 4."
+    ]
+  },
+  {
+    "id": 5043,
+    "livreId": 163,
+    "titre": "Saumon grillé en filet entier",
+    "categorie": "Poisson, Saumon, Barbecue",
+    "ingredientPrincipal": "Saumon, Marinade sèche",
+    "image": "livres/163-ricardo-manger-ensemble/images/Saumon-grille99-et-sauce-bbq95.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 99",
+    "ingredients": [
+      "1 filet de saumon de 1,4 kg (3 lb) avec peau, 4 cm d’épaisseur",
+      "22,5 ml (1 1/2 c. à soupe) de marinade sèche de base (p. 93)",
+      "15 ml (1 c. à soupe) d’huile végétale"
+    ],
+    "preparation": [
+      "1. Préchauffer la moitié du barbecue à puissance élevée. Huiler la grille du côté éteint.",
+      "2. Frotter la chair du saumon de marinade sèche et huiler la peau.",
+      "3. Déposer le filet côté peau sur la section éteinte. Couvrir et cuire 18 minutes ou jusqu’à cuisson désirée, à 200 °C (400 °F). Accompagner de cœurs de romaine grillés et de sauce barbecue à la tomate (p. 95). Portions : 8."
+    ]
+  },
+  {
+    "id": 5044,
+    "livreId": 163,
+    "titre": "Petits pains de maïs au BBQ",
+    "categorie": "Pain, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Farine de maïs, Maïs en crème, Lait de beurre",
+    "image": "livres/163-ricardo-manger-ensemble/images/Cotes-levees99et-petit-pain99.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 99",
+    "ingredients": [
+      "190 g (1 1/4 tasse) de farine tout usage non blanchie",
+      "120 g (1 tasse) de farine de maïs",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "1 ml (1/4 c. à thé) de bicarbonate de soude",
+      "40 g (3 c. à soupe) de cassonade",
+      "2 œufs",
+      "55 g (1/4 tasse) de beurre non salé fondu",
+      "1 boîte de 284 ml (10 oz) de maïs en crème",
+      "250 ml (1 tasse) de lait de beurre"
+    ],
+    "preparation": [
+      "1. Préchauffer la moitié du barbecue à puissance élevée. Beurrer généreusement 12 cavités de moule à muffins.",
+      "2. Mélanger les farines, la poudre à pâte, le sel et le bicarbonate.",
+      "3. Fouetter la cassonade avec les œufs et le beurre. Ajouter le maïs, puis les ingrédients secs en alternant avec le lait de beurre. Répartir la pâte.",
+      "4. Cuire sur la section éteinte, couvercle fermé, environ 30 minutes à 200 °C (400 °F) jusqu’à ce qu’un cure-dents ressorte propre, en tournant le moule à mi-cuisson.",
+      "5. Démouler et, si désiré, griller le dessus au-dessus de la section allumée. Rendement : 12; se congèlent."
+    ]
+  },
+  {
+    "id": 5045,
+    "livreId": 163,
+    "titre": "Poêlée de patate douce et chorizo à la PERi-PERi",
+    "categorie": "Œuf, Chorizo, Patate douce, Brunch",
+    "ingredientPrincipal": "Patate douce, Chorizo, Œuf, Feta",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 100 (publicité)",
+    "ingredients": [
+      "65 ml de sauce PERi-PERi, saveur au choix",
+      "4 c. à soupe d’huile d’olive",
+      "1 oignon rouge en dés",
+      "1 poivron rouge en dés",
+      "100 g de chorizo en dés",
+      "2 patates douces pelées et en dés",
+      "Petit bouquet de persil haché",
+      "2 œufs pochés",
+      "50 g de feta émiettée"
+    ],
+    "preparation": [
+      "1. Chauffer l’huile dans une grande poêle, faire revenir l’oignon et le poivron 5 minutes.",
+      "2. Baisser à feu moyen, ajouter le chorizo et les patates douces; cuire 12 à 15 minutes jusqu’à tendreté.",
+      "3. Incorporer la sauce PERi-PERi et le persil.",
+      "4. Garnir chaque portion d’un œuf poché et de feta. Portions : 2."
+    ]
+  },
+  {
+    "id": 5046,
+    "livreId": 163,
+    "titre": "Poulets barbecue en crapaudine",
+    "categorie": "Poulet, Barbecue",
+    "ingredientPrincipal": "Poulet entier, Citron, Marinade sèche",
+    "image": "livres/163-ricardo-manger-ensemble/images/Poulets-bbq101.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 101",
+    "ingredients": [
+      "2 poulets de 1,8 kg (4 lb) chacun",
+      "1 citron coupé en deux",
+      "30 ml (2 c. à soupe) de marinade sèche de base (p. 93)",
+      "Huile végétale, pour la friture"
+    ],
+    "preparation": [
+      "1. Découper l’os du dos de chaque poulet pour l’ouvrir à plat en crapaudine.",
+      "2. Déposer dans un grand plat, saupoudrer de marinade sèche et frotter avec un demi-citron chacun. Couvrir et réfrigérer 12 heures.",
+      "3. Préchauffer la moitié du barbecue à puissance élevée et huiler la grille du côté éteint.",
+      "4. Déposer les poulets peau vers le bas sur la section éteinte. Fermer le couvercle, cuire 25 minutes puis retourner et poursuivre 35 minutes jusqu’à 82 °C (180 °F) dans la cuisse sans toucher l’os, en maintenant 200 °C (400 °F). Réserver.",
+      "5. Si désiré, retirer la peau d’un poulet, éponger et frire en quatre fois dans 2,5 cm d’huile jusqu’à ce qu’elle soit croustillante. Égoutter et émincer.",
+      "6. Couper chaque poulet en 8 morceaux, parsemer de peau croustillante et servir avec la sauce barbecue minute (p. 95). Portions : 8."
+    ]
+  },
+  {
+    "id": 5047,
+    "livreId": 163,
+    "titre": "Épaule de porc barbecue",
+    "categorie": "Porc, Barbecue",
+    "ingredientPrincipal": "Épaule de porc, Marinade sèche",
+    "image": "livres/163-ricardo-manger-ensemble/images/Epaule-porc101-et-patates-douces101.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 101",
+    "ingredients": [
+      "1 rôti d’épaule de porc de 1,8 kg (4 lb) avec la couenne",
+      "30 ml (2 c. à soupe) de marinade sèche de base (p. 93)"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance élevée, huiler la grille.",
+      "2. Frotter tous les côtés de la viande avec la marinade et laisser macérer 15 minutes.",
+      "3. Griller la viande sur tous les côtés sauf la couenne. Retirer et emballer hermétiquement dans deux épaisseurs de papier aluminium.",
+      "4. Éteindre une section du barbecue, y déposer la viande et cuire indirectement, couvercle fermé, 4 heures à 200 °C (400 °F) ou jusqu’à ce qu’elle soit cuite et tendre.",
+      "5. Retirer l’os et la couenne. Servir avec les patates douces aux oignons et la sauce au miel et au bourbon ou la sauce barbecue minute (p. 95). Portions : 6."
+    ]
+  },
+  {
+    "id": 5048,
+    "livreId": 163,
+    "titre": "Patates douces aux oignons en robe des champs",
+    "categorie": "Légume, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Patate douce, Oignon",
+    "image": "livres/163-ricardo-manger-ensemble/images/Epaule-porc101-et-patates-douces101.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 101",
+    "ingredients": [
+      "3 grosses patates douces lavées et coupées en deux sur la longueur",
+      "1 oignon en rondelles de 5 mm (1/4 po)",
+      "30 ml (2 c. à soupe) d’huile végétale"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance moyenne-élevée et huiler la grille.",
+      "2. Huiler les patates douces, saler et poivrer. Reconstituer chacune avec des tranches d’oignon au centre et emballer hermétiquement dans l’aluminium.",
+      "3. Griller 45 minutes ou jusqu’à tendreté, en retournant quelques fois. Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 5049,
+    "livreId": 163,
+    "titre": "Sirop d’agrumes",
+    "categorie": "Sirop",
+    "ingredientPrincipal": "Sucre, Pamplemousse, Orange, Citron",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sirop-agrumes-et-fruits-rouges-et-miel104.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 104",
+    "ingredients": [
+      "210 g (1 tasse) de sucre",
+      "125 ml (1/2 tasse) de jus de pamplemousse",
+      "125 ml (1/2 tasse) de jus d’orange ou de clémentine",
+      "60 ml (1/4 tasse) de jus de citron ou de lime",
+      "7,5 ml (1 1/2 c. à thé) d’un mélange de zestes d’agrumes, au choix"
+    ],
+    "preparation": [
+      "1. Porter tous les ingrédients à ébullition à feu moyen. Mijoter 5 minutes, passer au tamis.",
+      "2. Verser dans un contenant hermétique, laisser tiédir, couvrir et réfrigérer. Se conserve 1 mois au réfrigérateur. Rendement : 375 ml (1 1/2 tasse)."
+    ]
+  },
+  {
+    "id": 5050,
+    "livreId": 163,
+    "titre": "Sirop de fruits rouges",
+    "categorie": "Sirop",
+    "ingredientPrincipal": "Sucre, Cerise, Framboise, Fraise",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sirop-agrumes-et-fruits-rouges-et-miel104.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 104",
+    "ingredients": [
+      "250 ml (1 tasse) d’eau",
+      "210 g (1 tasse) de sucre",
+      "140 g (1 tasse) de petits fruits rouges hachés, au choix (cerises, framboises ou fraises)"
+    ],
+    "preparation": [
+      "1. Porter les ingrédients à ébullition à feu moyen et mijoter 5 minutes. Laisser refroidir environ 1 heure, puis passer au tamis.",
+      "2. Verser dans un contenant hermétique, couvrir et réfrigérer. Se conserve 1 mois. Rendement : 310 ml (1 1/4 tasse)."
+    ]
+  },
+  {
+    "id": 5051,
+    "livreId": 163,
+    "titre": "Sirop au miel et au jalapeño",
+    "categorie": "Sirop",
+    "ingredientPrincipal": "Miel, Jalapeño, Sucre",
+    "image": "livres/163-ricardo-manger-ensemble/images/Sirop-agrumes-et-fruits-rouges-et-miel104.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 104",
+    "ingredients": [
+      "125 ml (1/2 tasse) d’eau",
+      "60 ml (1/4 tasse) de miel",
+      "55 g (1/4 tasse) de sucre",
+      "1/2 piment jalapeño haché"
+    ],
+    "preparation": [
+      "1. Porter les ingrédients à ébullition à feu moyen et mijoter 5 minutes. Passer au tamis.",
+      "2. Verser dans un contenant hermétique, laisser tiédir, couvrir et réfrigérer. Se conserve 1 mois. Le jalapeño peut être remplacé par 5 cm de gingembre haché ou une branche de romarin. Rendement : 150 ml (3/5 tasse)."
+    ]
+  },
+  {
+    "id": 5052,
+    "livreId": 163,
+    "titre": "Salade César",
+    "categorie": "Salade, Bacon, Fromage",
+    "ingredientPrincipal": "Laitue romaine, Parmesan, Bacon, Anchois, Câpres",
+    "image": "livres/163-ricardo-manger-ensemble/images/Salade-cesar107.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 107",
+    "ingredients": [
+      "Croûtons :",
+      "100 g (2 tasses) de pain carré blanc rassis sans croûte en dés",
+      "30 ml (2 c. à soupe) de beurre",
+      "Câpres :",
+      "30 ml (2 c. à soupe) de câpres égouttées et épongées",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "Vinaigrette :",
+      "2 jaunes d’œufs",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "5 ml (1 c. à thé) de filets d’anchois hachés",
+      "1 pointe d’ail finement hachée",
+      "60 ml (1/4 tasse) d’huile végétale",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "Salade :",
+      "360 g (8 tasses) de cœurs de laitue romaine déchirée",
+      "25 g (1/3 tasse) de parmesan frais râpé",
+      "30 g (1/4 tasse) de parmesan en copeaux",
+      "8 tranches de bacon cuites et hachées"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F). Dans une poêle allant au four, dorer le pain dans le beurre à feu moyen, saler et cuire au four 6 minutes jusqu’à ce que les croûtons soient croustillants.",
+      "2. Frire les câpres dans l’huile à feu moyen-élevé 1 minute jusqu’à légère ouverture. Égoutter; hacher la moitié et réserver les autres.",
+      "3. Fouetter les jaunes, le citron, l’anchois, l’ail et les câpres hachées. Ajouter les huiles en filet en fouettant jusqu’à émulsion. Saler et poivrer.",
+      "4. Mélanger la laitue, le parmesan râpé, les trois quarts des copeaux, du bacon et des croûtons avec la vinaigrette. Répartir dans les assiettes et garnir des ingrédients réservés et des câpres frites. Portions : 4."
+    ]
+  },
+  {
+    "id": 5053,
+    "livreId": 163,
+    "titre": "Gâteau à l’orange Creamsicle",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Orange, Œuf, Crème",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gateau-orange115.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 115",
+    "ingredients": [
+      "Gâteau :",
+      "190 g (1 1/4 tasse) de farine tout usage non blanchie",
+      "7,5 ml (1 1/2 c. à thé) de poudre à pâte",
+      "5 œufs tempérés, séparés",
+      "210 g (1 tasse) de sucre",
+      "75 ml (1/3 tasse) d’huile végétale",
+      "2 oranges, le zeste râpé",
+      "60 ml (1/4 tasse) de jus d’orange",
+      "1 ml (1/4 c. à thé) de sel",
+      "2 gouttes de colorant en gel orange",
+      "Garniture :",
+      "375 ml (1 1/2 tasse) de crème 35 % sans lactose",
+      "55 g (1/4 tasse) de sucre",
+      "Confettis en sucre ou zestes d’orange, au goût"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F), grille au centre. Tapisser le fond de deux moules à charnière de 20 cm de parchemin sans beurrer.",
+      "2. Mélanger farine et poudre à pâte. Fouetter les jaunes avec 105 g de sucre, l’huile, le zeste, le jus, le sel et le colorant.",
+      "3. Fouetter les blancs jusqu’à pics mous, ajouter le reste du sucre progressivement jusqu’à pics fermes.",
+      "4. Incorporer les ingrédients secs aux jaunes puis le quart de la meringue; plier délicatement le reste. Répartir la pâte dans les moules.",
+      "5. Cuire 30 minutes, jusqu’à ce qu’un cure-dents ressorte propre. Retourner les moules sur une grille et refroidir environ 3 heures, puis démouler.",
+      "6. Fouetter la crème avec le sucre jusqu’à pics fermes. Couper les gâteaux en deux horizontalement.",
+      "7. Répartir la chantilly entre les quatre tranches superposées. Étaler la crème qui dépasse sur les côtés en couche mince, façon naked cake. Décorer. Portions : 12; se conserve 2 à 3 jours au réfrigérateur, se congèle."
+    ]
+  },
+  {
+    "id": 5054,
+    "livreId": 163,
+    "titre": "Gâteau aux bleuets",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Bleuet, Beurre, Vanille, Citron",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gateau-bleuets117.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 117",
+    "ingredients": [
+      "Gâteau :",
+      "340 g (2 1/4 tasses) de farine tout usage non blanchie",
+      "10 ml (2 c. à thé) de poudre à pâte",
+      "1 ml (1/4 c. à thé) de sel",
+      "115 g (1/2 tasse) de beurre non salé ramolli",
+      "315 g (1 1/2 tasse) de sucre",
+      "2 œufs",
+      "250 ml (1 tasse) de lait",
+      "2,5 ml (1/2 c. à thé) d’extrait de vanille",
+      "Glaçage :",
+      "340 g (1 1/2 tasse) de beurre non salé ramolli",
+      "50 g (1/3 tasse) de farine tout usage non blanchie",
+      "250 ml (1 tasse) de purée de bleuets",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "265 g (1 1/4 tasse) de sucre",
+      "Compote :",
+      "30 ml (2 c. à soupe) de sucre",
+      "30 ml (2 c. à soupe) de fécule de maïs",
+      "560 g (4 tasses) de bleuets surgelés",
+      "15 ml (1 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F). Beurrer les parois de deux moules à charnière de 20 cm et tapisser le fond de parchemin.",
+      "2. Mélanger farine, poudre à pâte et sel. Crémer le beurre avec le sucre, ajouter les œufs un à un, puis incorporer à basse vitesse les ingrédients secs en alternant avec le lait et la vanille.",
+      "3. Répartir dans les moules. Cuire 35 minutes jusqu’à ce qu’un cure-dents ressorte propre. Refroidir environ 3 heures et démouler.",
+      "4. Pour le glaçage, fondre 55 g de beurre à feu moyen, ajouter la farine et cuire 1 minute. Ajouter la purée de bleuets et le citron, faire bouillir en fouettant, puis mijoter 1 minute.",
+      "5. Verser dans un bol, couvrir directement de pellicule et refroidir environ 1 heure. Ajouter le sucre et le reste du beurre et fouetter 5 minutes jusqu’à texture crémeuse.",
+      "6. Pour la compote, mélanger sucre et fécule hors du feu, ajouter les bleuets et le citron. Porter à ébullition puis mijoter 10 minutes jusqu’à épaississement. Couvrir au contact et réfrigérer 1 heure.",
+      "7. Égaliser les gâteaux et couper chacun en deux. Étaler 125 ml de glaçage sur une tranche en formant une bordure plus haute, garnir du tiers de la compote. Répéter avec deux tranches, poser la dernière et recouvrir du reste de glaçage.",
+      "8. Réfrigérer 1 heure avant de servir. Pour 250 ml de purée, mixer 280 g de bleuets surgelés décongelés et tamiser. Portions : 12; se conserve 2 à 3 jours au réfrigérateur, se congèle."
+    ]
+  },
+  {
+    "id": 5055,
+    "livreId": 163,
+    "titre": "Gâteau napolitain",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Fraise, Chocolat, Vanille, Beurre",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gateau-napolitain119.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 119",
+    "ingredients": [
+      "Gâteau :",
+      "340 g (2 1/4 tasses) de farine tout usage non blanchie",
+      "10 ml (2 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "1 ml (1/4 c. à thé) de sel",
+      "115 g (1/2 tasse) de beurre non salé ramolli",
+      "315 g (1 1/2 tasse) de sucre",
+      "2 œufs",
+      "250 ml (1 tasse) de lait de beurre",
+      "15 ml (1 c. à soupe) de vinaigre",
+      "2,5 ml (1/2 c. à thé) d’extrait de vanille",
+      "70 g (1/2 tasse) de fraises en dés",
+      "1 ml (1/4 c. à thé) de colorant alimentaire en gel rouge",
+      "30 ml (2 c. à soupe) de cacao tamisé",
+      "15 ml (1 c. à soupe) d’eau",
+      "Glaçage :",
+      "340 g (1 1/2 tasse) de beurre non salé ramolli",
+      "50 g (1/3 tasse) de farine tout usage non blanchie",
+      "250 ml (1 tasse) de purée de fraises",
+      "265 g (1 1/4 tasse) de sucre",
+      "Ganache :",
+      "170 g (6 oz) de chocolat noir haché",
+      "180 ml (3/4 tasse) de crème 35 %",
+      "Garniture :",
+      "1 cornet à crème glacée"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F). Beurrer les parois de trois moules à charnière de 20 cm et tapisser les fonds de parchemin.",
+      "2. Mélanger farine, poudre à pâte, bicarbonate et sel. Crémer le beurre avec le sucre, ajouter les œufs un à un, puis les ingrédients secs en alternant avec le lait de beurre et le vinaigre.",
+      "3. Diviser la pâte en trois. Aromatiser une portion de vanille, une de fraises et colorant rouge, une de cacao dissous dans l’eau. Répartir dans les moules.",
+      "4. Cuire 30 minutes ou jusqu’à ce qu’un cure-dents ressorte propre, refroidir environ 2 heures. Si un seul moule, cuire successivement et laisser tiédir 15 minutes avant chaque démoulage.",
+      "5. Pour le glaçage, fondre 55 g de beurre, ajouter la farine et cuire 1 minute. Ajouter la purée de fraises, porter à ébullition en fouettant et mijoter 1 minute. Couvrir au contact et laisser refroidir 1 heure.",
+      "6. Ajouter le sucre et le reste du beurre, fouetter 5 minutes. Réserver 45 ml pour décorer.",
+      "7. Pour la ganache, verser la crème bouillante sur le chocolat, laisser fondre 1 minute puis fouetter. Laisser figer à température ambiante et réserver 45 ml pour décorer.",
+      "8. Égaliser les gâteaux. Étaler le reste de la ganache sur le gâteau au chocolat, puis 125 ml de glaçage. Superposer le gâteau aux fraises, ajouter 125 ml de glaçage, puis le gâteau à la vanille. Recouvrir de glaçage.",
+      "9. Former des boules décoratives de ganache et de glaçage réservés à la cuillère à crème glacée et placer le cornet. Pour la purée, mixer 280 g de fraises surgelées décongelées et tamiser. Portions : 12; se conserve 2 à 3 jours au réfrigérateur, se congèle."
+    ]
+  },
+  {
+    "id": 5056,
+    "livreId": 163,
+    "titre": "Gâteau à la mangue",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Mangue, Œuf, Crème, Citron",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gateau-mangue120-et-mojito122.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 120",
+    "ingredients": [
+      "Curd :",
+      "160 g (3/4 tasse) de sucre",
+      "25 g (3 c. à soupe) de fécule de maïs",
+      "3 œufs",
+      "3 jaunes d’œufs",
+      "180 ml (3/4 tasse) de purée de mangues",
+      "75 ml (1/3 tasse) de jus de citron",
+      "115 g (1/2 tasse) de beurre non salé tempéré",
+      "Gâteau :",
+      "190 g (1 1/4 tasse) de farine tout usage non blanchie",
+      "7,5 ml (1 1/2 c. à thé) de poudre à pâte",
+      "5 œufs tempérés, séparés",
+      "210 g (1 tasse) de sucre",
+      "75 ml (1/3 tasse) d’huile végétale",
+      "60 ml (1/4 tasse) de lait",
+      "1 ml (1/4 c. à thé) de sel",
+      "Crème fouettée :",
+      "375 ml (1 1/2 tasse) de crème 35 %",
+      "40 g (3 c. à soupe) de sucre",
+      "Quelques gouttes de colorant en gel jaune"
+    ],
+    "preparation": [
+      "1. Pour le curd, fouetter sucre et fécule hors du feu, ajouter les œufs, les jaunes, la purée et le citron. Porter à ébullition à feu moyen en remuant et raclant jusqu’à épaississement. Hors du feu, ajouter le beurre et mélanger; tamiser si nécessaire.",
+      "2. Verser dans un bol, couvrir au contact et réfrigérer 4 heures.",
+      "3. Préchauffer le four à 165 °C (325 °F). Tapisser le fond de deux moules à charnière de 20 cm de parchemin sans beurrer.",
+      "4. Mélanger farine et poudre à pâte. Fouetter les jaunes avec 105 g de sucre, huile, lait et sel. Fouetter les blancs jusqu’à pics mous, ajouter le reste du sucre progressivement jusqu’à pics fermes.",
+      "5. Incorporer les ingrédients secs aux jaunes, puis le quart de la meringue. Plier délicatement le reste, répartir dans les moules.",
+      "6. Cuire 30 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Retourner les moules sur une grille, refroidir 3 heures et démouler.",
+      "7. Égaliser les gâteaux et les couper horizontalement en quatre tranches au total. Assouplir le curd à la spatule, répartir sur trois tranches et superposer.",
+      "8. Fouetter crème et sucre jusqu’à pics fermes. Recouvrir le gâteau d’une mince couche. Diviser le reste en trois bols et colorer de jaune d’intensité croissante.",
+      "9. Étaler la crème la plus pâle sur le dessus et le tiers supérieur, l’intermédiaire au centre et la plus foncée à la base en tournant le gâteau. Réfrigérer 1 heure avant de servir. Portions : 12; se conserve 2 à 3 jours au réfrigérateur, se congèle."
+    ]
+  },
+  {
+    "id": 5057,
+    "livreId": 163,
+    "titre": "Gâteau mojito",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Lime, Menthe, Rhum, Beurre",
+    "image": "livres/163-ricardo-manger-ensemble/images/Gateau-mangue120-et-mojito122.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 122",
+    "ingredients": [
+      "Gâteau :",
+      "190 g (1 1/4 tasse) de farine tout usage non blanchie",
+      "7,5 ml (1 1/2 c. à thé) de poudre à pâte",
+      "5 œufs tempérés, séparés",
+      "210 g (1 tasse) de sucre",
+      "75 ml (1/3 tasse) d’huile végétale",
+      "2 limes, le zeste finement râpé",
+      "60 ml (1/4 tasse) de jus de lime",
+      "1 ml (1/4 c. à thé) de sel",
+      "5 gouttes de colorant alimentaire liquide vert",
+      "Glaçage :",
+      "250 ml (1 tasse) de lait",
+      "15 g (1/2 tasse) de menthe fraîche",
+      "340 g (1 1/2 tasse) de beurre non salé ramolli",
+      "50 g (1/3 tasse) de farine tout usage non blanchie",
+      "265 g (1 1/4 tasse) de sucre",
+      "1 lime, le zeste finement râpé",
+      "45 ml (3 c. à soupe) de rhum",
+      "Sirop :",
+      "10 g (1/4 tasse) de menthe fraîche",
+      "60 ml (1/4 tasse) de sirop de canne",
+      "30 ml (2 c. à soupe) de rhum",
+      "15 ml (1 c. à soupe) de jus de lime",
+      "Garniture :",
+      "Quelques quartiers de lime",
+      "Quelques feuilles de menthe"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F). Tapisser le fond de trois moules à charnière de 20 cm de parchemin, sans beurrer.",
+      "2. Mélanger farine et poudre à pâte. Fouetter les jaunes avec 105 g de sucre, l’huile, le zeste, le jus de lime, le sel et 1 goutte de colorant.",
+      "3. Fouetter les blancs jusqu’à pics mous; ajouter progressivement 105 g de sucre jusqu’à pics fermes. Incorporer les ingrédients secs aux jaunes, puis le quart de la meringue et plier le reste délicatement.",
+      "4. Verser le tiers de la pâte dans un moule. Ajouter 2 gouttes de colorant au reste, verser la moitié dans le deuxième moule. Ajouter 2 gouttes au reste et verser dans le dernier moule.",
+      "5. Cuire 30 minutes ou jusqu’à ce qu’un cure-dents ressorte propre. Retourner les moules sur une grille, refroidir environ 2 heures et démouler.",
+      "6. Pour le glaçage, porter lait et menthe à ébullition, retirer, écraser la menthe et infuser 10 minutes à couvert. Filtrer en pressant la menthe.",
+      "7. Fondre 55 g de beurre, ajouter la farine et cuire 1 minute, puis ajouter le lait parfumé et porter à ébullition en fouettant. Mijoter 1 minute. Couvrir au contact et refroidir environ 1 heure.",
+      "8. Ajouter le sucre, le zeste et le reste du beurre. Fouetter 5 minutes, incorporer le rhum.",
+      "9. Mixer grossièrement les ingrédients du sirop et tamiser.",
+      "10. Égaliser les gâteaux et les imbiber de sirop. Garnir chaque tranche de 125 ml de glaçage en les superposant du plus foncé au plus pâle. Étaler une mince couche, réfrigérer 15 minutes puis couvrir du reste de glaçage. Décorer de lime et de menthe. Portions : 12; se congèle."
+    ]
+  },
+  {
+    "id": 5058,
+    "livreId": 163,
+    "titre": "Verrines au tofu soyeux et à la mangue",
+    "categorie": "Dessert, Verrine, Tofu",
+    "ingredientPrincipal": "Tofu soyeux, Mangue, Fruit de la passion",
+    "image": null,
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 126",
+    "ingredients": [
+      "300 g (10 oz) de tofu soyeux",
+      "125 ml (1/2 tasse) de purée de mangues non sucrée",
+      "45 ml (3 c. à soupe) de jus de lime",
+      "30 ml (2 c. à soupe) de lait de coco léger",
+      "30 ml (2 c. à soupe) de sirop de fruits de la passion",
+      "15 ml (1 c. à soupe) de sucre",
+      "1 petite mangue en dés",
+      "1 fruit de la passion, la chair seulement",
+      "5 ml (1 c. à thé) de zeste de lime"
+    ],
+    "preparation": [
+      "1. Réduire en purée lisse le tofu, la purée de mangues, le jus de lime, le lait de coco, le sirop et le sucre.",
+      "2. Répartir dans des verrines ou des ramequins, couvrir et réfrigérer 1 heure ou toute une nuit.",
+      "3. Mélanger la mangue en dés, la chair du fruit de la passion et le zeste de lime; garnir les verrines. Le sirop de fruits de la passion peut être remplacé par du sirop de canne. Rendement : 6."
+    ]
+  },
+  {
+    "id": 5059,
+    "livreId": 163,
+    "titre": "Brochettes de poulet aux arachides barbecue",
+    "categorie": "Poulet, Brochette, Barbecue",
+    "ingredientPrincipal": "Poulet, Arachide, Miel, Sauce soya",
+    "image": "livres/163-ricardo-manger-ensemble/images/Brochette-poulet146.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 146",
+    "ingredients": [
+      "450 g (1 lb) de demi-poitrines de poulet désossées sans peau",
+      "30 ml (2 c. à soupe) de cassonade",
+      "30 ml (2 c. à soupe) de sauce soya",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "10 ml (2 c. à thé) de vinaigre de riz",
+      "2,5 ml (1/2 c. à thé) de gingembre moulu",
+      "1 ml (1/4 c. à thé) de poudre d’ail",
+      "30 ml (2 c. à soupe) de miel",
+      "30 g (3 c. à soupe) d’arachides assaisonnées aux épices barbecue, hachées",
+      "Quartiers de lime"
+    ],
+    "preparation": [
+      "1. Couper les poitrines en deux sur l’épaisseur puis en longues lanières de 5 mm.",
+      "2. Mélanger la cassonade, la sauce soya, l’huile, le vinaigre, le gingembre et l’ail. Poivrer, ajouter le poulet et enrober. Couvrir, réfrigérer 12 heures, puis égoutter et jeter la marinade.",
+      "3. Préchauffer le barbecue à puissance moyenne-élevée et huiler la grille.",
+      "4. Enfiler le poulet en serpentin sur les brochettes et griller 2 à 3 minutes par côté ou jusqu’à cuisson complète.",
+      "5. Arroser de miel, parsemer d’arachides et servir avec des quartiers de lime. Variante : remplacer le poulet par du tofu ferme en cubes bien épongés. Les arachides peuvent être remplacées par des fèves de soya grillées aux épices barbecue. Portions : 4."
+    ]
+  },
+  {
+    "id": 5060,
+    "livreId": 163,
+    "titre": "Brochettes de légumes et de fromage à griller",
+    "categorie": "Légume, Fromage, Brochette, Barbecue",
+    "ingredientPrincipal": "Poivron, Halloumi, Champignon",
+    "image": "livres/163-ricardo-manger-ensemble/images/Brochettes-legumes149.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Manger ensemble, p. 149",
+    "ingredients": [
+      "2 poivrons de couleur épépinés et en cubes",
+      "340 g (3/4 lb) de fromage à griller de type haloumi en cubes",
+      "225 g (1/2 lb) de champignons blancs entiers",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de vinaigre balsamique",
+      "2,5 ml (1/2 c. à thé) d’origan séché"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance moyenne-élevée et huiler la grille.",
+      "2. Mélanger tous les ingrédients, saler et poivrer.",
+      "3. Enfiler alternativement les légumes sur les brochettes et le fromage sur des brochettes distinctes.",
+      "4. Griller les légumes 10 minutes en les retournant plusieurs fois. Huiler à nouveau la grille et griller le fromage sur deux faces environ 1 minute de chaque côté.",
+      "5. Servir immédiatement, avec du pain pita si désiré. Portions : 4."
+    ]
+  }
+]
+
