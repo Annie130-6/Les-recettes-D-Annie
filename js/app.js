@@ -554,7 +554,7 @@ function ouvrirDetailRecette(id) {
 
 
         
-                <h2>${recette.titre} ${recette.livreId === LIVRE_ID_VISIBLE ? `<span class="id-temp">ID ${recette.id}</span>` : ""}</h2>
+                <h2>${recette.titre} ${true ? `<span class="id-temp">ID ${recette.id}</span>` : ""}</h2>
         <p>${livre}${recette.page ? ` · Page ${recette.page}` : ""}</p>
         ${recette.ingredients && recette.ingredients.length ? `<h3>Ingrédients</h3>${blocIngredientsHTML(recette, 'modal')}` : ""}
         ${recette.preparation && recette.preparation.length ? `<h3>Préparation</h3><p>${recette.preparation.map((e,i)=>`${i+1}. ${e}`).join("<br>")}</p>` : ""}
