@@ -1,46 +1,1340 @@
 [
-{"id": 15036, "livreId": 98, "titre": "Lillet et melon miel", "page": 68, "categorie": "Boisson", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15037, "livreId": 98, "titre": "Cocktail de crevettes façon ceviche (coctel de camarones)", "page": 90, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15038, "livreId": 98, "titre": "Guacamole", "page": 90, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15039, "livreId": 98, "titre": "Chili moulu maison", "page": 95, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15040, "livreId": 98, "titre": "Concombre mariné minute", "page": 64, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15041, "livreId": 98, "titre": "Sauce à la coriandre et au piment (zhoug)", "page": 63, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15042, "livreId": 98, "titre": "Sauce dragon", "page": 46, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15043, "livreId": 98, "titre": "Prunes séchées au four", "page": 99, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15044, "livreId": 98, "titre": "Salsa de courgettes et de tomate", "page": 66, "categorie": "Condiments et sauces", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15045, "livreId": 98, "titre": "Chaudrée de palourdes (la meilleure)", "page": 73, "categorie": "Soupe et salade", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15046, "livreId": 98, "titre": "Salade de pommes de terre et de macédoine de légumes", "page": 95, "categorie": "Soupe et salade", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15047, "livreId": 98, "titre": "Épis de maïs en papillote au beurre d'épices", "page": 63, "categorie": "Légumes et accompagnements", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15048, "livreId": 98, "titre": "Riz épicé au chili", "page": 95, "categorie": "Légumes et accompagnements", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15049, "livreId": 98, "titre": "Cavatellis aux poireaux, aux asperges et au fromage feta", "page": 19, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15050, "livreId": 98, "titre": "Chili à l'indienne", "page": 23, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15051, "livreId": 98, "titre": "Courgettes farcies aux boulettes", "page": 49, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15052, "livreId": 98, "titre": "Effiloché barbecue au fruit du jacquier et au tofu", "page": 22, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15053, "livreId": 98, "titre": "Filets de porc Buffalo", "page": 48, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15054, "livreId": 98, "titre": "Mijoté de viande à la tomate (estofado)", "page": 93, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15055, "livreId": 98, "titre": "Morue au paprika fumé enrobée de prosciutto", "page": 63, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15056, "livreId": 98, "titre": "Patates douces farcies au tempeh et sauce tahini", "page": 50, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15057, "livreId": 98, "titre": "Pâtes aux tomates confites et au chorizo", "page": 48, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15058, "livreId": 98, "titre": "Pizza avec croûte de chou-fleur", "page": 31, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15059, "livreId": 98, "titre": "Pizza César", "page": 49, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15060, "livreId": 98, "titre": "Poulet au gingembre et au curcuma", "page": 20, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15061, "livreId": 98, "titre": "Poulet braisé épicé (chilate de pollo)", "page": 93, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15062, "livreId": 98, "titre": "Poulet pané, nouilles de légumes et vinaigrette tao", "page": 44, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15063, "livreId": 98, "titre": "Quinoa au tofu et salade de kale", "page": 44, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15064, "livreId": 98, "titre": "Salade de haricots blancs et de tortillas croustillantes", "page": 46, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15065, "livreId": 98, "titre": "Salade tonkinoise", "page": 50, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15066, "livreId": 98, "titre": "Sandwichs au jambon, aux œufs et aux herbes", "page": 24, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15067, "livreId": 98, "titre": "Saumon rôti en croûte de dukka", "page": 46, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15068, "livreId": 98, "titre": "Sous-marins au bœuf et au poivron", "page": 64, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15069, "livreId": 98, "titre": "Truite et salade de betteraves", "page": 23, "categorie": "Plats principaux", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15070, "livreId": 98, "titre": "3 saveurs de crème glacée à base de bananes", "page": 111, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15071, "livreId": 98, "titre": "Barres tendres au chocolat noir", "page": 111, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15072, "livreId": 98, "titre": "Boules d'énergie aux dattes et aux noix de cajou", "page": 111, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15073, "livreId": 98, "titre": "Galettes aux pommes", "page": 112, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15074, "livreId": 98, "titre": "Smoothie mangue et cantaloup", "page": 110, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15075, "livreId": 98, "titre": "Truffes au tahini, aux pruneaux et au chocolat noir", "page": 112, "categorie": "Collations", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15076, "livreId": 98, "titre": "Confiture de fraises rôties", "page": 66, "categorie": "Desserts", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15077, "livreId": 98, "titre": "Gâteau au fromage japonais", "page": 97, "categorie": "Desserts", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15078, "livreId": 98, "titre": "Sundae peanut butter and jelly", "page": 66, "categorie": "Desserts", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"},
-{"id": 15079, "livreId": 98, "titre": "BLT végé", "page": 118, "categorie": "C'est moi qui le fais!", "ingredientPrincipal": null, "image": null, "favori": false, "statut": "À indexer"}
+  {
+    "id": 15036,
+    "livreId": 98,
+    "titre": "Cavatellis aux poireaux, aux asperges et au fromage feta",
+    "categorie": "Pâte, Végétarien, Légume",
+    "ingredientPrincipal": "Cavatelli, Poireau, Asperge, Feta, Graine de citrouille, Amande",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Cavatellis19.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 19",
+    "ingredients": [
+      "340 g (3/4 lb) de petits cavatellis ou autres pâtes courtes (orecchiettes, petites coquilles)",
+      "2 poireaux (la partie blanche et vert tendre), coupés en dés",
+      "1 botte d’asperges, parées et coupées en tronçons d’environ 2,5 cm (1 po)",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "200 g (7 oz) de fromage feta, émietté grossièrement",
+      "40 g (1/4 tasse) de graines de citrouille, grillées",
+      "30 g (1/4 tasse) d’amandes tranchées, grillées"
+    ],
+    "preparation": [
+      "1. Cuire les pâtes al dente dans de l’eau bouillante salée. Égoutter.",
+      "2. Dans une grande poêle à feu moyen-élevé, attendrir les poireaux et les asperges dans l’huile 3 minutes à couvert, en remuant à mi-cuisson. Retirer le couvercle et poursuivre la cuisson 3 minutes, jusqu’à ce qu’ils soient encore légèrement croquants. Saler et poivrer.",
+      "3. Mélanger aux pâtes, répartir dans des bols et garnir de feta, graines de citrouille et amandes. Servir chaud ou froid."
+    ]
+  },
+  {
+    "id": 15037,
+    "livreId": 98,
+    "titre": "Poulet au gingembre et au curcuma",
+    "categorie": "Poulet, Épice, Couscous",
+    "ingredientPrincipal": "Poulet, Gingembre, Curcuma, Poivron, Abricot, Couscous",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Poulet-gingembre20.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 20",
+    "ingredients": [
+      "675 g (1 1/2 lb) de hauts de cuisses de poulet désossés et sans la peau, coupés en dés",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "2 poivrons, épépinés et coupés en cubes",
+      "2 branches de céleri, coupées en dés, et quelques feuilles pour le service (facultatif)",
+      "1 oignon, haché",
+      "50 g (1/4 tasse) d’abricots séchés coupés en dés",
+      "30 ml (2 c. à soupe) de gingembre frais haché",
+      "5 ml (1 c. à thé) de curcuma moulu",
+      "375 ml (1 1/2 tasse) de bouillon de poulet",
+      "500 ml (2 tasses) d’eau",
+      "400 g (2 tasses) de couscous"
+    ],
+    "preparation": [
+      "1. Dorer le poulet à feu élevé, la moitié à la fois, dans 30 ml d’huile. Saler et poivrer. Ajouter les légumes et les abricots, cuire 5 minutes. Ajouter le gingembre et le curcuma, remuer une minute. Déglacer au bouillon, porter à ébullition, couvrir et mijoter de 10 à 15 minutes jusqu’à cuisson du poulet. Garnir de feuilles de céleri si désiré.",
+      "2. Porter l’eau et le reste de l’huile à ébullition, saler. Hors du feu, ajouter le couscous, couvrir 5 minutes et défaire les grains à la fourchette.",
+      "3. Servir le poulet avec le couscous."
+    ]
+  },
+  {
+    "id": 15038,
+    "livreId": 98,
+    "titre": "Effiloché barbecue au fruit du jacquier et au tofu",
+    "categorie": "Tofu, Végétarien, Sandwich, Barbecue",
+    "ingredientPrincipal": "Fruit du jacquier, Tofu, Tomate, BBQ",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Effiloche-bbq22.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 22",
+    "ingredients": [
+      "2 boîtes de 400 ml de jeune fruit du jacquier en saumure, rincé, égoutté et épongé",
+      "340 g (3/4 lb) de tofu ferme ou extra ferme, coupé en deux dans l’épaisseur, épongé et tranché finement",
+      "1 boîte de 398 ml (14 oz) de tomates italiennes en dés",
+      "60 ml (1/4 tasse) de ketchup",
+      "30 ml (2 c. à soupe) de mélasse",
+      "30 ml (2 c. à soupe) de sauce au chipotle de type Tabasco",
+      "5 ml (1 c. à thé) d’assaisonnement au chili",
+      "5 ml (1 c. à thé) de cumin moulu",
+      "1 oignon, émincé",
+      "2 gousses d’ail, hachées"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 230 °C (450 °F), grille au centre.",
+      "2. Effilocher grossièrement le fruit du jacquier dans un grand plat de cuisson, ajouter le tofu et tous les autres ingrédients. Bien mélanger. Cuire 30 minutes au four en remuant deux fois.",
+      "3. Servir dans des pains kaiser grillés ou des tortillas, avec avocat, chou émincé, tomate et cheddar, ou dans un grilled cheese."
+    ]
+  },
+  {
+    "id": 15039,
+    "livreId": 98,
+    "titre": "Chili à l’indienne",
+    "categorie": "Bœuf, Porc, Chili, Indienne",
+    "ingredientPrincipal": "Bœuf haché, Porc haché, Haricot rouge, Cari, Lait de coco",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Chili23.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 23",
+    "ingredients": [
+      "2 oignons, hachés",
+      "2 carottes, coupées en dés",
+      "2 branches de céleri, hachées",
+      "15 ml (1 c. à soupe) de beurre",
+      "450 g (1 lb) de bœuf ou de porc haché",
+      "45 ml (3 c. à soupe) de poudre de cari",
+      "1 boîte de 796 ml (28 oz) de haricots rouges, rincés et égouttés",
+      "1 boîte de 796 ml (28 oz) de tomates en dés",
+      "1 boîte de 398 ml (14 oz) de lait de coco léger",
+      "150 g (1 tasse) de petits pois surgelés, décongelés",
+      "70 g (1/2 tasse) de tomates cerises coupées en fins quartiers",
+      "15 g (1/2 tasse) de feuilles de coriandre"
+    ],
+    "preparation": [
+      "1. Attendrir oignons, carottes et céleri dans le beurre à feu moyen-élevé. Ajouter la viande, cuire en l’émiettant. Ajouter le cari, remuer 1 minute.",
+      "2. Incorporer les haricots, les tomates en dés et le lait de coco. Couvrir et mijoter 20 minutes en remuant de temps à autre. Ajouter la moitié des pois, saler, poivrer.",
+      "3. Mélanger les autres petits pois avec les tomates cerises et la coriandre.",
+      "4. Répartir le chili dans des bols et garnir du mélange de tomates cerises. Accompagner de naans, si désiré. Une variante consiste à remplacer le lait de coco et les tomates en conserve par un pot de sauce poulet au beurre Ricardo."
+    ]
+  },
+  {
+    "id": 15040,
+    "livreId": 98,
+    "titre": "Truite et salade de betteraves",
+    "categorie": "Poisson, Salade, Légume",
+    "ingredientPrincipal": "Truite, Betterave jaune, Fenouil, Épinard, Citron",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Truite-salade23.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 23",
+    "ingredients": [
+      "675 g (1 1/2 lb) de filet de truite sans la peau, coupé en 4 pavés",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "2,5 ml (1/2 c. à thé) de sambal oelek",
+      "1 citron, le zeste râpé finement et le jus",
+      "3 betteraves jaunes (environ 375 g/13 oz), cuites et coupées en dés",
+      "2 échalotes françaises, hachées finement",
+      "1 petit bulbe de fenouil, émincé finement à la mandoline",
+      "30 ml (2 c. à soupe) de feuillage de fenouil ciselé",
+      "140 g (6 tasses) de bébés épinards"
+    ],
+    "preparation": [
+      "1. Dorer la truite dans 15 ml d’huile dans une poêle antiadhésive à feu moyen-élevé 3 minutes d’un côté, retourner les pavés et cuire encore 3 minutes ou au degré de cuisson désiré.",
+      "2. Mélanger le reste de l’huile avec le sambal, le zeste et le jus de citron. Saler, poivrer, puis incorporer betteraves, échalotes, fenouil, feuillage et épinards.",
+      "3. Servir la truite avec la salade et du pain de campagne si désiré."
+    ]
+  },
+  {
+    "id": 15041,
+    "livreId": 98,
+    "titre": "Sandwichs au jambon, aux œufs et aux herbes",
+    "categorie": "Sandwich, Porc, Œuf",
+    "ingredientPrincipal": "Jambon, Œuf, Fromage à la crème, Concombre, Herbe",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Sandwichs-jambon14.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 24",
+    "ingredients": [
+      "6 cornichons surs, émincés",
+      "30 ml (2 c. à soupe) de basilic ciselé",
+      "30 ml (2 c. à soupe) de ciboulette ciselée",
+      "30 ml (2 c. à soupe) d’aneth ciselé",
+      "10 ml (2 c. à thé) de jus de citron",
+      "4 pains minces pour sandwich",
+      "125 g (1/2 bloc) de fromage à la crème, ramolli",
+      "8 tranches de jambon fumé",
+      "4 œufs durs, coupés en tranches",
+      "1/4 concombre anglais, coupé en fines lamelles"
+    ],
+    "preparation": [
+      "1. Mélanger cornichons, herbes et jus de citron. Saler et poivrer.",
+      "2. Tartiner l’intérieur des pains avec le fromage à la crème. Répartir jambon, œufs et concombre. Garnir du mélange d’herbes et refermer les sandwichs."
+    ]
+  },
+  {
+    "id": 15042,
+    "livreId": 98,
+    "titre": "Rouleaux aux œufs et légumes",
+    "categorie": "Entrée, Rouleau de printemps, Œuf, Asiatique",
+    "ingredientPrincipal": "Œuf, Feuille de riz, Vermicelle de riz, Laitue, Concombre, Poivron",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Rouleaux-oeufs25.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 25",
+    "ingredients": [
+      "8 œufs cuits durs",
+      "8 feuilles de riz rondes",
+      "4 feuilles de laitue, coupées en deux",
+      "250 ml (1 tasse) de vermicelles de riz cuits",
+      "1/4 de concombre anglais, coupé en juliennes",
+      "1/2 poivron rouge, coupé en juliennes",
+      "16 feuilles de basilic ou de menthe",
+      "Sauce : 60 ml (1/4 tasse) d’eau chaude",
+      "45 ml (3 c. à soupe) de sucre",
+      "60 ml (1/4 tasse) de vinaigre de riz",
+      "1 soupçon de sriracha"
+    ],
+    "preparation": [
+      "1. Écaler les œufs durs et les couper en quartiers.",
+      "2. Préparer un linge propre et un plat peu profond d’eau très chaude. Y tremper une feuille de riz, la ramollir et l’étendre sur le linge.",
+      "3. Déposer une demi-feuille de laitue, un peu de vermicelles, les juliennes, deux feuilles de basilic ou de menthe et quatre quartiers d’œuf en ligne. Rabattre la feuille de riz sur la garniture en serrant bien. Répéter.",
+      "4. Dissoudre le sucre dans l’eau chaude. Ajouter le vinaigre de riz et la sriracha en mélangeant.",
+      "5. Couper les rouleaux en deux et servir avec la sauce."
+    ]
+  },
+  {
+    "id": 15043,
+    "livreId": 98,
+    "titre": "Pizza avec croûte de chou-fleur",
+    "categorie": "Pizza, Végétarien, Légume",
+    "ingredientPrincipal": "Chou-fleur, Mozzarella, Parmesan, Farine de pois chiches, Tomate, Roquette",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Pizza31.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 31",
+    "ingredients": [
+      "Croûte : 300 g (3 tasses) de petits bouquets de chou-fleur",
+      "125 g (1 1/4 tasse) de fromage mozzarella râpé",
+      "30 ml (2 c. à soupe) de fromage parmesan frais râpé",
+      "30 g (1/4 tasse) de farine de pois chiches",
+      "1 œuf",
+      "2,5 ml (1/2 c. à thé) d’origan séché",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé",
+      "1 ml (1/4 c. à thé) de poudre d’ail",
+      "Huile d’olive, pour badigeonner",
+      "Garniture : 125 ml (1/2 tasse) de sauce tomate maison ou du commerce",
+      "100 g (1 tasse) de fromage mozzarella râpé",
+      "25 g (1 tasse) de roquette",
+      "8 tomates cerises, coupées en deux"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), grille en bas. Tapisser une plaque de papier parchemin huilé.",
+      "2. Au robot, broyer le chou-fleur en grains de la taille du couscous. Les presser dans un linge propre pour éliminer le maximum d’eau, puis transférer dans un bol.",
+      "3. Ajouter tous les autres ingrédients de la croûte sauf l’huile. Bien mélanger et poivrer.",
+      "4. Étaler et presser la pâte en disque d’environ 28 cm de diamètre et 5 mm d’épaisseur sur la plaque. Badigeonner d’huile et cuire de 17 à 20 minutes jusqu’à coloration dorée. La croûte peut être congelée à cette étape, ce qui facilite sa manipulation.",
+      "5. Glisser délicatement la croûte avec son papier sur une grille déposée sur la plaque. Garnir de sauce tomate et de mozzarella. Cuire 8 minutes de plus, puis ajouter roquette et tomates cerises."
+    ]
+  },
+  {
+    "id": 15044,
+    "livreId": 98,
+    "titre": "Poulet pané, nouilles de légumes et vinaigrette tao",
+    "categorie": "Poulet, Asiatique, Salade",
+    "ingredientPrincipal": "Poulet, Carotte, Courgette, Edamame, Sauce soya, Gingembre",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Poulet-pane-nouilles44.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 44",
+    "ingredients": [
+      "Vinaigrette tao : 125 ml (1/2 tasse) de miel",
+      "15 ml (1 c. à soupe) de gingembre frais haché finement",
+      "75 ml (1/3 tasse) de sauce soya",
+      "7,5 ml (1 1/2 c. à thé) d’huile de sésame grillé",
+      "5 ml (1 c. à thé) de sambal oelek",
+      "15 ml (1 c. à soupe) de vinaigre de riz",
+      "Poulet : 1 œuf",
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "5 ml (1 c. à thé) de paprika doux",
+      "2 demi-poitrines de poulet d’environ 225 g (1/2 lb) chacune, coupées en deux sur l’épaisseur",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "2 grosses carottes, pelées et coupées en fines spirales",
+      "2 courgettes, coupées en fines spirales",
+      "145 g (1 tasse) d’edamames écossés surgelés, blanchis",
+      "15 ml (1 c. à soupe) de vinaigre de riz",
+      "15 g (1/2 tasse) de feuilles de coriandre"
+    ],
+    "preparation": [
+      "1. Porter le miel et le gingembre à ébullition et mijoter 30 secondes. Ajouter la sauce soya, l’huile de sésame et le sambal, mijoter 4 minutes. Hors du feu, incorporer le vinaigre de riz. Réserver.",
+      "2. Battre légèrement l’œuf dans une assiette creuse. Dans une autre, mélanger farine et paprika.",
+      "3. Assaisonner le poulet, passer dans l’œuf battu, égoutter légèrement puis enrober de farine et secouer pour enlever l’excédent.",
+      "4. Dorer dans une poêle antiadhésive à feu moyen-élevé dans l’huile, des deux côtés jusqu’à cuisson complète. Assaisonner.",
+      "5. Mélanger les spirales de légumes, les edamames et le vinaigre.",
+      "6. Répartir le poulet et la salade dans des assiettes creuses. Arroser de vinaigrette tao et garnir de coriandre. Servir aussitôt."
+    ]
+  },
+  {
+    "id": 15045,
+    "livreId": 98,
+    "titre": "Quinoa au tofu et salade de kale",
+    "categorie": "Tofu, Quinoa, Salade, Végétarien",
+    "ingredientPrincipal": "Quinoa, Tofu, Kale, Raisin, Concombre, Radis, Sauce dragon",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Quinoa-tofu44.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 44",
+    "ingredients": [
+      "Quinoa : 90 g (1/2 tasse) de quinoa, rincé et égoutté",
+      "225 g (1/2 lb) de tofu ferme, émietté",
+      "2 gousses d’ail, hachées",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "Salade : 225 g (1/2 lb) de chou kale, les tiges retirées, émincé",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "265 g (1 1/2 tasse) de raisins rouges coupés en deux",
+      "2 concombres libanais, coupés en fins bâtonnets d’environ 5 cm (2 po)",
+      "1/2 oignon rouge, haché finement",
+      "40 g (1/4 tasse) de graines de citrouille",
+      "1 recette de sauce dragon (p. 46)",
+      "4 radis, tranchés finement"
+    ],
+    "preparation": [
+      "1. Cuire le quinoa dans l’eau bouillante salée 12 minutes ou jusqu’à tendreté, égoutter.",
+      "2. À feu élevé, dorer le tofu et l’ail dans l’huile, ajouter le quinoa et cuire encore 2 minutes. Saler et poivrer.",
+      "3. Masser le kale 2 minutes avec le citron, l’huile et un peu de sel. Ajouter la moitié des raisins, les concombres, l’oignon et les graines de citrouille. Rectifier l’assaisonnement.",
+      "4. Répartir le quinoa dans les assiettes avec la salade, arroser de sauce dragon, garnir du reste des raisins et des radis."
+    ]
+  },
+  {
+    "id": 15046,
+    "livreId": 98,
+    "titre": "Saumon rôti en croûte de dukka",
+    "categorie": "Poisson, Saumon, Épice",
+    "ingredientPrincipal": "Saumon, Sésame, Paprika, Cumin, Légume grillé, Olive",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Saumon-roti46.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 46",
+    "ingredients": [
+      "Saumon : 30 ml (2 c. à soupe) de graines de sésame",
+      "2,5 ml (1/2 c. à thé) de paprika doux",
+      "1 ml (1/4 c. à thé) de cumin moulu",
+      "1 ml (1/4 c. à thé) de coriandre moulue",
+      "675 g (1 1/2 lb) de filet de saumon avec la peau (dans la partie épaisse)",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "Salsa de légumes grillés : 1 pot de 250 ml d’un mélange de légumes grillés, égouttés",
+      "40 g (1/4 tasse) d’olives noires séchées au soleil, dénoyautées et hachées grossièrement",
+      "30 ml (2 c. à soupe) de persil plat ciselé",
+      "Quartiers de citron, pour le service"
+    ],
+    "preparation": [
+      "1. Mélanger sésame, paprika, cumin et coriandre dans une assiette. Assaisonner le saumon et presser la chair dans les épices.",
+      "2. À feu moyen-élevé, dorer le saumon dans l’huile côté chair 5 minutes, retourner côté peau et poursuivre de 5 à 7 minutes ou jusqu’à cuisson désirée. Rectifier l’assaisonnement.",
+      "3. Couper les légumes grillés en dés et les mélanger avec les olives et le persil.",
+      "4. Servir le saumon avec la salsa et les quartiers de citron. Accompagner de purée de haricots blancs au citron ou de salade verte si désiré."
+    ]
+  },
+  {
+    "id": 15047,
+    "livreId": 98,
+    "titre": "Salade de haricots blancs et de tortillas croustillantes",
+    "categorie": "Salade, Légumineuse, Végétarien",
+    "ingredientPrincipal": "Haricot blanc, Tomate cerise, Endive, Avocat, Poivron, Tortilla",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Salade-haricots-blancs46.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 46",
+    "ingredients": [
+      "280 g (2 tasses) de tomates cerises jaunes, coupées en deux",
+      "3 endives rouges, coupées en tronçons",
+      "2 avocats, coupés en dés",
+      "1 poivron rouge, épépiné et émincé finement",
+      "1 échalote française, émincée finement",
+      "1 boîte de 540 ml (19 oz) de haricots blancs, rincés et égouttés",
+      "45 ml (3 c. à soupe) de jus de lime",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "125 ml (1/2 tasse) de crème sure",
+      "Feuilles de basilic, au goût",
+      "Piment de Cayenne, au goût",
+      "Cumin moulu, au goût",
+      "50 g (2 tasses) de croustilles de maïs, concassées"
+    ],
+    "preparation": [
+      "1. Mélanger tomates, endives, avocats, poivron, échalote, haricots, jus de lime et huile. Saler et poivrer.",
+      "2. Répartir dans des assiettes. Garnir de crème sure et de basilic, saupoudrer de Cayenne et de cumin puis ajouter les croustilles de maïs. Servir aussitôt."
+    ]
+  },
+  {
+    "id": 15048,
+    "livreId": 98,
+    "titre": "Sauce dragon",
+    "categorie": "Sauce, Végétarien",
+    "ingredientPrincipal": "Levure alimentaire, Tamari, Sirop d’érable, Ail",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Sauce-tahini50-et-sauce-dragon46-et-vinaigrette-tao44.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 46",
+    "ingredients": [
+      "30 g (1/2 tasse) de flocons de levure alimentaire",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "30 ml (2 c. à soupe) de tamari",
+      "30 ml (2 c. à soupe) d’eau",
+      "15 ml (1 c. à soupe) de sirop d’érable",
+      "1 gousse d’ail, coupée en deux"
+    ],
+    "preparation": [
+      "1. Réduire tous les ingrédients en purée lisse au mélangeur personnel ou au mélangeur à main.",
+      "2. Transférer dans un contenant hermétique. Rendement : 150 ml (2/3 tasse). Réfrigérer jusqu’à 4 jours."
+    ]
+  },
+  {
+    "id": 15049,
+    "livreId": 98,
+    "titre": "Filets de porc Buffalo",
+    "categorie": "Porc, Légume, Américaine",
+    "ingredientPrincipal": "Filet de porc, Choux de Bruxelles, Sauce piquante, Fromage bleu, Céleri",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Filet-porc48.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 48",
+    "ingredients": [
+      "Porc Buffalo : 340 g (3/4 lb) de choux de Bruxelles, coupés en deux",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "2 filets de porc d’environ 340 g (3/4 lb) chacun",
+      "75 g (1/3 tasse) de beurre",
+      "60 ml (1/4 tasse) de sauce piquante de type Frank’s Red Hot",
+      "30 ml (2 c. à soupe) de cassonade",
+      "30 ml (2 c. à soupe) de vinaigre de vin rouge",
+      "3 branches de céleri, coupées en bâtonnets",
+      "Sauce au bleu : 60 ml (1/4 tasse) de mayonnaise",
+      "60 ml (1/4 tasse) de yogourt nature ou de crème sure",
+      "85 g (3 oz) de fromage bleu à pâte semi-ferme, émietté",
+      "30 ml (2 c. à soupe) de ciboulette ciselée (facultatif)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), avec une grille au centre et une en bas.",
+      "2. Mélanger les choux avec l’huile sur une plaque antiadhésive. Assaisonner et rôtir 15 minutes sur la grille du centre en remuant à mi-cuisson.",
+      "3. Dorer les filets dans 15 ml de beurre dans une poêle allant au four, à feu élevé. Saler et poivrer, puis enfourner 12 minutes sur la grille du bas ou jusqu’au degré de cuisson désiré. Laisser reposer 5 minutes.",
+      "4. Dans la même poêle à feu moyen-élevé, porter à ébullition le reste du beurre, la sauce piquante, la cassonade et le vinaigre; mijoter 2 minutes. Enrober les filets de cette sauce et trancher.",
+      "5. Mélanger les ingrédients de la sauce au bleu.",
+      "6. Servir le porc avec les choux rôtis, le céleri et la sauce au bleu."
+    ]
+  },
+  {
+    "id": 15050,
+    "livreId": 98,
+    "titre": "Pâtes aux tomates confites et au chorizo",
+    "categorie": "Pâte, Porc, Saucisse",
+    "ingredientPrincipal": "Pâtes, Tomate, Chorizo, Oignon",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Pates-tomates48.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 48",
+    "ingredients": [
+      "450 g (1 lb) de tomates cerises entières",
+      "450 g (1 lb) de tomates, coupées en deux",
+      "225 g (1/2 lb) de saucisse chorizo, coupée en dés",
+      "1 oignon, haché finement",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé",
+      "340 g (3/4 lb) de pâtes longues, au choix"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), grille au centre.",
+      "2. Dans un grand plat de cuisson, mélanger les tomates cerises, les tomates, le chorizo, l’oignon, l’huile et le piment. Saler et poivrer. Placer les tomates coupées face coupée en bas.",
+      "3. Cuire 25 minutes jusqu’à tendreté des tomates. Retirer la peau des grosses tomates si désiré.",
+      "4. Cuire les pâtes al dente à l’eau bouillante salée et les égoutter.",
+      "5. Mélanger les pâtes aux tomates confites dans le plat et rectifier l’assaisonnement. Hors saison, ajouter 30 ml de pâte de tomates si nécessaire. Privilégier un chorizo frais, ou de la merguez émiettée."
+    ]
+  },
+  {
+    "id": 15051,
+    "livreId": 98,
+    "titre": "Pizza César",
+    "categorie": "Pizza, Poulet, Porc",
+    "ingredientPrincipal": "Tortilla, Poulet, Bacon, Laitue romaine, Mozzarella, Parmesan",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Pizza-cesar49.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 49",
+    "ingredients": [
+      "4 grandes tortillas d’environ 23 cm (9 po) de diamètre ou pâtes à pizza minces carrées du commerce",
+      "180 ml (3/4 tasse) de crème sure",
+      "1 oignon rouge, émincé",
+      "150 g (1 1/2 tasse) de fromage mozzarella râpé",
+      "75 ml (1/3 tasse) de mayonnaise",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "2 cœurs de laitue romaine, déchirés",
+      "8 tranches de bacon cuit, émiettées",
+      "170 g (1 tasse) de poulet cuit effiloché",
+      "15 ml (1 c. à soupe) de câpres, ou plus au goût",
+      "Fromage parmesan frais râpé, au goût"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à convection à 220 °C (425 °F), grilles au centre.",
+      "2. Déposer les tortillas sur deux plaques antiadhésives, répartir la crème sure, la moitié de l’oignon et la mozzarella.",
+      "3. Cuire 15 minutes jusqu’à ce que les tortillas soient croustillantes. Dans un four traditionnel, cuire une plaque à la fois.",
+      "4. Mélanger la mayonnaise avec le jus de citron.",
+      "5. Garnir les pizzas de laitue, bacon, poulet, câpres et du reste de l’oignon. Arroser de mayonnaise citronnée et saupoudrer de parmesan. Ajouter des anchois si désiré."
+    ]
+  },
+  {
+    "id": 15052,
+    "livreId": 98,
+    "titre": "Courgettes farcies aux boulettes",
+    "categorie": "Veau, Légume, Boulette",
+    "ingredientPrincipal": "Courgette, Veau haché, Tomate, Parmesan, Panko",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Courgettes-farcies49.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 49",
+    "ingredients": [
+      "Sauce tomate : 2 gousses d’ail, hachées",
+      "2,5 ml (1/2 c. à thé) de graines de fenouil moulues",
+      "1 ml (1/4 c. à thé) d’origan séché",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "375 ml (1 1/2 tasse) de coulis de tomates",
+      "125 ml (1/2 tasse) de bouillon de poulet",
+      "Courgettes farcies : 4 petites courgettes, coupées en deux sur la longueur",
+      "20 g (1/4 tasse) de chapelure panko",
+      "60 ml (1/4 tasse) de lait",
+      "340 g (3/4 lb) de veau haché",
+      "35 g (1/2 tasse) de fromage parmesan frais râpé, et plus pour le service",
+      "1 œuf",
+      "2,5 ml (1/2 c. à thé) de sel"
+    ],
+    "preparation": [
+      "1. Dorer légèrement l’ail, le fenouil, l’origan et le piment dans l’huile à feu moyen-élevé. Ajouter le coulis et le bouillon, mijoter 2 minutes. Assaisonner et verser dans un plat de cuisson de 33 x 23 cm.",
+      "2. Préchauffer le four à 200 °C (400 °F), grille au centre.",
+      "3. Creuser les demi-courgettes sur toute leur longueur avec une petite cuillère; hacher la chair retirée.",
+      "4. Mélanger la chapelure et le lait, laisser imbiber 2 minutes. Ajouter la chair des courgettes, le veau, le parmesan, l’œuf et le sel. Poivrer et mélanger à la main.",
+      "5. Avec les mains légèrement huilées, former 40 boulettes d’environ 15 ml chacune. Déposer 5 boulettes dans chaque demi-courgette et placer celles-ci sur la sauce.",
+      "6. Cuire 30 à 35 minutes jusqu’à ce que les boulettes soient dorées et les courgettes tendres. Garnir de parmesan si désiré. Servir avec riz ou pâtes."
+    ]
+  },
+  {
+    "id": 15053,
+    "livreId": 98,
+    "titre": "Patates douces farcies au tempeh et sauce tahini",
+    "categorie": "Légume, Tempeh, Végétarien",
+    "ingredientPrincipal": "Patate douce, Tempeh, Tahini, Garam masala, Citron",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Patates-douces-farcies50.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 50",
+    "ingredients": [
+      "Patates farcies : 3 grosses patates douces non pelées, coupées en deux sur la longueur",
+      "1 paquet de 240 g de tempeh surgelé, décongelé et coupé en dés",
+      "1 oignon, haché",
+      "45 ml (3 c. à soupe) d’huile d’olive, et plus pour enrober",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "15 ml (1 c. à soupe) de miel",
+      "5 ml (1 c. à thé) de garam masala",
+      "15 g (1/2 tasse) de feuilles de coriandre",
+      "10 g (1/4 tasse) de ciboulette ciselée",
+      "1 échalote française, émincée",
+      "Sauce tahini : 60 ml (1/4 tasse) de tahini",
+      "60 ml (1/4 tasse) d’eau",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "1 pincée de cumin moulu"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 220 °C (425 °F), grille au centre. Tapisser une plaque de papier parchemin.",
+      "2. Huiler légèrement les patates, saler et poivrer. Placer face coupée vers le bas et cuire de 35 à 40 minutes jusqu’à tendreté.",
+      "3. Dorer le tempeh et l’oignon dans 30 ml d’huile à feu moyen-élevé. Ajouter 15 ml de jus de citron, le miel et le garam masala. Cuire encore 1 minute, assaisonner.",
+      "4. Mélanger les herbes, l’échalote et le reste de l’huile et du jus de citron.",
+      "5. Mélanger tous les ingrédients de la sauce tahini, saler et poivrer.",
+      "6. Répartir les demi-patates face coupée vers le haut dans les assiettes. Garnir du tempeh, napper de sauce tahini et parsemer du mélange d’herbes."
+    ]
+  },
+  {
+    "id": 15054,
+    "livreId": 98,
+    "titre": "Salade tonkinoise",
+    "categorie": "Salade, Bœuf, Asiatique, Nouille",
+    "ingredientPrincipal": "Bavette de bœuf, Nouille de riz, Bok choy, Chou, Fève germée, Sauce de poisson",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Salade-tonkinoise50.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 50",
+    "ingredients": [
+      "Vinaigrette : 60 ml (1/4 tasse) d’eau",
+      "30 ml (2 c. à soupe) de sauce de poisson",
+      "30 ml (2 c. à soupe) de vinaigre de riz",
+      "30 ml (2 c. à soupe) de sirop d’érable",
+      "15 ml (1 c. à soupe) de sauce hoisin",
+      "5 ml (1 c. à thé) de sambal oelek",
+      "Salade : 450 g (1 lb) de bavette de bœuf, coupée en 2 morceaux",
+      "15 ml (1 c. à soupe) d’huile végétale",
+      "225 g (1/2 lb) de nouilles de riz plates (comme celles pour le pad thaï)",
+      "4 bok choys, blanchis et coupés en quartiers",
+      "170 g (2 tasses) de chou émincé",
+      "225 g (3 tasses) de fèves germées",
+      "75 g (3 tasses) de roquette ou de laitue émincée",
+      "4 oignons verts, émincés",
+      "Feuilles de basilic thaï, au goût",
+      "Feuilles de menthe, au goût",
+      "Quartiers de lime, au goût"
+    ],
+    "preparation": [
+      "1. Fouetter tous les ingrédients de la vinaigrette dans un grand bol. Réserver.",
+      "2. Saisir la viande dans l’huile à feu élevé environ 4 minutes de chaque côté pour une cuisson saignante. Assaisonner et laisser reposer 5 minutes.",
+      "3. Plonger les nouilles dans l’eau bouillante salée, retirer du feu et laisser gonfler de 6 à 8 minutes jusqu’à tendreté. Égoutter et rincer à l’eau froide.",
+      "4. Ajouter les nouilles, les bok choys, le chou, les fèves germées, la roquette et les oignons verts à la vinaigrette; mélanger et assaisonner.",
+      "5. Trancher la viande, répartir la salade et garnir de viande, basilic thaï et menthe. Arroser de jus de lime. On peut remplacer le bœuf par du poulet cuit, des crevettes ou du filet de porc froid."
+    ]
+  },
+  {
+    "id": 15055,
+    "livreId": 98,
+    "titre": "Sauce à la coriandre et au piment (zhoug)",
+    "categorie": "Sauce, Moyen-Orient, Condiment",
+    "ingredientPrincipal": "Coriandre, Persil, Piment jalapeño, Cumin, Cardamome",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Sauce-coriandre63.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 63",
+    "ingredients": [
+      "55 g (1 1/2 tasse) de feuilles et de tiges de coriandre",
+      "15 g (1/2 tasse) de feuilles de persil plat",
+      "1 gousse d’ail, coupée en deux",
+      "1 piment jalapeño, épépiné et coupé en morceaux",
+      "90 ml (6 c. à soupe) d’huile d’olive",
+      "60 ml (1/4 tasse) d’eau",
+      "5 ml (1 c. à thé) de cumin moulu",
+      "2,5 ml (1/2 c. à thé) de sucre",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "1 ml (1/4 c. à thé) de cardamome moulue",
+      "1 pincée de clou de girofle moulu"
+    ],
+    "preparation": [
+      "1. Au mélangeur, broyer tous les ingrédients jusqu’à ce que la pâte soit plus ou moins homogène.",
+      "2. Transférer dans un contenant hermétique. Rendement : 250 ml (1 tasse). Se conserve 3 jours au réfrigérateur et peut être congelée. Servir avec des poissons, viandes grillées ou épis de maïs."
+    ]
+  },
+  {
+    "id": 15056,
+    "livreId": 98,
+    "titre": "Épis de maïs en papillote au beurre d’épices",
+    "categorie": "Légume, Accompagnement, Barbecue",
+    "ingredientPrincipal": "Maïs, Beurre, Cari, Cumin, Labneh, Amande, Sauce zhoug",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Mais-papillotte63.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 63",
+    "ingredients": [
+      "45 ml (3 c. à soupe) de beurre, ramolli",
+      "10 ml (2 c. à thé) de moutarde de Dijon",
+      "5 ml (1 c. à thé) de poudre de cari",
+      "2,5 ml (1/2 c. à thé) de cumin moulu",
+      "4 épis de maïs, épluchés",
+      "75 ml (1/3 tasse) de labneh ou de yogourt grec nature",
+      "20 g (3 c. à soupe) d’amandes tranchées, grillées",
+      "Sauce à la coriandre et au piment (zhoug), au goût (p. 63)",
+      "Feuilles de coriandre déchirées, au goût",
+      "Quartiers de lime, pour le service"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance élevée.",
+      "2. Mélanger beurre, moutarde et épices, saler et poivrer. Badigeonner les épis, les déposer sur deux grandes feuilles d’aluminium superposées et fermer la papillote.",
+      "3. Déposer sur la grille, fermer le couvercle et cuire 20 minutes en retournant à mi-cuisson.",
+      "4. Déballer le maïs, garnir de labneh, de zhoug, d’amandes et de coriandre. Arroser de jus de lime."
+    ]
+  },
+  {
+    "id": 15057,
+    "livreId": 98,
+    "titre": "Morue au paprika fumé enrobée de prosciutto",
+    "categorie": "Poisson, Porc",
+    "ingredientPrincipal": "Morue, Prosciutto, Paprika fumé, Harissa",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Morue-paprika63.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 63",
+    "ingredients": [
+      "30 ml (2 c. à soupe) de mayonnaise",
+      "5 ml (1 c. à thé) d’harissa",
+      "2,5 ml (1/2 c. à thé) de paprika fumé",
+      "675 g (1 1/2 lb) de filet de morue de 4 cm (1 1/2 po) d’épaisseur, coupé en 4 pavés",
+      "8 tranches de prosciutto",
+      "15 ml (1 c. à soupe) d’huile d’olive"
+    ],
+    "preparation": [
+      "1. Mélanger mayonnaise, harissa et paprika, puis badigeonner généreusement les pavés de morue.",
+      "2. Faire légèrement chevaucher deux tranches de prosciutto à la verticale. Déposer un pavé de poisson à l’horizontale sur le tiers inférieur, rabattre le prosciutto et rouler. Répéter.",
+      "3. Dans une poêle antiadhésive à feu moyen, déposer les roulés dans l’huile, joints vers le bas. Cuire de 8 à 10 minutes, jusqu’à ce que le prosciutto soit croustillant de tous côtés et le poisson cuit. Laisser reposer dans la poêle pour profiter de la chaleur résiduelle. Accompagner de purée de pommes de terre, de légumes et de salsa de courgettes et de tomate si désiré."
+    ]
+  },
+  {
+    "id": 15058,
+    "livreId": 98,
+    "titre": "Concombre mariné minute",
+    "categorie": "Condiment, Marinade, Légume",
+    "ingredientPrincipal": "Concombre, Échalote, Vinaigre, Sambal oelek",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Concombre-marine64.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 64",
+    "ingredients": [
+      "1 concombre anglais, non pelé, coupé en tranches de 3 mm (1/8 po) d’épaisseur",
+      "1 petite échalote française, émincée",
+      "5 ml (1 c. à thé) de sel",
+      "125 ml (1/2 tasse) de vinaigre blanc",
+      "30 ml (2 c. à soupe) de sucre",
+      "15 ml (1 c. à soupe) d’épices à marinades",
+      "5 ml (1 c. à thé) de sambal oelek"
+    ],
+    "preparation": [
+      "1. Mélanger le concombre, l’échalote et le sel. Laisser macérer 15 minutes, égoutter en pressant légèrement et remettre dans le bol.",
+      "2. Dans une tasse en verre, mélanger le reste des ingrédients. Chauffer 1 minute au micro-ondes sans faire bouillir, laisser tiédir.",
+      "3. Filtrer la marinade au-dessus du concombre et jeter les aromates. Mélanger et placer dans un contenant hermétique. Rendement : 500 ml (2 tasses). Conserver une semaine au réfrigérateur."
+    ]
+  },
+  {
+    "id": 15059,
+    "livreId": 98,
+    "titre": "Sous-marins au bœuf et au poivron",
+    "categorie": "Sandwich, Bœuf",
+    "ingredientPrincipal": "Bœuf à fondue, Poivron rouge, Oignon, Monterey Jack",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Sous-marin-boeuf64.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 64",
+    "ingredients": [
+      "1 poivron rouge, coupé en fines lanières",
+      "1 oignon, émincé",
+      "60 ml (1/4 tasse) d’huile végétale",
+      "5 ml (1 c. à thé) de sauce chipotle du commerce",
+      "450 g (1 lb) de bœuf à fondue chinoise",
+      "4 pains à sous-marin de 18 cm (7 po)",
+      "170 g (6 oz) de fromage Monterey Jack en tranches"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 200 °C (400 °F), grille au centre.",
+      "2. Dorer le poivron et l’oignon dans la moitié de l’huile à feu moyen-élevé. Ajouter la sauce chipotle, saler et poivrer, réserver.",
+      "3. Dorer la viande dans le reste de l’huile, la moitié à la fois, puis la hacher grossièrement.",
+      "4. Ouvrir les pains à l’horizontale sans séparer les deux moitiés. Déposer sur une plaque et répartir le fromage, la viande et les légumes.",
+      "5. Cuire 5 minutes ou jusqu’à ce que le fromage soit fondu. Garnir de concombre mariné minute si désiré."
+    ]
+  },
+  {
+    "id": 15060,
+    "livreId": 98,
+    "titre": "Confiture de fraises rôties",
+    "categorie": "Confiture, Dessert",
+    "ingredientPrincipal": "Fraise, Vanille, Sucre",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Confiture-fraise66-et-sundae-peanut66.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 66",
+    "ingredients": [
+      "600 g (4 1/2 tasses) de fraises fraîches tranchées",
+      "105 g (1/2 tasse) de sucre",
+      "1 gousse de vanille, fendue en deux et grattée"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 200 °C (400 °F), grille au centre.",
+      "2. Dans un grand plat de cuisson, mélanger fraises, sucre et vanille. Laisser reposer 5 minutes pour commencer à dissoudre le sucre.",
+      "3. Cuire 20 minutes ou jusqu’à ce que les fraises soient rôties et le jus sirupeux. Laisser refroidir 1 heure, puis verser dans un contenant hermétique.",
+      "4. Conserver 2 semaines au réfrigérateur. Rendement : 500 ml (2 tasses). Servir avec un gâteau ou une coupe glacée."
+    ]
+  },
+  {
+    "id": 15061,
+    "livreId": 98,
+    "titre": "Salsa de courgettes et de tomate",
+    "categorie": "Condiment, Salsa, Légume",
+    "ingredientPrincipal": "Courgette, Tomate, Échalote, Câpre, Estragon",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Salsa-courgettes66.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 66",
+    "ingredients": [
+      "2 petites courgettes vertes, coupées en petits dés",
+      "1 petite échalote française, émincée",
+      "5 ml (1 c. à thé) de sel",
+      "2,5 ml (1/2 c. à thé) de sucre",
+      "30 ml (2 c. à soupe) de vinaigre de vin blanc",
+      "1 tomate, évidée et coupée en petits dés",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de câpres",
+      "5 ml (1 c. à thé) d’estragon ciselé"
+    ],
+    "preparation": [
+      "1. Mélanger les courgettes, l’échalote et le sel. Macérer 15 minutes, égoutter.",
+      "2. Dissoudre le sucre dans le vinaigre, ajouter les courgettes et les autres ingrédients, mélanger et poivrer. Macérer 1 heure avant de servir. Rendement : 500 ml (2 tasses). Conserver 2 jours au réfrigérateur."
+    ]
+  },
+  {
+    "id": 15062,
+    "livreId": 98,
+    "titre": "Sundae peanut butter and jelly",
+    "categorie": "Dessert, Coupe glacée",
+    "ingredientPrincipal": "Crème glacée, Beurre d’arachide, Fraise, Arachide",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Confiture-fraise66-et-sundae-peanut66.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 66",
+    "ingredients": [
+      "Crème au beurre d’arachide : 250 ml (1 tasse) de lait",
+      "125 ml (1/2 tasse) de beurre d’arachide naturel sans sucre",
+      "40 g (3 c. à soupe) de sucre",
+      "Garniture : 500 ml (2 tasses) de crème glacée à la vanille",
+      "Confiture de fraises rôties, au goût (p. 66)",
+      "40 g (1/4 tasse) d’arachides rôties, concassées"
+    ],
+    "preparation": [
+      "1. Fouetter lait, beurre d’arachide et sucre dans une petite casserole. Porter à ébullition à feu moyen en fouettant jusqu’à épaississement. Mijoter 2 minutes en remuant constamment.",
+      "2. Verser dans un contenant hermétique, laisser tiédir, couvrir et réfrigérer 4 heures jusqu’à refroidissement complet.",
+      "3. Mettre quatre coupes ou petits bols au congélateur jusqu’au service.",
+      "4. Répartir la crème glacée dans les coupes. Garnir de confiture de fraises rôties, de crème au beurre d’arachide et d’arachides. Servir aussitôt."
+    ]
+  },
+  {
+    "id": 15063,
+    "livreId": 98,
+    "titre": "Lillet et melon miel",
+    "categorie": "Boisson, Cocktail",
+    "ingredientPrincipal": "Lillet blanc, Melon miel, Soda tonique, Mélisse",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Lillet-melon68.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 68",
+    "ingredients": [
+      "125 ml (1/2 tasse) de glaçons",
+      "45 ml (1 1/2 oz) de Lillet blanc froid",
+      "45 ml (1 1/2 oz) de jus de melon miel",
+      "125 ml (4 oz) de soda tonique froid",
+      "3 boules de melon miel",
+      "1 tige de mélisse (facultatif)",
+      "Jus de melon : 1/2 melon miel, pelé, épépiné et coupé en cubes"
+    ],
+    "preparation": [
+      "1. Pour préparer le jus, réduire les cubes de melon en purée lisse au mélangeur. Filtrer dans un tamis fin sans presser, pour récupérer uniquement le jus.",
+      "2. Mettre les glaçons dans un verre à vin. Ajouter le Lillet, le jus de melon et le soda tonique.",
+      "3. Décorer avec trois boules de melon sur un cure-dents et une tige de mélisse si désiré. Le demi-melon donne assez de jus pour plusieurs cocktails."
+    ]
+  },
+  {
+    "id": 15064,
+    "livreId": 98,
+    "titre": "Chaudrée de palourdes (la meilleure)",
+    "categorie": "Soupe, Fruits de mer",
+    "ingredientPrincipal": "Palourde, Pomme de terre, Maïs, Bacon, Lait, Poireau",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Chaudree-palourde73.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 73",
+    "ingredients": [
+      "1 oignon, haché finement",
+      "1 petit blanc de poireau, haché",
+      "45 ml (3 c. à soupe) de beurre",
+      "30 g (3 c. à soupe) de farine tout usage non blanchie",
+      "2 bouteilles de 236 ml de jus de palourdes",
+      "750 ml (3 tasses) de lait",
+      "320 g (2 tasses) de dés de pommes de terre pelées",
+      "3 feuilles de laurier",
+      "1 pincée de muscade moulue",
+      "225 g (1 1/2 tasse) de grains de maïs blanchis (2 épis)",
+      "2 boîtes de 142 g de petites palourdes entières, égouttées (jeter le jus)",
+      "140 g (5 oz) de bacon, coupé en lardons",
+      "20 petites palourdes fraîches, nettoyées (facultatif)",
+      "60 ml (1/4 tasse) d’eau",
+      "30 ml (2 c. à soupe) de ciboulette ciselée"
+    ],
+    "preparation": [
+      "1. Attendrir l’oignon et le poireau dans le beurre à feu moyen environ 10 minutes. Ajouter la farine, cuire 1 minute en remuant. Ajouter le jus de palourdes et porter à ébullition en remuant.",
+      "2. Ajouter lait, pommes de terre, laurier et muscade. Porter à ébullition puis mijoter environ 20 minutes à feu moyen jusqu’à tendreté. Ajouter le maïs, cuire 2 minutes. Hors du feu, ajouter les palourdes égouttées, saler et poivrer. Laisser reposer au moins 15 minutes puis retirer le laurier.",
+      "3. Dorer le bacon dans une petite poêle sans le rendre croustillant. Égoutter, conserver 15 ml de gras et ajouter les trois quarts du bacon à la soupe.",
+      "4. Enrober les palourdes fraîches de gras de bacon chaud, ajouter l’eau, couvrir et porter à ébullition. Cuire 3 à 5 minutes jusqu’à ouverture. Jeter celles qui restent fermées.",
+      "5. Répartir la soupe dans des bols. Garnir des palourdes en coquilles, du reste de bacon et de ciboulette. Servir avec des craquelins."
+    ]
+  },
+  {
+    "id": 15065,
+    "livreId": 98,
+    "titre": "Guacamole",
+    "categorie": "Trempette, Mexicaine, Végétarien",
+    "ingredientPrincipal": "Avocat, Jalapeño, Ail, Coriandre, Lime",
+    "image": "",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 90",
+    "ingredients": [
+      "6 gros avocats mûrs, pelés et coupés en deux",
+      "1 piment jalapeño, épépiné et coupé en morceaux",
+      "1 petite gousse d’ail, hachée",
+      "10 g (1/4 tasse) de coriandre ciselée",
+      "60 ml (1/4 tasse) de jus de lime"
+    ],
+    "preparation": [
+      "1. Au mélangeur, réduire tous les ingrédients en purée lisse. Saler généreusement et servir avec des croustilles de maïs. Rendement approximatif : 1 litre (4 tasses). La recette se divise facilement en deux."
+    ]
+  },
+  {
+    "id": 15066,
+    "livreId": 98,
+    "titre": "Cocktail de crevettes façon ceviche (coctel de camarones)",
+    "categorie": "Entrée, Fruit de mer, Mexicaine",
+    "ingredientPrincipal": "Crevette, Tomate, Concombre, Avocat, Jalapeño, Clamato",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Cocktail-crevettes90.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 90",
+    "ingredients": [
+      "225 g (1/2 lb) de crevettes moyennes crues, décortiquées, déveinées et bien épongées",
+      "60 ml (1/4 tasse) de jus de citron",
+      "2 tomates, coupées en dés",
+      "1/2 concombre anglais, pelé et coupé en dés",
+      "30 ml (2 c. à soupe) de piments jalapeño marinés, hachés",
+      "60 ml (1/4 tasse) de cocktail de tomate et de palourdes de type Clamato",
+      "60 ml (1/4 tasse) de ketchup",
+      "10 ml (2 c. à thé) de sauce piquante mexicaine de type Valentina",
+      "1 avocat, coupé en dés",
+      "10 g (1/4 tasse) de coriandre ciselée"
+    ],
+    "preparation": [
+      "1. Couper les crevettes en deux sur l’épaisseur. Mélanger avec le jus de citron, saler et poivrer. Macérer 30 minutes en remuant quelques fois.",
+      "2. Mélanger les tomates, le concombre, les piments, le Clamato, le ketchup et la sauce piquante. Ajouter les crevettes et leur jus de marinade, saler et poivrer. Couvrir et macérer au réfrigérateur 1 heure.",
+      "3. Ajouter l’avocat et la coriandre. Mélanger délicatement et servir avec biscuits soda ou croustilles de maïs."
+    ]
+  },
+  {
+    "id": 15067,
+    "livreId": 98,
+    "titre": "Poulet braisé épicé (chilate de pollo)",
+    "categorie": "Poulet, Braisé, Mexicaine",
+    "ingredientPrincipal": "Cuisse de poulet, Piment guajillo, Tomate, Cumin, Sésame",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Poulet-braise93.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 93",
+    "ingredients": [
+      "1 sac de 85 g (3 oz) de piments guajillo séchés, épépinés",
+      "750 ml (3 tasses) de bouillon de poulet",
+      "1 tomate, coupée en quartiers",
+      "2 oignons, coupés en quartiers",
+      "4 gousses d’ail, pelées",
+      "5 ml (1 c. à thé) d’origan séché",
+      "2,5 ml (1/2 c. à thé) de graines de cumin",
+      "0,5 ml (1/8 c. à thé) de cannelle moulue",
+      "4 cuisses de poulet, sans la peau",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de graines de sésame grillées"
+    ],
+    "preparation": [
+      "1. Porter à ébullition les piments et le bouillon dans une grande poêle. Couvrir et mijoter à feu doux 15 minutes, jusqu’à tendreté des piments.",
+      "2. Réduire au mélangeur les piments et le bouillon avec la tomate, les oignons, l’ail, l’origan, le cumin et la cannelle. Saler et poivrer.",
+      "3. Dans la même poêle à feu moyen-élevé, dorer le poulet dans l’huile des deux côtés. Ajouter la sauce, porter à ébullition, couvrir et mijoter à feu doux 1 heure jusqu’à ce que la chair se détache facilement de l’os.",
+      "4. Servir nappé de sauce et parsemé de graines de sésame, avec riz épicé au chili et haricots noirs si désiré. Variante : remplacer les guajillos par 30 ml de chili moulu maison et 15 ml de sauce piquante Valentina."
+    ]
+  },
+  {
+    "id": 15068,
+    "livreId": 98,
+    "titre": "Mijoté de viande à la tomate (estofado)",
+    "categorie": "Porc, Bœuf, Poulet, Mijoté, Mexicaine",
+    "ingredientPrincipal": "Épaule de porc, Palette de bœuf, Haut de cuisse de poulet, Tomate, Piment",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Mijote-viande93.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 93",
+    "ingredients": [
+      "1 kg (2,2 lb) de tomates, coupées en morceaux (environ 6 tomates)",
+      "60 ml (1/4 tasse) de sauce piquante mexicaine de type Valentina",
+      "45 ml (3 c. à soupe) de pâte de tomates",
+      "450 g (1 lb) d’épaule de porc désossée, coupée en morceaux",
+      "450 g (1 lb) de palette de bœuf désossée, coupée en morceaux",
+      "450 g (1 lb) de hauts de cuisses de poulet désossés sans la peau",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "1 oignon, haché, et plus pour le service",
+      "2 gousses d’ail, hachées",
+      "5 ml (1 c. à thé) de cannelle moulue",
+      "0,5 ml (1/8 c. à thé) de clou de girofle moulu",
+      "2 feuilles de laurier",
+      "Tortillas de maïs souples, pour le service (facultatif)",
+      "Coriandre ciselée, pour le service (facultatif)",
+      "Laitue iceberg émincée, pour le service (facultatif)",
+      "Quartiers de lime, pour le service (facultatif)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F), grille au centre.",
+      "2. Réduire les tomates en purée au mélangeur et filtrer. Obtenir 1 litre de jus de tomate, en complétant avec de l’eau si nécessaire. Ajouter sauce piquante et pâte de tomates.",
+      "3. Dans une grande cocotte allant au four, dorer les viandes dans l’huile, la moitié à la fois, à feu moyen-élevé. Assaisonner et réserver.",
+      "4. Attendrir l’oignon et l’ail avec les épices à feu moyen dans la même cocotte. Ajouter le jus de tomate et porter à ébullition. Remettre les viandes, couvrir et cuire au four 3 heures. Ajouter de l’eau au besoin. Laisser reposer 15 minutes et retirer le laurier.",
+      "5. Retirer la viande, l’effilocher à la fourchette en enlevant le gras, puis la remélanger à la sauce. Rectifier l’assaisonnement.",
+      "6. Servir en tacos avec tortillas chaudes, oignon haché, coriandre, laitue et lime, si désiré. Accompagner de la salade de pommes de terre et de macédoine de légumes (p. 95)."
+    ]
+  },
+  {
+    "id": 15069,
+    "livreId": 98,
+    "titre": "Salade de pommes de terre et de macédoine de légumes",
+    "categorie": "Salade, Légume, Accompagnement",
+    "ingredientPrincipal": "Pomme de terre, Carotte, Haricot vert, Petit pois, Mayonnaise",
+    "image": "",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 95",
+    "ingredients": [
+      "450 g (1 lb) de pommes de terre Yukon Gold, pelées et coupées en dés",
+      "225 g (1/2 lb) de carottes, pelées et coupées en dés",
+      "225 g (1/2 lb) de haricots verts, coupés en dés",
+      "75 g (1/2 tasse) de petits pois surgelés",
+      "60 ml (1/4 tasse) de mayonnaise",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "30 ml (2 c. à soupe) d’eau",
+      "15 ml (1 c. à soupe) de moutarde de Dijon",
+      "1 échalote française, hachée"
+    ],
+    "preparation": [
+      "1. Dans une grande casserole, couvrir d’eau froide les pommes de terre et les carottes. Saler, porter à ébullition et cuire 5 minutes. Ajouter les haricots verts pour encore 3 minutes, puis les petits pois pour 30 secondes. Égoutter et étaler sur une plaque. Laisser refroidir 30 minutes ou complètement.",
+      "2. Fouetter mayonnaise, citron, eau, moutarde et échalote. Saler et poivrer, ajouter les légumes et mélanger délicatement. Servir ou réfrigérer une nuit."
+    ]
+  },
+  {
+    "id": 15070,
+    "livreId": 98,
+    "titre": "Chili moulu maison",
+    "categorie": "Épice, Condiment, Mexicaine",
+    "ingredientPrincipal": "Piment ancho, Piment guajillo, Piment pasilla",
+    "image": "",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 95",
+    "ingredients": [
+      "1 sac de 85 g (3 oz) de piments ancho séchés, épépinés",
+      "1 sac de 85 g (3 oz) de piments guajillo séchés, épépinés",
+      "1 sac de 85 g (3 oz) de piments pasilla séchés, épépinés"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 190 °C (375 °F), grille au centre.",
+      "2. Répartir les piments sur une plaque. Cuire 5 minutes ou jusqu’à dégagement de leur arôme et début de changement de couleur. Laisser tiédir.",
+      "3. Réduire en poudre aussi fine que possible au robot. Rendement : 375 ml (1 1/2 tasse). Conserver un an en contenant hermétique à température ambiante. Utiliser comme assaisonnement au chili."
+    ]
+  },
+  {
+    "id": 15071,
+    "livreId": 98,
+    "titre": "Riz épicé au chili",
+    "categorie": "Riz, Accompagnement, Mexicaine",
+    "ingredientPrincipal": "Riz étuvé, Chili moulu, Beurre",
+    "image": "",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 95",
+    "ingredients": [
+      "30 ml (2 c. à soupe) de beurre",
+      "400 g (2 tasses) de riz étuvé",
+      "15 ml (1 c. à soupe) de chili moulu maison (p. 95)",
+      "750 ml (3 tasses) d’eau"
+    ],
+    "preparation": [
+      "1. Faire fondre le beurre à feu moyen-élevé. Ajouter le riz et le chili, remuer 1 minute. Ajouter l’eau, porter à ébullition, couvrir et mijoter à feu doux environ 20 minutes, jusqu’à tendreté du riz et absorption de l’eau."
+    ]
+  },
+  {
+    "id": 15072,
+    "livreId": 98,
+    "titre": "Gâteau au fromage japonais",
+    "categorie": "Dessert, Gâteau, Japonaise",
+    "ingredientPrincipal": "Fromage à la crème, Œuf, Farine, Citron, Fruit",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Gateau-fromage97.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 97",
+    "ingredients": [
+      "Gâteau : 75 g (1/2 tasse) de farine tout usage non blanchie",
+      "25 g (3 c. à soupe) de fécule de maïs",
+      "1 pincée de sel",
+      "1 bloc de 250 g de fromage à la crème",
+      "55 g (1/4 tasse) de beurre non salé",
+      "1 citron, le zeste râpé finement",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "6 œufs, séparés",
+      "125 ml (1/2 tasse) de lait",
+      "160 g (3/4 tasse) de sucre",
+      "Fruits de fin d’été : 435 g (3 tasses) d’un mélange de petits fruits frais",
+      "30 ml (2 c. à soupe) de sucre",
+      "15 ml (1 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F), grille au centre. Tapisser le fond d’un moule rond de 20 cm de papier parchemin et chemiser les parois d’une bande de 5 cm de hauteur en la laissant dépasser.",
+      "2. Mélanger la farine, la fécule et le sel.",
+      "3. Au bain-marie, faire fondre le fromage à la crème et le beurre avec le zeste, le jus de citron et la vanille en remuant jusqu’à homogénéité. Hors du feu, incorporer les jaunes d’œufs et le lait, puis les ingrédients secs au fouet.",
+      "4. Monter les blancs au batteur en pics mous, verser le sucre en pluie en fouettant jusqu’à pics fermes. Incorporer délicatement en pliant à l’aide d’un fouet et verser la pâte dans le moule.",
+      "5. Déposer le moule dans un grand plat et verser de l’eau chaude jusqu’au tiers du moule pour une cuisson au bain-marie. Éviter les moules à charnières non étanches.",
+      "6. Cuire 1 h 15. Retirer du bain-marie, laisser tiédir 2 heures puis couvrir et réfrigérer environ 6 heures.",
+      "7. Mélanger les petits fruits avec le sucre et le jus de citron. Laisser reposer 5 minutes, jusqu’à dissolution du sucre. Servir avec le gâteau."
+    ]
+  },
+  {
+    "id": 15073,
+    "livreId": 98,
+    "titre": "Prunes séchées au four",
+    "categorie": "Fruit, Condiment, Collation",
+    "ingredientPrincipal": "Prune",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Prunes-sechees99.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 99",
+    "ingredients": [
+      "3 prunes coupées en deux, dénoyautées et émincées en tranches de 3 mm (1/8 po)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 80 °C (175 °F), grille au centre. Tapisser une plaque d’un tapis de silicone.",
+      "2. Répartir les tranches sur la plaque sans les superposer.",
+      "3. Cuire 2 heures, retourner et poursuivre 1 heure ou jusqu’à ce que les tranches soient sèches mais encore tendres, sans rôtir. Refroidir sur la plaque.",
+      "4. Placer dans un contenant hermétique. Le magazine indique une conservation d’un mois à température ambiante. Servir avec salade, yogourt, granola ou fromage; repasser quelques minutes au four si elles ramollissent."
+    ]
+  },
+  {
+    "id": 15074,
+    "livreId": 98,
+    "titre": "Smoothie mangue et cantaloup",
+    "categorie": "Boisson, Smoothie, Collation",
+    "ingredientPrincipal": "Mangue, Cantaloup, Amande, Orange",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Smootie-mangue-cantaloup110.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 110",
+    "ingredients": [
+      "140 g (1 tasse) de cubes de mangue surgelée",
+      "180 g (1 tasse) de cubes de cantaloup frais",
+      "30 g (1/4 tasse) d’amandes blanchies tranchées",
+      "60 ml (1/4 tasse) de jus d’orange"
+    ],
+    "preparation": [
+      "1. Dans le récipient d’un mélangeur personnel, déposer dans cet ordre la mangue, le cantaloup, les amandes et le jus d’orange. Mélanger jusqu’à obtention d’une purée lisse et verser dans un verre."
+    ]
+  },
+  {
+    "id": 15075,
+    "livreId": 98,
+    "titre": "3 saveurs de crème glacée à base de bananes",
+    "categorie": "Dessert, Crème glacée, Collation",
+    "ingredientPrincipal": "Banane, Vanille, Noisette, Cacao, Mangue, Lime",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Creme-glacee-choco111.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 111",
+    "ingredients": [
+      "Vanille : 2 bananes, tranchées et congelées",
+      "1 gousse de vanille, les graines seulement",
+      "Choco-noisettes : 2 bananes, tranchées et congelées",
+      "30 ml (2 c. à soupe) de beurre de noisettes",
+      "15 ml (1 c. à soupe) de cacao",
+      "Mangue-lime : 2 bananes, tranchées et congelées",
+      "140 g (1 tasse) de cubes de mangue surgelée",
+      "1 lime, pour le jus"
+    ],
+    "preparation": [
+      "1. Choisir une des trois saveurs. Laisser tempérer les bananes congelées et, pour la version mangue-lime, les cubes de mangue pendant 10 minutes.",
+      "2. Au robot culinaire ou au mélangeur personnel muni de la lame à mélanger, réduire en purée lisse les ingrédients de la saveur choisie. Racler les parois au besoin.",
+      "3. Servir immédiatement pour une texture semblable à la crème glacée molle. Si congelée, laisser tempérer 10 minutes avant le service."
+    ]
+  },
+  {
+    "id": 15076,
+    "livreId": 98,
+    "titre": "Boules d’énergie aux dattes et aux noix de cajou",
+    "categorie": "Collation, Dessert",
+    "ingredientPrincipal": "Datte, Noix de cajou, Riz soufflé, Graine de chanvre",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Boules-energies111.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 111",
+    "ingredients": [
+      "100 g (3/4 tasse) de noix de cajou non salées grillées",
+      "270 g (1 1/2 tasse) de dattes dénoyautées et coupées en deux",
+      "15 g (1/2 tasse) de riz soufflé",
+      "35 g (1/4 tasse) de graines de chanvre"
+    ],
+    "preparation": [
+      "1. Au robot culinaire, broyer les noix en poudre fine. Ajouter les dattes, mélanger jusqu’à ce que le mélange s’agglomère. Ajouter le riz soufflé et mélanger quelques secondes pour le concasser.",
+      "2. Former des boules avec environ 15 ml de mélange chacune.",
+      "3. Rouler les boules dans les graines de chanvre en pressant. Rendement : 20 boules. Conserver une semaine dans un contenant hermétique à température ambiante."
+    ]
+  },
+  {
+    "id": 15077,
+    "livreId": 98,
+    "titre": "Barres tendres au chocolat noir",
+    "categorie": "Collation, Dessert, Barre",
+    "ingredientPrincipal": "Chocolat noir, Avoine, Graine de citrouille, Tournesol, Abricot, Quinoa",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Barres-tendres111.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 111",
+    "ingredients": [
+      "240 g (1 1/2 tasse) de graines de citrouille",
+      "150 g (1 tasse) de graines de tournesol",
+      "70 g (1/2 tasse) de graines de sésame",
+      "200 g (2 tasses) de flocons d’avoine à cuisson rapide",
+      "160 g (1 tasse) d’abricots séchés",
+      "60 ml (1/4 tasse) d’eau bouillante",
+      "160 g (3/4 tasse) de cassonade",
+      "125 ml (1/2 tasse) d’huile végétale",
+      "5 ml (1 c. à thé) de cannelle moulue",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "23 g (1 tasse) de quinoa soufflé",
+      "150 g (5 oz) de chocolat noir, haché"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F), grille au centre. Beurrer un moule de 33 x 23 cm et le tapisser de papier parchemin en laissant dépasser deux côtés.",
+      "2. Dorer les graines de citrouille, tournesol et sésame à feu moyen-élevé de 3 à 5 minutes en remuant. Réserver dans un bol.",
+      "3. Dorer légèrement l’avoine dans la même poêle 2 à 3 minutes en remuant; ajouter aux graines et tiédir.",
+      "4. Réduire les abricots en purée presque lisse au robot. Ajouter l’eau bouillante et mélanger, puis la cassonade, l’huile, la cannelle et le sel. Incorporer la purée et le quinoa soufflé aux graines, puis le chocolat. Répartir dans le moule, presser uniformément avec un papier parchemin et un rouleau ou un objet plat. Retirer le papier du dessus.",
+      "5. Cuire 25 minutes jusqu’à ce que les côtés commencent à dorer. Refroidir complètement et couper en 16 barres. Conserver 3 semaines dans un contenant hermétique à température ambiante."
+    ]
+  },
+  {
+    "id": 15078,
+    "livreId": 98,
+    "titre": "Truffes au tahini, aux pruneaux et au chocolat noir",
+    "categorie": "Dessert, Confiserie, Collation",
+    "ingredientPrincipal": "Pruneau, Tahini, Chocolat noir, Sésame, Sirop d’érable",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Truffes-tahini112.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 112",
+    "ingredients": [
+      "100 g (1/2 tasse) de pruneaux dénoyautés",
+      "125 ml (1/2 tasse) de tahini",
+      "45 ml (3 c. à soupe) de sirop d’érable",
+      "30 ml (2 c. à soupe) d’eau",
+      "170 g (6 oz) de chocolat noir 70 %, fondu",
+      "35 g (1/4 tasse) de graines de sésame grillées"
+    ],
+    "preparation": [
+      "1. Au robot culinaire, mixer les pruneaux avec le tahini, le sirop d’érable et l’eau jusqu’à obtenir une purée lisse. Incorporer le chocolat fondu. Transvider dans un bol, couvrir et réfrigérer 1 heure.",
+      "2. Mélanger de nouveau à la spatule pour homogénéiser la préparation.",
+      "3. Prélever des portions de 15 ml (1 c. à soupe) et façonner des boules entre les mains.",
+      "4. Rouler les boules dans les graines de sésame en pressant légèrement. Conserver au réfrigérateur dans un contenant hermétique jusqu’à 2 semaines. Laisser tempérer avant de servir. Rendement : 24 truffes."
+    ]
+  },
+  {
+    "id": 15079,
+    "livreId": 98,
+    "titre": "Galettes aux pommes",
+    "categorie": "Dessert, Biscuit, Collation",
+    "ingredientPrincipal": "Pomme, Amande, Farine de seigle, Noix de coco, Fromage à la crème",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Galettes-pommes112.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 112",
+    "ingredients": [
+      "65 g (1/2 tasse) de poudre d’amandes",
+      "60 g (1/2 tasse) de farine de seigle",
+      "30 g (1/2 tasse) de son de blé ou de farine de blé entier",
+      "20 g (1/4 tasse) de noix de coco non sucrée",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "1 ml (1/4 c. à thé) de muscade moulue",
+      "125 g (1/2 bloc) de fromage à la crème, ramolli",
+      "105 g (1/2 tasse) de cassonade",
+      "2 œufs, tempérés",
+      "60 ml (1/4 tasse) d’huile végétale",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "60 ml (1/4 tasse) de compote de pommes",
+      "220 g (2 tasses) de petits dés de pommes pelées et épépinées (Gala, Cortland, Granny Smith)"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 200 °C (400 °F), grille au centre. Tapisser deux plaques de cuisson de papier parchemin ou d’un tapis de silicone.",
+      "2. Mélanger la poudre d’amandes, la farine de seigle, le son de blé, la noix de coco, la poudre à pâte, le sel et la muscade.",
+      "3. Battre le fromage à la crème et la cassonade. Ajouter les œufs un à un, puis l’huile et la vanille. Incorporer les ingrédients secs en alternance avec la compote de pommes, puis les dés de pommes. Répartir 6 galettes sur chaque plaque, avec environ 60 ml (1/4 tasse) de pâte par galette.",
+      "4. Cuire chaque plaque séparément environ 15 minutes, jusqu’à ce que les galettes commencent à dorer. Laisser tiédir. Rendement : 12 galettes. Se congèle."
+    ]
+  },
+  {
+    "id": 15080,
+    "livreId": 98,
+    "titre": "BLT végé",
+    "categorie": "Sandwich, Végétarien",
+    "ingredientPrincipal": "Tofu, Tomate, Laitue, Pain",
+    "image": "livres/098-ricardo-vol-18-no-7-on-s-accroche-a-l-ete/images/Blt-vege118.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Vol. 18, no 7 - On s’accroche à l’été, p. 118",
+    "ingredients": [
+      "Bacon de tofu",
+      "30 ml (2 c. à soupe) de sauce soya ou de tamari",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "15 ml (1 c. à soupe) de cassonade",
+      "7,5 ml (1 1/2 c. à thé) de paprika fumé",
+      "5 ml (1 c. à thé) de poudre d’oignon",
+      "340 g (3/4 lb) de tofu extra ferme, coupé sur la longueur en tranches de 3 mm (1/8 po)",
+      "Sandwichs",
+      "8 tranches de pain blanc carré",
+      "Mayonnaise, au goût",
+      "8 feuilles de laitue frisée ou Boston",
+      "2 tomates, coupées en tranches"
+    ],
+    "preparation": [
+      "1. Bacon de tofu : préchauffer le four à 190 °C (375 °F), grille au centre. Tapisser une plaque d’un tapis de silicone ou de papier parchemin.",
+      "2. Fouetter la sauce soya, l’huile, la cassonade et les épices. Tremper séparément les tranches de tofu dans la marinade, puis les déposer sur la plaque. Conserver le reste de marinade.",
+      "3. Cuire 15 minutes. Badigeonner le tofu avec la marinade restante et poursuivre la cuisson 5 minutes, jusqu’à ce que les côtés soient dorés. Réserver à la température ambiante.",
+      "4. Régler le four à gril (broil).",
+      "5. Sandwichs : disposer le pain sur une plaque et le griller de 3 à 4 minutes en retournant les tranches à mi-cuisson.",
+      "6. Tartiner les tranches grillées de mayonnaise. Garnir quatre tranches de laitue, de tomates et de bacon de tofu. Refermer, couper en deux et servir. Portions : 4."
+    ]
+  }
 ]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
