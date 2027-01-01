@@ -1,39 +1,1148 @@
 [
-{"id": 16441, "livreId": 112, "titre": "Boisson à l'avoine", "page": 19, "categorie": "Boissons", "ingredientPrincipal": "avoine", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16442, "livreId": 112, "titre": "Hugo spritz", "page": 82, "categorie": "Boissons", "ingredientPrincipal": "prosecco", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16443, "livreId": 112, "titre": "Limonade à l'orange et au miel", "page": 64, "categorie": "Boissons", "ingredientPrincipal": "orange", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16444, "livreId": 112, "titre": "Paloma", "page": 30, "categorie": "Boissons", "ingredientPrincipal": "pamplemousse", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16445, "livreId": 112, "titre": "Bouchées de melon d'eau mariné à la fraise", "page": 53, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": "melon d'eau", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16446, "livreId": 112, "titre": "Burrata aux figues confites", "page": 81, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": "burrata", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16447, "livreId": 112, "titre": "Mousse de mortadelle", "page": 80, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": "mortadelle", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16448, "livreId": 112, "titre": "Tarte salée au fenouil, aux tomates et aux olives", "page": 80, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": "fenouil", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16449, "livreId": 112, "titre": "Tartinade aux artichauts et aux poivrons rouges", "page": 52, "categorie": "Entrées et amuse-gueules", "ingredientPrincipal": "artichauts", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16450, "livreId": 112, "titre": "Salade d'asperges et de courgettes crues, noix de pin et parmesan", "page": 80, "categorie": "Soupe et salades", "ingredientPrincipal": "asperges", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16451, "livreId": 112, "titre": "Salade de tomates et de pêches, vinaigrette béarnaise", "page": 41, "categorie": "Soupe et salades", "ingredientPrincipal": "tomates", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16452, "livreId": 112, "titre": "Soupe froide à l'avocat et au fenouil, salade de crevettes nordiques", "page": 53, "categorie": "Soupe et salades", "ingredientPrincipal": "avocat", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16453, "livreId": 112, "titre": "Biftecks à l'ail grillé et tombée de tomates cerises", "page": 82, "categorie": "Plats principaux", "ingredientPrincipal": "bœuf", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16454, "livreId": 112, "titre": "Brochettes de crevettes et piperade", "page": 26, "categorie": "Plats principaux", "ingredientPrincipal": "crevettes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16455, "livreId": 112, "titre": "Burgers de porc à la mangue", "page": 25, "categorie": "Plats principaux", "ingredientPrincipal": "porc", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16456, "livreId": 112, "titre": "Côtelettes de porc et quinoa au brocoli et aux asperges", "page": 24, "categorie": "Plats principaux", "ingredientPrincipal": "porc", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16457, "livreId": 112, "titre": "Côtes levées au tamarin", "page": 54, "categorie": "Plats principaux", "ingredientPrincipal": "côtes levées", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16458, "livreId": 112, "titre": "Fusillis à l'ail, au citron et aux anchois", "page": 54, "categorie": "Plats principaux", "ingredientPrincipal": "fusillis", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16459, "livreId": 112, "titre": "Pilons de poulet grillés au sésame et salade de chou", "page": 22, "categorie": "Plats principaux", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16460, "livreId": 112, "titre": "Poulet grillé, marinade à la moutarde", "page": 52, "categorie": "Plats principaux", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16461, "livreId": 112, "titre": "Poutine à la viande fumée et aux petits pois", "page": 45, "categorie": "Plats principaux", "ingredientPrincipal": "viande fumée", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16462, "livreId": 112, "titre": "Quesadillas aux petits pois, aux edamames et au seitan", "page": 25, "categorie": "Plats principaux", "ingredientPrincipal": "petits pois", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16463, "livreId": 112, "titre": "Salade de fenouil et carpaccio de saumon", "page": 21, "categorie": "Plats principaux", "ingredientPrincipal": "saumon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16464, "livreId": 112, "titre": "Salade niçoise", "page": 29, "categorie": "Plats principaux", "ingredientPrincipal": "thon", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16465, "livreId": 112, "titre": "Spaghettis alle vongole", "page": 81, "categorie": "Plats principaux", "ingredientPrincipal": "palourdes", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16466, "livreId": 112, "titre": "Wraps à la salade de poulet grillé", "page": 52, "categorie": "Plats principaux", "ingredientPrincipal": "poulet", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16467, "livreId": 112, "titre": "Biscuits moelleux s'mores au beurre noisette", "page": 85, "categorie": "Desserts", "ingredientPrincipal": "chocolat", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16468, "livreId": 112, "titre": "Croustade à la rhubarbe et aux fraises", "page": 91, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16469, "livreId": 112, "titre": "Gâteau étagé à la crème glacée", "page": 49, "categorie": "Desserts", "ingredientPrincipal": "crème glacée", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16470, "livreId": 112, "titre": "Petits gâteaux à la crème de mascarpone et à la rhubarbe rôtie", "page": 96, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16471, "livreId": 112, "titre": "Rhubarbe confite sous vide", "page": 94, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16472, "livreId": 112, "titre": "Rhubarbe rôtie à la vanille", "page": 96, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16473, "livreId": 112, "titre": "Salade de fruits à la rhubarbe confite", "page": 94, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16474, "livreId": 112, "titre": "Shortcakes aux fraises sans lait ni œufs", "page": 57, "categorie": "Desserts", "ingredientPrincipal": "fraises", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16475, "livreId": 112, "titre": "Sorbet pomme-rhubarbe", "page": 99, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16476, "livreId": 112, "titre": "Tiramisu aux framboises", "page": 82, "categorie": "Desserts", "ingredientPrincipal": "framboises", "image": null, "favori": false, "statut": "À indexer"},
-{"id": 16477, "livreId": 112, "titre": "Trottoir à la rhubarbe et au fromage à la crème", "page": 94, "categorie": "Desserts", "ingredientPrincipal": "rhubarbe", "image": null, "favori": false, "statut": "À indexer"}
+  {
+    "id": 16441,
+    "livreId": 112,
+    "titre": "Boisson à l’avoine",
+    "categorie": "Boisson, Végétalien",
+    "ingredientPrincipal": "Avoine, Sirop d’érable",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Lait-avoine18.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 19",
+    "ingredients": [
+      "1 litre (4 tasses) d’eau",
+      "100 g (1 tasse) de gros flocons d’avoine",
+      "30 ml (2 c. à soupe) de sirop d’érable",
+      "1 pincée de sel"
+    ],
+    "preparation": [
+      "1. Mixer tous les ingrédients au mélangeur pendant 15 secondes seulement pour éviter une texture gluante.",
+      "2. Filtrer au-dessus d’un bol à travers un tamis fin ou un tamis garni de deux épaisseurs d’étamine. Presser avec le dos d’une louche pour extraire le liquide. Réserver la pulpe pour une autre recette.",
+      "3. Verser dans un pot hermétique. Réfrigérer jusqu’à 4 jours et remuer avant de servir. Rendement : 1 litre (4 tasses). Se congèle. Le sirop d’érable peut être remplacé par 1 ou 2 dattes Medjool hachées."
+    ]
+  },
+  {
+    "id": 16442,
+    "livreId": 112,
+    "titre": "Salade de fenouil et carpaccio de saumon",
+    "categorie": "Salade, Poisson, Carpaccio",
+    "ingredientPrincipal": "Saumon, Fenouil, Laitue, Cornichon, Graines de tournesol",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Salade-fenouil21.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 21",
+    "ingredients": [
+      "60 ml (1/4 tasse) d’huile de tournesol ou végétale",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "15 ml (1 c. à soupe) de moutarde de Dijon",
+      "180 g (4 tasses) de laitue frisée, déchirée",
+      "1 bulbe de fenouil, émincé finement à la mandoline",
+      "8 mini cornichons, émincés finement",
+      "40 g (1/4 tasse) de graines de tournesol grillées",
+      "450 g (1 lb) de saumon très frais sans la peau",
+      "1 petite échalote française, hachée",
+      "Feuillage de fenouil, au goût",
+      "8 longues tranches de pain baguette, grillées"
+    ],
+    "preparation": [
+      "1. Fouetter l’huile, le jus de citron et la moutarde.",
+      "2. Mélanger la laitue, le fenouil, les cornichons et les graines de tournesol. Incorporer la moitié de la vinaigrette, saler et poivrer.",
+      "3. Trancher très finement le saumon, le répartir dans les assiettes et napper du reste de la vinaigrette. Parsemer d’échalote et de feuillage de fenouil. Saler et poivrer.",
+      "4. Répartir la salade et servir aussitôt avec la baguette grillée. Portions : 4."
+    ]
+  },
+  {
+    "id": 16443,
+    "livreId": 112,
+    "titre": "Pilons de poulet grillés au sésame et salade de chou",
+    "categorie": "Poulet, Barbecue, Salade, Asiatique",
+    "ingredientPrincipal": "Poulet, Chou vert, Sésame, Sauce hoisin",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Pilons-poulet22.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 22",
+    "ingredients": [
+      "Poulet",
+      "60 ml (1/4 tasse) de sauce hoisin",
+      "45 ml (3 c. à soupe) de ketchup",
+      "15 ml (1 c. à soupe) de cassonade",
+      "15 ml (1 c. à soupe) de vinaigre de riz",
+      "10 ml (2 c. à thé) d’huile de sésame grillé",
+      "10 ml (2 c. à thé) de sambal oelek",
+      "1 kg (2,2 lb) de pilons de poulet avec la peau",
+      "Salade de chou",
+      "60 ml (1/4 tasse) de vinaigre de riz",
+      "30 ml (2 c. à soupe) de sauce de poisson",
+      "15 ml (1 c. à soupe) de cassonade",
+      "10 ml (2 c. à thé) d’huile de sésame grillé",
+      "340 g (4 tasses) de chou vert, émincé finement à la mandoline",
+      "2 oignons verts, émincés",
+      "30 ml (2 c. à soupe) de graines de sésame noires"
+    ],
+    "preparation": [
+      "1. Poulet : préchauffer une moitié du barbecue à puissance élevée et l’autre à puissance douce. Huiler la grille.",
+      "2. Fouetter les ingrédients de la marinade, sauf le poulet. Poivrer, ajouter les pilons et bien les enrober.",
+      "3. Déposer les pilons sur la zone à puissance douce. Fermer le couvercle et cuire 30 minutes, en retournant plusieurs fois. Réserver la marinade pour badigeonner.",
+      "4. Salade : mélanger tous ses ingrédients dans un autre bol et laisser macérer pendant la cuisson du poulet.",
+      "5. Badigeonner les pilons de marinade et finir la cuisson sur la zone chaude environ 5 minutes, jusqu’à ce qu’ils soient bien cuits et dorés. Servir avec la salade et, si désiré, du maïs grillé. Portions : 4."
+    ]
+  },
+  {
+    "id": 16444,
+    "livreId": 112,
+    "titre": "Côtelettes de porc et quinoa au brocoli et aux asperges",
+    "categorie": "Porc, Barbecue, Quinoa, Légume",
+    "ingredientPrincipal": "Porc, Quinoa, Brocoli, Asperge, Sirop d’érable",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Cotelettes-porc24.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 24",
+    "ingredients": [
+      "Quinoa",
+      "135 g (3/4 tasse) de quinoa, rincé et égoutté",
+      "210 g (3 tasses) de bouquets de brocoli",
+      "450 g (1 lb) d’asperges, parées et coupées en tronçons",
+      "1 oignon, haché",
+      "2 gousses d’ail, hachées",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "45 g (1 tasse) d’aneth ciselé",
+      "Côtelettes de porc",
+      "4 côtelettes de porc avec os d’environ 2 cm (3/4 po) d’épaisseur",
+      "125 ml (1/2 tasse) de sirop d’érable",
+      "125 ml (1/2 tasse) de sauce soya",
+      "30 ml (2 c. à soupe) de gingembre frais haché finement",
+      "1/2 oignon, émincé finement"
+    ],
+    "preparation": [
+      "1. Quinoa : cuire le quinoa dans de l’eau bouillante salée 10 minutes. Ajouter le brocoli et les asperges, puis cuire 2 à 3 minutes de plus jusqu’à ce que le quinoa soit tendre et les légumes blanchis. Égoutter.",
+      "2. Attendrir l’oignon et l’ail dans l’huile à feu moyen dans une grande poêle. Incorporer le quinoa et les légumes. Remuer 2 minutes. Ajouter l’aneth, saler et poivrer.",
+      "3. Porc : préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "4. Huiler légèrement les côtelettes, saler et poivrer. Griller environ 4 minutes par côté ou jusqu’au degré de cuisson désiré.",
+      "5. Dans une petite casserole, faire bouillir le sirop d’érable, la sauce soya, le gingembre et l’oignon pendant 5 minutes. Retirer du feu.",
+      "6. Servir les côtelettes avec le quinoa aux légumes et napper de sauce. Portions : 4."
+    ]
+  },
+  {
+    "id": 16445,
+    "livreId": 112,
+    "titre": "Burgers de porc à la mangue",
+    "categorie": "Porc, Burger, Barbecue",
+    "ingredientPrincipal": "Porc haché, Mangue, Concombre, Tzatziki",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Burgers-porc25.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 25",
+    "ingredients": [
+      "1/2 poivron rouge, épépiné et émincé finement",
+      "1/4 de concombre anglais, coupé en fines tranches",
+      "1 mangue, pelée et coupée en fines tranches",
+      "15 ml (1 c. à soupe) de jus de lime",
+      "675 g (1 1/2 lb) de porc haché",
+      "Huile végétale, pour badigeonner",
+      "4 pains à hamburger",
+      "125 ml (1/2 tasse) de sauce tzatziki",
+      "4 feuilles de laitue romaine",
+      "30 ml (2 c. à soupe) de feuilles de coriandre",
+      "Sauce sriracha, au goût"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "2. Répartir le poivron, le concombre et la mangue dans une assiette. Arroser de jus de lime et réserver.",
+      "3. Façonner le porc en 8 grandes galettes minces à la main ou avec un presse-hamburger. Déposer sur une assiette huilée, saler, poivrer et huiler légèrement.",
+      "4. Griller les galettes 2 à 3 minutes de chaque côté ou jusqu’à ce qu’elles soient bien cuites. Griller les pains.",
+      "5. Tartiner les pains de tzatziki. Déposer deux galettes par burger, garnir de poivron, concombre, mangue, laitue et coriandre. Ajouter la sriracha au goût, refermer et servir. Portions : 4."
+    ]
+  },
+  {
+    "id": 16446,
+    "livreId": 112,
+    "titre": "Quesadillas aux petits pois, aux edamames et au seitan",
+    "categorie": "Quesadilla, Végétarien, Mexicain",
+    "ingredientPrincipal": "Petit pois, Edamame, Seitan, Avocat, Fromage à raclette",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Quesadillas-pois25.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 25",
+    "ingredients": [
+      "1 avocat mûr, coupé en cubes",
+      "15 ml (1 c. à soupe) de mayonnaise",
+      "15 ml (1 c. à soupe) de jus de lime",
+      "75 g (1/2 tasse) de petits pois surgelés, décongelés",
+      "75 g (1/2 tasse) d’edamames écossés surgelés, décongelés",
+      "8 tortillas de blé d’environ 20 cm (8 po) de diamètre",
+      "1 petit oignon rouge, émincé finement",
+      "100 g (3 1/2 oz) de barre de seitan végane au poivre et au paprika, émiettée",
+      "200 g (7 oz) de fromage à raclette tranché",
+      "15 ml (1 c. à soupe) de piment jalapeño, épépiné et haché finement (facultatif)",
+      "15 ml (1 c. à soupe) d’huile d’olive"
+    ],
+    "preparation": [
+      "1. Réduire l’avocat, la mayonnaise et le jus de lime en purée au petit robot. Ajouter 15 ml (1 c. à soupe) d’eau au besoin. Saler et poivrer, réserver.",
+      "2. Hacher grossièrement les petits pois et les edamames au robot.",
+      "3. Répartir le mélange sur 4 tortillas, puis ajouter l’oignon, le seitan, le fromage et, si désiré, le piment. Couvrir avec les autres tortillas.",
+      "4. Dans une poêle antiadhésive légèrement huilée à feu moyen, dorer les quesadillas une à la fois, 1 à 2 minutes par côté, jusqu’à ce que le fromage soit fondu.",
+      "5. Couper en pointes et servir avec la sauce à l’avocat et, si désiré, une salade verte. Préférer un seitan non fumé. Portions : 4."
+    ]
+  },
+  {
+    "id": 16447,
+    "livreId": 112,
+    "titre": "Brochettes de crevettes et piperade",
+    "categorie": "Fruit de mer, Crevette, Barbecue, Cuisine basque",
+    "ingredientPrincipal": "Crevette, Poivron, Tomate, Paprika",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Brochettes-crevettes26.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 26",
+    "ingredients": [
+      "Piperade",
+      "1 oignon, émincé",
+      "2 gousses d’ail, hachées",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "4 poivrons de couleurs variées, épépinés et émincés finement",
+      "2 tomates, coupées en dés",
+      "Brochettes de crevettes",
+      "675 g (1 1/2 lb) de grosses crevettes (8-12) avec la carapace",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de paprika doux",
+      "15 ml (1 c. à soupe) de vinaigre de vin blanc"
+    ],
+    "preparation": [
+      "1. Piperade : attendrir l’oignon et l’ail dans l’huile à feu moyen. Ajouter les poivrons, cuire 5 minutes puis ajouter les tomates. Mijoter 15 minutes, jusqu’à ce que les poivrons soient fondants. Saler et poivrer.",
+      "2. Crevettes : mélanger tous les ingrédients des brochettes et assaisonner de sel et de poivre. Enfiler les crevettes sur les brochettes.",
+      "3. Préchauffer le barbecue à puissance élevée. Huiler la grille.",
+      "4. Griller les brochettes environ 2 minutes de chaque côté, jusqu’à ce que les crevettes soient cuites.",
+      "5. Servir avec la piperade et, si désiré, des pommes de terre rôties ou du pain de campagne grillé. Garder la carapace pendant la cuisson permet de conserver le moelleux des crevettes. Portions : 4."
+    ]
+  },
+  {
+    "id": 16448,
+    "livreId": 112,
+    "titre": "Salade niçoise",
+    "categorie": "Salade, Poisson, Cuisine française",
+    "ingredientPrincipal": "Thon, Anchois, Œuf, Pomme de terre, Haricot vert, Tomate",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Salade-nicoise29.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 29",
+    "ingredients": [
+      "Vinaigrette",
+      "90 ml (6 c. à soupe) d’huile d’olive",
+      "45 ml (3 c. à soupe) de vinaigre de vin rouge",
+      "4 filets d’anchois, hachés",
+      "Salade",
+      "450 g (1 lb) de pommes de terre rattes, pelées et coupées en quatre sur la longueur",
+      "340 g (3/4 lb) de haricots verts, parés et coupés en 3 tronçons",
+      "4 œufs",
+      "125 ml (1/2 tasse) d’eau froide",
+      "30 ml (2 c. à soupe) de vinaigre de vin rouge",
+      "1/2 oignon rouge, tranché finement",
+      "1 petite laitue Boston, effeuillée",
+      "1 poivron rouge, épépiné et émincé finement",
+      "1 poivron vert, épépiné et émincé finement",
+      "1 concombre anglais, émincé finement",
+      "450 g (1 lb) de tomates cocktail, coupées en 8 quartiers chacune",
+      "2 boîtes de 198 g (7 oz) de thon pâle dans l’huile, égoutté et émietté grossièrement",
+      "70 g (1/2 tasse) d’olives noires avec ou sans noyaux"
+    ],
+    "preparation": [
+      "1. Vinaigrette : fouetter l’huile, le vinaigre et les anchois, saler et poivrer. Réserver.",
+      "2. Salade : couvrir les pommes de terre d’eau froide salée dans une casserole. Porter à ébullition et faire mijoter environ 12 minutes jusqu’à ce qu’elles soient tendres. Égoutter et refroidir dans une grande assiette.",
+      "3. Cuire les haricots verts 2 minutes dans de l’eau bouillante salée, les retirer à l’écumoire et les refroidir dans de l’eau glacée. Placer un panier vapeur au-dessus de la casserole et y cuire les œufs à couvert 9 minutes. Les refroidir dans l’eau glacée, égoutter et écaler.",
+      "4. Mélanger l’eau froide, le vinaigre et l’oignon rouge. Laisser macérer 2 minutes, puis égoutter.",
+      "5. Disposer la laitue, les poivrons, le concombre, les tomates, les pommes de terre, les haricots et l’oignon dans des assiettes creuses. Garnir des œufs coupés en deux, du thon et des olives. Arroser de vinaigrette juste avant de servir. Les pommes de terre rattes peuvent être remplacées par des grelots. Portions : 4."
+    ]
+  },
+  {
+    "id": 16449,
+    "livreId": 112,
+    "titre": "Paloma",
+    "categorie": "Boisson, Cocktail",
+    "ingredientPrincipal": "Tequila, Pamplemousse, Lime",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Paloma30.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 30",
+    "ingredients": [
+      "125 ml (1/2 tasse) de glaçons",
+      "60 ml (2 oz) de jus de pamplemousse rose",
+      "45 ml (1 1/2 oz) de tequila",
+      "15 ml (1/2 oz) de jus de lime",
+      "15 ml (1/2 oz) de sirop de pamplemousse rose ou de sirop de canne",
+      "1 pincée de fleur de sel",
+      "125 ml (4 oz) de boisson gazeuse claire au citron-lime (7up)",
+      "1 fin quartier de pamplemousse, pour décorer (facultatif)",
+      "Fleur de sel, pour décorer (facultatif)"
+    ],
+    "preparation": [
+      "1. Remplir un verre à whisky bien froid avec les glaçons. Ajouter le jus de pamplemousse, la tequila, le jus de lime, le sirop et la pincée de fleur de sel. Remuer.",
+      "2. Compléter avec la boisson gazeuse citron-lime. Décorer d’un quartier de pamplemousse dont la pointe est enrobée de fleur de sel, si désiré. Portions : 1."
+    ]
+  },
+  {
+    "id": 16450,
+    "livreId": 112,
+    "titre": "Salade de tomates et de pêches, vinaigrette béarnaise",
+    "categorie": "Salade, Légume, Fruit",
+    "ingredientPrincipal": "Tomate, Pêche, Estragon, Pois sucré, Radicchio",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Salade-tomates41.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 41",
+    "ingredients": [
+      "Vinaigrette béarnaise",
+      "30 ml (2 c. à soupe) de vinaigre de vin blanc",
+      "2,5 ml (1/2 c. à thé) de poivre noir, moulu grossièrement",
+      "1 petite échalote française, hachée finement",
+      "1 branche d’estragon",
+      "2 jaunes d’œufs",
+      "10 ml (2 c. à thé) de moutarde de Dijon",
+      "1 ml (1/4 c. à thé) de sel",
+      "125 ml (1/2 tasse) d’huile de pépins de raisin ou de canola",
+      "Salade",
+      "1 tomate cœur-de-bœuf, coupée en 12 quartiers",
+      "2 tomates jaunes, coupées en tranches",
+      "3 pêches mûres mais fermes, dénoyautées et coupées en fins quartiers",
+      "50 g (1/2 tasse) de pois sucrés, parés et émincés en biseau",
+      "6 feuilles de radicchio, déchirées",
+      "5 ml (1 c. à thé) d’estragon ciselé"
+    ],
+    "preparation": [
+      "1. Vinaigrette : mélanger le vinaigre, le poivre, l’échalote et la branche d’estragon dans une tasse à mesurer en verre. Chauffer 30 secondes au micro-ondes ou jusqu’au début de l’ébullition. Laisser tiédir et retirer la branche d’estragon.",
+      "2. Fouetter les jaunes d’œufs, la moutarde, le sel et le mélange de vinaigre dans un bol.",
+      "3. Ajouter environ le premier tiers de l’huile goutte à goutte, tout en fouettant.",
+      "4. Lorsque l’émulsion commence à se former, incorporer le reste de l’huile en filet, toujours en fouettant. Rectifier l’assaisonnement et réfrigérer.",
+      "5. Salade : répartir les tomates, les pêches, les pois sucrés, le radicchio et l’estragon sur une grande assiette en les alternant. Saler, poivrer et arroser de vinaigrette au goût. Portions : 4."
+    ]
+  },
+  {
+    "id": 16451,
+    "livreId": 112,
+    "titre": "Poutine à la viande fumée et aux petits pois",
+    "categorie": "Poutine, Bœuf, Cuisine québécoise",
+    "ingredientPrincipal": "Pomme de terre, Viande fumée, Fromage en grains, Petit pois",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Poutine-viande-fumee45.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 45",
+    "ingredients": [
+      "Frites au four",
+      "900 g (2 lb) de pommes de terre à chair jaune avec la pelure, coupées en quartiers de 1 cm (1/2 po) d’épaisseur",
+      "30 ml (2 c. à soupe) d’huile végétale",
+      "Sauce",
+      "10 ml (2 c. à thé) de fécule de maïs",
+      "15 ml (1 c. à soupe) d’eau",
+      "2 oignons, émincés",
+      "30 ml (2 c. à soupe) de beurre",
+      "2 gousses d’ail, hachées",
+      "30 ml (2 c. à soupe) de farine tout usage non blanchie",
+      "1 boîte de 284 ml de bouillon de poulet concentré",
+      "1 boîte de 284 ml de bouillon de bœuf concentré",
+      "15 ml (1 c. à soupe) de pâte de tomates",
+      "15 ml (1 c. à soupe) de sauce Worcestershire",
+      "5 ml (1 c. à thé) de paprika doux",
+      "Garniture",
+      "340 g (3/4 lb) de fromage en grains",
+      "140 g (5 oz) de viande fumée, chaude et déchirée en morceaux",
+      "150 g (1 tasse) de petits pois surgelés, blanchis"
+    ],
+    "preparation": [
+      "1. Frites : préchauffer le four à 220 °C (425 °F), grille au centre. Tapisser une plaque de papier parchemin.",
+      "2. Faire tremper les pommes de terre 5 minutes dans l’eau froide pour retirer l’excès d’amidon. Rincer, égoutter et bien éponger. Répartir sur la plaque.",
+      "3. Enrober d’huile et saler légèrement. Cuire environ 40 minutes, en retournant à mi-cuisson, jusqu’à ce que les frites soient bien dorées.",
+      "4. Sauce : délayer la fécule de maïs dans l’eau.",
+      "5. Dorer les oignons dans le beurre à feu moyen-élevé. Ajouter l’ail et cuire 1 minute. Incorporer la farine, cuire 1 minute puis déglacer avec les bouillons en fouettant. Ajouter la pâte de tomates, la sauce Worcestershire et le paprika. Mijoter 5 minutes en remuant. Ajouter la fécule délayée, faire bouillir 30 secondes, rectifier l’assaisonnement et garder au chaud.",
+      "6. Dans des assiettes creuses, répartir la moitié des frites et du fromage en grains. Napper de sauce. Ajouter les frites et le fromage restants, la viande fumée et les petits pois. Napper du reste de sauce et servir aussitôt. Portions : 4."
+    ]
+  },
+  {
+    "id": 16452,
+    "livreId": 112,
+    "titre": "Gâteau étagé à la crème glacée",
+    "categorie": "Dessert, Gâteau, Crème glacée",
+    "ingredientPrincipal": "Crème glacée, Meringue, Chocolat, Vanille, Cerise",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Gateau-etage49.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 49",
+    "ingredients": [
+      "Meringue",
+      "3 blancs d’œufs, tempérés",
+      "160 g (3/4 tasse) de sucre",
+      "15 ml (1 c. à soupe) de chapelure de biscuits au chocolat de type Oreo",
+      "Garniture",
+      "500 ml (2 tasses) de crème glacée au chocolat",
+      "500 ml (2 tasses) de crème glacée à la vanille",
+      "500 ml (2 tasses) de crème glacée aux cerises"
+    ],
+    "preparation": [
+      "1. Meringue : préchauffer le four à 135 °C (275 °F) avec la grille au centre. Tapisser le fond de deux moules à charnière de 20 cm (8 po) de diamètre de papier parchemin.",
+      "2. Fouetter les blancs au batteur électrique jusqu’à l’obtention de pics mous. Ajouter le sucre progressivement en fouettant jusqu’à obtenir des pics fermes. Diviser entre les moules et saupoudrer de chapelure de biscuits.",
+      "3. Cuire environ 1 heure jusqu’à ce que la meringue soit sèche. La laisser sécher complètement 1 heure dans le four éteint, porte entrouverte avec une cuillère de bois.",
+      "4. Décoller les contours des meringues à l’aide d’une fine lame. Démouler délicatement un disque et laisser l’autre dans son moule.",
+      "5. Garniture : laisser tempérer la crème glacée 30 minutes au réfrigérateur.",
+      "6. Étaler la crème glacée au chocolat sur la meringue restée dans le moule. Aplatir en pressant légèrement avec les mains à travers une pellicule plastique. Retirer la pellicule et répéter avec la vanille puis la crème glacée aux cerises. Si possible, congeler 1 heure entre les couches pour des étages plus distincts, en tempérant chaque saveur seulement au moment de l’ajouter. Couvrir du second disque de meringue, côté chapelure vers le haut, puis d’une pellicule plastique. Congeler 8 heures ou toute la nuit.",
+      "7. Au service, laisser tempérer 15 minutes. Décoller le gâteau des parois avec une fine lame chaude et démouler. Couper avec un couteau trempé dans l’eau chaude. Servir aussitôt. Portions : 10."
+    ]
+  },
+  {
+    "id": 16453,
+    "livreId": 112,
+    "titre": "Poulet grillé, marinade à la moutarde",
+    "categorie": "Poulet, Barbecue",
+    "ingredientPrincipal": "Poulet, Moutarde de Dijon, Lait de beurre",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Wrap-poulet52.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 52",
+    "ingredients": [
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "60 ml (1/4 tasse) de lait de beurre",
+      "30 ml (2 c. à soupe) de moutarde de Dijon",
+      "1 échalote française, pelée et coupée en gros morceaux",
+      "2 gousses d’ail, pelées et coupées en gros morceaux",
+      "2 petits cornichons surs, coupés en gros morceaux",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "450 g (1 lb) de demi-poitrines de poulet désossées et sans la peau, coupées en deux sur l’épaisseur"
+    ],
+    "preparation": [
+      "1. Mixer tous les ingrédients, sauf le poulet, jusqu’à obtenir une purée.",
+      "2. Enrober le poulet de la moitié de la marinade, couvrir et réfrigérer 8 heures ou toute une nuit. Placer l’autre moitié de la marinade dans un contenant hermétique au réfrigérateur pour le service.",
+      "3. Préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "4. Égoutter les escalopes et les griller environ 8 minutes, en les retournant à mi-cuisson, jusqu’à ce qu’elles soient complètement cuites et dorées. La marinade réservée sert de vinaigrette aux wraps de poulet (p. 52). Portions : 4."
+    ]
+  },
+  {
+    "id": 16454,
+    "livreId": 112,
+    "titre": "Tartinade aux artichauts et aux poivrons rouges",
+    "categorie": "Tartinade, Trempette, Entrée",
+    "ingredientPrincipal": "Artichaut, Poivron rouge, Olive verte",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Tartinade-artichauts52.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 52",
+    "ingredients": [
+      "1 pot de 170 ml d’artichauts dans l’huile, égouttés et hachés grossièrement",
+      "60 g (1/4 tasse) de poivrons rouges rôtis en pot, égouttés et hachés grossièrement",
+      "35 g (1/4 tasse) d’olives vertes, dénoyautées et hachées grossièrement",
+      "30 ml (2 c. à soupe) d’huile d’olive",
+      "10 ml (2 c. à thé) de câpres égouttées",
+      "5 ml (1 c. à thé) de pâte de tomates",
+      "5 ml (1 c. à thé) d’harissa",
+      "1 petite gousse d’ail, coupée en quatre"
+    ],
+    "preparation": [
+      "1. Au petit robot culinaire, mixer les ingrédients en une purée texturée. Saler et poivrer.",
+      "2. Conserver dans un contenant hermétique jusqu’à 1 semaine au réfrigérateur. Servir en condiment dans les sandwichs, burgers ou hot-dogs, ou avec des crudités et pitas grillés. Rendement : 250 ml (1 tasse)."
+    ]
+  },
+  {
+    "id": 16455,
+    "livreId": 112,
+    "titre": "Wraps à la salade de poulet grillé",
+    "categorie": "Sandwich, Wrap, Poulet",
+    "ingredientPrincipal": "Poulet, Laitue, Carotte, Concombre",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Wrap-poulet52.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 52",
+    "ingredients": [
+      "1 recette de poulet grillé, marinade à la moutarde, cuit, et la marinade réservée (p. 52, ID 16453)",
+      "90 g (3 tasses) de laitue romaine, déchirée en petits morceaux",
+      "120 g (1 tasse) de carottes, coupées en fine julienne",
+      "2 concombres libanais, coupés en fins rubans",
+      "30 ml (2 c. à soupe) de mayonnaise",
+      "30 ml (2 c. à soupe) de fromage parmesan frais râpé",
+      "15 ml (1 c. à soupe) d’aneth ciselé",
+      "4 grandes tortillas de blé d’environ 23 cm (9 po) de diamètre"
+    ],
+    "preparation": [
+      "1. Couper le poulet cuit en lanières de 1 cm (1/2 po). Mélanger dans un bol avec la marinade réservée et les autres ingrédients, sauf les tortillas. Rectifier l’assaisonnement.",
+      "2. Répartir sur les tortillas, rouler fermement et couper en deux. Servir ou envelopper individuellement de papier parchemin et réfrigérer jusqu’au service. Portions : 4."
+    ]
+  },
+  {
+    "id": 16456,
+    "livreId": 112,
+    "titre": "Bouchées de melon d’eau mariné à la fraise",
+    "categorie": "Amuse-gueule, Entrée, Fruit",
+    "ingredientPrincipal": "Melon d’eau, Fraise, Lime",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Bouchees-melon-deau53.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 53",
+    "ingredients": [
+      "1 petit melon d’eau d’environ 1,1 kg (2 1/2 lb)",
+      "140 g (1 tasse) de fraises, hachées grossièrement",
+      "210 g (1 tasse) de sucre",
+      "250 ml (1 tasse) d’eau",
+      "9 fraises équeutées et coupées en deux",
+      "1/2 lime, pour le jus",
+      "Quelques petites feuilles de mélisse ou de menthe (facultatif)"
+    ],
+    "preparation": [
+      "1. Peler le melon et tailler 18 cubes droits. Les déposer dans un plat de verre carré de 20 cm (8 po). Hacher les retailles et les placer dans une petite casserole.",
+      "2. Ajouter les fraises hachées, le sucre et l’eau. Porter à ébullition et mijoter 5 minutes à feu moyen. Refroidir environ 1 heure. Filtrer le sirop au-dessus des cubes de melon et laisser macérer 1 heure.",
+      "3. Enfiler sur de courtes brochettes une demi-fraise et un cube de melon égoutté. Arroser de sirop et de jus de lime, garnir de mélisse ou menthe si désiré.",
+      "4. Réfrigérer le sirop restant dans un contenant hermétique jusqu’à 1 mois. L’utiliser avec des fruits, boissons, smoothies ou crème glacée. Rendement : 18 bouchées."
+    ]
+  },
+  {
+    "id": 16457,
+    "livreId": 112,
+    "titre": "Soupe froide à l’avocat et au fenouil, salade de crevettes nordiques",
+    "categorie": "Soupe, Salade, Fruit de mer, Entrée",
+    "ingredientPrincipal": "Avocat, Fenouil, Crevette nordique, Maïs",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Soupe-froide-avocat53.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 53",
+    "ingredients": [
+      "Soupe",
+      "3/4 de bulbe de fenouil, le cœur retiré et coupé en morceaux",
+      "430 ml (1 3/4 tasse) d’eau froide",
+      "2 gros avocats mûrs, coupés en cubes",
+      "45 ml (3 c. à soupe) de jus de citron",
+      "Salade",
+      "205 g (1 1/2 tasse) de crevettes nordiques surgelées, décongelées et bien épongées",
+      "75 g (1/2 tasse) de grains de maïs surgelés, décongelés",
+      "1/4 de bulbe de fenouil, le cœur retiré et coupé en petits dés",
+      "30 ml (2 c. à soupe) de ciboulette ciselée",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "Feuillage de fenouil, pour la décoration (facultatif)"
+    ],
+    "preparation": [
+      "1. Soupe : mixer le fenouil avec 250 ml (1 tasse) d’eau. Ajouter les avocats et le jus de citron, puis mixer finement. Verser graduellement l’eau restante jusqu’à une consistance de potage épais. Saler, poivrer, couvrir et réfrigérer 2 heures.",
+      "2. Salade : mélanger tous les ingrédients sauf le feuillage. Saler et poivrer.",
+      "3. Répartir la soupe dans des bols ou verres refroidis et garnir de salade de crevettes et de feuillage de fenouil. Portions : 8 entrées."
+    ]
+  },
+  {
+    "id": 16458,
+    "livreId": 112,
+    "titre": "Côtes levées au tamarin",
+    "categorie": "Porc, Barbecue, Asiatique",
+    "ingredientPrincipal": "Côtes levées de porc, Tamarin, Gingembre, Arachide",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Cotes-levees-tamarin54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 54",
+    "ingredients": [
+      "Côtes levées",
+      "15 ml (1 c. à soupe) de cassonade",
+      "10 ml (2 c. à thé) de paprika doux",
+      "7,5 ml (1 1/2 c. à thé) de sel",
+      "2,5 ml (1/2 c. à thé) de poivre moulu",
+      "2,5 ml (1/2 c. à thé) de poudre d’ail",
+      "1,8 kg (4 lb) de côtes levées de dos de porc",
+      "Sauce",
+      "15 ml (1 c. à soupe) de gingembre frais haché",
+      "30 ml (2 c. à soupe) de beurre",
+      "75 ml (1/3 tasse) de ketchup",
+      "75 ml (1/3 tasse) de marmelade à l’orange",
+      "75 ml (1/3 tasse) de concentré de tamarin",
+      "60 ml (1/4 tasse) de bouillon de poulet",
+      "30 ml (2 c. à soupe) de cassonade",
+      "10 ml (2 c. à thé) de paprika doux",
+      "7,5 ml (1 1/2 c. à thé) de sauce sriracha",
+      "2,5 ml (1/2 c. à thé) de poudre d’ail",
+      "Garniture",
+      "40 g (1/4 tasse) d’arachides rôties non salées, hachées finement",
+      "45 ml (3 c. à soupe) de feuilles de coriandre hachées",
+      "1 oignon vert, haché finement",
+      "Quartiers de lime, pour le service"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 165 °C (325 °F), grille au centre.",
+      "2. Mélanger les ingrédients de la marinade sèche, sauf la viande.",
+      "3. Retirer la membrane blanche au dos des côtes à l’aide de papier absorbant. Frotter généreusement les deux côtés avec la marinade sèche.",
+      "4. Emballer dans du papier d’aluminium, au maximum deux carrés superposés par papillote. Déposer sur une plaque et cuire 2 heures ou jusqu’à tendreté.",
+      "5. Sauce : attendrir le gingembre dans le beurre 1 minute à feu moyen. Ajouter le reste des ingrédients en fouettant. Porter à ébullition et mijoter 5 minutes ou jusqu’à consistance sirupeuse. Saler et poivrer.",
+      "6. Préchauffer le barbecue à puissance moyenne et huiler la grille.",
+      "7. Déballer les côtes et les griller de 8 à 10 minutes, en les retournant et en les badigeonnant de la moitié de la sauce. Réserver le reste pour servir.",
+      "8. Mélanger les arachides, la coriandre et l’oignon vert. Parsemer les côtes de cette garniture et servir avec les quartiers de lime et le reste de la sauce. Portions : 4."
+    ]
+  },
+  {
+    "id": 16459,
+    "livreId": 112,
+    "titre": "Fusillis à l’ail, au citron et aux anchois",
+    "categorie": "Pâte, Poisson, Italien",
+    "ingredientPrincipal": "Fusilli, Ail, Citron, Anchois, Herbes",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Fusilis-ail54.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 54",
+    "ingredients": [
+      "450 g (1 lb) de fusillis",
+      "30 g (1/4 tasse) d’ail émincé",
+      "1 ml (1/4 c. à thé) de flocons de piment broyé",
+      "75 ml (1/3 tasse) d’huile d’olive",
+      "6 oignons verts, ciselés",
+      "30 ml (2 c. à soupe) de filets d’anchois hachés",
+      "30 g (1 tasse) de feuilles de persil plat, ciselé",
+      "10 ml (2 c. à thé) de feuilles d’estragon ciselées",
+      "5 ml (1 c. à thé) de feuilles de thym",
+      "1 citron, le zeste râpé finement",
+      "30 ml (2 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Cuire les pâtes al dente dans de l’eau bouillante salée. Réserver 250 ml (1 tasse) d’eau de cuisson, puis égoutter.",
+      "2. Dorer légèrement l’ail et le piment dans l’huile à feu moyen. Incorporer les oignons verts et les anchois et remuer 30 secondes. Ajouter les herbes, le zeste, les pâtes et l’eau de cuisson; cuire 30 secondes en remuant. Ajouter le jus de citron, saler et poivrer. Servir aussitôt. Portions : 4."
+    ]
+  },
+  {
+    "id": 16460,
+    "livreId": 112,
+    "titre": "Shortcakes aux fraises sans lait ni œufs",
+    "categorie": "Dessert, Gâteau, Végétalien",
+    "ingredientPrincipal": "Fraise, Lait de coco, Amande, Compote de pommes",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Shortcakes-fraises57.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 57",
+    "ingredients": [
+      "Crème de coco",
+      "2 boîtes de 398 ml (14 oz) de lait de coco",
+      "55 g (1/4 tasse) de sucre",
+      "Scones",
+      "225 g (1 1/2 tasse) de farine tout usage non blanchie",
+      "65 g (1/2 tasse) de poudre d’amandes",
+      "55 g (1/4 tasse) de sucre, et plus pour saupoudrer",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "1 ml (1/4 c. à thé) de sel",
+      "125 ml (1/2 tasse) d’huile de coco vierge",
+      "180 ml (3/4 tasse) de compote de pommes non sucrée",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "405 g (3 tasses) de fraises fraîches, tranchées"
+    ],
+    "preparation": [
+      "1. Réfrigérer les boîtes de lait de coco au moins 8 heures pour solidifier le gras.",
+      "2. Préchauffer le four à 200 °C (400 °F), grille au centre. Tapisser une plaque de papier parchemin ou d’un tapis de silicone.",
+      "3. Mixer les ingrédients secs au robot. Ajouter l’huile de coco, la compote et la vanille. Mélanger par impulsions jusqu’à ce que la pâte forme une boule molle.",
+      "4. Abaisser sur un plan fariné en rectangle d’environ 4 cm (1 1/2 po) d’épaisseur. Diviser en 8 morceaux et façonner des boules légèrement aplaties sans trop travailler la pâte. Espacer sur la plaque, badigeonner d’eau et saupoudrer de sucre.",
+      "5. Cuire 17 minutes jusqu’à coloration dorée et laisser refroidir complètement.",
+      "6. Ouvrir les boîtes de lait de coco à l’envers. Réserver le liquide pour un autre usage. Fouetter le solide avec le sucre jusqu’à une consistance de crème fouettée.",
+      "7. Au service, couper les scones en deux, garnir les bases de fraises et de crème de coco, puis refermer. Utiliser un lait de coco non allégé qui se solidifie bien, par exemple Thai Kitchen. Portions : 8."
+    ]
+  },
+  {
+    "id": 16461,
+    "livreId": 112,
+    "titre": "Limonade à l’orange et au miel",
+    "categorie": "Boisson, Limonade",
+    "ingredientPrincipal": "Orange, Citron, Miel",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Limonade-orange64.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 64",
+    "ingredients": [
+      "2 oranges, le zeste râpé finement",
+      "2 citrons, le zeste râpé finement",
+      "60 ml (1/4 tasse) de miel",
+      "250 ml (1 tasse) de jus d’orange",
+      "125 ml (1/2 tasse) de jus de citron",
+      "500 ml (2 tasses) d’eau froide",
+      "250 ml (1 tasse) de glaçons"
+    ],
+    "preparation": [
+      "1. Écraser les zestes avec le miel au pilon à cocktail. Ajouter les jus et remuer jusqu’à dissolution du miel.",
+      "2. Filtrer au tamis fin dans une carafe de 1 litre. Ajouter l’eau froide et les glaçons. Garnir de morceaux d’orange et de citron au goût. Rendement : 1 litre (4 tasses)."
+    ]
+  },
+  {
+    "id": 16462,
+    "livreId": 112,
+    "titre": "Salade d’asperges et de courgettes crues, noix de pin et parmesan",
+    "categorie": "Salade, Entrée, Légume",
+    "ingredientPrincipal": "Asperge, Courgette, Parmesan, Noix de pin",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Salade-asperges80.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 80",
+    "ingredients": [
+      "225 g (1/2 lb) de grosses asperges, parées",
+      "1 courgette jaune",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "30 ml (2 c. à soupe) de vinaigre balsamique blanc",
+      "60 g (1/2 tasse) de copeaux de fromage parmesan",
+      "30 g (1/4 tasse) de noix de pin, grillées",
+      "45 ml (3 c. à soupe) d’huile d’olive",
+      "Fleurs de courgettes, pour le service (facultatif)",
+      "Feuilles de basilic déchirées, pour le service",
+      "Fleur de sel, pour le service"
+    ],
+    "preparation": [
+      "1. Trancher finement les asperges et la courgette à l’économe ou à la mandoline. Disposer séparément dans deux bols, arroser les asperges de jus de citron et la courgette de vinaigre balsamique. Saler, laisser macérer 15 minutes et égoutter.",
+      "2. Réunir les légumes dans une assiette, parsemer de parmesan et de noix de pin. Ajouter l’huile, mélanger délicatement et rectifier l’assaisonnement. Garnir de basilic, de fleur de sel et de fleurs de courgettes si désiré. Servir aussitôt. Portions : 4 entrées."
+    ]
+  },
+  {
+    "id": 16463,
+    "livreId": 112,
+    "titre": "Mousse de mortadelle",
+    "categorie": "Entrée, Tartinade, Charcuterie",
+    "ingredientPrincipal": "Mortadelle, Ricotta, Parmesan, Pistache",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Mousse-mortadelle80.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 80",
+    "ingredients": [
+      "170 g (6 oz) de tranches de mortadelle, coupées en dés",
+      "130 g (1/2 tasse) de fromage ricotta",
+      "20 g (1/4 tasse) de fromage parmesan frais râpé",
+      "60 ml (1/4 tasse) de lait",
+      "30 ml (2 c. à soupe) de pistaches écalées, grillées et hachées"
+    ],
+    "preparation": [
+      "1. Broyer la mortadelle au robot, ajouter les fromages et le lait. Mixer environ 2 minutes en raclant les parois afin d’obtenir une mousse homogène. Transférer dans un bol et réfrigérer 15 minutes.",
+      "2. Parsemer de pistaches. Servir avec du pain grillé et des antipastis, si désiré. La mousse se conserve 4 jours au réfrigérateur dans un contenant hermétique. Rendement : 430 ml (1 3/4 tasse)."
+    ]
+  },
+  {
+    "id": 16464,
+    "livreId": 112,
+    "titre": "Tarte salée au fenouil, aux tomates et aux olives",
+    "categorie": "Tarte salée, Entrée, Végétarien",
+    "ingredientPrincipal": "Fenouil, Tomate cerise, Olive kalamata",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Tarte-salee-fenouil80.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 80",
+    "ingredients": [
+      "Croûte",
+      "225 g (1 1/2 tasse) de farine tout usage non blanchie",
+      "2,5 ml (1/2 c. à thé) de poudre à pâte",
+      "2,5 ml (1/2 c. à thé) de sel",
+      "115 g (1/2 tasse) de beurre non salé, froid et coupé en dés",
+      "75 ml (1/3 tasse) d’eau froide",
+      "Garniture",
+      "1 petit bulbe de fenouil, tranché finement à la mandoline",
+      "2 gousses d’ail, hachées",
+      "45 ml (3 c. à soupe) d’huile d’olive, et plus pour le service",
+      "2,5 ml (1/2 c. à thé) de graines de fenouil moulues",
+      "2,5 ml (1/2 c. à thé) de flocons de piment broyé",
+      "210 g (1 1/2 tasse) de tomates cerises, coupées en deux",
+      "50 g (1/4 tasse) d’olives kalamata, dénoyautées et coupées en quatre",
+      "30 ml (2 c. à soupe) de feuilles de fenouil ciselées"
+    ],
+    "preparation": [
+      "1. Croûte : mélanger au robot farine, poudre à pâte et sel. Ajouter le beurre et mixer par impulsions jusqu’à ce qu’il ait la grosseur de petits pois. Ajouter l’eau, mixer jusqu’à ce que la pâte commence à se former. Façonner un carré, envelopper et réfrigérer 30 minutes.",
+      "2. Placer une pierre à pizza sur la grille du barbecue et préchauffer 15 minutes à puissance moyenne.",
+      "3. Abaisser la pâte sur du papier parchemin en carré d’environ 30 cm (12 po) de côté et 3 mm (1/8 po) d’épaisseur. Glisser sur une plaque de cuisson retournée.",
+      "4. Garniture : mélanger le fenouil, l’ail, l’huile, les graines de fenouil et le piment. Saler et poivrer. Répartir sur la pâte puis ajouter les tomates face coupée vers le bas et les olives.",
+      "5. Glisser la tarte et son papier sur la pierre chaude, puis fermer le barbecue.",
+      "6. Cuire 15 à 20 minutes en maintenant le barbecue à 230 °C (450 °F), jusqu’à ce que la pâte soit dorée. Retirer sur la plaque, arroser d’huile et parsemer de feuilles de fenouil. Couper en carrés. Portions : 6 à 8."
+    ]
+  },
+  {
+    "id": 16465,
+    "livreId": 112,
+    "titre": "Spaghettis alle vongole",
+    "categorie": "Pâte, Fruit de mer, Italien",
+    "ingredientPrincipal": "Spaghetti, Palourde, Ail, Vin blanc, Persil",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Spaghetti-alle-vongole81.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 81",
+    "ingredients": [
+      "3 gousses d’ail, hachées",
+      "60 ml (1/4 tasse) d’huile d’olive",
+      "1 kg (2,2 lb) de petites palourdes, nettoyées",
+      "2 feuilles de laurier",
+      "125 ml (1/2 tasse) de vin blanc",
+      "340 g (3/4 lb) de spaghettis",
+      "2,5 ml (1/2 c. à thé) de flocons de piment broyé (facultatif)",
+      "45 g (1 tasse) de persil plat ciselé"
+    ],
+    "preparation": [
+      "1. À feu élevé, dorer une gousse d’ail dans 15 ml (1 c. à soupe) d’huile. Ajouter les palourdes et le laurier, puis le vin. Couvrir et mijoter 3 à 5 minutes jusqu’à ouverture. Retirer les palourdes et jeter celles qui sont fermées.",
+      "2. Filtrer le bouillon au travers d’un tamis garni d’un filtre à café ou de deux épaisseurs d’étamine pour enlever le sable. Réserver.",
+      "3. Décoquiller la moitié des palourdes et garder toutes les palourdes au chaud.",
+      "4. Cuire les pâtes très al dente dans une grande casserole d’eau bouillante salée. Réserver 250 ml (1 tasse) d’eau de cuisson. Égoutter et huiler légèrement.",
+      "5. Dans la poêle, dorer le reste de l’ail et le piment dans le reste de l’huile à feu moyen-élevé. Ajouter 250 ml (1 tasse) de bouillon de palourdes et l’eau des pâtes. Porter à ébullition, incorporer les pâtes, le persil et les palourdes décoquillées, puis remuer 2 minutes. Rectifier l’assaisonnement.",
+      "6. Servir dans une grande assiette et garnir des palourdes en coquille. Portions : 4."
+    ]
+  },
+  {
+    "id": 16466,
+    "livreId": 112,
+    "titre": "Burrata aux figues confites",
+    "categorie": "Entrée, Fromage, Apéritif, Italien",
+    "ingredientPrincipal": "Burrata, Figue, Oignon rouge, Miel",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Burrata-figues81.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 81",
+    "ingredients": [
+      "Figues confites",
+      "8 figues noires fraîches, équeutées et coupées en deux",
+      "3 rondelles de citron",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "15 ml (1 c. à soupe) de miel",
+      "Burrata",
+      "2 oignons rouges, coupés en rondelles de 1 cm (1/2 po) d’épaisseur",
+      "15 ml (1 c. à soupe) d’huile d’olive",
+      "1 burrata de 225 g (1/2 lb), égouttée et coupée en deux au moment de servir",
+      "Feuilles de basilic vert et pourpre, au goût",
+      "Feuilles de persil, au goût",
+      "Fleurs de ciboulette, au goût",
+      "Tranches de pain baguette, grillées"
+    ],
+    "preparation": [
+      "1. Préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "2. Placer les figues et le citron dans une poêle en fonte hors du feu. Arroser d’huile et de miel, saler et poivrer. Cuire sur la grille 5 à 6 minutes en remuant de temps en temps jusqu’à ce que les figues soient tendres et glacées.",
+      "3. Huiler les rondelles d’oignons, saler et poivrer.",
+      "4. Griller les oignons environ 3 minutes de chaque côté jusqu’à tendreté.",
+      "5. Déposer les figues et le citron dans une assiette, ajouter la burrata et les oignons grillés. Garnir d’herbes et de fleurs comestibles, saler et poivrer. Servir avec du pain grillé. Portions : 4 à 6 à l’apéritif."
+    ]
+  },
+  {
+    "id": 16467,
+    "livreId": 112,
+    "titre": "Biftecks à l’ail grillé et tombée de tomates cerises",
+    "categorie": "Bœuf, Barbecue, Steak",
+    "ingredientPrincipal": "Bœuf, Ail, Tomate cerise, Romarin",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Bifteck-ail82.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 82",
+    "ingredients": [
+      "6 gousses d’ail, hachées",
+      "90 ml (6 c. à soupe) d’huile d’olive",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "2 branches de romarin",
+      "2 biftecks de contre-filet ou de côte de bœuf de 4 cm (1 1/2 po) d’épaisseur",
+      "280 g (2 tasses) de tomates cerises, coupées en deux",
+      "5 ml (1 c. à thé) de sucre",
+      "2,5 ml (1/2 c. à thé) de sel"
+    ],
+    "preparation": [
+      "1. Dorer l’ail dans l’huile dans une petite casserole. Retirer du feu et prélever 30 ml (2 c. à soupe) d’huile à l’ail. Mélanger dans un plat en verre avec 15 ml (1 c. à soupe) de jus de citron et le romarin. Enrober la viande, saler et poivrer. Macérer 15 minutes.",
+      "2. Mélanger les tomates avec le reste du jus de citron, le sucre et le sel. Macérer 10 minutes puis égoutter.",
+      "3. Préchauffer le barbecue à puissance élevée et huiler la grille.",
+      "4. À feu élevé, faire tomber les tomates dans la casserole contenant le reste d’huile à l’ail, environ 5 minutes. Rectifier l’assaisonnement et garder au chaud.",
+      "5. Griller la viande environ 5 minutes de chaque côté ou jusqu’à la cuisson désirée. Laisser reposer 5 minutes, trancher et servir avec les tomates. Portions : 4 à 6."
+    ]
+  },
+  {
+    "id": 16468,
+    "livreId": 112,
+    "titre": "Hugo spritz",
+    "categorie": "Boisson, Cocktail",
+    "ingredientPrincipal": "Prosecco, Fleur de sureau, Menthe, Citron, Lime",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Hugo-spritz82.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 82",
+    "ingredients": [
+      "15 ml (1/2 oz) de liqueur de fleur de sureau (St-Germain) ou de sirop à la fleur de sureau",
+      "6 feuilles de menthe ou de mélisse",
+      "180 ml (3/4 tasse) de glaçons",
+      "125 ml (1/2 tasse) de prosecco",
+      "15 ml (1/2 oz) d’eau pétillante",
+      "1 tranche de citron",
+      "1 tranche de lime"
+    ],
+    "preparation": [
+      "1. Verser la liqueur ou le sirop de sureau dans un verre à vin sans pied. Ajouter les feuilles de menthe ou de mélisse et les écraser légèrement au pilon.",
+      "2. Ajouter les glaçons, le prosecco et l’eau pétillante. Garnir de citron et de lime. Portions : 1."
+    ]
+  },
+  {
+    "id": 16469,
+    "livreId": 112,
+    "titre": "Tiramisu aux framboises",
+    "categorie": "Dessert, Tiramisu, Italien",
+    "ingredientPrincipal": "Mascarpone, Framboise, Café, Biscuit doigt de dame",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Tiramisu-framboises82.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 82",
+    "ingredients": [
+      "180 ml (3/4 tasse) d’espresso ou de café corsé, chaud",
+      "140 g (2/3 tasse) de sucre",
+      "60 ml (1/4 tasse) de lait",
+      "45 ml (3 c. à soupe) de liqueur de café (Tia Maria ou autre)",
+      "5 jaunes d’œufs",
+      "2,5 ml (1/2 c. à thé) d’extrait de vanille",
+      "475 à 500 g (17 à 18 oz) de fromage mascarpone, tempéré",
+      "375 ml (1 1/2 tasse) de crème 35 %",
+      "30 biscuits doigts de dame",
+      "340 g (2 1/2 tasses) de framboises fraîches",
+      "15 ml (1 c. à soupe) de cacao, tamisé"
+    ],
+    "preparation": [
+      "1. Dissoudre 30 ml (2 c. à soupe) de sucre dans le café chaud. Ajouter le lait et la liqueur de café, puis réfrigérer.",
+      "2. Fouetter les jaunes, 55 g (1/4 tasse) de sucre et la vanille au batteur électrique 5 minutes jusqu’à ce que le mélange triple de volume.",
+      "3. Fouetter le mascarpone et le reste du sucre jusqu’à consistance lisse. Ajouter la crème et fouetter jusqu’à pics fermes. Incorporer délicatement cette crème aux jaunes d’œufs.",
+      "4. Dans un plat de 28 x 20 cm (11 x 8 po), d’environ 2,5 litres (10 tasses), garnir le fond de la moitié des biscuits trempés 2 à 3 secondes dans le café. Couvrir de la moitié de la crème au mascarpone, de la moitié des framboises légèrement pressées et de la moitié du cacao. Répéter les couches de biscuits et de crème sans ajouter les framboises ni le cacao. Couvrir et réfrigérer au moins 4 heures, idéalement une nuit.",
+      "5. Au service, saupoudrer du reste de cacao et garnir des framboises restantes. Adapter au besoin le nombre de biscuits à la dimension du plat. Portions : 10 à 12."
+    ]
+  },
+  {
+    "id": 16470,
+    "livreId": 112,
+    "titre": "Biscuits moelleux s’mores au beurre noisette",
+    "categorie": "Dessert, Biscuit",
+    "ingredientPrincipal": "Chocolat noir, Beurre, Guimauve, Biscuit Graham",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Biscuits-noisettes85.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 85",
+    "ingredients": [
+      "225 g (1 tasse) de beurre non salé, coupé en cubes",
+      "300 g (2 tasses) de farine tout usage non blanchie",
+      "2,5 ml (1/2 c. à thé) de bicarbonate de soude",
+      "0,5 ml (1/8 c. à thé) de sel",
+      "210 g (1 tasse) de cassonade",
+      "55 g (1/4 tasse) de sucre",
+      "2 œufs",
+      "250 g (9 oz) de chocolat noir, haché grossièrement",
+      "50 g (3/4 tasse) de biscuits Graham hachés grossièrement",
+      "50 g (1 tasse) de mini guimauves blanches"
+    ],
+    "preparation": [
+      "1. Fondre le beurre à feu moyen-doux et poursuivre la cuisson jusqu’à coloration dorée et apparition d’un arôme de noisette. Filtrer dans un bol et laisser tiédir 30 minutes.",
+      "2. Préchauffer le four à 190 °C (375 °F), grille au centre. Tapisser deux plaques de papier parchemin ou de tapis de silicone.",
+      "3. Mélanger la farine, le bicarbonate et le sel.",
+      "4. Battre le beurre tiédi avec la cassonade et le sucre, ajouter les œufs un à un et battre 5 minutes, jusqu’à dissolution du sucre. Incorporer à basse vitesse les ingrédients secs et le chocolat. Ajouter les biscuits Graham et les guimauves à la cuillère de bois.",
+      "5. Former des boules de 60 ml (1/4 tasse) et répartir six par plaque, en les espaçant.",
+      "6. Cuire une plaque à la fois 8 à 9 minutes, jusqu’à ce que les bords soient dorés mais le centre encore moelleux. Refroidir sur la plaque. On peut utiliser du beurre tempéré sans le faire noisette. Rendement : 18 biscuits. Se congèle."
+    ]
+  },
+  {
+    "id": 16471,
+    "livreId": 112,
+    "titre": "Croustade à la rhubarbe et aux fraises",
+    "categorie": "Dessert, Croustade",
+    "ingredientPrincipal": "Rhubarbe, Fraise, Avoine, Cannelle",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Croustade-rhubarbe91.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 91",
+    "ingredients": [
+      "105 g (1/2 tasse) de sucre",
+      "30 ml (2 c. à soupe) de fécule de maïs",
+      "5 ml (1 c. à thé) de cannelle moulue",
+      "390 g (3 tasses) de rhubarbe coupée en gros dés",
+      "405 g (3 tasses) de fraises coupées en quartiers ou en tranches épaisses",
+      "115 g (1/2 tasse) de beurre non salé, ramolli",
+      "105 g (1/2 tasse) de cassonade",
+      "100 g (1 tasse) de flocons d’avoine à cuisson rapide",
+      "75 g (1/2 tasse) de farine tout usage non blanchie",
+      "1 pincée de sel"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre.",
+      "2. Mélanger le sucre, la fécule et la cannelle, puis enrober les fruits. Répartir dans un plat en verre de 28 x 20 cm (11 x 8 po).",
+      "3. Mélanger le beurre, la cassonade, l’avoine, la farine et le sel jusqu’à consistance tout juste humectée. Répartir sur les fruits.",
+      "4. Cuire environ 45 minutes jusqu’à ce que les fruits bouillonnent et la garniture soit dorée. Laisser tiédir 1 heure. Si les fruits sont surgelés, ajouter 15 ml (1 c. à soupe) de fécule de maïs de plus. Portions : 8."
+    ]
+  },
+  {
+    "id": 16472,
+    "livreId": 112,
+    "titre": "Trottoir à la rhubarbe et au fromage à la crème",
+    "categorie": "Dessert, Tarte, Pâtisserie",
+    "ingredientPrincipal": "Rhubarbe, Fromage à la crème, Pâte phyllo, Miel",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Trottoir-rhubarbe94.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 94",
+    "ingredients": [
+      "225 g (1/2 lb) de rhubarbe rouge et verte",
+      "30 ml (2 c. à soupe) de miel",
+      "5 feuilles de pâte phyllo",
+      "55 g (1/4 tasse) de beurre, fondu",
+      "125 g (1/2 bloc) de fromage à la crème, ramolli",
+      "70 g (1/3 tasse) de sucre",
+      "1 jaune d’œuf",
+      "15 ml (1 c. à soupe) de jus de citron"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Beurrer un moule de 33 x 23 cm (13 x 9 po) et tapisser d’une bande de papier parchemin dépassant sur deux côtés.",
+      "2. Couper la rhubarbe en tronçons de 7,5 cm (3 po), puis en bandes de 5 mm (1/4 po) d’épaisseur sur la longueur. Enrober de miel et réserver.",
+      "3. Superposer les feuilles de phyllo en les badigeonnant de beurre fondu. Replier les bords pour obtenir une bordure de 1 cm (1/2 po) et les dimensions du moule. Déposer dans le moule.",
+      "4. Fouetter le fromage à la crème, le sucre, le jaune d’œuf et le jus de citron. Étaler sur la pâte et disposer la rhubarbe, en alternant les couleurs et le sens des bandes dans un damier si désiré.",
+      "5. Cuire 25 à 30 minutes jusqu’à ce que la pâte soit dorée. Refroidir, démouler, couper et servir. Portions : 6 à 8."
+    ]
+  },
+  {
+    "id": 16473,
+    "livreId": 112,
+    "titre": "Salade de fruits à la rhubarbe confite",
+    "categorie": "Dessert, Salade de fruits",
+    "ingredientPrincipal": "Rhubarbe, Ananas, Melon d’eau, Fraise",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Salade-fruits94.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 94",
+    "ingredients": [
+      "1/2 ananas pelé et coupé en fines tranches",
+      "1/8 de melon d’eau moyen sans pépins, pelé et coupé en fines tranches",
+      "270 g (2 tasses) de fraises tranchées",
+      "250 ml (1 tasse) de rhubarbe confite sous vide (p. 94, ID 16474)"
+    ],
+    "preparation": [
+      "1. Alterner les fruits sur une grande assiette de service. Arroser du sirop de rhubarbe confite sous vide au moment de servir. Portions : 6."
+    ]
+  },
+  {
+    "id": 16474,
+    "livreId": 112,
+    "titre": "Rhubarbe confite sous vide",
+    "categorie": "Dessert, Fruit, Sous vide",
+    "ingredientPrincipal": "Rhubarbe, Sucre",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Rhubarbe-confite94.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 94",
+    "ingredients": [
+      "450 g (1 lb) de rhubarbe",
+      "210 g (1 tasse) de sucre",
+      "250 ml (1 tasse) d’eau"
+    ],
+    "preparation": [
+      "1. Couper la rhubarbe en morceaux biseautés de 1 cm (1/2 po).",
+      "2. Placer la rhubarbe, le sucre et l’eau dans un sac d’emballage sous vide approprié pour la cuisson ou un grand sac adapté à la cuisson. Retirer l’air et fermer hermétiquement.",
+      "3. Plonger le sac dans une grande casserole d’eau bouillante à feu moyen. Mijoter 2 minutes puis retirer du feu et laisser le sac dans l’eau chaude 10 minutes. Retirer délicatement, laisser tiédir sur un linge et réfrigérer environ 2 heures, jusqu’à refroidissement complet.",
+      "4. Servir avec de la crème glacée ou dans la salade de fruits à la rhubarbe confite. Rendement : 875 ml (3 1/2 tasses)."
+    ]
+  },
+  {
+    "id": 16475,
+    "livreId": 112,
+    "titre": "Petits gâteaux à la crème de mascarpone et à la rhubarbe rôtie",
+    "categorie": "Dessert, Gâteau",
+    "ingredientPrincipal": "Rhubarbe, Mascarpone, Framboise, Vanille",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Petits-gateaux96.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 96",
+    "ingredients": [
+      "Gâteaux",
+      "150 g (1 tasse) de farine tout usage non blanchie",
+      "5 ml (1 c. à thé) de poudre à pâte",
+      "1 ml (1/4 c. à thé) de sel",
+      "3 œufs, séparés",
+      "265 g (1 1/4 tasse) de sucre",
+      "115 g (1/2 tasse) de beurre non salé, ramolli",
+      "5 ml (1 c. à thé) d’extrait de vanille",
+      "125 ml (1/2 tasse) de lait",
+      "Garniture",
+      "250 g (1 tasse) de fromage mascarpone, tempéré",
+      "40 g (3 c. à soupe) de sucre",
+      "2,5 ml (1/2 c. à thé) d’extrait de vanille",
+      "250 ml (1 tasse) de crème 35 %",
+      "1 recette de rhubarbe rôtie à la vanille, tempérée 15 minutes (p. 96, ID 16476)",
+      "170 g (1 1/4 tasse) de framboises fraîches"
+    ],
+    "preparation": [
+      "1. Préchauffer le four à 180 °C (350 °F), grille au centre. Beurrer et fariner généreusement 8 ramequins de 180 à 250 ml (3/4 à 1 tasse).",
+      "2. Mélanger la farine, la poudre à pâte et le sel.",
+      "3. Fouetter les blancs d’œufs en pics mous. Incorporer graduellement 105 g (1/2 tasse) du sucre en fouettant jusqu’à pics fermes.",
+      "4. Fouetter séparément les jaunes, le reste du sucre, le beurre et la vanille. Incorporer à basse vitesse les ingrédients secs en alternant avec le lait.",
+      "5. Incorporer le quart de la meringue pour alléger la pâte, puis plier délicatement le reste. Répartir dans les ramequins sur une plaque.",
+      "6. Cuire environ 30 minutes jusqu’à ce qu’un cure-dents ressorte propre. Démouler encore chauds avec un linge sec et refroidir complètement sur une grille, environ 1 heure.",
+      "7. Garniture : fouetter le mascarpone, le sucre et la vanille juste assez pour assouplir le fromage. Incorporer la crème en fouettant jusqu’à pics fermes. Réfrigérer.",
+      "8. Couper les gâteaux refroidis en deux sur l’épaisseur. Garnir le centre de la moitié de la crème, refermer, puis garnir le dessus du reste de crème, de rhubarbe rôtie et de framboises. Servir aussitôt. Portions : 8. Les petits gâteaux non garnis se congèlent."
+    ]
+  },
+  {
+    "id": 16476,
+    "livreId": 112,
+    "titre": "Rhubarbe rôtie à la vanille",
+    "categorie": "Dessert, Fruit",
+    "ingredientPrincipal": "Rhubarbe, Vanille, Citron",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Rhubarbe-rotie96.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 96",
+    "ingredients": [
+      "450 g (1 lb) de rhubarbe, coupée en tronçons de 5 cm (2 po)",
+      "105 g (1/2 tasse) de sucre",
+      "15 ml (1 c. à soupe) de jus de citron",
+      "1 gousse de vanille, coupée en deux et grattée"
+    ],
+    "preparation": [
+      "1. Mélanger tous les ingrédients hors du feu dans une grande poêle antiadhésive. Porter à ébullition à feu moyen-élevé, puis cuire à feu moyen environ 2 minutes en remuant souvent jusqu’à tendreté de la rhubarbe. Choisir des tiges de taille semblable et retirer les morceaux déjà tendres au fur et à mesure.",
+      "2. Retirer du feu et laisser tiédir. Conserver dans un contenant hermétique jusqu’à 1 semaine au réfrigérateur. Laisser tempérer 15 minutes avant de servir. Rendement : 500 ml (2 tasses)."
+    ]
+  },
+  {
+    "id": 16477,
+    "livreId": 112,
+    "titre": "Sorbet pomme-rhubarbe",
+    "categorie": "Dessert, Sorbet",
+    "ingredientPrincipal": "Rhubarbe, Pomme, Citron",
+    "image": "livres/112-ricardo-volume-18-numero-6-on-profite-de-l-et/images/Sorbet-pomme99.jpeg",
+    "favori": false,
+    "note": 0,
+    "statut": "Complet",
+    "source": "Ricardo - Volume 18, numéro 6 - On profite de l’été, p. 99",
+    "ingredients": [
+      "520 g (4 tasses) de rhubarbe surgelée en tranches, décongelée",
+      "250 ml (1 tasse) de compote de pommes non sucrée",
+      "210 g (1 tasse) de sucre",
+      "60 ml (1/4 tasse) de sirop de maïs clair",
+      "30 ml (2 c. à soupe) de jus de citron",
+      "30 ml (2 c. à soupe) d’eau"
+    ],
+    "preparation": [
+      "1. Mixer tous les ingrédients au mélangeur jusqu’à obtenir une purée lisse. Filtrer au tamis au-dessus d’un bol, en pressant avec le dos d’une louche pour extraire le maximum de liquide.",
+      "2. Verser dans la sorbetière et turbiner environ 20 minutes ou selon les instructions du fabricant, jusqu’à ce que le sorbet soit pris.",
+      "3. Transférer dans un contenant hermétique et congeler 2 heures ou jusqu’à fermeté. Laisser tempérer quelques minutes avant de servir au besoin. La rhubarbe surgelée se mixe plus facilement et maintient la préparation froide. Si elle est fraîche, la congeler 2 heures au préalable. Rendement : 1 litre (4 tasses)."
+    ]
+  }
 ]
+
+
+
+
+
+
+
+
+
+
+
+
