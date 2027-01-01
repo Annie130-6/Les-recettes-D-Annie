@@ -447,7 +447,7 @@ function carteRecetteHTML(recette) {
 
       <div class="contenu-recette">
 
-            <h3 onclick="ouvrirDetailRecette(${recette.id})" style="cursor:pointer">${recette.titre} ${recette.livreId === LIVRE_ID_VISIBLE ? `<span class="id-temp">ID ${recette.id}</span>` : ""}</h3>
+            <h3 onclick="ouvrirDetailRecette(${recette.id})" style="cursor:pointer">${recette.titre} ${true ? `<span class="id-temp">ID ${recette.id}</span>` : ""}</h3>
 
 
 
