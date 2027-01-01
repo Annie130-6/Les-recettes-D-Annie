@@ -205,6 +205,17 @@
   "statut": "En cours",
   "couverture": "livres/162-ricardo-retour-aux-sources/images/page-couverture.jpeg",
   "dossier": "162-ricardo-retour-aux-sources"
+},
+
+  {
+  "id": 163,
+  "titre": "Ricardo - Manger ensemble",
+  "langue": "Français",
+  "editeur": "Ricardo",
+  "nbRecettes": 0,
+  "statut": "En cours",
+  "couverture": "livres/163-ricardo-manger-ensemble/images/Page-couverture.jpeg",
+  "dossier": "163-ricardo-manger-ensemble"
 }
   
  ]
